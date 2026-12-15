@@ -28,14 +28,16 @@ MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto
          "septiembre", "octubre", "noviembre", "diciembre"]
 
 ESPACIOS = {
-    "madinat al-zahra": "Conjunto Arqueológico Madinat al-Zahra",
+    "madinat al zahra": "Conjunto Arqueológico Madinat al-Zahra",
     "medina azahara": "Conjunto Arqueológico Madinat al-Zahra",
     "museo arqueologico": "Museo Arqueológico y Etnológico de Córdoba",
     "bellas artes": "Museo de Bellas Artes de Córdoba",
     "c3a": "C3A – Centro de Creación Contemporánea de Andalucía",
     "creacion contemporanea": "C3A – Centro de Creación Contemporánea de Andalucía",
     "filmoteca": "Filmoteca de Andalucía (sede Córdoba)",
-    "biblioteca": "Biblioteca Provincial (Grupo Cántico)",
+    "grupo cantico": "Biblioteca Provincial (Grupo Cántico)",
+    "palacio de viana": "Palacio de Viana (Fundación Cajasur)",
+    "casa arabe": "Casa Árabe (sede Córdoba)",
 }
 
 
@@ -95,7 +97,7 @@ def leer_ficha(html: str, tarjeta: dict) -> Evento:
     es_periodo = fin > inicio
     valor_inicio = inicio.isoformat()
     if not es_periodo:
-        hora = re.search(r"del \d{4}\s+(\d{1,2})(?:[:.H](\d{2}))?\s*H", texto)
+        hora = re.search(r"del \d{4}\s+(\d{1,2})(?:[:.H](\d{2}))?\s*(?:H\b|h\b|horas)", texto)
         if hora and int(hora.group(1)) < 24:
             valor_inicio += f"T{int(hora.group(1)):02d}:{hora.group(2) or '00'}"
     lugar = datos.get("location") or {}
@@ -105,9 +107,17 @@ def leer_ficha(html: str, tarjeta: dict) -> Evento:
     sitio = re.sub(r"^C[óo]rdoba\.\s*", "", tarjeta["sitio"])
     plano = normalizar(sitio)
     entidad = next((e for clave, e in ESPACIOS.items() if clave in plano), sitio)
+    titulo, descripcion = tarjeta["titulo"], datos.get("description")
+    categoria = categoria_por_texto(f"{titulo} {sitio}")
+    if "filmoteca" in plano:
+        categoria = "Cine"
+        # «TÍTULO. Director. País. Año. Duración…»: se separa la ficha técnica.
+        if ". " in titulo and titulo.split(". ", 1)[0].isupper():
+            titulo, ficha = titulo.split(". ", 1)
+            descripcion = ficha
     imagen = (datos.get("image") or {}).get("url") if isinstance(datos.get("image"), dict) else datos.get("image")
     return Evento(
-        titulo=tarjeta["titulo"],
+        titulo=titulo,
         inicio=valor_inicio,
         fin=fin.isoformat() if es_periodo else None,
         entidad=entidad,
@@ -115,9 +125,9 @@ def leer_ficha(html: str, tarjeta: dict) -> Evento:
         url=tarjeta["url"],
         lugar=sitio,
         direccion=limpiar_texto(calle) or None,
-        categoria=categoria_por_texto(f"{tarjeta['titulo']} {sitio}"),
+        categoria=categoria,
         imagen=imagen or tarjeta.get("imagen"),
-        descripcion=datos.get("description"),
+        descripcion=descripcion,
         es_periodo=es_periodo,
     )
 

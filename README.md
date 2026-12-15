@@ -7,15 +7,19 @@ Cada mañana un proceso automático lee las webs de las entidades y la agenda se
 - **Otras entidades** (`otras.html`): enlaces a las entidades cuya programación no se puede leer automáticamente (PDF, carteles, redes sociales…) y a otras agendas de la ciudad.
 - **Datos recopilados** (`datos.html`): qué entidades se revisan, cómo se recogen sus datos y cómo fue la última lectura de cada fuente.
 
-## Fuentes de esta primera versión
+## Fuentes
 
 | Fuente | Qué aporta | Cómo se lee |
 |---|---|---|
 | IMAE – teatrocordoba.es | Gran Teatro, Teatro Góngora, Axerquía (y Orquesta, Festival de la Guitarra) | Datos estructurados (JSON-LD) de la página de programación |
 | Universidad de Córdoba – eventos.uco.es | Eventos culturales, cine y exposiciones | Filtro de tipos de la web + ficha de cada evento (JSON-LD). Se descartan los que no son en el municipio de Córdoba |
 | Ayuntamiento – cultura.cordoba.es | Agenda municipal de cultura | Lista HTML de `/agenda-cultural`. Se descartan las convocatorias (premios con plazos de años) |
+| Agenda Cultural de Andalucía (Junta) | Filmoteca, museos de la Junta, C3A, Madinat al-Zahra, Palacio de Viana… | Buscador por provincia + ficha de cada evento. Solo municipio de Córdoba; sin programas permanentes |
+| conciertos.club | Salas privadas: Impala, M100, Ambigú, Hangar, Long Rock, Jazz Café, Los Califas, El Arenal, Avanti, El Brillante | Página de cada sala (microdatos schema.org) |
+| taquilla.com | Teatro El Brillante | Microdatos de «Próximas sesiones» |
+| CineCercano | Proyecciones de la asociación | API de WordPress de su web |
 
-El resto de entidades está en `datos/entidades.csv` con su estado (*Prevista* o *Solo enlace*).
+No se pueden leer automáticamente la Diputación (su web responde con error 403) ni Viral Agenda (rechaza las consultas desde GitHub); aparecen en «Otras entidades».
 
 ## Cómo ponerla en marcha en GitHub
 

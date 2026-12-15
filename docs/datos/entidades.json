@@ -111,13 +111,13 @@
    "nombre": "Filmoteca de Andalucía (sede Córdoba)",
    "incorporada": true,
    "seccion": "Agenda de eventos",
-   "motivo": "Vía Viral Agenda y la Agenda Cultural de Andalucía (su web no tiene agenda legible).",
+   "motivo": "Vía la Agenda Cultural de Andalucía (Junta), que publica cada sesión.",
    "categoria": "Cine",
    "web": "https://www.filmotecadeandalucia.es/programacion/cordoba",
    "titularidad": "Junta de Andalucía",
    "direccion": "C/ Medina y Corella, 5",
    "formato": "HTML con fichas",
-   "lector": "viral_agenda"
+   "lector": "junta"
   },
   {
    "nombre": "C3A – Centro de Creación Contemporánea de Andalucía",
@@ -134,7 +134,7 @@
    "nombre": "Agenda Cultural de Andalucía (Junta)",
    "incorporada": true,
    "seccion": "Solo fuente de datos",
-   "motivo": "Fuente directa: buscador por provincia, solo eventos del municipio de Córdoba; se descartan programas permanentes.",
+   "motivo": "Fuente directa: buscador por provincia, solo eventos del municipio de Córdoba; aporta Filmoteca, museos de la Junta, C3A y Madinat al-Zahra.",
    "categoria": "Agregador",
    "web": "https://www.juntadeandalucia.es/cultura/agendaculturaldeandalucia",
    "titularidad": "Junta de Andalucía",
@@ -192,24 +192,25 @@
    "nombre": "Casa Árabe (sede Córdoba)",
    "incorporada": true,
    "seccion": "Agenda de eventos",
-   "motivo": "Fuente directa, filtrando la sede de Córdoba.",
+   "motivo": "Vía la Agenda Cultural de Andalucía cuando publica allí sus actos; su web no tiene agenda legible por sede.",
    "categoria": "Fundación / consorcio",
    "web": "https://www.casaarabe.es/",
    "titularidad": "Consorcio estatal",
    "direccion": "C/ Samuel de los Santos Gener, 9",
-   "formato": "HTML con fichas"
+   "formato": "HTML con fichas",
+   "lector": "junta"
   },
   {
    "nombre": "Palacio de Viana (Fundación Cajasur)",
    "incorporada": true,
    "seccion": "Agenda de eventos",
-   "motivo": "Vía Viral Agenda.",
+   "motivo": "Vía la Agenda Cultural de Andalucía (cobertura parcial).",
    "categoria": "Fundación / consorcio",
    "web": "https://www.palaciodeviana.com/",
    "titularidad": "Fundación privada",
    "direccion": "Plaza de Don Gome, 2",
    "formato": "HTML con fichas",
-   "lector": "viral_agenda"
+   "lector": "junta"
   },
   {
    "nombre": "Real Círculo de la Amistad",
@@ -237,13 +238,13 @@
    "nombre": "Teatro Avanti",
    "incorporada": true,
    "seccion": "Agenda de eventos",
-   "motivo": "Vía Viral Agenda y conciertos.club.",
+   "motivo": "Vía conciertos.club (solo sus conciertos; el teatro aficionado no se anuncia ahí).",
    "categoria": "Teatro",
    "web": "https://www.viralagenda.com/es/p/v-TeatroAvantiCordobaCalleMariaAuxiliadora",
    "titularidad": "Privada",
    "direccion": "C/ María Auxiliadora, 17",
    "formato": "Solo vía terceros",
-   "lector": "viral_agenda"
+   "lector": "conciertos_club"
   },
   {
    "nombre": "Teatro El Brillante",
@@ -384,26 +385,26 @@
   },
   {
    "nombre": "Viral Agenda",
-   "incorporada": true,
-   "seccion": "Solo fuente de datos",
-   "motivo": "Agregador para Filmoteca, Teatro Avanti, Palacio de Viana y otros espacios; solo municipio de Córdoba y sin repetir lo que ya llega de su fuente directa.",
+   "incorporada": false,
+   "seccion": "Enlace: otras agendas",
+   "motivo": "Agenda general de la ciudad. No se usa como fuente: rechaza las lecturas automáticas desde GitHub (error 403).",
    "categoria": "Agregador",
    "web": "https://www.viralagenda.com/es/andalucia/cordoba",
    "titularidad": "Privada",
    "direccion": "Varios",
-   "formato": "HTML con fichas",
-   "lector": "viral_agenda"
+   "formato": "HTML con fichas"
   },
   {
    "nombre": "Asociación Cultural CineCercano",
    "incorporada": true,
    "seccion": "Agenda de eventos",
-   "motivo": "Fuente directa (WordPress); sus ciclos también llegan vía Diputación y Filmoteca.",
+   "motivo": "Fuente directa: entradas de su web (API de WordPress); fecha del título, hora y lugar del texto.",
    "categoria": "Asociación",
    "web": "https://www.cinecercano.com/",
    "titularidad": "Asociación",
    "direccion": "Sin sede fija: Patio Blanco (Palacio de la Merced), Filmoteca",
-   "formato": "HTML con fichas"
+   "formato": "HTML con fichas",
+   "lector": "cinecercano"
   },
   {
    "nombre": "Centro Sociocultural Luciana Centeno",

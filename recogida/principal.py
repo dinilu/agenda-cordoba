@@ -12,13 +12,13 @@ import traceback
 from datetime import datetime
 from pathlib import Path
 
-from .fuentes import ayuntamiento, conciertos_club, imae, junta, taquilla, uco, viral_agenda
+from .fuentes import ayuntamiento, cinecercano, conciertos_club, imae, junta, taquilla, uco
 from .modelo import ZONA, Evento, hoy
 
 # Orden de preferencia: si dos fuentes publican el mismo evento, gana la primera.
-LECTORES = [imae, uco, ayuntamiento, junta, conciertos_club, taquilla, viral_agenda]
+LECTORES = [imae, uco, ayuntamiento, junta, conciertos_club, taquilla, cinecercano]
 IDENTIFICADOR = {imae: "imae", uco: "uco", ayuntamiento: "ayuntamiento", junta: "junta",
-                 conciertos_club: "conciertos_club", taquilla: "taquilla", viral_agenda: "viral_agenda"}
+                 conciertos_club: "conciertos_club", taquilla: "taquilla", cinecercano: "cinecercano"}
 
 RAIZ = Path(__file__).resolve().parent.parent
 DATOS = RAIZ / "docs" / "datos"
@@ -72,8 +72,8 @@ def _desde_muestras(lector) -> list[Evento]:
         return conciertos_club.leer(leer("conciertos_club.html"), "sala-impala")
     if lector is taquilla:
         return taquilla.leer(leer("taquilla.html"), "Teatro El Brillante", "C/ San Juan Bautista de la Salle, 7")
-    if lector is viral_agenda:
-        return viral_agenda.leer(leer("viral_agenda.html"))
+    if lector is cinecercano:
+        return cinecercano.leer(json.loads(leer("cinecercano.json")))
     fichas = json.loads(leer("uco_fichas.json"))
     return [e for f in fichas if (e := uco.desde_jsonld(f["ld"], f["url"], f["tipo"]))]
 

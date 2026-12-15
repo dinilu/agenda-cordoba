@@ -3,7 +3,7 @@
 from pathlib import Path
 
 from recogida.filtros import es_de_cordoba
-from recogida.fuentes import conciertos_club, junta, taquilla, viral_agenda, ayuntamiento, imae, uco
+from recogida.fuentes import cinecercano, conciertos_club, junta, taquilla, ayuntamiento, imae, uco
 from recogida.modelo import Evento
 from recogida.principal import unir
 
@@ -131,19 +131,6 @@ def test_conciertos_club_solo_municipio():
     assert "Desde 22€" in eventos[0].etiquetas
 
 
-def test_viral_agenda_sin_duplicar_fuentes_directas():
-    eventos = viral_agenda.leer(leer("viral_agenda.html"))
-    entidades = [e.entidad for e in eventos]
-    assert "Filmoteca de Andalucía (sede Córdoba)" in entidades
-    assert "Palacio de Viana (Fundación Cajasur)" in entidades
-    # Gran Teatro (IMAE), Sala M100 (conciertos.club) y la «provincia» se descartan.
-    assert not any("Gran Teatro" in e or "M100" in e for e in entidades)
-    assert not any("Zambombas" in e.titulo for e in eventos)
-    peli = next(e for e in eventos if e.categoria == "Cine")
-    assert peli.titulo == "CHRISTMAS EVE IN MILLER’S POINT"
-    assert peli.descripcion.startswith("Tyler Taormina")
-
-
 def test_taquilla_el_brillante():
     eventos = taquilla.leer(leer("taquilla.html"), "Teatro El Brillante", "x")
     assert [(e.titulo, e.inicio) for e in eventos] == [
@@ -159,3 +146,13 @@ def test_junta_filtra_localidad_y_permanentes():
     assert evento.inicio == "2026-12-19T11:00"
     assert evento.lugar == "Patio de Romero de Torres"
     assert evento.direccion == "Plaza del Potro, 1"
+
+
+def test_cinecercano_fecha_hora_y_lugar_desde_el_texto():
+    import json
+    eventos = cinecercano.leer(json.loads(leer("cinecercano.json")))
+    assert [e.titulo for e in eventos] == ["Lapönia", "Pioneras. Solo querían jugar"]
+    laponia = eventos[0]
+    assert laponia.inicio == "2026-12-20T18:00"
+    assert laponia.lugar.startswith("Salón de Actos de la Facultad de Filosofía y Letras")
+    assert eventos[1].inicio == "2026-11-29T19:30"
