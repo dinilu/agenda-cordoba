@@ -112,6 +112,35 @@ function descargarIcs(e) {
   setTimeout(() => URL.revokeObjectURL(enlace.href), 5000);
 }
 
+/* Enlace que abre Google Calendar con el evento ya relleno (sirve en el
+   móvil, donde la app de Google no puede abrir ficheros .ics). */
+function enlaceGoogle(e) {
+  const compacto = (d) => d.replace(/[-:]/g, "");
+  let fechas;
+  if (e.inicio.length > 10) {
+    const fin = new Date(`${e.inicio}:00Z`); fin.setUTCHours(fin.getUTCHours() + 2);
+    fechas = `${compacto(e.inicio)}00/${compacto(fin.toISOString().slice(0, 16))}00`;
+  } else {
+    fechas = `${compacto(e.inicio)}/${compacto(sumarDias(finDe(e), 1))}`;
+  }
+  const q = new URLSearchParams({
+    action: "TEMPLATE", text: e.titulo, dates: fechas, ctz: "Europe/Madrid",
+    details: [e.descripcion, e.entidad, e.url].filter(Boolean).join("\n\n"),
+    location: [e.lugar, e.direccion, "Córdoba"].filter(Boolean).join(", "),
+  });
+  return `https://calendar.google.com/calendar/render?${q}`;
+}
+
+function elegirCalendario(e) {
+  const dialogo = $("#dialogo-calendario");
+  if (!dialogo || !dialogo.showModal) { window.open(enlaceGoogle(e), "_blank", "noopener"); return; }
+  $("#cal-titulo").textContent = e.titulo;
+  $("#cal-google").href = enlaceGoogle(e);
+  $("#cal-ics").onclick = () => { descargarIcs(e); dialogo.close(); };
+  $("#cal-google").onclick = () => dialogo.close();
+  dialogo.showModal();
+}
+
 /* ---------- compartir ---------- */
 function enlaceEvento(e) {
   return `${location.origin}${location.pathname}#e-${e.id}`;
@@ -335,7 +364,7 @@ async function paginaAgenda() {
         accion.title = fav ? "Quitar de favoritos" : "Guardar en favoritos";
         if (estado.con.has("favoritos")) pintar();
       } else if (accion.dataset.accion === "ics") {
-        descargarIcs(e);
+        elegirCalendario(e);
       } else {
         compartir(e);
       }

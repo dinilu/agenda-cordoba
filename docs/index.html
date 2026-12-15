@@ -70,6 +70,15 @@
   <ol><li>Abre el menú <strong>⋮</strong> arriba a la derecha.</li><li>Elige <strong>Instalar aplicación</strong> o <strong>Añadir a pantalla de inicio</strong>.</li></ol>
   <form method="dialog"><button class="boton" type="submit">Entendido</button></form>
 </dialog>
+<dialog id="dialogo-calendario" class="dialogo">
+  <h2>Añadir a mi calendario</h2>
+  <p id="cal-titulo"></p>
+  <div class="opciones-cal">
+    <a class="boton" id="cal-google" href="#" target="_blank" rel="noopener">Google Calendar</a>
+    <button class="boton secundario" id="cal-ics" type="button">iPhone, Outlook u otros (.ics)</button>
+  </div>
+  <form method="dialog"><button class="boton secundario" type="submit">Cancelar</button></form>
+</dialog>
 <script src="recursos/app.js"></script>
 </body>
 </html>
