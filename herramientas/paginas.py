@@ -65,7 +65,7 @@ def pagina(clave, titulo, descripcion, portada, cuerpo):
 def portada(titulo_html, texto, sello="", baja=False):
     s = f'<span class="sello">{sello}</span>' if sello else ""
     return f"""<section class="portada{' baja' if baja else ''}">
-  <img class="fondo" src="recursos/img/cabecera.svg" alt="">
+  <div class="banda" aria-hidden="true"></div>
   <div class="envoltura">{s}<h1>{titulo_html}</h1><p>{texto}</p></div>
 </section>"""
 

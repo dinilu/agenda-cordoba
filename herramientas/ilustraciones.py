@@ -42,9 +42,9 @@ def guardar(nombre, w, h, cuerpo, titulo):
         f"<title>{titulo}</title>{cuerpo}</svg>\n", encoding="utf-8")
 
 
-# Cabecera: arquería, sol y azahar
-cuerpo = f'<rect width="1200" height="320" fill="{AZAHAR}"/>'
-cuerpo += f'<circle cx="990" cy="190" r="95" fill="#FFC46B"/><circle cx="990" cy="190" r="55" fill="#FFE2A8"/>'
+# Cabecera: arquería y azahar. Se repite a lo ancho sin cortes (8 arcos de 150 = 1200)
+cuerpo = ''  # fondo transparente: se ve el naranja de la portada
+cuerpo += f''
 for i, x in enumerate(range(-40, 1240, 150)):
     cuerpo += arco(x, 110, 150, 210, c1=TERRACOTA if i % 2 else "#A8401F")
 cuerpo += f'<rect y="300" width="1200" height="20" fill="{TINTA}" opacity=".85"/>'
