@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-15T13:00",
+ "generado": "2026-12-15T13:06",
  "eventos": [
   {
    "titulo": "MANOLETE, SU LEGADO",
@@ -88,7 +88,7 @@
   {
    "titulo": "Programación de actividades en el Conjunto Arqueológico Madinat Al-Zahra",
    "inicio": "2026-12-01",
-   "entidad": "Conjunto Arqueológico de Madinat al-Zahra",
+   "entidad": "Conjunto Arqueológico Madinat al-Zahra",
    "fuente": "junta",
    "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/programacion-de-actividades-en-el-conjunto-arqueologico-madinat-al-zahra",
    "fin": "2026-12-31",
@@ -202,8 +202,8 @@
    "id": "78a118282450"
   },
   {
-   "titulo": "CHRISTMAS EVE IN MILLER’S POINT. Tyler Taormina. EE.UU. 2024. 106 min. Color. v.o.s.e.",
-   "inicio": "2026-12-15",
+   "titulo": "CHRISTMAS EVE IN MILLER’S POINT",
+   "inicio": "2026-12-15T18:00",
    "entidad": "Filmoteca de Andalucía (sede Córdoba)",
    "fuente": "junta",
    "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/christmas-eve-millers-point-tyler-taormina-eeuu-2024-106-min-color-vose-0",
@@ -211,51 +211,9 @@
    "direccion": "Calle Medina y Corella, 5",
    "categoria": "Cine",
    "imagen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/sites/default/files/styles/large/public/2026-11/7d99d3eef81ba83862c0dd88450230bb60a31d1331d61fb27126d3275c4e19f0_0.jpg.webp?itok=zDLIXGH3",
-   "descripcion": "Club de cine. Programa que acoge un espacio de aprendizaje, encuentro e intercambio de opiniones en torno al cine con films que alternan la actualidad y la retrospectiva, con posterior debate entre los asistentes. 15 DICIEMBRE MARTES18:00 h. Club de CineCHRISTMAS EVE IN MILLER’S…",
+   "descripcion": "Tyler Taormina. EE.UU. 2024. 106 min. Color. v.o.s.e.",
    "es_periodo": false,
-   "id": "ddabd1a29634"
-  },
-  {
-   "titulo": "LA CASA DE VECINAS. Laura Coca Cuadrado. España. 2026. 62 min. Color. v.o.e.",
-   "inicio": "2026-12-16",
-   "entidad": "Filmoteca de Andalucía (sede Córdoba)",
-   "fuente": "junta",
-   "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/la-casa-de-vecinas-laura-coca-cuadrado-espana-2026-62-min-color-voe-0",
-   "lugar": "Sede de la Filmoteca de Andalucía en Córdoba",
-   "direccion": "Calle Medina y Corella, 5",
-   "categoria": "Cine",
-   "imagen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/sites/default/files/styles/large/public/2026-11/Cartel_La%20casa%20de%20vecinas_VF_page-0001%20%281%29.jpg.webp?itok=A0x4sZc3",
-   "descripcion": "16 DICIEMBRE MIÉRCOLES20:30 h. Proyección especialLA CASA DE VECINASLaura Coca Cuadrado. España. 2026. 62 min. Color. v.o.e.",
-   "es_periodo": false,
-   "id": "5224fcef5147"
-  },
-  {
-   "titulo": "PLUS ULTRA. Elías Pérez. España. 2026. 70 min. Color y ByN. v.o.e.",
-   "inicio": "2026-12-16",
-   "entidad": "Filmoteca de Andalucía (sede Córdoba)",
-   "fuente": "junta",
-   "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/plus-ultra-elias-perez-espana-2026-70-min-color-y-byn-voe",
-   "lugar": "Sede de la Filmoteca de Andalucía en Córdoba",
-   "direccion": "Calle Medina y Corella, 5",
-   "categoria": "Cine",
-   "imagen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/sites/default/files/styles/large/public/2026-11/ba3db7_6f2172a45da0447b84a168f01273fb8b~mv2.jpg.webp?itok=VGc6ACsN",
-   "descripcion": "16 DICIEMBRE MIÉRCOLES18:00 h. Proyección especialPLUS ULTRAElías Pérez. España. 2026. 70 min. Color y ByN. v.o.e.",
-   "es_periodo": false,
-   "id": "542436169a94"
-  },
-  {
-   "titulo": "TODOS NOS LLAMAMOS ALÍ. Rainer Werner Fassbinder. Alemania del Oeste. 1974. 93 min. Color. v.o.s.e.",
-   "inicio": "2026-12-16",
-   "entidad": "Filmoteca de Andalucía (sede Córdoba)",
-   "fuente": "junta",
-   "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/todos-nos-llamamos-ali-rainer-werner-fassbinder-alemania-del-oeste-1974-93-min-color-vose",
-   "lugar": "Sede de la Filmoteca de Andalucía en Córdoba",
-   "direccion": "Calle Medina y Corella, 5",
-   "categoria": "Cine",
-   "imagen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/sites/default/files/styles/large/public/2026-11/Todos%20nos%20llamamos%20Ali%20%281%29.jpg.webp?itok=qdIxSB2s",
-   "descripcion": "Rainer Werner Fassbinder fue una de las figuras más radicales y prolíficas del cine alemán de posguerra. A través de una selección de sus obras más emblemáticas, este ciclo profundiza en las complejas dinámicas de poder, los afectos y las fracturas sociales de la Alemania…",
-   "es_periodo": false,
-   "id": "a8218aefe289"
+   "id": "e0f5b3fffda0"
   },
   {
    "titulo": "Córdoba, Capital Mediterránea de la Cultura y el Diálogo 2027",
@@ -304,6 +262,48 @@
    "id": "14e171392c0e"
   },
   {
+   "titulo": "PLUS ULTRA",
+   "inicio": "2026-12-16T18:00",
+   "entidad": "Filmoteca de Andalucía (sede Córdoba)",
+   "fuente": "junta",
+   "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/plus-ultra-elias-perez-espana-2026-70-min-color-y-byn-voe",
+   "lugar": "Sede de la Filmoteca de Andalucía en Córdoba",
+   "direccion": "Calle Medina y Corella, 5",
+   "categoria": "Cine",
+   "imagen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/sites/default/files/styles/large/public/2026-11/ba3db7_6f2172a45da0447b84a168f01273fb8b~mv2.jpg.webp?itok=VGc6ACsN",
+   "descripcion": "Elías Pérez. España. 2026. 70 min. Color y ByN. v.o.e.",
+   "es_periodo": false,
+   "id": "fc0e97257b06"
+  },
+  {
+   "titulo": "TODOS NOS LLAMAMOS ALÍ",
+   "inicio": "2026-12-16T20:00",
+   "entidad": "Filmoteca de Andalucía (sede Córdoba)",
+   "fuente": "junta",
+   "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/todos-nos-llamamos-ali-rainer-werner-fassbinder-alemania-del-oeste-1974-93-min-color-vose",
+   "lugar": "Sede de la Filmoteca de Andalucía en Córdoba",
+   "direccion": "Calle Medina y Corella, 5",
+   "categoria": "Cine",
+   "imagen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/sites/default/files/styles/large/public/2026-11/Todos%20nos%20llamamos%20Ali%20%281%29.jpg.webp?itok=qdIxSB2s",
+   "descripcion": "Rainer Werner Fassbinder. Alemania del Oeste. 1974. 93 min. Color. v.o.s.e.",
+   "es_periodo": false,
+   "id": "1fdfc229b62e"
+  },
+  {
+   "titulo": "LA CASA DE VECINAS",
+   "inicio": "2026-12-16T20:30",
+   "entidad": "Filmoteca de Andalucía (sede Córdoba)",
+   "fuente": "junta",
+   "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/la-casa-de-vecinas-laura-coca-cuadrado-espana-2026-62-min-color-voe-0",
+   "lugar": "Sede de la Filmoteca de Andalucía en Córdoba",
+   "direccion": "Calle Medina y Corella, 5",
+   "categoria": "Cine",
+   "imagen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/sites/default/files/styles/large/public/2026-11/Cartel_La%20casa%20de%20vecinas_VF_page-0001%20%281%29.jpg.webp?itok=A0x4sZc3",
+   "descripcion": "Laura Coca Cuadrado. España. 2026. 62 min. Color. v.o.e.",
+   "es_periodo": false,
+   "id": "825462966b93"
+  },
+  {
    "titulo": "\"En tierra extraña\", de Juan Carlos Rubio",
    "inicio": "2026-12-17",
    "entidad": "ESAD, Escuela Superior de Arte Dramático de Córdoba",
@@ -315,20 +315,6 @@
    "descripcion": "#clublecturatextosdramaticos en colaboración con la Escuela Superior de Arte Dramático (ESAD) de Córdoba, coordinado por la especialista en literatura dramática Chelo Ansino. En esta sesión se comenta la obra En tierra extraña, de Juan Carlos Rubio.",
    "es_periodo": false,
    "id": "c6685336e5f3"
-  },
-  {
-   "titulo": "EL MATRIMONIO DE MARÍA BRAUN. Rainer Werner Fassbinder. Alemania del Oeste. 1979. 119 min. Color. v.o.s.e.",
-   "inicio": "2026-12-17",
-   "entidad": "Filmoteca de Andalucía (sede Córdoba)",
-   "fuente": "junta",
-   "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/el-matrimonio-de-maria-braun-rainer-werner-fassbinder-alemania-del-oeste-1979-119-min-color",
-   "lugar": "Sede de la Filmoteca de Andalucía en Córdoba",
-   "direccion": "Calle Medina y Corella, 5",
-   "categoria": "Cine",
-   "imagen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/sites/default/files/styles/large/public/2026-11/images-original_0.webp?itok=hs-rNTek",
-   "descripcion": "Rainer Werner Fassbinder fue una de las figuras más radicales y prolíficas del cine alemán de posguerra. A través de una selección de sus obras más emblemáticas, este ciclo profundiza en las complejas dinámicas de poder, los afectos y las fracturas sociales de la Alemania…",
-   "es_periodo": false,
-   "id": "43b4a824aba0"
   },
   {
    "titulo": "Exposición \"El Universo que aún podemos salvar\"",
@@ -346,20 +332,6 @@
    "id": "dc1ef0811869"
   },
   {
-   "titulo": "JORNADAS SOBRE CARLOS VILLARÍAS",
-   "inicio": "2026-12-17",
-   "entidad": "Filmoteca de Andalucía (sede Córdoba)",
-   "fuente": "junta",
-   "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/jornadas-sobre-carlos-villarias-0",
-   "lugar": "Sede de la Filmoteca de Andalucía en Córdoba",
-   "direccion": "Calle Medina y Corella, 5",
-   "categoria": "Cine",
-   "imagen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/sites/default/files/styles/large/public/2026-09/Carlos%20Villar%C3%ADas%20-%2007.jpg.webp?itok=GSm9Vbkk",
-   "descripcion": "17 DICIEMBRE JUEVES18:00 h. Carlos Villarías: un cordobés en Hollywood / DRACULA. Tod Browning. EEUU. 1931. 74 min. ByN. v.o.s..e.Charla coloquio sobre Carlos Villarías. Conferencia por Javier Garcia PadillaPosteriormente se proyectará la película 'Drácula' de Tod Browning.",
-   "es_periodo": false,
-   "id": "40b46a0eaad8"
-  },
-  {
    "titulo": "Navidad Flamenca",
    "inicio": "2026-12-17",
    "entidad": "Ayuntamiento – Delegación de Cultura y Patrimonio Histórico",
@@ -370,6 +342,20 @@
    "imagen": "https://cultura.cordoba.es/agenda-cultural/navidad-flamenca-1/@@images/image/preview",
    "es_periodo": true,
    "id": "3536a492bf37"
+  },
+  {
+   "titulo": "JORNADAS SOBRE CARLOS VILLARÍAS",
+   "inicio": "2026-12-17T18:00",
+   "entidad": "Filmoteca de Andalucía (sede Córdoba)",
+   "fuente": "junta",
+   "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/jornadas-sobre-carlos-villarias-0",
+   "lugar": "Sede de la Filmoteca de Andalucía en Córdoba",
+   "direccion": "Calle Medina y Corella, 5",
+   "categoria": "Cine",
+   "imagen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/sites/default/files/styles/large/public/2026-09/Carlos%20Villar%C3%ADas%20-%2007.jpg.webp?itok=GSm9Vbkk",
+   "descripcion": "17 DICIEMBRE JUEVES18:00 h. Carlos Villarías: un cordobés en Hollywood / DRACULA. Tod Browning. EEUU. 1931. 74 min. ByN. v.o.s..e.Charla coloquio sobre Carlos Villarías. Conferencia por Javier Garcia PadillaPosteriormente se proyectará la película 'Drácula' de Tod Browning.",
+   "es_periodo": false,
+   "id": "40b46a0eaad8"
   },
   {
    "titulo": "PROMESA DE ESPERANZA. ORQUESTA DE CÓRDOBA. ABONO 4",
@@ -390,8 +376,22 @@
    "id": "115b3013e3a3"
   },
   {
+   "titulo": "EL MATRIMONIO DE MARÍA BRAUN",
+   "inicio": "2026-12-17T20:30",
+   "entidad": "Filmoteca de Andalucía (sede Córdoba)",
+   "fuente": "junta",
+   "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/el-matrimonio-de-maria-braun-rainer-werner-fassbinder-alemania-del-oeste-1979-119-min-color",
+   "lugar": "Sede de la Filmoteca de Andalucía en Córdoba",
+   "direccion": "Calle Medina y Corella, 5",
+   "categoria": "Cine",
+   "imagen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/sites/default/files/styles/large/public/2026-11/images-original_0.webp?itok=hs-rNTek",
+   "descripcion": "Rainer Werner Fassbinder. Alemania del Oeste. 1979. 119 min. Color. v.o.s.e.",
+   "es_periodo": false,
+   "id": "794d7dda3971"
+  },
+  {
    "titulo": "JORNADAS SOBRE CARLOS VILLARÍAS",
-   "inicio": "2026-12-18",
+   "inicio": "2026-12-18T17:30",
    "entidad": "Filmoteca de Andalucía (sede Córdoba)",
    "fuente": "junta",
    "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/jornadas-sobre-carlos-villarias",
@@ -402,20 +402,6 @@
    "descripcion": "18 DICIEMBRE VIERNES17:30 h. Carlos Villarías: un cordobés en Hollywood / DRACULA. George Melford. EEUU. 1931. 104 min. ByN. v.o.e.Charla coloquio sobre Carlos Villarías. Conferencia por Leslie González PalaciosPosteriormente se proyectará la película 'Drácula', de George…",
    "es_periodo": false,
    "id": "827f8e9c1545"
-  },
-  {
-   "titulo": "LA CONSPIRACIÓN DEL CUERVO. Kasia Adamik. Polonia. 2025. 101 min. Color. v.o.s.e.",
-   "inicio": "2026-12-18",
-   "entidad": "Filmoteca de Andalucía (sede Córdoba)",
-   "fuente": "junta",
-   "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/la-conspiracion-del-cuervo-kasia-adamik-polonia-2025-101-min-color-vose-0",
-   "lugar": "Sede de la Filmoteca de Andalucía en Córdoba",
-   "direccion": "Calle Medina y Corella, 5",
-   "categoria": "Cine",
-   "imagen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/sites/default/files/styles/large/public/2026-11/images%20%281%29.jpg.webp?itok=u15dnv_i",
-   "descripcion": "18 DICIEMBRE VIERNES20:30 h. EstrenosLA CONSPIRACIÓN DEL CUERVOKasia Adamik. Polonia. 2025. 101 min. Color. v.o.s.e.",
-   "es_periodo": false,
-   "id": "b5b7afad2a73"
   },
   {
    "titulo": "Cinefórum \"Algo para recordar\" (Aula de Cine de la UCO)",
@@ -464,6 +450,20 @@
    "id": "174f496cfa41"
   },
   {
+   "titulo": "LA CONSPIRACIÓN DEL CUERVO",
+   "inicio": "2026-12-18T20:30",
+   "entidad": "Filmoteca de Andalucía (sede Córdoba)",
+   "fuente": "junta",
+   "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/la-conspiracion-del-cuervo-kasia-adamik-polonia-2025-101-min-color-vose-0",
+   "lugar": "Sede de la Filmoteca de Andalucía en Córdoba",
+   "direccion": "Calle Medina y Corella, 5",
+   "categoria": "Cine",
+   "imagen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/sites/default/files/styles/large/public/2026-11/images%20%281%29.jpg.webp?itok=u15dnv_i",
+   "descripcion": "Kasia Adamik. Polonia. 2025. 101 min. Color. v.o.s.e.",
+   "es_periodo": false,
+   "id": "a7303bda1976"
+  },
+  {
    "titulo": "Gansos Rosas. Tributo a Guns and Roses",
    "inicio": "2026-12-18T21:30",
    "entidad": "Ambigú Axerquía",
@@ -481,34 +481,6 @@
    "id": "d625adfaa731"
   },
   {
-   "titulo": "EL ÚLTIMO VIKINGO. Anders Thomas Jensen. Dinamarca. 2025. 116 min. Color. v.o.s.e.",
-   "inicio": "2026-12-19",
-   "entidad": "Filmoteca de Andalucía (sede Córdoba)",
-   "fuente": "junta",
-   "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/el-ultimo-vikingo-anders-thomas-jensen-dinamarca-2025-116-min-color-vose",
-   "lugar": "Sede de la Filmoteca de Andalucía en Córdoba",
-   "direccion": "Calle Medina y Corella, 5",
-   "categoria": "Cine",
-   "imagen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/sites/default/files/styles/large/public/2026-11/card_0_3_550x310.webp?itok=l4Dp_SS7",
-   "descripcion": "Cosecha 26 reúne algunas de las producciones cinematográficas de 2026 en un ciclo dedicado al cine de autor y la sensibilidad de realizadores con sello propio. Una panorámica diversa y estimulante a través de miradas singulares, relatos arriesgados y miradas que han dejado…",
-   "es_periodo": false,
-   "id": "6af11628aba8"
-  },
-  {
-   "titulo": "HANNA Y LAS NAVIDADES OLVIDADAS. Elena Ruiz. España. 2025. 88 min. Color. v.o.e.",
-   "inicio": "2026-12-19",
-   "entidad": "Filmoteca de Andalucía (sede Córdoba)",
-   "fuente": "junta",
-   "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/hanna-y-las-navidades-olvidadas-elena-ruiz-espana-2025-88-min-color-voe",
-   "lugar": "Sede de la Filmoteca de Andalucía en Córdoba",
-   "direccion": "Calle Medina y Corella, 5",
-   "categoria": "Cine",
-   "imagen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/sites/default/files/styles/large/public/2026-11/hanna-y-las-navidades-olvidadas-imagen-1-1000x600.jpg.webp?itok=3ysUEzvn",
-   "descripcion": "Filmoteca junior. Programa dedicado al público infantil, donde los más pequeños de la familia podrán disfrutar con sus padres de películas de ahora y de siempre. 19 DICIEMBRE SÁBADO18:00 h. Filmoteca JuniorHANNA Y LAS NAVIDADES OLVIDADAS",
-   "es_periodo": false,
-   "id": "35720f75a99e"
-  },
-  {
    "titulo": "19 Diciembre: visita artística al patio de los Romero de Torres en Córdoba",
    "inicio": "2026-12-19T11:00",
    "entidad": "Patio de Romero de Torres",
@@ -521,6 +493,20 @@
    "descripcion": "Visita artística de la Asociación Cordobesa Arte, Arqueología e Historia con motivo de la apertura extraordinaria del patio casa familiar Romero de Torres en Córdoba y la presencia del socio Juanjo Garlo desarrollando su labor de gestión cultural y pintura en directo en el patio.",
    "es_periodo": false,
    "id": "75806ca1e78d"
+  },
+  {
+   "titulo": "HANNA Y LAS NAVIDADES OLVIDADAS",
+   "inicio": "2026-12-19T18:00",
+   "entidad": "Filmoteca de Andalucía (sede Córdoba)",
+   "fuente": "junta",
+   "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/hanna-y-las-navidades-olvidadas-elena-ruiz-espana-2025-88-min-color-voe",
+   "lugar": "Sede de la Filmoteca de Andalucía en Córdoba",
+   "direccion": "Calle Medina y Corella, 5",
+   "categoria": "Cine",
+   "imagen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/sites/default/files/styles/large/public/2026-11/hanna-y-las-navidades-olvidadas-imagen-1-1000x600.jpg.webp?itok=3ysUEzvn",
+   "descripcion": "Elena Ruiz. España. 2025. 88 min. Color. v.o.e.",
+   "es_periodo": false,
+   "id": "5bcc013e610d"
   },
   {
    "titulo": "CORO BROUWER & DIRECCIÓN PROHIBIDA",
@@ -576,6 +562,20 @@
    "id": "84c95c6b74c9"
   },
   {
+   "titulo": "EL ÚLTIMO VIKINGO",
+   "inicio": "2026-12-19T20:30",
+   "entidad": "Filmoteca de Andalucía (sede Córdoba)",
+   "fuente": "junta",
+   "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/el-ultimo-vikingo-anders-thomas-jensen-dinamarca-2025-116-min-color-vose",
+   "lugar": "Sede de la Filmoteca de Andalucía en Córdoba",
+   "direccion": "Calle Medina y Corella, 5",
+   "categoria": "Cine",
+   "imagen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/sites/default/files/styles/large/public/2026-11/card_0_3_550x310.webp?itok=l4Dp_SS7",
+   "descripcion": "Anders Thomas Jensen. Dinamarca. 2025. 116 min. Color. v.o.s.e.",
+   "es_periodo": false,
+   "id": "8c530c8c047c"
+  },
+  {
    "titulo": "LAS RODES",
    "inicio": "2026-12-19T22:30",
    "entidad": "Sala Impala (y Sala 2 Impala)",
@@ -622,6 +622,19 @@
    "id": "10dd96147d50"
   },
   {
+   "titulo": "Lapönia",
+   "inicio": "2026-12-20T18:00",
+   "entidad": "Asociación Cultural CineCercano",
+   "fuente": "cinecercano",
+   "url": "https://www.cinecercano.com/laponia-20-de-diciembre/",
+   "lugar": "Salón de Actos de la Facultad de Filosofía y Letras de la Universidad de Córdoba",
+   "categoria": "Cine",
+   "imagen": "https://www.cinecercano.com/wp-content/uploads/2026/11/01774351762303-scaled-e1796030911554.jpg",
+   "descripcion": "Continuamos nuestras proyecciones con una comedia que, a través del humor y las situaciones familiares más inesperadas, nos invita a reflexionar sobre los prejuicios culturales, la educación y las distintas maneras de entender las relaciones familiares. El próximo domingo 20 de…",
+   "es_periodo": false,
+   "id": "2566489d762a"
+  },
+  {
    "titulo": "III GALA BALLET CLÁSICO MARUJA CARACUEL",
    "inicio": "2026-12-20T19:00",
    "entidad": "Teatro Góngora (y Sala Polifemo)",
@@ -641,7 +654,7 @@
   {
    "titulo": "La revista Impulso Autor en Córdoba",
    "inicio": "2026-12-22",
-   "entidad": "Palacio de Viana",
+   "entidad": "Palacio de Viana (Fundación Cajasur)",
    "fuente": "junta",
    "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/la-revista-impulso-autor-en-cordoba",
    "lugar": "Palacio de Viana",
@@ -705,7 +718,7 @@
   },
   {
    "titulo": "10º aniversario de Alma del violín flamenco, con Paco Montalvo",
-   "inicio": "2026-12-28",
+   "inicio": "2026-12-28T20:00",
    "entidad": "Gran Teatro de Córdoba",
    "fuente": "junta",
    "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/10o-aniversario-de-alma-del-violin-flamenco-con-paco-montalvo",
@@ -737,20 +750,6 @@
    "id": "6606f2c5e666"
   },
   {
-   "titulo": "Concierto Sinfónico de la Orquesta Fundación Baremboim-Said",
-   "inicio": "2026-12-30",
-   "entidad": "Gran Teatro de Córdoba",
-   "fuente": "junta",
-   "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/concierto-sinfonico-de-la-orquesta-fundacion-baremboim-said",
-   "lugar": "Gran Teatro de Córdoba",
-   "direccion": "Avenida del Gran Capitán, 3",
-   "categoria": "Teatro y danza",
-   "imagen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/sites/default/files/styles/large/public/2026-08/20260715165833_1784127513.9312baremboi.jpg.webp?itok=Eyex14fM",
-   "descripcion": "La Orquesta Fundación Barenboim-Said bajo la batuta del director ruso Maxim Emelyanychev, una de las figuras más destacadas de su generación en el panorama internacional, celebra con este concierto su debut en Córdoba. El repertorio del concierto estará dedicado a cuatro grandes…",
-   "es_periodo": false,
-   "id": "d77a88d554ed"
-  },
-  {
    "titulo": "CONCIERTO SINFÓNICO ORQUESTA FUNDACIÓN BARENBOIM-SAID",
    "inicio": "2026-12-30T19:30",
    "entidad": "Gran Teatro de Córdoba",
@@ -767,6 +766,20 @@
    "descripcion": "Dirección musical: Maxim Emelyanychev. La Orquesta Fundación Barenboim-Said bajo la batuta del director ruso Maxim Emelyanychev, una de las figuras más destacadas de su generación en el panorama internacional, celebra con este concierto su debut en Córdoba. El repertorio del…",
    "es_periodo": false,
    "id": "895e0a6a7441"
+  },
+  {
+   "titulo": "Concierto Sinfónico de la Orquesta Fundación Baremboim-Said",
+   "inicio": "2026-12-30T19:30",
+   "entidad": "Gran Teatro de Córdoba",
+   "fuente": "junta",
+   "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/concierto-sinfonico-de-la-orquesta-fundacion-baremboim-said",
+   "lugar": "Gran Teatro de Córdoba",
+   "direccion": "Avenida del Gran Capitán, 3",
+   "categoria": "Teatro y danza",
+   "imagen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/sites/default/files/styles/large/public/2026-08/20260715165833_1784127513.9312baremboi.jpg.webp?itok=Eyex14fM",
+   "descripcion": "La Orquesta Fundación Barenboim-Said bajo la batuta del director ruso Maxim Emelyanychev, una de las figuras más destacadas de su generación en el panorama internacional, celebra con este concierto su debut en Córdoba. El repertorio del concierto estará dedicado a cuatro grandes…",
+   "es_periodo": false,
+   "id": "d77a88d554ed"
   },
   {
    "titulo": "CONCIERTO DE AÑO NUEVO",
