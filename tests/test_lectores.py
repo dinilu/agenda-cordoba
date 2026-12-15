@@ -3,7 +3,7 @@
 from pathlib import Path
 
 from recogida.filtros import es_de_cordoba
-from recogida.fuentes import ayuntamiento, imae, uco
+from recogida.fuentes import conciertos_club, junta, taquilla, viral_agenda, ayuntamiento, imae, uco
 from recogida.modelo import Evento
 from recogida.principal import unir
 
@@ -121,3 +121,41 @@ https://eventos.uco.es/event_detail/2/detail/b.html</link></item></channel></rss
         "https://eventos.uco.es/event_detail/1/detail/a.html",
         "https://eventos.uco.es/event_detail/2/detail/b.html",
     ]
+
+
+def test_conciertos_club_solo_municipio():
+    eventos = conciertos_club.leer(leer("conciertos_club.html"), "sala-impala")
+    assert [e.titulo for e in eventos] == ["LAS RODES", "Benito Kamelas"]  # Lucena fuera
+    assert eventos[0].inicio == "2026-12-19T22:30"
+    assert eventos[0].entidad == "Sala Impala (y Sala 2 Impala)"
+    assert "Desde 22€" in eventos[0].etiquetas
+
+
+def test_viral_agenda_sin_duplicar_fuentes_directas():
+    eventos = viral_agenda.leer(leer("viral_agenda.html"))
+    entidades = [e.entidad for e in eventos]
+    assert "Filmoteca de Andalucía (sede Córdoba)" in entidades
+    assert "Palacio de Viana (Fundación Cajasur)" in entidades
+    # Gran Teatro (IMAE), Sala M100 (conciertos.club) y la «provincia» se descartan.
+    assert not any("Gran Teatro" in e or "M100" in e for e in entidades)
+    assert not any("Zambombas" in e.titulo for e in eventos)
+    peli = next(e for e in eventos if e.categoria == "Cine")
+    assert peli.titulo == "CHRISTMAS EVE IN MILLER’S POINT"
+    assert peli.descripcion.startswith("Tyler Taormina")
+
+
+def test_taquilla_el_brillante():
+    eventos = taquilla.leer(leer("taquilla.html"), "Teatro El Brillante", "x")
+    assert [(e.titulo, e.inicio) for e in eventos] == [
+        ("La nueva generación K-POP, Tributo", "2026-12-27"),
+        ("De Simba a Kiara - Tributo al Rey León", "2027-01-10"),
+    ]
+
+
+def test_junta_filtra_localidad_y_permanentes():
+    tarjetas = junta.leer_listado(leer("junta_listado.html"))
+    assert [t["titulo"][:9] for t in tarjetas] == ["19 Diciem"]  # sin Lucena ni visitas de 4 años
+    evento = junta.leer_ficha(leer("junta_ficha.html"), tarjetas[0])
+    assert evento.inicio == "2026-12-19T11:00"
+    assert evento.lugar == "Patio de Romero de Torres"
+    assert evento.direccion == "Plaza del Potro, 1"

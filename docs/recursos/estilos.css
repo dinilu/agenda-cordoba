@@ -232,6 +232,26 @@ th { background: #F3E6CF; font-size: .78rem; text-transform: uppercase; letter-s
 tbody tr:hover { background: #FFF4E2; }
 td.nombre { font-weight: 700; min-width: 200px; }
 
+/* ---------- Instalar como app ---------- */
+.instalar {
+  font: 700 .9rem var(--texto); cursor: pointer;
+  background: var(--terracota); color: #fff; border: 0;
+  padding: 8px 14px; border-radius: 999px; box-shadow: 0 3px 0 var(--terracota-osc);
+}
+.instalar:hover { background: var(--terracota-osc); }
+.dialogo {
+  border: 0; border-radius: var(--radio); padding: 24px; max-width: min(460px, 92vw);
+  background: var(--papel); color: var(--tinta); box-shadow: var(--sombra);
+}
+.dialogo::backdrop { background: rgba(42, 30, 23, .45); }
+.dialogo h2 { font: 800 1.4rem/1.1 var(--titulos); margin: 0 0 8px; }
+.dialogo h3 { font: 700 1rem var(--texto); margin: 16px 0 4px; }
+.dialogo ol { margin: 0; padding-left: 20px; }
+.dialogo form { margin-top: 18px; text-align: right; }
+.dialogo .boton { border: 0; cursor: pointer; font: inherit; font-weight: 700; }
+.hoy-vacio { background: var(--papel); border: 2px dashed var(--borde); border-radius: var(--radio); padding: 16px 18px; margin-top: 8px; }
+.hoy-vacio a { font-weight: 700; }
+
 /* ---------- Pie ---------- */
 footer { margin-top: 70px; background: var(--tinta); color: #EADCC4; padding: 40px 0 50px; font-size: .9rem; }
 footer .envoltura { display: grid; gap: 20px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }

@@ -12,12 +12,13 @@ import traceback
 from datetime import datetime
 from pathlib import Path
 
-from .fuentes import ayuntamiento, imae, uco
+from .fuentes import ayuntamiento, conciertos_club, imae, junta, taquilla, uco, viral_agenda
 from .modelo import ZONA, Evento, hoy
 
 # Orden de preferencia: si dos fuentes publican el mismo evento, gana la primera.
-LECTORES = [imae, uco, ayuntamiento]
-IDENTIFICADOR = {imae: "imae", uco: "uco", ayuntamiento: "ayuntamiento"}
+LECTORES = [imae, uco, ayuntamiento, junta, conciertos_club, taquilla, viral_agenda]
+IDENTIFICADOR = {imae: "imae", uco: "uco", ayuntamiento: "ayuntamiento", junta: "junta",
+                 conciertos_club: "conciertos_club", taquilla: "taquilla", viral_agenda: "viral_agenda"}
 
 RAIZ = Path(__file__).resolve().parent.parent
 DATOS = RAIZ / "docs" / "datos"
@@ -63,7 +64,17 @@ def _desde_muestras(lector) -> list[Evento]:
         return imae.leer((MUESTRAS / "imae_programacion.html").read_text(encoding="utf-8"))
     if lector is ayuntamiento:
         return ayuntamiento.leer((MUESTRAS / "ayuntamiento_agenda.html").read_text(encoding="utf-8"))
-    fichas = json.loads((MUESTRAS / "uco_fichas.json").read_text(encoding="utf-8"))
+    leer = lambda nombre: (MUESTRAS / nombre).read_text(encoding="utf-8")  # noqa: E731
+    if lector is junta:
+        return [junta.leer_ficha(leer("junta_ficha.html"), t)
+                for t in junta.leer_listado(leer("junta_listado.html"))]
+    if lector is conciertos_club:
+        return conciertos_club.leer(leer("conciertos_club.html"), "sala-impala")
+    if lector is taquilla:
+        return taquilla.leer(leer("taquilla.html"), "Teatro El Brillante", "C/ San Juan Bautista de la Salle, 7")
+    if lector is viral_agenda:
+        return viral_agenda.leer(leer("viral_agenda.html"))
+    fichas = json.loads(leer("uco_fichas.json"))
     return [e for f in fichas if (e := uco.desde_jsonld(f["ld"], f["url"], f["tipo"]))]
 
 

@@ -86,9 +86,9 @@
   },
   {
    "nombre": "Diputación de Córdoba – Delegación de Cultura",
-   "incorporada": true,
-   "seccion": "Agenda de eventos",
-   "motivo": "Fuente directa, solo eventos de Córdoba capital.",
+   "incorporada": false,
+   "seccion": "Enlace: otras entidades",
+   "motivo": "Su web rechaza las lecturas automáticas (error 403), también desde un navegador normal fuera de España.",
    "categoria": "Organismo público",
    "web": "https://cultura.dipucordoba.es/",
    "titularidad": "Provincial",
@@ -111,12 +111,13 @@
    "nombre": "Filmoteca de Andalucía (sede Córdoba)",
    "incorporada": true,
    "seccion": "Agenda de eventos",
-   "motivo": "Fuente directa.",
+   "motivo": "Vía Viral Agenda y la Agenda Cultural de Andalucía (su web no tiene agenda legible).",
    "categoria": "Cine",
    "web": "https://www.filmotecadeandalucia.es/programacion/cordoba",
    "titularidad": "Junta de Andalucía",
    "direccion": "C/ Medina y Corella, 5",
-   "formato": "HTML con fichas"
+   "formato": "HTML con fichas",
+   "lector": "viral_agenda"
   },
   {
    "nombre": "C3A – Centro de Creación Contemporánea de Andalucía",
@@ -126,18 +127,20 @@
    "categoria": "Museo / centro de arte",
    "titularidad": "Junta de Andalucía (CAAC)",
    "direccion": "Junto al río, Miraflores",
-   "formato": "Vía otra fuente"
+   "formato": "Vía otra fuente",
+   "lector": "junta"
   },
   {
    "nombre": "Agenda Cultural de Andalucía (Junta)",
    "incorporada": true,
    "seccion": "Solo fuente de datos",
-   "motivo": "Fuente directa, solo eventos del municipio de Córdoba.",
+   "motivo": "Fuente directa: buscador por provincia, solo eventos del municipio de Córdoba; se descartan programas permanentes.",
    "categoria": "Agregador",
    "web": "https://www.juntadeandalucia.es/cultura/agendaculturaldeandalucia",
    "titularidad": "Junta de Andalucía",
    "direccion": "Varios",
-   "formato": "HTML con fichas"
+   "formato": "HTML con fichas",
+   "lector": "junta"
   },
   {
    "nombre": "Museo de Bellas Artes de Córdoba",
@@ -148,7 +151,8 @@
    "web": "https://www.museosdeandalucia.es/web/museodebellasartesdecordoba",
    "titularidad": "Junta de Andalucía",
    "direccion": "Plaza del Potro, 1",
-   "formato": "Vía otra fuente"
+   "formato": "Vía otra fuente",
+   "lector": "junta"
   },
   {
    "nombre": "Museo Arqueológico y Etnológico de Córdoba",
@@ -159,7 +163,8 @@
    "web": "https://www.museosdeandalucia.es/web/museoarqueologicodecordoba",
    "titularidad": "Junta de Andalucía",
    "direccion": "Plaza Jerónimo Páez, 7",
-   "formato": "Vía otra fuente"
+   "formato": "Vía otra fuente",
+   "lector": "junta"
   },
   {
    "nombre": "Biblioteca Provincial (Grupo Cántico)",
@@ -180,7 +185,8 @@
    "categoria": "Museo / centro de arte",
    "titularidad": "Junta de Andalucía",
    "direccion": "Medina Azahara (término de Córdoba)",
-   "formato": "Vía otra fuente"
+   "formato": "Vía otra fuente",
+   "lector": "junta"
   },
   {
    "nombre": "Casa Árabe (sede Córdoba)",
@@ -197,12 +203,13 @@
    "nombre": "Palacio de Viana (Fundación Cajasur)",
    "incorporada": true,
    "seccion": "Agenda de eventos",
-   "motivo": "Fuente directa: palaciodeviana.com.",
+   "motivo": "Vía Viral Agenda.",
    "categoria": "Fundación / consorcio",
    "web": "https://www.palaciodeviana.com/",
    "titularidad": "Fundación privada",
    "direccion": "Plaza de Don Gome, 2",
-   "formato": "HTML con fichas"
+   "formato": "HTML con fichas",
+   "lector": "viral_agenda"
   },
   {
    "nombre": "Real Círculo de la Amistad",
@@ -230,23 +237,25 @@
    "nombre": "Teatro Avanti",
    "incorporada": true,
    "seccion": "Agenda de eventos",
-   "motivo": "Vía Viral Agenda.",
+   "motivo": "Vía Viral Agenda y conciertos.club.",
    "categoria": "Teatro",
    "web": "https://www.viralagenda.com/es/p/v-TeatroAvantiCordobaCalleMariaAuxiliadora",
    "titularidad": "Privada",
    "direccion": "C/ María Auxiliadora, 17",
-   "formato": "Solo vía terceros"
+   "formato": "Solo vía terceros",
+   "lector": "viral_agenda"
   },
   {
    "nombre": "Teatro El Brillante",
    "incorporada": true,
    "seccion": "Agenda de eventos",
-   "motivo": "Vía taquilla.com.",
+   "motivo": "Vía taquilla.com y conciertos.club.",
    "categoria": "Teatro",
    "web": "https://www.taquilla.com/cordoba/teatro-el-brillante-cordoba",
    "titularidad": "Privada",
    "direccion": "C/ San Juan Bautista de la Salle, 7",
-   "formato": "Solo vía terceros"
+   "formato": "Solo vía terceros",
+   "lector": "taquilla"
   },
   {
    "nombre": "Sala Impala (y Sala 2 Impala)",
@@ -257,7 +266,8 @@
    "web": "https://conciertos.club/cordoba/locales/sala-impala",
    "titularidad": "Privada",
    "direccion": "Av. de Chinales, 64",
-   "formato": "Solo vía terceros"
+   "formato": "Solo vía terceros",
+   "lector": "conciertos_club"
   },
   {
    "nombre": "Sala M100",
@@ -268,7 +278,8 @@
    "web": "https://conciertos.club/cordoba/locales/sala-m100",
    "titularidad": "Privada",
    "direccion": "Av. de Chinales, 18",
-   "formato": "Solo vía terceros"
+   "formato": "Solo vía terceros",
+   "lector": "conciertos_club"
   },
   {
    "nombre": "Ambigú Axerquía",
@@ -278,7 +289,8 @@
    "categoria": "Sala de conciertos",
    "titularidad": "Privada",
    "direccion": "Av. Menéndez Pidal",
-   "formato": "Solo vía terceros"
+   "formato": "Solo vía terceros",
+   "lector": "conciertos_club"
   },
   {
    "nombre": "Sala Hangar",
@@ -289,7 +301,8 @@
    "web": "https://www.facebook.com/Hangarcordoba",
    "titularidad": "Privada",
    "direccion": "Av. de la Libertad, 2",
-   "formato": "Solo redes sociales"
+   "formato": "Solo redes sociales",
+   "lector": "conciertos_club"
   },
   {
    "nombre": "Long Rock",
@@ -299,7 +312,8 @@
    "categoria": "Sala de conciertos",
    "titularidad": "Privada",
    "direccion": "C/ Teniente Braulio Laportilla, 6",
-   "formato": "Solo vía terceros"
+   "formato": "Solo vía terceros",
+   "lector": "conciertos_club"
   },
   {
    "nombre": "Jazz Café",
@@ -309,7 +323,8 @@
    "categoria": "Sala de conciertos",
    "titularidad": "Privada",
    "direccion": "C/ Rodríguez Marín, 7",
-   "formato": "Solo redes sociales"
+   "formato": "Solo redes sociales",
+   "lector": "conciertos_club"
   },
   {
    "nombre": "Plaza de Toros de Los Califas",
@@ -319,7 +334,8 @@
    "categoria": "Recinto",
    "titularidad": "Privada",
    "direccion": "Gran Vía Parque",
-   "formato": "Solo vía terceros"
+   "formato": "Solo vía terceros",
+   "lector": "conciertos_club"
   },
   {
    "nombre": "Recinto Ferial El Arenal",
@@ -329,7 +345,8 @@
    "categoria": "Recinto",
    "titularidad": "Municipal",
    "direccion": "El Arenal",
-   "formato": "Solo vía terceros"
+   "formato": "Solo vía terceros",
+   "lector": "conciertos_club"
   },
   {
    "nombre": "Turismo de Córdoba (IMTUR)",
@@ -346,12 +363,13 @@
    "nombre": "conciertos.club – Córdoba",
    "incorporada": true,
    "seccion": "Solo fuente de datos",
-   "motivo": "Agregador para las salas privadas, solo eventos del municipio de Córdoba.",
+   "motivo": "Agregador para las salas privadas: se lee la página de cada sala (microdatos), solo municipio de Córdoba.",
    "categoria": "Agregador",
    "web": "https://conciertos.club/cordoba/locales-todos",
    "titularidad": "Privada",
    "direccion": "Varios",
-   "formato": "HTML con fichas"
+   "formato": "HTML con fichas",
+   "lector": "conciertos_club"
   },
   {
    "nombre": "Planomato – Córdoba",
@@ -368,12 +386,13 @@
    "nombre": "Viral Agenda",
    "incorporada": true,
    "seccion": "Solo fuente de datos",
-   "motivo": "Agregador para Teatro Avanti y teatro aficionado, solo eventos del municipio de Córdoba.",
+   "motivo": "Agregador para Filmoteca, Teatro Avanti, Palacio de Viana y otros espacios; solo municipio de Córdoba y sin repetir lo que ya llega de su fuente directa.",
    "categoria": "Agregador",
    "web": "https://www.viralagenda.com/es/andalucia/cordoba",
    "titularidad": "Privada",
    "direccion": "Varios",
-   "formato": "HTML con fichas"
+   "formato": "HTML con fichas",
+   "lector": "viral_agenda"
   },
   {
    "nombre": "Asociación Cultural CineCercano",
@@ -439,7 +458,8 @@
    "web": "https://www.taquilla.com/cordoba/teatro-el-brillante-cordoba",
    "titularidad": "Privada",
    "direccion": "Varios",
-   "formato": "HTML con fichas"
+   "formato": "HTML con fichas",
+   "lector": "taquilla"
   }
  ]
 }

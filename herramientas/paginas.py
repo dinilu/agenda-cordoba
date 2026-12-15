@@ -19,6 +19,11 @@ def pagina(clave, titulo, descripcion, portada, cuerpo):
 <meta name="description" content="{descripcion}">
 <meta name="theme-color" content="#F29E38">
 <link rel="icon" href="recursos/img/logo.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="recursos/img/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-title" content="Agenda Córdoba">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Fraunces:ital,opsz,wght@0,9..144,700;0,9..144,800;1,9..144,700&display=swap">
@@ -28,7 +33,7 @@ def pagina(clave, titulo, descripcion, portada, cuerpo):
 <header class="barra">
   <div class="envoltura">
     <a class="marca" href="index.html"><img src="recursos/img/logo.svg" alt=""><span>Agenda Cultural<small>Córdoba · todo en un sitio</small></span></a>
-    <nav class="menu" aria-label="Secciones">{menu}</nav>
+    <nav class="menu" aria-label="Secciones">{menu}<button class="instalar" id="instalar" type="button" hidden>📲 Instalar app</button></nav>
   </div>
 </header>
 {portada}
@@ -39,9 +44,18 @@ def pagina(clave, titulo, descripcion, portada, cuerpo):
   <div class="envoltura">
     <div><h2>Agenda Cultural de Córdoba</h2><p>Proyecto abierto y sin ánimo de lucro. Reúne la programación que publican las propias entidades; comprueba siempre los detalles en su web antes de ir.</p></div>
     <div><h2>Actualización</h2><p>Se revisan las webs cada mañana.</p><p>Última recogida: <span id="actualizado">—</span></p></div>
-    <div><h2>Más</h2><p><a href="datos.html">De dónde salen los datos</a></p><p><a href="otras.html">Entidades que solo enlazamos</a></p><p><a id="repo" href="https://github.com/">Código en GitHub</a></p></div>
+    <div><h2>Más</h2><p><a href="datos.html">De dónde salen los datos</a></p><p><a href="otras.html">Entidades que solo enlazamos</a></p><p><a href="#" data-instalar>Instalar en el móvil</a></p><p><a id="repo" href="https://github.com/">Código en GitHub</a></p></div>
   </div>
 </footer>
+<dialog id="dialogo-instalar" class="dialogo">
+  <h2>Instala la agenda en tu móvil</h2>
+  <p>Tendrás un icono en la pantalla de inicio y se abrirá como una app, incluso sin conexión.</p>
+  <h3>iPhone o iPad (Safari)</h3>
+  <ol><li>Pulsa el botón <strong>Compartir</strong> (el cuadrado con una flecha hacia arriba).</li><li>Elige <strong>Añadir a pantalla de inicio</strong>.</li><li>Pulsa <strong>Añadir</strong>.</li></ol>
+  <h3>Android (Chrome)</h3>
+  <ol><li>Abre el menú <strong>⋮</strong> arriba a la derecha.</li><li>Elige <strong>Instalar aplicación</strong> o <strong>Añadir a pantalla de inicio</strong>.</li></ol>
+  <form method="dialog"><button class="boton" type="submit">Entendido</button></form>
+</dialog>
 <script src="recursos/app.js"></script>
 </body>
 </html>

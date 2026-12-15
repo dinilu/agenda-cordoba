@@ -179,7 +179,7 @@ async function paginaAgenda() {
 
     let html = "";
     if (periodos.length) {
-      html += `<h2 class="seccion-titulo">En cartel varios días</h2>
+      html += `<h2 class="seccion-titulo" id="en-cartel">En cartel varios días</h2>
         <p class="seccion-sub">Exposiciones, ciclos y programas que duran más de un día.</p>
         <div class="carril">${periodos.map((e) => tarjeta(e, true)).join("")}</div>`;
     }
@@ -189,7 +189,15 @@ async function paginaAgenda() {
       if (!porDia.has(d)) porDia.set(d, []);
       porDia.get(d).push(e);
     });
-    if (porDia.size) html += `<h2 class="seccion-titulo">Día a día</h2>`;
+    // «Hoy» aparece siempre que el filtro de fechas lo incluya, aunque no
+    // haya actos con hora, para que quede claro qué se puede hacer hoy.
+    const incluyeHoy = desde <= hoy && hasta >= hoy;
+    if (incluyeHoy && !porDia.has(hoy)) {
+      const enCartelHoy = periodos.filter((e) => e.inicio.slice(0, 10) <= hoy).length;
+      html += `<h2 class="seccion-titulo">Día a día</h2>
+        <section class="dia" aria-label="Hoy"><div class="dia-cab"><h3>${esc(fechaLarga(hoy))}</h3><span class="etiqueta-dia">Hoy</span></div>
+        <p class="hoy-vacio">Hoy no hay ninguna función con hora concreta en estas fuentes${enCartelHoy ? `, pero puedes ir a <a href="#en-cartel">${enCartelHoy} ${enCartelHoy === 1 ? "exposición o programa que está" : "exposiciones y programas que están"} en cartel</a>` : ""}.</p></section>`;
+    } else if (porDia.size) html += `<h2 class="seccion-titulo">Día a día</h2>`;
     for (const [dia, lista] of porDia) {
       const marca = dia === hoy ? "Hoy" : dia === sumarDias(hoy, 1) ? "Mañana" : "";
       html += `<section class="dia" aria-label="${esc(fechaLarga(dia))}">
@@ -303,6 +311,39 @@ async function paginaDatos() {
     document.querySelectorAll("tbody tr").forEach((tr) => { tr.hidden = !w.every((x) => tr.dataset.texto.includes(x)); });
   });
 }
+
+/* ---------- instalar como app ---------- */
+function prepararInstalacion() {
+  if ("serviceWorker" in navigator && location.protocol === "https:") {
+    navigator.serviceWorker.register("sw.js").catch(() => {});
+  }
+  const boton = $("#instalar");
+  const dialogo = $("#dialogo-instalar");
+  const instalada = matchMedia("(display-mode: standalone)").matches || navigator.standalone;
+  let aviso = null; // evento del navegador para instalar con un toque (Chrome, Edge, Android)
+  const mostrarAyuda = () => { if (dialogo && dialogo.showModal) dialogo.showModal(); };
+  const instalar = async (ev) => {
+    if (ev) ev.preventDefault();
+    if (aviso) {
+      aviso.prompt();
+      await aviso.userChoice.catch(() => null);
+      aviso = null;
+    } else {
+      mostrarAyuda();
+    }
+  };
+  window.addEventListener("beforeinstallprompt", (ev) => {
+    ev.preventDefault();
+    aviso = ev;
+    if (boton && !instalada) boton.hidden = false;
+  });
+  // En móviles sin ese evento (iPhone), el botón abre las instrucciones.
+  if (boton && !instalada && /iphone|ipad|ipod|android/i.test(navigator.userAgent)) boton.hidden = false;
+  window.addEventListener("appinstalled", () => { if (boton) boton.hidden = true; });
+  if (boton) boton.addEventListener("click", instalar);
+  document.querySelectorAll("[data-instalar]").forEach((a) => a.addEventListener("click", instalar));
+}
+prepararInstalacion();
 
 /* ---------- arranque ---------- */
 const PAGINAS = { agenda: paginaAgenda, otras: paginaOtras, datos: paginaDatos };
