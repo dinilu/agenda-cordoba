@@ -267,11 +267,11 @@ td.nombre { font-weight: 700; min-width: 200px; }
 /* ---------- Estadísticas ---------- */
 .graficos { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 16px; margin-top: 16px; }
 .barras { display: grid; gap: 7px; }
-.barra { display: grid; grid-template-columns: minmax(0, 11em) 1fr 3em; gap: 10px; align-items: center; font-size: .88rem; }
-.barra .nombre { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.barra .pista { background: var(--suave); border-radius: 999px; height: 12px; overflow: hidden; }
-.barra .relleno { display: block; height: 100%; border-radius: 999px; background: var(--c, var(--terracota)); }
-.barra .valor { text-align: right; font-weight: 700; }
+.grafico-fila { display: grid; grid-template-columns: minmax(0, 11em) 1fr 3em; gap: 10px; align-items: center; font-size: .88rem; }
+.grafico-fila .nombre { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.grafico-fila .pista { background: var(--suave); border-radius: 999px; height: 12px; overflow: hidden; }
+.grafico-fila .relleno { display: block; height: 100%; border-radius: 999px; background: var(--c, var(--terracota)); }
+.grafico-fila .valor { text-align: right; font-weight: 700; }
 
 /* ---------- Calendarios ---------- */
 .cal .botones { display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; }
@@ -362,7 +362,9 @@ footer p { margin: 4px 0; }
 
 @media (max-width: 640px) {
   .barra .envoltura { padding: 8px 0; }
-  .menu { width: 100%; }
+  .menu { width: 100%; flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; }
+  .menu::-webkit-scrollbar { display: none; }
+  .menu a { white-space: nowrap; }
   .menu a { padding: 6px 10px; font-size: .88rem; }
   .dia-cab { top: 104px; }
 }

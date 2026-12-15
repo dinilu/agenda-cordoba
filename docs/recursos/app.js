@@ -553,7 +553,7 @@ prepararInstalacion();
 /* ---------- estadísticas (a partir del histórico) ---------- */
 function barras(destino, filas, conColor) {
   const max = Math.max(1, ...filas.map(([, n]) => n));
-  $(destino).innerHTML = filas.map(([nombre, n, clase]) => `<div class="barra ${clase || ""}">
+  $(destino).innerHTML = filas.map(([nombre, n, clase]) => `<div class="grafico-fila ${clase || ""}">
       <span class="nombre">${esc(nombre)}</span>
       <span class="pista"><span class="relleno" style="width:${(100 * n / max).toFixed(1)}%"></span></span>
       <span class="valor">${n}</span></div>`).join("") || `<p class="meta">Sin datos todavía.</p>`;
@@ -629,6 +629,11 @@ async function paginaCalendarios() {
 }
 
 /* ---------- arranque ---------- */
+// En el móvil el menú se desliza en horizontal: se deja visible la sección actual.
+(() => {
+  const menu = $(".menu"), actual = $(".menu [aria-current]");
+  if (menu && actual && menu.scrollWidth > menu.clientWidth) menu.scrollLeft = actual.offsetLeft - menu.offsetLeft - 16;
+})();
 const PAGINAS = { agenda: paginaAgenda, otras: paginaOtras, datos: paginaDatos, calendarios: paginaCalendarios };
 (PAGINAS[document.body.dataset.pagina] || (async () => rellenarPie((await cargar("eventos").catch(() => ({}))).generado)))().catch((err) => {
   console.error(err);
