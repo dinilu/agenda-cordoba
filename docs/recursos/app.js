@@ -13,14 +13,14 @@ const CATEGORIAS = {
   "Visitas y patrimonio": "visitas",
   "Otros": "otros",
 };
-// Por defecto se muestran los próximos 30 días; «Ver 30 días más» amplía.
+// Sin ningún filtro de fecha marcado se ven los próximos 30 días, y
+// «Ver 30 días más» / «Ver toda la agenda» amplían. Pulsar de nuevo un
+// filtro marcado lo desmarca.
 const CUANDO_INICIAL = "mes";
 const CUANDO = [
-  ["mes", "Próximos 30 días"],
   ["hoy", "Hoy"],
   ["finde", "Este finde"],
   ["semana", "7 días"],
-  ["todo", "Todo"],
 ];
 const IMG = "recursos/img/";
 
@@ -240,7 +240,6 @@ async function paginaAgenda() {
   const cuenta = {};
   eventos.forEach((e) => { cuenta[e.categoria] = (cuenta[e.categoria] || 0) + 1; });
   $("#fichas-cat").insertAdjacentHTML("beforeend",
-    `<button class="ficha" data-cat="" type="button">Todas</button>` +
     Object.keys(CATEGORIAS).filter((c) => cuenta[c]).map((c) =>
       `<button class="ficha" data-cat="${esc(c)}" type="button" style="--c:var(--c-${claveCat(c)})"><span class="punto"></span>${esc(c)} <span class="num">${cuenta[c]}</span></button>`).join(""));
   $("#fichas-cuando").insertAdjacentHTML("beforeend",
@@ -305,7 +304,7 @@ async function paginaAgenda() {
 
     const filtrado = estado.q || estado.cat || estado.entidad || estado.cuando !== CUANDO_INICIAL || estado.con.size;
     $("#resumen").innerHTML =
-      `<p><strong>${visibles.length}</strong> ${visibles.length === 1 ? "plan" : "planes"}${estado.cuando === "mes" ? ` hasta el ${fechaCorta(hasta)}` : ""}${filtrado ? " con estos filtros" : ""}</p>` +
+      `<p><strong>${visibles.length}</strong> ${visibles.length === 1 ? "plan" : "planes"}${estado.cuando === "mes" ? ` hasta el ${fechaCorta(hasta)}` : estado.cuando === "todo" ? " en toda la agenda" : ""}${filtrado ? " con estos filtros" : ""}</p>` +
       (filtrado ? `<button type="button" id="limpiar">Quitar filtros</button>` : "");
     const limpiar = $("#limpiar");
     if (limpiar) limpiar.onclick = () => { Object.assign(estado, { q: "", cat: "", cuando: CUANDO_INICIAL, entidad: "", con: new Set() }); buscador.value = ""; selector.value = ""; actualizar(); };
@@ -433,8 +432,11 @@ async function paginaAgenda() {
     }
     const b = ev.target.closest("[data-cat],[data-cuando],[data-con]");
     if (!b) return;
-    if ("cat" in b.dataset) estado.cat = b.dataset.cat;
-    if ("cuando" in b.dataset) { estado.cuando = b.dataset.cuando; ampliado = 0; }
+    if ("cat" in b.dataset) estado.cat = estado.cat === b.dataset.cat ? "" : b.dataset.cat;
+    if ("cuando" in b.dataset) {
+      estado.cuando = estado.cuando === b.dataset.cuando && b.dataset.cuando !== "todo" ? CUANDO_INICIAL : b.dataset.cuando;
+      ampliado = 0;
+    }
     contar(`filtro/${b.dataset.cat ?? b.dataset.cuando ?? b.dataset.con ?? ""}`);
     if ("con" in b.dataset) {
       if (estado.con.has(b.dataset.con)) estado.con.delete(b.dataset.con); else estado.con.add(b.dataset.con);
