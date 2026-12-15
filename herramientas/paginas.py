@@ -1,0 +1,114 @@
+"""Genera las tres páginas HTML de docs/ con la misma cabecera y pie.
+Uso: python herramientas/paginas.py  (solo hace falta si cambias la plantilla)"""
+from pathlib import Path
+
+DOCS = Path(__file__).resolve().parent.parent / "docs"
+
+MENU = [("index.html", "agenda", "Agenda"), ("otras.html", "otras", "Otras entidades"), ("datos.html", "datos", "Datos recopilados")]
+
+
+def pagina(clave, titulo, descripcion, portada, cuerpo):
+    menu = "".join(f'<a href="{h}"{" aria-current=\"page\"" if k == clave else ""}>{t}</a>' for h, k, t in MENU)
+    return f"""<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{titulo}</title>
+<meta name="claude:search" content="Agenda cultural de una ciudad con eventos de teatro, música, flamenco, cine y exposiciones. Se busca por texto y se filtra por fecha, tipo y entidad; los eventos aparecen como tarjetas agrupadas por día. Estilo cálido en naranja y terracota con ilustraciones de arcos de herradura.">
+<meta name="description" content="{descripcion}">
+<meta name="theme-color" content="#F29E38">
+<link rel="icon" href="recursos/img/logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Fraunces:ital,opsz,wght@0,9..144,700;0,9..144,800;1,9..144,700&display=swap">
+<link rel="stylesheet" href="recursos/estilos.css">
+</head>
+<body data-pagina="{clave}">
+<header class="barra">
+  <div class="envoltura">
+    <a class="marca" href="index.html"><img src="recursos/img/logo.svg" alt=""><span>Agenda Cultural<small>Córdoba · todo en un sitio</small></span></a>
+    <nav class="menu" aria-label="Secciones">{menu}</nav>
+  </div>
+</header>
+{portada}
+<main class="envoltura">
+{cuerpo}
+</main>
+<footer>
+  <div class="envoltura">
+    <div><h2>Agenda Cultural de Córdoba</h2><p>Proyecto abierto y sin ánimo de lucro. Reúne la programación que publican las propias entidades; comprueba siempre los detalles en su web antes de ir.</p></div>
+    <div><h2>Actualización</h2><p>Se revisan las webs cada mañana.</p><p>Última recogida: <span id="actualizado">—</span></p></div>
+    <div><h2>Más</h2><p><a href="datos.html">De dónde salen los datos</a></p><p><a href="otras.html">Entidades que solo enlazamos</a></p><p><a id="repo" href="https://github.com/">Código en GitHub</a></p></div>
+  </div>
+</footer>
+<script src="recursos/app.js"></script>
+</body>
+</html>
+"""
+
+
+def portada(titulo_html, texto, sello="", baja=False):
+    s = f'<span class="sello">{sello}</span>' if sello else ""
+    return f"""<section class="portada{' baja' if baja else ''}">
+  <img class="fondo" src="recursos/img/cabecera.svg" alt="">
+  <div class="envoltura">{s}<h1>{titulo_html}</h1><p>{texto}</p></div>
+</section>"""
+
+
+agenda = pagina(
+    "agenda", "Agenda Cultural de Córdoba",
+    "Conciertos, teatro, flamenco, cine y exposiciones en Córdoba, reunidos cada día desde las webs de teatros, Ayuntamiento y Universidad.",
+    portada("¿Qué hay hoy en <em>Córdoba?</em>",
+            "Teatro, música, flamenco, cine y exposiciones de toda la ciudad, en un solo sitio y al día.",
+            "Se actualiza cada mañana"),
+    """<section class="filtros" aria-label="Filtros">
+  <div class="buscar">
+    <label><span class="oculto">Buscar</span><input id="q" type="search" placeholder="Busca un artista, obra o lugar…" autocomplete="off"></label>
+    <select id="entidad" aria-label="Entidad"><option value="">Todas las entidades</option></select>
+  </div>
+  <div class="fichas" id="fichas-cuando"><span class="rotulo">Cuándo</span></div>
+  <div class="fichas" id="fichas-cat"><span class="rotulo">Qué</span></div>
+</section>
+<div class="resumen" id="resumen" aria-live="polite"></div>
+<div id="resultados"><p>Cargando la agenda…</p></div>""")
+
+otras = pagina(
+    "otras", "Otras entidades y agendas · Agenda Cultural de Córdoba",
+    "Entidades culturales de Córdoba cuya programación no se puede recoger automáticamente, y otras agendas de la ciudad.",
+    portada("Más cultura, <em>a un clic</em>",
+            "Estas entidades programan en Córdoba, pero su agenda no se puede leer de forma automática. Te dejamos el enlace para que no te pierdas nada.",
+            baja=True),
+    """<section class="filtros"><p class="introduccion" style="margin:0">¿Por qué no están en la agenda? Casi siempre porque publican su programación como <strong>carteles, PDF o solo en redes sociales</strong>, o porque no tienen una agenda pública. Si alguna empieza a publicarla en su web, se podrá incorporar.</p></section>
+<h2 class="seccion-titulo">Entidades no incorporadas por cuestiones técnicas</h2>
+<p class="seccion-sub">Su programación, directamente en su web.</p>
+<div class="lista-enlaces" id="no-incorporadas"></div>
+<h2 class="seccion-titulo">Otras agendas de la ciudad</h2>
+<p class="seccion-sub">Agendas generales y de participación ciudadana que también merece la pena mirar.</p>
+<div class="lista-enlaces" id="otras-agendas"></div>""")
+
+datos = pagina(
+    "datos", "Datos recopilados · Agenda Cultural de Córdoba",
+    "Qué entidades culturales de Córdoba revisa la agenda, cómo se recogen sus datos y el estado de cada fuente.",
+    portada("Datos <em>recopilados</em>",
+            "Qué entidades revisamos, cómo se recoge su programación y cómo fue la última lectura de cada web.",
+            baja=True),
+    """<section class="filtros"><div class="fuentes" id="cifras"></div></section>
+<h2 class="seccion-titulo">Estado de las fuentes</h2>
+<p class="seccion-sub">Resultado de la última recogida automática. Si una web falla, se mantienen sus últimos eventos conocidos.</p>
+<div class="fuentes" id="fuentes"></div>
+<h2 class="seccion-titulo">Entidades</h2>
+<p class="seccion-sub"><strong>Activa</strong>: sus eventos ya aparecen en la agenda. <strong>Prevista</strong>: se incorporará en próximas versiones. <strong>Solo enlace</strong>: aparece en «Otras entidades».</p>
+<div class="buscar" style="margin-bottom:14px"><label><span class="oculto">Filtrar</span><input id="filtro-tabla" type="search" placeholder="Filtra por nombre, categoría, dirección…"></label></div>
+<div class="tabla-envoltura"><table id="tabla-entidades">
+<thead><tr><th>Entidad</th><th>Categoría</th><th>Titularidad</th><th>Dirección</th><th>En la app</th><th>Eventos ahora</th><th>Cómo se recopilan sus datos</th><th>Formato de su agenda</th></tr></thead>
+<tbody></tbody></table></div>
+<h2 class="seccion-titulo">Agregadores y otras agendas</h2>
+<p class="seccion-sub">Webs que reúnen la programación de varias entidades. Algunas se usan como fuente intermedia (siempre filtrando solo lo que ocurre en Córdoba capital).</p>
+<div class="tabla-envoltura"><table id="tabla-fuentes">
+<thead><tr><th>Fuente</th><th>Categoría</th><th>Titularidad</th><th>Ámbito</th><th>En la app</th><th>Eventos ahora</th><th>Uso</th><th>Formato</th></tr></thead>
+<tbody></tbody></table></div>""")
+
+for nombre, html in [("index.html", agenda), ("otras.html", otras), ("datos.html", datos)]:
+    (DOCS / nombre).write_text(html, encoding="utf-8")
+print("ok")

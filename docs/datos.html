@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Datos recopilados · Agenda Cultural de Córdoba</title>
+<meta name="claude:search" content="Agenda cultural de una ciudad con eventos de teatro, música, flamenco, cine y exposiciones. Se busca por texto y se filtra por fecha, tipo y entidad; los eventos aparecen como tarjetas agrupadas por día. Estilo cálido en naranja y terracota con ilustraciones de arcos de herradura.">
+<meta name="description" content="Qué entidades culturales de Córdoba revisa la agenda, cómo se recogen sus datos y el estado de cada fuente.">
+<meta name="theme-color" content="#F29E38">
+<link rel="icon" href="recursos/img/logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Fraunces:ital,opsz,wght@0,9..144,700;0,9..144,800;1,9..144,700&display=swap">
+<link rel="stylesheet" href="recursos/estilos.css">
+</head>
+<body data-pagina="datos">
+<header class="barra">
+  <div class="envoltura">
+    <a class="marca" href="index.html"><img src="recursos/img/logo.svg" alt=""><span>Agenda Cultural<small>Córdoba · todo en un sitio</small></span></a>
+    <nav class="menu" aria-label="Secciones"><a href="index.html">Agenda</a><a href="otras.html">Otras entidades</a><a href="datos.html" aria-current="page">Datos recopilados</a></nav>
+  </div>
+</header>
+<section class="portada baja">
+  <img class="fondo" src="recursos/img/cabecera.svg" alt="">
+  <div class="envoltura"><h1>Datos <em>recopilados</em></h1><p>Qué entidades revisamos, cómo se recoge su programación y cómo fue la última lectura de cada web.</p></div>
+</section>
+<main class="envoltura">
+<section class="filtros"><div class="fuentes" id="cifras"></div></section>
+<h2 class="seccion-titulo">Estado de las fuentes</h2>
+<p class="seccion-sub">Resultado de la última recogida automática. Si una web falla, se mantienen sus últimos eventos conocidos.</p>
+<div class="fuentes" id="fuentes"></div>
+<h2 class="seccion-titulo">Entidades</h2>
+<p class="seccion-sub"><strong>Activa</strong>: sus eventos ya aparecen en la agenda. <strong>Prevista</strong>: se incorporará en próximas versiones. <strong>Solo enlace</strong>: aparece en «Otras entidades».</p>
+<div class="buscar" style="margin-bottom:14px"><label><span class="oculto">Filtrar</span><input id="filtro-tabla" type="search" placeholder="Filtra por nombre, categoría, dirección…"></label></div>
+<div class="tabla-envoltura"><table id="tabla-entidades">
+<thead><tr><th>Entidad</th><th>Categoría</th><th>Titularidad</th><th>Dirección</th><th>En la app</th><th>Eventos ahora</th><th>Cómo se recopilan sus datos</th><th>Formato de su agenda</th></tr></thead>
+<tbody></tbody></table></div>
+<h2 class="seccion-titulo">Agregadores y otras agendas</h2>
+<p class="seccion-sub">Webs que reúnen la programación de varias entidades. Algunas se usan como fuente intermedia (siempre filtrando solo lo que ocurre en Córdoba capital).</p>
+<div class="tabla-envoltura"><table id="tabla-fuentes">
+<thead><tr><th>Fuente</th><th>Categoría</th><th>Titularidad</th><th>Ámbito</th><th>En la app</th><th>Eventos ahora</th><th>Uso</th><th>Formato</th></tr></thead>
+<tbody></tbody></table></div>
+</main>
+<footer>
+  <div class="envoltura">
+    <div><h2>Agenda Cultural de Córdoba</h2><p>Proyecto abierto y sin ánimo de lucro. Reúne la programación que publican las propias entidades; comprueba siempre los detalles en su web antes de ir.</p></div>
+    <div><h2>Actualización</h2><p>Se revisan las webs cada mañana.</p><p>Última recogida: <span id="actualizado">—</span></p></div>
+    <div><h2>Más</h2><p><a href="datos.html">De dónde salen los datos</a></p><p><a href="otras.html">Entidades que solo enlazamos</a></p><p><a id="repo" href="https://github.com/">Código en GitHub</a></p></div>
+  </div>
+</footer>
+<script src="recursos/app.js"></script>
+</body>
+</html>

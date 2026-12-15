@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agenda Cultural de Córdoba</title>
+<meta name="claude:search" content="Agenda cultural de una ciudad con eventos de teatro, música, flamenco, cine y exposiciones. Se busca por texto y se filtra por fecha, tipo y entidad; los eventos aparecen como tarjetas agrupadas por día. Estilo cálido en naranja y terracota con ilustraciones de arcos de herradura.">
+<meta name="description" content="Conciertos, teatro, flamenco, cine y exposiciones en Córdoba, reunidos cada día desde las webs de teatros, Ayuntamiento y Universidad.">
+<meta name="theme-color" content="#F29E38">
+<link rel="icon" href="recursos/img/logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Fraunces:ital,opsz,wght@0,9..144,700;0,9..144,800;1,9..144,700&display=swap">
+<link rel="stylesheet" href="recursos/estilos.css">
+</head>
+<body data-pagina="agenda">
+<header class="barra">
+  <div class="envoltura">
+    <a class="marca" href="index.html"><img src="recursos/img/logo.svg" alt=""><span>Agenda Cultural<small>Córdoba · todo en un sitio</small></span></a>
+    <nav class="menu" aria-label="Secciones"><a href="index.html" aria-current="page">Agenda</a><a href="otras.html">Otras entidades</a><a href="datos.html">Datos recopilados</a></nav>
+  </div>
+</header>
+<section class="portada">
+  <img class="fondo" src="recursos/img/cabecera.svg" alt="">
+  <div class="envoltura"><span class="sello">Se actualiza cada mañana</span><h1>¿Qué hay hoy en <em>Córdoba?</em></h1><p>Teatro, música, flamenco, cine y exposiciones de toda la ciudad, en un solo sitio y al día.</p></div>
+</section>
+<main class="envoltura">
+<section class="filtros" aria-label="Filtros">
+  <div class="buscar">
+    <label><span class="oculto">Buscar</span><input id="q" type="search" placeholder="Busca un artista, obra o lugar…" autocomplete="off"></label>
+    <select id="entidad" aria-label="Entidad"><option value="">Todas las entidades</option></select>
+  </div>
+  <div class="fichas" id="fichas-cuando"><span class="rotulo">Cuándo</span></div>
+  <div class="fichas" id="fichas-cat"><span class="rotulo">Qué</span></div>
+</section>
+<div class="resumen" id="resumen" aria-live="polite"></div>
+<div id="resultados"><p>Cargando la agenda…</p></div>
+</main>
+<footer>
+  <div class="envoltura">
+    <div><h2>Agenda Cultural de Córdoba</h2><p>Proyecto abierto y sin ánimo de lucro. Reúne la programación que publican las propias entidades; comprueba siempre los detalles en su web antes de ir.</p></div>
+    <div><h2>Actualización</h2><p>Se revisan las webs cada mañana.</p><p>Última recogida: <span id="actualizado">—</span></p></div>
+    <div><h2>Más</h2><p><a href="datos.html">De dónde salen los datos</a></p><p><a href="otras.html">Entidades que solo enlazamos</a></p><p><a id="repo" href="https://github.com/">Código en GitHub</a></p></div>
+  </div>
+</footer>
+<script src="recursos/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,112 @@
+"""Pruebas de los lectores con muestras reales de cada web (sin conexión)."""
+
+from pathlib import Path
+
+from recogida.filtros import es_de_cordoba
+from recogida.fuentes import ayuntamiento, imae, uco
+from recogida.modelo import Evento
+from recogida.principal import unir
+
+MUESTRAS = Path(__file__).parent / "muestras"
+
+
+def leer(nombre: str) -> str:
+    return (MUESTRAS / nombre).read_text(encoding="utf-8")
+
+
+def test_imae_lee_eventos_y_corrige_la_hora():
+    eventos = imae.leer(leer("imae.html"))
+    assert len(eventos) == 2
+    coro, ano_nuevo = eventos
+    assert coro.titulo == "CORO BROUWER & DIRECCIÓN PROHIBIDA"
+    assert coro.inicio == "2026-12-19T19:30"  # hora de reloj, sin la zona errónea
+    assert coro.entidad == "Teatro Góngora (y Sala Polifemo)"
+    assert coro.categoria == "Música"
+    assert "Navidad" in coro.etiquetas
+    assert ano_nuevo.inicio == "2027-01-01T20:00"
+    assert ano_nuevo.entidad == "Gran Teatro de Córdoba"
+    assert ano_nuevo.es_periodo and ano_nuevo.fin == "2027-01-02T20:00"
+    assert "Últimas localidades" in ano_nuevo.etiquetas
+    assert ano_nuevo.descripcion.startswith("Temporada 2026/2027")
+
+
+def test_ayuntamiento_distingue_periodos_y_actos():
+    eventos = ayuntamiento.leer(leer("ayuntamiento.html"))
+    assert [e.titulo for e in eventos] == [
+        "Cantarillo 2026",
+        "Matinales y zambombas flamencas",
+        "Concierto de prueba de un solo día",
+    ]
+    cantarillo, matinales, concierto = eventos
+    assert cantarillo.es_periodo and cantarillo.inicio == "2026-12-10"
+    assert cantarillo.fin == "2026-12-22"
+    assert cantarillo.categoria == "Música"
+    assert matinales.categoria == "Flamenco"
+    assert not concierto.es_periodo and concierto.inicio == "2026-12-18T20:30"
+
+
+def test_uco_tarjetas_y_ficha():
+    enlaces = uco.enlaces_de_tarjetas(leer("uco_tarjetas.html"))
+    assert len(enlaces) == 2
+    evento = uco.leer_ficha(leer("uco_ficha.html"), enlaces[0], 371)
+    assert evento is not None
+    assert evento.inicio == "2026-12-16T18:00"
+    assert evento.categoria == "Cine"
+    assert evento.lugar == "Facultad de Filosofía y Letras (Aula Magna de la Facultad)"
+    assert evento.direccion == "Plaza Cardenal Salazar"
+
+
+def test_uco_descarta_actos_fuera_de_cordoba():
+    assert uco.leer_ficha(leer("uco_ficha_ubeda.html"), "x", 367) is None
+
+
+def test_programacion_real_del_imae():
+    eventos = imae.leer(leer("imae_programacion.html"))
+    assert len(eventos) == 23
+    axerquia = [e for e in eventos if e.entidad == "Teatro de la Axerquía"]
+    assert [e.titulo for e in axerquia] == ["FILM SYMPHONY ORCHESTRA"]
+    familiares = [e for e in eventos if e.categoria == "Familiar"]
+    assert {e.titulo for e in familiares} == {"IMAGINANDO EL QUIJOTE", "LA ORQUESTA ESCONDIDA"}
+    # Las promociones de taquilla no se muestran como etiquetas.
+    assert all("Descuento" not in " ".join(e.etiquetas) for e in eventos)
+
+
+def test_agenda_real_del_ayuntamiento_sin_convocatorias():
+    titulos = [e.titulo for e in ayuntamiento.leer(leer("ayuntamiento_agenda.html"))]
+    assert len(titulos) == 10
+    assert not any("PREMIO" in t for t in titulos)  # convocatorias de años
+    assert "MANOLETE, SU LEGADO" in titulos
+
+
+def test_fichas_reales_de_la_uco():
+    import json
+    fichas = json.loads(leer("uco_fichas.json"))
+    eventos = [e for f in fichas if (e := uco.desde_jsonld(f["ld"], f["url"], f["tipo"]))]
+    assert len(eventos) == 6  # el concierto de Úbeda queda fuera
+    teatro = eventos[0]
+    assert teatro.lugar == "Teatro Cómico Principal"  # sin «(Córdoba)» repetido
+    assert teatro.categoria == "Teatro y danza"
+    expo = eventos[-1]
+    assert expo.es_periodo and expo.inicio == "2026-12-17" and expo.fin == "2027-01-09"
+
+
+def test_filtro_de_ciudad():
+    assert es_de_cordoba("Teatro Cómico Principal, Calle de Ambrosio de Morales, Córdoba, España")
+    assert es_de_cordoba("Campus Rabanales, N-IV, Córdoba, España")
+    assert es_de_cordoba("C/ San Juan Bautista de la Salle, 7, 14012 Córdoba")
+    assert es_de_cordoba("Sala Impala")
+    assert not es_de_cordoba("Centro Cultural Hospital de Santiago, Avenida Cristo Rey, Úbeda, España")
+    assert not es_de_cordoba("Teatro del Libertador, Av. Vélez Sarsfield 365, Córdoba, Argentina")
+    assert not es_de_cordoba("Teatro Olimpia, 14650 Villa del Río")
+    assert not es_de_cordoba("")
+
+
+def test_unir_quita_duplicados_y_completa_datos():
+    a = Evento(titulo="Concierto de Año Nuevo", inicio="2027-01-01T20:00",
+               entidad="Gran Teatro de Córdoba", fuente="imae", url="a")
+    b = Evento(titulo="CONCIERTO DE AÑO NUEVO", inicio="2027-01-01T20:00",
+               entidad="Orquesta de Córdoba", fuente="otra", url="b",
+               imagen="foto.jpg")
+    resultado = unir([a, b])
+    assert len(resultado) == 1
+    assert resultado[0].fuente == "imae" and resultado[0].imagen == "foto.jpg"

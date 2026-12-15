@@ -1,0 +1,23 @@
+{
+ "generado": "2026-12-15T12:10",
+ "fuentes": {
+  "imae": {
+   "nombre": "IMAE – Teatros de Córdoba",
+   "ok": true,
+   "eventos": 23,
+   "actualizado": "2026-12-15T12:10"
+  },
+  "uco": {
+   "nombre": "Universidad de Córdoba",
+   "ok": true,
+   "eventos": 6,
+   "actualizado": "2026-12-15T12:10"
+  },
+  "ayuntamiento": {
+   "nombre": "Ayuntamiento de Córdoba – Cultura",
+   "ok": true,
+   "eventos": 10,
+   "actualizado": "2026-12-15T12:10"
+  }
+ }
+}
