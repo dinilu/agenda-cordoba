@@ -12,6 +12,7 @@ from __future__ import annotations
 
 import json
 import re
+import sys
 from datetime import datetime
 
 from bs4 import BeautifulSoup
@@ -24,6 +25,8 @@ NOMBRE = "Universidad de Córdoba"
 ENTIDAD = "Universidad de Córdoba – UCOCultura"
 BASE = "https://eventos.uco.es"
 FILTRO = BASE + "/welcome/get_filtered_cards"
+RSS = BASE + "/rss/next.rss"
+CABECERAS = {"X-Requested-With": "XMLHttpRequest", "Referer": BASE + "/", "Origin": BASE}
 
 # Tipos del desplegable «Todos los tipos» de la portada -> categoría de la app.
 TIPOS = {
@@ -53,7 +56,7 @@ def leer_ficha(html: str, url: str, tipo: int) -> Evento | None:
     sopa = BeautifulSoup(html, "html.parser")
     for script in sopa.select('script[type="application/ld+json"]'):
         try:
-            datos = json.loads(script.string or "")
+            datos = json.loads(script.string or "", strict=False)
         except json.JSONDecodeError:
             continue
         if datos.get("@type") == "Event":
@@ -101,22 +104,53 @@ def desde_jsonld(datos: dict, url: str, tipo: int) -> Evento | None:
     )
 
 
+def enlaces_del_rss(xml: str) -> list[str]:
+    return list(dict.fromkeys(re.findall(r"<link>\s*(https?://[^<]*/event_detail/[^<]+?)\s*</link>", xml)))
+
+
+def _aviso(texto: str) -> None:
+    print(f"  [uco] {texto}", file=sys.stderr)
+
+
 def recoger() -> list[Evento]:
     eventos: list[Evento] = []
     vistos: set[str] = set()
+    pendientes: list[tuple[str, int]] = []
     for tipo in TIPOS:
         respuesta = obtener(
             FILTRO,
             metodo="POST",
             datos={"category": -1, "date_range": -1, "type": tipo,
                    "campus": -1, "frontpage_id": 0},
-            cabeceras={"X-Requested-With": "XMLHttpRequest"},
+            cabeceras=CABECERAS,
         )
-        for url in enlaces_de_tarjetas(respuesta):
-            if url in vistos:
-                continue
-            vistos.add(url)
-            evento = leer_ficha(obtener(url), url, tipo)
-            if evento:
-                eventos.append(evento)
+        enlaces = enlaces_de_tarjetas(respuesta)
+        _aviso(f"tipo {tipo}: {len(respuesta)} caracteres, {len(enlaces)} fichas")
+        if not enlaces:
+            _aviso("inicio de la respuesta: " + " ".join(respuesta[:300].split()))
+        for url in enlaces:
+            if url not in vistos:
+                vistos.add(url)
+                pendientes.append((url, tipo))
+
+    # Plan B: si el filtro no devuelve nada, se usa el RSS de próximos eventos
+    # y solo se quedan los que por el título son claramente culturales.
+    solo_culturales = False
+    if not pendientes:
+        rss = obtener(RSS)
+        enlaces = enlaces_del_rss(rss)
+        _aviso(f"RSS: {len(rss)} caracteres, {len(enlaces)} fichas")
+        pendientes = [(url, 367) for url in enlaces]
+        solo_culturales = True
+
+    for url, tipo in pendientes:
+        html = obtener(url)
+        evento = leer_ficha(html, url, tipo)
+        if evento is None:
+            tiene_ld = "application/ld+json" in html
+            _aviso(f"sin evento en {url} (JSON-LD: {'sí' if tiene_ld else 'no'}, {len(html)} caracteres)")
+            continue
+        if solo_culturales and evento.categoria == "Otros":
+            continue
+        eventos.append(evento)
     return eventos

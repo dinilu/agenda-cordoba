@@ -110,3 +110,14 @@ def test_unir_quita_duplicados_y_completa_datos():
     resultado = unir([a, b])
     assert len(resultado) == 1
     assert resultado[0].fuente == "imae" and resultado[0].imagen == "foto.jpg"
+
+
+def test_enlaces_del_rss():
+    xml = """<rss><channel><link>https://eventos.uco.es/</link>
+<item><title>A</title><link>https://eventos.uco.es/event_detail/1/detail/a.html</link></item>
+<item><title>B</title><link>
+https://eventos.uco.es/event_detail/2/detail/b.html</link></item></channel></rss>"""
+    assert uco.enlaces_del_rss(xml) == [
+        "https://eventos.uco.es/event_detail/1/detail/a.html",
+        "https://eventos.uco.es/event_detail/2/detail/b.html",
+    ]
