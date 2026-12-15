@@ -38,7 +38,10 @@ def obtener(url: str, *, metodo: str = "GET", datos: dict | None = None,
                 metodo, url, data=datos, headers=cabeceras, timeout=30
             )
             respuesta.raise_for_status()
-            respuesta.encoding = respuesta.encoding or "utf-8"
+            # Sin «charset» en la cabecera, requests supone ISO-8859-1 y
+            # estropea las tildes (le pasa a eventos.uco.es): se usa UTF-8.
+            if "charset" not in respuesta.headers.get("Content-Type", "").lower():
+                respuesta.encoding = "utf-8"
             time.sleep(pausa)  # cortesía con los servidores
             return respuesta.text
         except requests.RequestException as error:
