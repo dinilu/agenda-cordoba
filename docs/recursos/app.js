@@ -13,12 +13,14 @@ const CATEGORIAS = {
   "Visitas y patrimonio": "visitas",
   "Otros": "otros",
 };
+// Por defecto se muestran los próximos 30 días; «Ver 30 días más» amplía.
+const CUANDO_INICIAL = "mes";
 const CUANDO = [
-  ["todo", "Todo"],
+  ["mes", "Próximos 30 días"],
   ["hoy", "Hoy"],
   ["finde", "Este finde"],
   ["semana", "7 días"],
-  ["mes", "30 días"],
+  ["todo", "Todo"],
 ];
 const IMG = "recursos/img/";
 
@@ -62,11 +64,11 @@ function fechaHora(iso) {
   return `${fechaCorta(dia)}${h ? ` · ${h.slice(0, 5)}` : ""}`;
 }
 
-function rango(cuando, hoy) {
+function rango(cuando, hoy, ampliado = 0) {
   switch (cuando) {
     case "hoy": return [hoy, hoy];
     case "semana": return [hoy, sumarDias(hoy, 6)];
-    case "mes": return [hoy, sumarDias(hoy, 29)];
+    case "mes": return [hoy, sumarDias(hoy, 29 + 30 * ampliado)];
     case "finde": {
       const d = diaSemana(hoy); // 0 domingo … 6 sábado
       if (d === 0) return [hoy, hoy];
@@ -211,12 +213,13 @@ async function paginaAgenda() {
   const estado = {
     q: p.get("q") || "",
     cat: p.get("cat") || "",
-    cuando: p.get("cuando") || "todo",
+    cuando: p.get("cuando") || CUANDO_INICIAL,
     entidad: p.get("entidad") || "",
     con: new Set((p.get("con") || "").split(",").filter(Boolean)),
   };
   const favoritos = leerFavoritos();
   let verPasados = false;
+  let ampliado = 0; // tramos de 30 días añadidos con «Ver 30 días más»
   const EXTRAS = [
     ["gratis", "Gratis", (e) => e.gratis === true],
     ["ninos", "Para niños", (e) => !!e.infantil],
@@ -257,7 +260,7 @@ async function paginaAgenda() {
     const q = new URLSearchParams();
     if (estado.q) q.set("q", estado.q);
     if (estado.cat) q.set("cat", estado.cat);
-    if (estado.cuando !== "todo") q.set("cuando", estado.cuando);
+    if (estado.cuando !== CUANDO_INICIAL) q.set("cuando", estado.cuando);
     if (estado.entidad) q.set("entidad", estado.entidad);
     if (estado.con.size) q.set("con", [...estado.con].join(","));
     const s = q.toString();
@@ -271,30 +274,46 @@ async function paginaAgenda() {
     const franjas = ["manana", "tarde", "noche"].filter((f) => estado.con.has(f));
     const otros = EXTRAS.filter(([v]) => estado.con.has(v) && !franjas.includes(v)).map(([, , f]) => f);
 
-    const [desde, hasta] = rango(estado.cuando, hoy);
+    const [desde, hasta] = rango(estado.cuando, hoy, ampliado);
     const palabras = normalizar(estado.q).split(/\s+/).filter(Boolean);
-    const visibles = eventos.filter((e) =>
+    const cumple = (e) =>
       (!estado.cat || e.categoria === estado.cat) &&
       (!estado.entidad || e.entidad === estado.entidad) &&
       palabras.every((w) => e._texto.includes(w)) &&
       otros.every((f) => f(e)) &&
-      (!franjas.length || franjas.includes(franja(e))) &&
+      (!franjas.length || franjas.includes(franja(e)));
+    const candidatos = eventos.filter(cumple);
+    const visibles = candidatos.filter((e) =>
       e.inicio.slice(0, 10) <= hasta && finDe(e) >= desde &&
       (e.es_periodo || e.inicio.slice(0, 10) >= desde));
+    // Lo que queda fuera por fecha (para el botón «Ver 30 días más»).
+    const masAdelante = estado.cuando === "mes" ? candidatos.filter((e) => e.inicio.slice(0, 10) > hasta) : [];
+    const siguienteTramo = masAdelante.filter((e) => e.inicio.slice(0, 10) <= sumarDias(hasta, 30)).length;
+    function botonesMas() {
+      if (!masAdelante.length) return "";
+      return `<div class="ver-mas">
+        <button type="button" class="boton" id="ver-mas">Ver 30 días más${siguienteTramo ? ` (${siguienteTramo} ${siguienteTramo === 1 ? "plan" : "planes"})` : ""}</button>
+        <button type="button" class="boton secundario" data-cuando="todo">Ver toda la agenda (${masAdelante.length} más)</button></div>`;
+    }
+    function activarVerMas() {
+      const verMas = $("#ver-mas");
+      if (verMas) verMas.onclick = () => { ampliado += 1; contar("ver-mas"); pintar(); };
+    }
 
     const periodos = visibles.filter((e) => e.es_periodo).sort((a, b) => finDe(a).localeCompare(finDe(b)));
     const puntuales = visibles.filter((e) => !e.es_periodo).sort((a, b) => a.inicio.localeCompare(b.inicio));
 
-    const filtrado = estado.q || estado.cat || estado.entidad || estado.cuando !== "todo" || estado.con.size;
+    const filtrado = estado.q || estado.cat || estado.entidad || estado.cuando !== CUANDO_INICIAL || estado.con.size;
     $("#resumen").innerHTML =
-      `<p><strong>${visibles.length}</strong> ${visibles.length === 1 ? "plan" : "planes"}${filtrado ? " con estos filtros" : " en la agenda"}</p>` +
+      `<p><strong>${visibles.length}</strong> ${visibles.length === 1 ? "plan" : "planes"}${estado.cuando === "mes" ? ` hasta el ${fechaCorta(hasta)}` : ""}${filtrado ? " con estos filtros" : ""}</p>` +
       (filtrado ? `<button type="button" id="limpiar">Quitar filtros</button>` : "");
     const limpiar = $("#limpiar");
-    if (limpiar) limpiar.onclick = () => { Object.assign(estado, { q: "", cat: "", cuando: "todo", entidad: "", con: new Set() }); buscador.value = ""; selector.value = ""; actualizar(); };
+    if (limpiar) limpiar.onclick = () => { Object.assign(estado, { q: "", cat: "", cuando: CUANDO_INICIAL, entidad: "", con: new Set() }); buscador.value = ""; selector.value = ""; actualizar(); };
 
     if (!visibles.length) {
       const sinFavs = estado.con.has("favoritos") && !favoritos.size;
-      zona.innerHTML = `<div class="vacio"><img src="${IMG}cat-otros.svg" alt=""><h3>${sinFavs ? "Aún no tienes favoritos" : "Nada por aquí… de momento"}</h3><p>${sinFavs ? "Pulsa la ☆ de cualquier evento para guardarlo aquí. Se guardan en este dispositivo." : "Prueba con otras fechas o quita algún filtro."}</p></div>`;
+      zona.innerHTML = `<div class="vacio"><img src="${IMG}cat-otros.svg" alt=""><h3>${sinFavs ? "Aún no tienes favoritos" : "Nada por aquí… de momento"}</h3><p>${sinFavs ? "Pulsa la ☆ de cualquier evento para guardarlo aquí. Se guardan en este dispositivo." : "Prueba con otras fechas o quita algún filtro."}</p></div>${botonesMas()}`;
+      activarVerMas();
       return;
     }
 
@@ -348,7 +367,9 @@ async function paginaAgenda() {
         <span class="cuenta">${lista.length} ${lista.length === 1 ? "plan" : "planes"}</span></div>
         <div class="rejilla">${lista.map((e) => tarjeta(e, false)).join("")}</div></section>`;
     }
+    html += botonesMas();
     zona.innerHTML = html;
+    activarVerMas();
     const boton = $("#ver-pasados");
     if (boton) boton.onclick = () => { verPasados = true; pintar(); };
   }
@@ -417,7 +438,7 @@ async function paginaAgenda() {
     const b = ev.target.closest("[data-cat],[data-cuando],[data-con]");
     if (!b) return;
     if ("cat" in b.dataset) estado.cat = b.dataset.cat;
-    if ("cuando" in b.dataset) estado.cuando = b.dataset.cuando;
+    if ("cuando" in b.dataset) { estado.cuando = b.dataset.cuando; ampliado = 0; }
     contar(`filtro/${b.dataset.cat ?? b.dataset.cuando ?? b.dataset.con ?? ""}`);
     if ("con" in b.dataset) {
       if (estado.con.has(b.dataset.con)) estado.con.delete(b.dataset.con); else estado.con.add(b.dataset.con);

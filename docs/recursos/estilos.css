@@ -305,6 +305,9 @@ td.nombre { font-weight: 700; min-width: 200px; }
 .tarjeta .ya { position: absolute; left: 12px; bottom: 12px; background: var(--azahar); color: #2A1E17;
   font: 700 .75rem var(--texto); padding: 3px 9px; border-radius: 999px; }
 .tarjeta.pasado .ya { background: #6B5A4E; color: #fff; }
+.ver-mas { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin: 40px 0 10px; }
+.ver-mas .boton { font: inherit; font-weight: 700; cursor: pointer; border: 0; padding: 12px 20px; }
+.ver-mas .boton.secundario { border: 2px solid var(--tinta); }
 .ver-pasados { margin-top: 12px; font: 600 .9rem var(--texto); background: none; border: 2px dashed var(--borde);
   color: var(--tinta-suave); border-radius: 999px; padding: 8px 16px; cursor: pointer; }
 .hoy-vacio { background: var(--papel); border: 2px dashed var(--borde); border-radius: var(--radio); padding: 16px 18px; margin-top: 8px; }
