@@ -1,23 +1,25 @@
 {
- "generado": "2026-12-15T12:10",
+ "generado": "2026-12-15T12:25",
  "fuentes": {
   "imae": {
    "nombre": "IMAE – Teatros de Córdoba",
-   "ok": true,
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='teatrocordoba.es', port=443): Max retries exceeded with url: /programacion/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='teatrocordoba.es', port=443) at 0x7e25a810cad0>, 'Connection to teatrocordoba.es timed out. (connect timeout=30)'))",
    "eventos": 23,
-   "actualizado": "2026-12-15T12:10"
+   "actualizado": "2026-12-15T12:25"
   },
   "uco": {
    "nombre": "Universidad de Córdoba",
-   "ok": true,
+   "ok": false,
+   "error": "La fuente no devolvió ningún evento",
    "eventos": 6,
-   "actualizado": "2026-12-15T12:10"
+   "actualizado": "2026-12-15T12:25"
   },
   "ayuntamiento": {
    "nombre": "Ayuntamiento de Córdoba – Cultura",
    "ok": true,
    "eventos": 10,
-   "actualizado": "2026-12-15T12:10"
+   "actualizado": "2026-12-15T12:25"
   }
  }
 }
