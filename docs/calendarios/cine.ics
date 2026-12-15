@@ -25,20 +25,37 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:e0f5b3fffda0@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20261215T180000
+DTEND;TZID=Europe/Madrid:20261215T200000
+SUMMARY:CHRISTMAS EVE IN MILLER’S POINT
+LOCATION:Sede de la Filmoteca de Andalucía en Córdoba\, Calle Medina y Co
+ rella\, 5\, Córdoba
+DESCRIPTION:Tyler Taormina. EE.UU. 2024. 106 min. Color. v.o.s.e.\n\nFilmot
+ eca de Andalucía (sede Córdoba)\n\nhttps://www.juntadeandalucia.es/aaiic
+ c/agendaculturaldeandalucia/evento/christmas-eve-millers-point-tyler-taorm
+ ina-eeuu-2024-106-min-color-vose-0
+CATEGORIES:Cine
+URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
+ /christmas-eve-millers-point-tyler-taormina-eeuu-2024-106-min-color-vose-0
+END:VEVENT
+BEGIN:VEVENT
 UID:d1be275eaaab@agenda-cordoba
-DTSTAMP:20261215T130951Z
+DTSTAMP:20261215T131528Z
 DTSTART;TZID=Europe/Madrid:20261216T173000
 DTEND;TZID=Europe/Madrid:20261216T193000
 SUMMARY:Preestreno del documental “El laberinto ucraniano”\, una histor
  ia de solidaridad y resilencia de la comunidad ucraniana residente en Cór
  doba
 LOCATION:Filmoteca de Andalucía\, Calle Medina y Corella\, Córdoba
-DESCRIPTION:Guion y dirección a cargo de Bartolomé Olivares\, bajo la pro
- moción y colaboración del Aula “Nicolay Masyuk” y Fundación España
- -Ucrania de la Universidad de Córdoba\, la Asociación de ucranianos en C
- órdoba y UCOdigital.\n\nUniversidad de Córdoba – UCOCultura\n\nhttps:/
- /eventos.uco.es/event_detail/163753/detail/preestreno-del-documental-lel-l
- aberinto-ucranianor-una-historia-de-solidaridad-y-resilencia-de-la-c.html
+DESCRIPTION:Guión y dirección a cargo de Bartolomé Olivares\, coordinaca
+ ión de José Manuel Recio Espejo\, bajo la promoción y colaboración del
+  Aula “Nicolay Masyuk” y Fundación España-Ucrania de la Universidad 
+ de Córdoba\, la Asociación de ucranianos en Córdoba y UCOdigital. Entra
+ da libre…\n\nUniversidad de Córdoba – UCOCultura\n\nhttps://eventos.u
+ co.es/event_detail/163753/detail/preestreno-del-documental-lel-laberinto-u
+ cranianor-una-historia-de-solidaridad-y-resilencia-de-la-c.html
 CATEGORIES:Cine
 URL:https://eventos.uco.es/event_detail/163753/detail/preestreno-del-docume
  ntal-lel-laberinto-ucranianor-una-historia-de-solidaridad-y-resilencia-de-
@@ -46,41 +63,213 @@ URL:https://eventos.uco.es/event_detail/163753/detail/preestreno-del-docume
 END:VEVENT
 BEGIN:VEVENT
 UID:14e171392c0e@agenda-cordoba
-DTSTAMP:20261215T130951Z
+DTSTAMP:20261215T131528Z
 DTSTART;TZID=Europe/Madrid:20261216T180000
 DTEND;TZID=Europe/Madrid:20261216T200000
 SUMMARY:Cinefórum "Blow out" (aula de cine de la UCO)
 LOCATION:Facultad de Filosofía y Letras (Aula Magna de la Facultad)\, Plaz
  a Cardenal Salazar\, Córdoba
 DESCRIPTION:La Facultad de Filosofía y Letras acogerá el próximo miérco
- les 16 de diciembre una sesión especial de cinefórum dedicada al cineast
- a Brian De Palma.\n\nUniversidad de Córdoba – UCOCultura\n\nhttps://eve
- ntos.uco.es/event_detail/164541/detail/cineforum-blow-out-aula-de-cine-de-
- la-uco.html
+ les 16 de diciembre una sesión especial de cinefórum en la que se presen
+ tará Los Olvidados\, un nuevo podcast sobre cine que comenzará su andadu
+ ra con un episodio dedicado al cineasta Brian De Palma. Juan Caflos Corone
+ l…\n\nUniversidad de Córdoba – UCOCultura\n\nhttps://eventos.uco.es/e
+ vent_detail/164541/detail/cineforum-blow-out-aula-de-cine-de-la-uco.html
 CATEGORIES:Cine
 URL:https://eventos.uco.es/event_detail/164541/detail/cineforum-blow-out-au
  la-de-cine-de-la-uco.html
 END:VEVENT
 BEGIN:VEVENT
+UID:fc0e97257b06@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20261216T180000
+DTEND;TZID=Europe/Madrid:20261216T200000
+SUMMARY:PLUS ULTRA
+LOCATION:Sede de la Filmoteca de Andalucía en Córdoba\, Calle Medina y Co
+ rella\, 5\, Córdoba
+DESCRIPTION:Elías Pérez. España. 2026. 70 min. Color y ByN. v.o.e.\n\nFi
+ lmoteca de Andalucía (sede Córdoba)\n\nhttps://www.juntadeandalucia.es/a
+ aiicc/agendaculturaldeandalucia/evento/plus-ultra-elias-perez-espana-2026-
+ 70-min-color-y-byn-voe
+CATEGORIES:Cine
+URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
+ /plus-ultra-elias-perez-espana-2026-70-min-color-y-byn-voe
+END:VEVENT
+BEGIN:VEVENT
+UID:1fdfc229b62e@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20261216T200000
+DTEND;TZID=Europe/Madrid:20261216T220000
+SUMMARY:TODOS NOS LLAMAMOS ALÍ
+LOCATION:Sede de la Filmoteca de Andalucía en Córdoba\, Calle Medina y Co
+ rella\, 5\, Córdoba
+DESCRIPTION:Rainer Werner Fassbinder. Alemania del Oeste. 1974. 93 min. Col
+ or. v.o.s.e.\n\nFilmoteca de Andalucía (sede Córdoba)\n\nhttps://www.jun
+ tadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/todos-nos-llamamo
+ s-ali-rainer-werner-fassbinder-alemania-del-oeste-1974-93-min-color-vose
+CATEGORIES:Cine
+URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
+ /todos-nos-llamamos-ali-rainer-werner-fassbinder-alemania-del-oeste-1974-9
+ 3-min-color-vose
+END:VEVENT
+BEGIN:VEVENT
+UID:825462966b93@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20261216T203000
+DTEND;TZID=Europe/Madrid:20261216T223000
+SUMMARY:LA CASA DE VECINAS
+LOCATION:Sede de la Filmoteca de Andalucía en Córdoba\, Calle Medina y Co
+ rella\, 5\, Córdoba
+DESCRIPTION:Laura Coca Cuadrado. España. 2026. 62 min. Color. v.o.e.\n\nFi
+ lmoteca de Andalucía (sede Córdoba)\n\nhttps://www.juntadeandalucia.es/a
+ aiicc/agendaculturaldeandalucia/evento/la-casa-de-vecinas-laura-coca-cuadr
+ ado-espana-2026-62-min-color-voe-0
+CATEGORIES:Cine
+URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
+ /la-casa-de-vecinas-laura-coca-cuadrado-espana-2026-62-min-color-voe-0
+END:VEVENT
+BEGIN:VEVENT
+UID:40b46a0eaad8@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20261217T180000
+DTEND;TZID=Europe/Madrid:20261217T200000
+SUMMARY:JORNADAS SOBRE CARLOS VILLARÍAS
+LOCATION:Sede de la Filmoteca de Andalucía en Córdoba\, Calle Medina y Co
+ rella\, 5\, Córdoba
+DESCRIPTION:17 DICIEMBRE JUEVES18:00 h. Carlos Villarías: un cordobés en 
+ Hollywood / DRACULA. Tod Browning. EEUU. 1931. 74 min. ByN. v.o.s..e.Charl
+ a coloquio sobre Carlos Villarías. Conferencia por Javier Garcia PadillaP
+ osteriormente se proyectará la película 'Drácula' de Tod Browning.\n\nF
+ ilmoteca de Andalucía (sede Córdoba)\n\nhttps://www.juntadeandalucia.es/
+ aaiicc/agendaculturaldeandalucia/evento/jornadas-sobre-carlos-villarias-0
+CATEGORIES:Cine
+URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
+ /jornadas-sobre-carlos-villarias-0
+END:VEVENT
+BEGIN:VEVENT
+UID:794d7dda3971@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20261217T203000
+DTEND;TZID=Europe/Madrid:20261217T223000
+SUMMARY:EL MATRIMONIO DE MARÍA BRAUN
+LOCATION:Sede de la Filmoteca de Andalucía en Córdoba\, Calle Medina y Co
+ rella\, 5\, Córdoba
+DESCRIPTION:Rainer Werner Fassbinder. Alemania del Oeste. 1979. 119 min. Co
+ lor. v.o.s.e.\n\nFilmoteca de Andalucía (sede Córdoba)\n\nhttps://www.ju
+ ntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/el-matrimonio-de
+ -maria-braun-rainer-werner-fassbinder-alemania-del-oeste-1979-119-min-colo
+ r
+CATEGORIES:Cine
+URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
+ /el-matrimonio-de-maria-braun-rainer-werner-fassbinder-alemania-del-oeste-
+ 1979-119-min-color
+END:VEVENT
+BEGIN:VEVENT
+UID:827f8e9c1545@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20261218T173000
+DTEND;TZID=Europe/Madrid:20261218T193000
+SUMMARY:JORNADAS SOBRE CARLOS VILLARÍAS
+LOCATION:Sede de la Filmoteca de Andalucía en Córdoba\, Calle Medina y Co
+ rella\, 5\, Córdoba
+DESCRIPTION:18 DICIEMBRE VIERNES17:30 h. Carlos Villarías: un cordobés en
+  Hollywood / DRACULA. George Melford. EEUU. 1931. 104 min. ByN. v.o.e.Char
+ la coloquio sobre Carlos Villarías. Conferencia por Leslie González Pala
+ ciosPosteriormente se proyectará la película 'Drácula'\, de George…\n
+ \nFilmoteca de Andalucía (sede Córdoba)\n\nhttps://www.juntadeandalucia.
+ es/aaiicc/agendaculturaldeandalucia/evento/jornadas-sobre-carlos-villarias
+CATEGORIES:Cine
+URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
+ /jornadas-sobre-carlos-villarias
+END:VEVENT
+BEGIN:VEVENT
 UID:181705a6d9bf@agenda-cordoba
-DTSTAMP:20261215T130951Z
+DTSTAMP:20261215T131528Z
 DTSTART;TZID=Europe/Madrid:20261218T180000
 DTEND;TZID=Europe/Madrid:20261218T200000
 SUMMARY:Cinefórum "Algo para recordar" (Aula de Cine de la UCO)
 LOCATION:Facultad de Filosofía y Letras (Aula Magna de la Facultad)\, Plaz
  a Cardenal Salazar\, Córdoba
 DESCRIPTION:La Facultad de Filosofía y Letras despedirá el año con una s
- esión especial de cine navideño: "Algo para recordar"\, dirigida por Nor
- a Ephron.\n\nUniversidad de Córdoba – UCOCultura\n\nhttps://eventos.uco
- .es/event_detail/164544/detail/cineforum-algo-para-recordar-aula-de-cine-d
- e-la-uco.html
+ esión especial de cine navideño el viernes 18 de diciembre\, a las 18:00
+  horas\, en el Aula Magna. La película será "Algo para recordar" \, diri
+ gida por Nora Ephron. Actividad presentada por Victoria Aranda Arribas y
+ …\n\nUniversidad de Córdoba – UCOCultura\n\nhttps://eventos.uco.es/ev
+ ent_detail/164544/detail/cineforum-algo-para-recordar-aula-de-cine-de-la-u
+ co.html
 CATEGORIES:Cine
 URL:https://eventos.uco.es/event_detail/164544/detail/cineforum-algo-para-r
  ecordar-aula-de-cine-de-la-uco.html
 END:VEVENT
 BEGIN:VEVENT
+UID:75195e4c9005@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20261218T180700
+DTEND;TZID=Europe/Madrid:20261218T200700
+SUMMARY:Una Navidad de Cine en el Distrito Periurbano Este
+LOCATION:Distrito Periurbano Este\, Córdoba
+DESCRIPTION:🎬 Esta Navidad\, el Distrito Periurbano Este de Córdoba pro
+ pone cuatro tardes de cine en familia. Del 18 al 23 de diciembre de 2026 \
+ , cada película se proyectará en una sede distinta y todas las sesiones 
+ comenzarán a las 17:00 h . Programa de proyecciones Fecha Película Lugar
+ …\n\nCentros cívicos y distritos (Participa Córdoba)\n\nhttps://partic
+ ipa.cordoba.es/actividad/una-navidad-de-cine-en-el-distrito-periurbano-est
+ e/
+CATEGORIES:Cine
+URL:https://participa.cordoba.es/actividad/una-navidad-de-cine-en-el-distri
+ to-periurbano-este/
+END:VEVENT
+BEGIN:VEVENT
+UID:a7303bda1976@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20261218T203000
+DTEND;TZID=Europe/Madrid:20261218T223000
+SUMMARY:LA CONSPIRACIÓN DEL CUERVO
+LOCATION:Sede de la Filmoteca de Andalucía en Córdoba\, Calle Medina y Co
+ rella\, 5\, Córdoba
+DESCRIPTION:Kasia Adamik. Polonia. 2025. 101 min. Color. v.o.s.e.\n\nFilmot
+ eca de Andalucía (sede Córdoba)\n\nhttps://www.juntadeandalucia.es/aaiic
+ c/agendaculturaldeandalucia/evento/la-conspiracion-del-cuervo-kasia-adamik
+ -polonia-2025-101-min-color-vose-0
+CATEGORIES:Cine
+URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
+ /la-conspiracion-del-cuervo-kasia-adamik-polonia-2025-101-min-color-vose-0
+END:VEVENT
+BEGIN:VEVENT
+UID:5bcc013e610d@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20261219T180000
+DTEND;TZID=Europe/Madrid:20261219T200000
+SUMMARY:HANNA Y LAS NAVIDADES OLVIDADAS
+LOCATION:Sede de la Filmoteca de Andalucía en Córdoba\, Calle Medina y Co
+ rella\, 5\, Córdoba
+DESCRIPTION:Elena Ruiz. España. 2025. 88 min. Color. v.o.e.\n\nFilmoteca d
+ e Andalucía (sede Córdoba)\n\nhttps://www.juntadeandalucia.es/aaiicc/age
+ ndaculturaldeandalucia/evento/hanna-y-las-navidades-olvidadas-elena-ruiz-e
+ spana-2025-88-min-color-voe
+CATEGORIES:Cine
+URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
+ /hanna-y-las-navidades-olvidadas-elena-ruiz-espana-2025-88-min-color-voe
+END:VEVENT
+BEGIN:VEVENT
+UID:8c530c8c047c@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20261219T203000
+DTEND;TZID=Europe/Madrid:20261219T223000
+SUMMARY:EL ÚLTIMO VIKINGO
+LOCATION:Sede de la Filmoteca de Andalucía en Córdoba\, Calle Medina y Co
+ rella\, 5\, Córdoba
+DESCRIPTION:Anders Thomas Jensen. Dinamarca. 2025. 116 min. Color. v.o.s.e.
+ \n\nFilmoteca de Andalucía (sede Córdoba)\n\nhttps://www.juntadeandaluci
+ a.es/aaiicc/agendaculturaldeandalucia/evento/el-ultimo-vikingo-anders-thom
+ as-jensen-dinamarca-2025-116-min-color-vose
+CATEGORIES:Cine
+URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
+ /el-ultimo-vikingo-anders-thomas-jensen-dinamarca-2025-116-min-color-vose
+END:VEVENT
+BEGIN:VEVENT
 UID:2566489d762a@agenda-cordoba
-DTSTAMP:20261215T130951Z
+DTSTAMP:20261215T131528Z
 DTSTART;TZID=Europe/Madrid:20261220T180000
 DTEND;TZID=Europe/Madrid:20261220T200000
 SUMMARY:Lapönia
@@ -88,24 +277,43 @@ LOCATION:Salón de Actos de la Facultad de Filosofía y Letras de la Univer
  sidad de Córdoba\, Córdoba
 DESCRIPTION:Continuamos nuestras proyecciones con una comedia que\, a trav
  és del humor y las situaciones familiares más inesperadas\, nos invita a
-  reflexionar sobre los prejuicios culturales. El próximo domingo 20 de di
- ciembre a las 18:00h proyectamos Lapönia (David Serrano\, 2016) en el Sal
- ón…\n\nAsociación Cultural CineCercano\n\nhttps://www.cinecercano.com/
- laponia-20-de-diciembre/
+  reflexionar sobre los prejuicios culturales\, la educación y las distint
+ as maneras de entender las relaciones familiares. El próximo domingo 20 d
+ e…\n\nAsociación Cultural CineCercano\n\nhttps://www.cinecercano.com/la
+ ponia-20-de-diciembre/
 CATEGORIES:Cine
 URL:https://www.cinecercano.com/laponia-20-de-diciembre/
 END:VEVENT
 BEGIN:VEVENT
+UID:6b8d26522ad5@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20261221T180000
+DTEND;TZID=Europe/Madrid:20261221T200000
+SUMMARY:Cine Fórum: La Navidad en el Cine
+LOCATION:CCM Norte\, Córdoba
+DESCRIPTION:El Distrito Norte Sierra te invita a disfrutar de una tarde de 
+ cine dedicada a la Navidad\, en la que las películas se convierten en pro
+ tagonistas de un encuentro cultural abierto a todos los públicos. 🎬 Du
+ rante la actividad se proyectarán cortometrajes y fragmentos de película
+ s…\n\nCentros cívicos y distritos (Participa Córdoba)\n\nhttps://parti
+ cipa.cordoba.es/actividad/cine-forum-la-navidad-en-el-cine/
+CATEGORIES:Cine
+URL:https://participa.cordoba.es/actividad/cine-forum-la-navidad-en-el-cine
+ /
+END:VEVENT
+BEGIN:VEVENT
 UID:36ff6accf592@agenda-cordoba
-DTSTAMP:20261215T130951Z
+DTSTAMP:20261215T131528Z
 DTSTART;TZID=Europe/Madrid:20270102T183000
 DTEND;TZID=Europe/Madrid:20270102T203000
 SUMMARY:DESCUBRIENDO A MAKI POPPING
 LOCATION:Teatro Góngora\, C/ Jesús y María\, 10\, Córdoba
-DESCRIPTION:Un espectáculo de cine. Con Macarena Gómez (Maky Popping)\, M
- ikel Hennet\, Pablo Salinas al piano y el Joven Ballet de Córdoba.\n\nTea
- tro Góngora (y Sala Polifemo)\n\nhttps://teatrocordoba.es/espectaculo/des
- cubriendo-a-maki-popping/var/ri-1.l-L1
+DESCRIPTION:Un espectáculo de cine. Macarena Gómez ( Maky Popping)\, Mich
+ ael (Mikel Hennet)\, Pablo Salinas ( piano)\, Alba G.Sinoga (Cornie y Casc
+ anueces) Joven Ballet de Córdoba: Lola Ming\, Alba Gómez\, Jimena Mangas
+ \, Alba de Sotomayor\, Daniela Bellido\,Silvia Rodríguez\, Laura Ruz y Ad
+ riana…\n\nTeatro Góngora (y Sala Polifemo)\n\nhttps://teatrocordoba.es/
+ espectaculo/descubriendo-a-maki-popping/var/ri-1.l-L1
 CATEGORIES:Cine
 URL:https://teatrocordoba.es/espectaculo/descubriendo-a-maki-popping/var/ri
  -1.l-L1

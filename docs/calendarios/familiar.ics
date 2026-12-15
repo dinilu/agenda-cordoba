@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:75806ca1e78d@agenda-cordoba
-DTSTAMP:20261215T130951Z
+DTSTAMP:20261215T131528Z
 DTSTART;TZID=Europe/Madrid:20261219T110000
 DTEND;TZID=Europe/Madrid:20261219T130000
 SUMMARY:19 Diciembre: visita artística al patio de los Romero de Torres en
@@ -44,8 +44,29 @@ URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
  /19-diciembre-visita-artistica-al-patio-de-los-romero-de-torres-en-cordoba
 END:VEVENT
 BEGIN:VEVENT
+UID:c488de663063@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261228
+SUMMARY:Navidea 2026 · Enclave Arqueológico de Ategua · 'Ategua\, lo que
+  la tierra esconde'
+LOCATION:Enclave Arqueológico de Ategua\, Carretera provincial 271 de Teba
+ \, P.K. 6.300\, Córdoba
+DESCRIPTION:El Enclave Arqueológico de Ategua participa en la programació
+ n de Navidea 2026 con la actividad "Ategua\, lo que la tierra esconde"\, u
+ na propuesta dirigida al público familiar que combina una visita guiada p
+ or el yacimiento con una actividad didáctica para los más pequeños (4 a
+ …\n\nEnclave Arqueológico de Ategua\n\nhttps://www.juntadeandalucia.es/
+ aaiicc/agendaculturaldeandalucia/evento/navidea-2026-enclave-arqueologico-
+ de-ategua-ategua-lo-que-la-tierra-esconde
+CATEGORIES:Otros
+URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
+ /navidea-2026-enclave-arqueologico-de-ategua-ategua-lo-que-la-tierra-escon
+ de
+END:VEVENT
+BEGIN:VEVENT
 UID:2566489d762a@agenda-cordoba
-DTSTAMP:20261215T130951Z
+DTSTAMP:20261215T131528Z
 DTSTART;TZID=Europe/Madrid:20261220T180000
 DTEND;TZID=Europe/Madrid:20261220T200000
 SUMMARY:Lapönia
@@ -53,56 +74,188 @@ LOCATION:Salón de Actos de la Facultad de Filosofía y Letras de la Univer
  sidad de Córdoba\, Córdoba
 DESCRIPTION:Continuamos nuestras proyecciones con una comedia que\, a trav
  és del humor y las situaciones familiares más inesperadas\, nos invita a
-  reflexionar sobre los prejuicios culturales. El próximo domingo 20 de di
- ciembre a las 18:00h proyectamos Lapönia (David Serrano\, 2016) en el Sal
- ón…\n\nAsociación Cultural CineCercano\n\nhttps://www.cinecercano.com/
- laponia-20-de-diciembre/
+  reflexionar sobre los prejuicios culturales\, la educación y las distint
+ as maneras de entender las relaciones familiares. El próximo domingo 20 d
+ e…\n\nAsociación Cultural CineCercano\n\nhttps://www.cinecercano.com/la
+ ponia-20-de-diciembre/
 CATEGORIES:Cine
 URL:https://www.cinecercano.com/laponia-20-de-diciembre/
 END:VEVENT
 BEGIN:VEVENT
+UID:f54bb566f742@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20261222T173000
+DTEND;TZID=Europe/Madrid:20261222T193000
+SUMMARY:Cartero Real en el Parque Figueroa
+LOCATION:IES López Neyra\, Córdoba
+DESCRIPTION:El Distrito Noroeste de Córdoba se prepara para recibir una de
+  las visitas más mágicas de la Navidad: ¡la llegada del Cartero Real al
+  Parque Figueroa! 👑🎄 Los más pequeños tendrán la oportunidad de e
+ ntregar sus cartas al Cartero Real con todos sus deseos e ilusiones para e
+ stas…\n\nCentros cívicos y distritos (Participa Córdoba)\n\nhttps://pa
+ rticipa.cordoba.es/actividad/cartero-real-en-el-parque-figueroa/
+CATEGORIES:Familiar
+URL:https://participa.cordoba.es/actividad/cartero-real-en-el-parque-figuer
+ oa/
+END:VEVENT
+BEGIN:VEVENT
 UID:313e0ae69694@agenda-cordoba
-DTSTAMP:20261215T130951Z
+DTSTAMP:20261215T131528Z
 DTSTART;TZID=Europe/Madrid:20261224T110000
 DTEND;TZID=Europe/Madrid:20261224T130000
 SUMMARY:Visita de Papá Noel a Paraíso Arenal
 LOCATION:Zona Comercial de Paraíso Arenal\, Córdoba
-DESCRIPTION:¡La magia de la Navidad llega a Paraíso Arenal ! El próximo 
- 24 de diciembre\, Papá Noel hará una parada muy especial en la barriada 
- para compartir una mañana llena de ilusión con las familias del barrio.\
- n\nCentros cívicos y distritos (Participa Córdoba)\n\nhttps://participa.
- cordoba.es/actividad/visita-de-papa-noel-a-paraiso-arenal/
+DESCRIPTION:¡La magia de la Navidad llega a Paraíso Arenal ! 🎅🎄 El 
+ próximo 24 de diciembre \, Papá Noel hará una parada muy especial en la
+  barriada de Paraíso Arenal para compartir una mañana llena de ilusión\
+ , diversión y espíritu navideño con las familias del barrio. 🎁 Los m
+ ás pequeños…\n\nCentros cívicos y distritos (Participa Córdoba)\n\nh
+ ttps://participa.cordoba.es/actividad/visita-de-papa-noel-a-paraiso-arenal
+ /
 CATEGORIES:Familiar
 URL:https://participa.cordoba.es/actividad/visita-de-papa-noel-a-paraiso-ar
  enal/
 END:VEVENT
 BEGIN:VEVENT
+UID:31c07f66b431@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20261229T113000
+DTEND;TZID=Europe/Madrid:20261229T133000
+SUMMARY:Magic Comic con el Mago Alúa en el Distrito Norte Sierra
+LOCATION:Centro Cívico Norte\, Córdoba
+DESCRIPTION:El Mago Alúa trae al Distrito Norte Sierra Magic Comic \, un e
+ spectáculo familiar que combina trucos de magia\, humor y sorpresas. 🪄
+  El público también tendrá su papel en una mañana pensada para reírse
+  y dejarse sorprender en familia. 📅 Fecha y hora · Martes 29 de diciem
+ bre de…\n\nCentros cívicos y distritos (Participa Córdoba)\n\nhttps://
+ participa.cordoba.es/actividad/magic-comic-con-el-mago-alua-en-el-distrito
+ -norte-sierra/
+CATEGORIES:Teatro y danza
+URL:https://participa.cordoba.es/actividad/magic-comic-con-el-mago-alua-en-
+ el-distrito-norte-sierra/
+END:VEVENT
+BEGIN:VEVENT
 UID:d85a0a5f4af5@agenda-cordoba
-DTSTAMP:20261215T130951Z
+DTSTAMP:20261215T131528Z
 DTSTART;TZID=Europe/Madrid:20270117T120000
 DTEND;TZID=Europe/Madrid:20270117T140000
 SUMMARY:IMAGINANDO EL QUIJOTE
 LOCATION:Teatro Góngora\, C/ Jesús y María\, 10\, Córdoba
 DESCRIPTION:Butaca Familiar. "Vamos al teatro". Por la compañía Escena Tr
- ece. En una calurosa tarde de verano\, el viejo perro de Don Quijote langu
- idece encerrado en la bodega.\n\nTeatro Góngora (y Sala Polifemo)\n\nhttp
- s://teatrocordoba.es/espectaculo/imaginando-el-quijote/
+ ece En una calurosa tarde de verano\, el viejo perro de Don Quijote langui
+ dece encerrado en la bodega. Un joven zorro acompañado por su fiel amiga 
+ La señora corneja lo visitan periódicamente\, y para hacerle más…\n\n
+ Teatro Góngora (y Sala Polifemo)\n\nhttps://teatrocordoba.es/espectaculo/
+ imaginando-el-quijote/
 CATEGORIES:Familiar
 URL:https://teatrocordoba.es/espectaculo/imaginando-el-quijote/
 END:VEVENT
 BEGIN:VEVENT
 UID:5fdcaf6c0f97@agenda-cordoba
-DTSTAMP:20261215T130951Z
+DTSTAMP:20261215T131528Z
 DTSTART;TZID=Europe/Madrid:20270207T120000
 DTEND;TZID=Europe/Madrid:20270207T140000
 SUMMARY:LA ORQUESTA ESCONDIDA
 LOCATION:Teatro Góngora\, C/ Jesús y María\, 10\, Córdoba
 DESCRIPTION:Butaca Familiar. Conciertos familiares y didácticos. Espectác
  ulo vibrante y emotivo que\, con la música clásica como hilo conductor\,
-  sumerge al espectador en el universo cotidiano de una orquesta sinfónica
- .\n\nTeatro Góngora (y Sala Polifemo)\n\nhttps://teatrocordoba.es/especta
- culo/la-orquesta-escondida/
+  sumerge al espectador\, quien también puede participar\, en el universo 
+ cotidiano de una orquesta sinfónica. Presentadores: Dúo Vibra-tó: Joaqu
+ ín…\n\nTeatro Góngora (y Sala Polifemo)\n\nhttps://teatrocordoba.es/es
+ pectaculo/la-orquesta-escondida/
 CATEGORIES:Familiar
 URL:https://teatrocordoba.es/espectaculo/la-orquesta-escondida/
+END:VEVENT
+BEGIN:VEVENT
+UID:59319269d316@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20270212T210000
+DTEND;TZID=Europe/Madrid:20270212T230000
+SUMMARY:Niña Polaca
+LOCATION:Sala Impala\, Av. de Chinales\, 64\, Córdoba
+DESCRIPTION:Sala Impala (y Sala 2 Impala)\n\nhttps://conciertos.club/cordob
+ a/conciertos/120467-nina-polaca
+CATEGORIES:Música
+URL:https://conciertos.club/cordoba/conciertos/120467-nina-polaca
+END:VEVENT
+BEGIN:VEVENT
+UID:7c2c0743f874@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20270214T120000
+DTEND;TZID=Europe/Madrid:20270214T140000
+SUMMARY:EL BOSQUE DE COCO
+LOCATION:Teatro Góngora\, C/ Jesús y María\, 10\, Córdoba
+DESCRIPTION:Butaca Familiar. "Vamos al teatro". Por la compañía La Buena 
+ Compañía El bosque de Coco surge de la necesidad de abordar un tema de s
+ uma actualidad e importancia como es la salud mental infantil\, fundamenta
+ l para el desarrollo y bienestar general de los niños/as y jóvenes. Desd
+ e…\n\nTeatro Góngora (y Sala Polifemo)\n\nhttps://teatrocordoba.es/espe
+ ctaculo/el-bosque-de-coco/
+CATEGORIES:Familiar
+URL:https://teatrocordoba.es/espectaculo/el-bosque-de-coco/
+END:VEVENT
+BEGIN:VEVENT
+UID:ff6a5992d023@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20270314T120000
+DTEND;TZID=Europe/Madrid:20270314T140000
+SUMMARY:BAMBI\, UNA VIDA EN EL BOSQUE
+LOCATION:Teatro Góngora\, C/ Jesús y María\, 10\, Córdoba
+DESCRIPTION:Butaca Familiar. "Vamos al teatro". Por la compañía Luna Teat
+ ro Danza Bambi es una obra de teatro de títeres y objetos basada en la no
+ vela original de Bambi\, una vida en el bosque de Félix Salten\, una nove
+ la lírica y profunda que relata la vida de un joven corzo hasta que se…
+ \n\nTeatro Góngora (y Sala Polifemo)\n\nhttps://teatrocordoba.es/espectac
+ ulo/bambi-una-vida-en-el-bosque/
+CATEGORIES:Familiar
+URL:https://teatrocordoba.es/espectaculo/bambi-una-vida-en-el-bosque/
+END:VEVENT
+BEGIN:VEVENT
+UID:3c83bfe2d211@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20270425T120000
+DTEND;TZID=Europe/Madrid:20270425T140000
+SUMMARY:A LA GLORIA CON GLORIA FUERTES
+LOCATION:Teatro Góngora\, C/ Jesús y María\, 10\, Córdoba
+DESCRIPTION:Butaca Familiar. "Vamos al teatro". Por la compañía Teatro de
+  Malta En A la Gloria con Gloria Fuertes es una obra de Teatro Infantil en
+  clave de clown de la compañía Teatro de Malta. Dos personajes\, Doña P
+ ito Pitra y el señor Antropelli\, se embarcan en una misión: conseguir q
+ ue…\n\nTeatro Góngora (y Sala Polifemo)\n\nhttps://teatrocordoba.es/esp
+ ectaculo/a-la-gloria-con-gloria-fuertes/
+CATEGORIES:Familiar
+URL:https://teatrocordoba.es/espectaculo/a-la-gloria-con-gloria-fuertes/
+END:VEVENT
+BEGIN:VEVENT
+UID:4cbeeb877955@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20270502T120000
+DTEND;TZID=Europe/Madrid:20270502T140000
+SUMMARY:LA MÚSICA TAMBIÉN SE CUENTA
+LOCATION:Teatro Góngora\, C/ Jesús y María\, 10\, Córdoba
+DESCRIPTION:Butaca Familiar. Conciertos familiares y didácticos. Una idea 
+ original de Joaquín Haro\, clarinete solista de la Orquesta de Córdoba. 
+ Se trata de una iniciativa educativa y musical en colaboración con la Del
+ egación de Educación e Infancia del Ayuntamiento de Córdoba. Una…\n\n
+ Teatro Góngora (y Sala Polifemo)\n\nhttps://teatrocordoba.es/espectaculo/
+ la-musica-tambien-se-cuenta/
+CATEGORIES:Familiar
+URL:https://teatrocordoba.es/espectaculo/la-musica-tambien-se-cuenta/
+END:VEVENT
+BEGIN:VEVENT
+UID:cebf14006f10@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20270516T120000
+DTEND;TZID=Europe/Madrid:20270516T140000
+SUMMARY:MISTERIO EN LA ORQUESTA
+LOCATION:Teatro Góngora\, C/ Jesús y María\, 10\, Córdoba
+DESCRIPTION:Butaca Familiar. Conciertos familiares y didácticos. Evaristo 
+ se convierte en detective en una historia musical llena de intriga: sobre 
+ el atril del director aparece una partitura manchada por un extraño líqu
+ ido\, desencadenando un enigma que deberá resolverse a lo largo del…\n\
+ nTeatro Góngora (y Sala Polifemo)\n\nhttps://teatrocordoba.es/espectaculo
+ /misterio-en-la-orquesta/
+CATEGORIES:Familiar
+URL:https://teatrocordoba.es/espectaculo/misterio-en-la-orquesta/
 END:VEVENT
 END:VCALENDAR

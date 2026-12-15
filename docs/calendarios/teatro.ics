@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:9831b811f550@agenda-cordoba
-DTSTAMP:20261215T130951Z
+DTSTAMP:20261215T131528Z
 DTSTART;TZID=Europe/Madrid:20261218T200000
 DTEND;TZID=Europe/Madrid:20261218T220000
 SUMMARY:Aula de Teatro de la UCO: Representación de tres entremeses de Mig
@@ -35,126 +35,347 @@ LOCATION:Teatro Cómico Principal\, Calle de Ambrosio de Morales\, Córdoba
 DESCRIPTION:El Aula de Teatro «Rafael Álvarez El Brujo» de la Universida
  d de Córdoba representará este viernes 18 de diciembre\, en el Teatro C
  ómico Principal\, tres entremeses del escritor Miguel de Cervantes: El ju
- ez de los divorcios\, La guarda cuidadosa y El retablo de las maravillas.\
- n\nUniversidad de Córdoba – UCOCultura\n\nhttps://eventos.uco.es/event_
- detail/164545/detail/aula-de-teatro-de-la-uco-representacion-de-tres-entre
- meses-de-miguel-de-cervantes.html
+ ez de los divorcios\, La guarda cuidadosa y El retablo de las maravillas. 
+ Tres…\n\nUniversidad de Córdoba – UCOCultura\n\nhttps://eventos.uco.e
+ s/event_detail/164545/detail/aula-de-teatro-de-la-uco-representacion-de-tr
+ es-entremeses-de-miguel-de-cervantes.html
 CATEGORIES:Teatro y danza
 URL:https://eventos.uco.es/event_detail/164545/detail/aula-de-teatro-de-la-
  uco-representacion-de-tres-entremeses-de-miguel-de-cervantes.html
 END:VEVENT
 BEGIN:VEVENT
 UID:c7acff641303@agenda-cordoba
-DTSTAMP:20261215T130951Z
+DTSTAMP:20261215T131528Z
 DTSTART;TZID=Europe/Madrid:20261219T200000
 DTEND;TZID=Europe/Madrid:20261219T220000
 SUMMARY:GIGANTE
 LOCATION:Gran Teatro\, Av. del Gran Capitán\, 3\, Córdoba
 DESCRIPTION:Directamente desde el West End de Londres. Ganadora de 3 premio
- s Olivier 2025\, incluido el de Mejor Espectáculo.\n\nGran Teatro de Cór
- doba\n\nhttps://teatrocordoba.es/espectaculo/gigante/
+ s Olivier 2025\, incluido el de Mejor Espectáculo. La obra teatral que es
+ tá generando más debate en todas partes. Sinopsis Verano de 1983. El fam
+ oso escritor inglés Roald Dahl revisa las pruebas de su último libro…\
+ n\nGran Teatro de Córdoba\n\nhttps://teatrocordoba.es/espectaculo/gigante
+ /
 CATEGORIES:Teatro y danza
 URL:https://teatrocordoba.es/espectaculo/gigante/
 END:VEVENT
 BEGIN:VEVENT
 UID:31328802afdf@agenda-cordoba
-DTSTAMP:20261215T130951Z
+DTSTAMP:20261215T131528Z
 DTSTART;TZID=Europe/Madrid:20261220T190000
 DTEND;TZID=Europe/Madrid:20261220T210000
 SUMMARY:III GALA BALLET CLÁSICO MARUJA CARACUEL
 LOCATION:Teatro Góngora\, C/ Jesús y María\, 10\, Córdoba
 DESCRIPTION:El Ballet Clásico de Maruja Caracuel actuará en el Teatro Gó
- ngora a beneficio de Manos Unidas.\n\nTeatro Góngora (y Sala Polifemo)\n\
- nhttps://teatrocordoba.es/espectaculo/iii-gala-ballet-clasico-maruja-carac
- uel/
+ ngora a beneficio de Manos Unidas\, la Asociación de la Iglesia católica
+  en España para la ayuda\, promoción y desarrollo de los países en vía
+ s de desarrollo. Es\, a su vez\, una Organización No Gubernamental para e
+ l…\n\nTeatro Góngora (y Sala Polifemo)\n\nhttps://teatrocordoba.es/espe
+ ctaculo/iii-gala-ballet-clasico-maruja-caracuel/
 CATEGORIES:Teatro y danza
 URL:https://teatrocordoba.es/espectaculo/iii-gala-ballet-clasico-maruja-car
  acuel/
 END:VEVENT
 BEGIN:VEVENT
+UID:31c07f66b431@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20261229T113000
+DTEND;TZID=Europe/Madrid:20261229T133000
+SUMMARY:Magic Comic con el Mago Alúa en el Distrito Norte Sierra
+LOCATION:Centro Cívico Norte\, Córdoba
+DESCRIPTION:El Mago Alúa trae al Distrito Norte Sierra Magic Comic \, un e
+ spectáculo familiar que combina trucos de magia\, humor y sorpresas. 🪄
+  El público también tendrá su papel en una mañana pensada para reírse
+  y dejarse sorprender en familia. 📅 Fecha y hora · Martes 29 de diciem
+ bre de…\n\nCentros cívicos y distritos (Participa Córdoba)\n\nhttps://
+ participa.cordoba.es/actividad/magic-comic-con-el-mago-alua-en-el-distrito
+ -norte-sierra/
+CATEGORIES:Teatro y danza
+URL:https://participa.cordoba.es/actividad/magic-comic-con-el-mago-alua-en-
+ el-distrito-norte-sierra/
+END:VEVENT
+BEGIN:VEVENT
 UID:56587bd56d9a@agenda-cordoba
-DTSTAMP:20261215T130951Z
+DTSTAMP:20261215T131528Z
 DTSTART;TZID=Europe/Madrid:20270104T200000
 DTEND;TZID=Europe/Madrid:20270104T220000
 SUMMARY:El Cascanueces
 LOCATION:Gran Teatro\, Av. del Gran Capitán\, 3\, Córdoba
-DESCRIPTION:Ballet Clásico Internacional. Música: P. Tchaikovsky. Coreogr
- afía: M. Petipá (versión A. Sharáev). Director General: Andrey Sharaev
- .\n\nGran Teatro de Córdoba\n\nhttps://teatrocordoba.es/espectaculo/el-ca
- scanueces-3/
+DESCRIPTION:Ballet Clásico Internacional. Música: P. Tchaikovsky Coreogra
+ fía: M. Petipá (versión A. Sharáev) Director General: Andrey Sharaev\n
+ \nGran Teatro de Córdoba\n\nhttps://teatrocordoba.es/espectaculo/el-casca
+ nueces-3/
 CATEGORIES:Teatro y danza
 URL:https://teatrocordoba.es/espectaculo/el-cascanueces-3/
 END:VEVENT
 BEGIN:VEVENT
 UID:d10ecfafa5c0@agenda-cordoba
-DTSTAMP:20261215T130951Z
+DTSTAMP:20261215T131528Z
 DTSTART;TZID=Europe/Madrid:20270109T200000
 DTEND;TZID=Europe/Madrid:20270109T220000
 SUMMARY:YERMA
 LOCATION:Gran Teatro\, Av. del Gran Capitán\, 3\, Córdoba
 DESCRIPTION:De Federico García Lorca. Versión y dirección: Eduardo Vasco
- . El Gran Teatro abre su programación teatral de 2027 sumándose a los 10
- 0 años de la generación del 27 y homenajeando a Federico García Lorca.\
- n\nGran Teatro de Córdoba\n\nhttps://teatrocordoba.es/espectaculo/yerma/
+ . El Gran Teatro de Córdoba abre su programación teatral de 2027 sumánd
+ ose a la efeméride de los 100 años de la generación del 27 y homenajean
+ do a Federico García Lorca (1898-1936)\, una de las voces más relevantes
+  de…\n\nGran Teatro de Córdoba\n\nhttps://teatrocordoba.es/espectaculo/
+ yerma/
 CATEGORIES:Teatro y danza
 URL:https://teatrocordoba.es/espectaculo/yerma/
 END:VEVENT
 BEGIN:VEVENT
 UID:d69f32d18441@agenda-cordoba
-DTSTAMP:20261215T130951Z
+DTSTAMP:20261215T131528Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:De Simba a Kiara - Tributo al Rey León
 LOCATION:Teatro El Brillante\, C/ San Juan Bautista de la Salle\, 7\, Córd
  oba
 DESCRIPTION:Teatro El Brillante\n\nhttps://www.taquilla.com/entradas/de-sim
- ba-a-kiara-el-tributo-a-el-rey-leon
+ ba-a-kiara-el-tributo-a-el-rey-leon?event=33513064
 CATEGORIES:Teatro y danza
 URL:https://www.taquilla.com/entradas/de-simba-a-kiara-el-tributo-a-el-rey-
- leon
+ leon?event=33513064
 END:VEVENT
 BEGIN:VEVENT
 UID:0b8d3e02a578@agenda-cordoba
-DTSTAMP:20261215T130951Z
+DTSTAMP:20261215T131528Z
 DTSTART;TZID=Europe/Madrid:20270115T200000
 DTEND;TZID=Europe/Madrid:20270115T220000
 SUMMARY:MEJOR NO DECIRLO
 LOCATION:Gran Teatro\, Av. del Gran Capitán\, 3\, Córdoba
 DESCRIPTION:De Salomé Lelouch. Con Imanol Arias y María Barranco. Imanol 
  Arias y María Barranco protagonizan el estreno de la comedia ‘Mejor no 
- decirlo’ de Salomé Lelouch\, con dirección de Claudio Tolcachir.\n\nGr
- an Teatro de Córdoba\n\nhttps://teatrocordoba.es/espectaculo/mejor-no-dec
- irlo/
+ decirlo’ de Salomé Lelouch\, con dirección de Claudio Tolcachir y prod
+ ucción general de Pablo Kompel\, 11 T’AI Creaciones y Pentación Espect
+ áculos…\n\nGran Teatro de Córdoba\n\nhttps://teatrocordoba.es/espectac
+ ulo/mejor-no-decirlo/
 CATEGORIES:Teatro y danza
 URL:https://teatrocordoba.es/espectaculo/mejor-no-decirlo/
 END:VEVENT
 BEGIN:VEVENT
 UID:af8afae6a1b5@agenda-cordoba
-DTSTAMP:20261215T130951Z
+DTSTAMP:20261215T131528Z
 DTSTART;TZID=Europe/Madrid:20270129T200000
 DTEND;TZID=Europe/Madrid:20270129T220000
 SUMMARY:LA REDENCIÓN
 LOCATION:Teatro Góngora\, C/ Jesús y María\, 10\, Córdoba
 DESCRIPTION:Autora\, directora y productora: Ana Merino. La humanidad está
   a punto de acabar con la naturaleza y\, en una central de tratamiento de 
- residuos frente al océano\, dos mujeres y tres hombres se enfrentan a sus
-  deseos y a sus miedos.\n\nTeatro Góngora (y Sala Polifemo)\n\nhttps://te
- atrocordoba.es/espectaculo/la-redencion/
+ residuos frente al océano pestilente\, dos mujeres y tres hombres se enfr
+ entan a sus deseos y a sus miedos. En esa suerte de exilio\, donde hasta
+ …\n\nTeatro Góngora (y Sala Polifemo)\n\nhttps://teatrocordoba.es/espec
+ taculo/la-redencion/
 CATEGORIES:Teatro y danza
 URL:https://teatrocordoba.es/espectaculo/la-redencion/
 END:VEVENT
 BEGIN:VEVENT
 UID:082449ec80e2@agenda-cordoba
-DTSTAMP:20261215T130951Z
+DTSTAMP:20261215T131528Z
 DTSTART;TZID=Europe/Madrid:20270210T200000
 DTEND;TZID=Europe/Madrid:20270210T220000
 SUMMARY:EL LAGO DE LOS CISNES
 LOCATION:Gran Teatro\, Av. del Gran Capitán\, 3\, Córdoba
-DESCRIPTION:Ballet de Kiev. Música: Piotr Tchaikovsky. Ballet de Kiev\, ba
- ilando desde el corazón. Este espectáculo aporta fondos económicos a UN
- ICEF para apoyar su trabajo en la emergencia de Ucrania.\n\nGran Teatro de
-  Córdoba\n\nhttps://teatrocordoba.es/espectaculo/el-lago-de-los-cisnes-3/
+DESCRIPTION:Ballet de Kiev. Música: Piotr Tchaikovsky. BALLET DE KIEV\, BA
+ ILANDO DESDE EL CORAZÓN Este espectáculo aporta fondos económicos a UNI
+ CEF para apoyar su trabajo en la emergencia de UCRANIA. La gira del Ballet
+  de Kiev de 2022 por España quedó marcada en la memoria de todos nosotro
+ s…\n\nGran Teatro de Córdoba\n\nhttps://teatrocordoba.es/espectaculo/el
+ -lago-de-los-cisnes-3/
 CATEGORIES:Teatro y danza
 URL:https://teatrocordoba.es/espectaculo/el-lago-de-los-cisnes-3/
+END:VEVENT
+BEGIN:VEVENT
+UID:5f7fe2538b95@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20270212T200000
+DTEND;TZID=Europe/Madrid:20270212T220000
+SUMMARY:FARRA
+LOCATION:Teatro Góngora\, C/ Jesús y María\, 10\, Córdoba
+DESCRIPTION:Teatro\, música y circo. Dirección: Lucas Escobedo. ‘Farra
+ ’ es una celebración escénica donde el teatro\, la música en directo 
+ y las artes del circo se funden en una fiesta vibrante y conmovedora. Un h
+ omenaje al encuentro\, a las ganas de celebrar y a la risa compartida que 
+ surge…\n\nTeatro Góngora (y Sala Polifemo)\n\nhttps://teatrocordoba.es/
+ espectaculo/farra/
+CATEGORIES:Teatro y danza
+URL:https://teatrocordoba.es/espectaculo/farra/
+END:VEVENT
+BEGIN:VEVENT
+UID:4c30a18fc63c@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20270213T200000
+DTEND;TZID=Europe/Madrid:20270213T220000
+SUMMARY:LA COMEDIA DE LA OLLA
+LOCATION:Gran Teatro\, Av. del Gran Capitán\, 3\, Córdoba
+DESCRIPTION:De Plauto. Versión: Antonio Prieto. Dirección: Juan Luis Ibor
+ ra. La avaricia es sin duda uno de los grandes temas universales de los cl
+ ásicos. En esta ocasión\, la adaptación de la inmortal ‘Aulularia’ 
+ o ‘La Comedia de la Olla’ de Plauto nos sumerge a través del enredo e
+ n una…\n\nGran Teatro de Córdoba\n\nhttps://teatrocordoba.es/espectacul
+ o/la-comedia-de-la-olla/
+CATEGORIES:Teatro y danza
+URL:https://teatrocordoba.es/espectaculo/la-comedia-de-la-olla/
+END:VEVENT
+BEGIN:VEVENT
+UID:d6d6138f71d7@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270227
+SUMMARY:El fuego en la nieve
+LOCATION:Gran Teatro de Córdoba\, Avenida del Gran Capitán\, 3\, Córdoba
+DESCRIPTION:6º CONCIERTO TEMPORADA ABONO 26-27date_range25 - 26 febrero 20
+ 27roomGRAN TEATRO DE CÓRDOBADescripciónEL FUEGO EN LA NIEVE\n\nGran Teat
+ ro de Córdoba\n\nhttps://www.juntadeandalucia.es/aaiicc/agendaculturaldea
+ ndalucia/evento/el-fuego-en-la-nieve
+CATEGORIES:Teatro y danza
+URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
+ /el-fuego-en-la-nieve
+END:VEVENT
+BEGIN:VEVENT
+UID:00e7780a86c7@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20270225T200000
+DTEND;TZID=Europe/Madrid:20270225T220000
+SUMMARY:TRES
+LOCATION:Teatro Góngora\, C/ Jesús y María\, 10\, Córdoba
+DESCRIPTION:ESTRENO. Ciclo Andaluces de Ahora Tres amigas de la infancia qu
+ e rondan los cincuenta se reúnen después de décadas sin verse. Tras pon
+ erse al día entre risas y confidencias\, descubren que a todas les falta 
+ un gran deseo por cumplir: ser madres antes de que el reloj biológico se
+ …\n\nTeatro Góngora (y Sala Polifemo)\n\nhttps://teatrocordoba.es/espec
+ taculo/tres/
+CATEGORIES:Teatro y danza
+URL:https://teatrocordoba.es/espectaculo/tres/
+END:VEVENT
+BEGIN:VEVENT
+UID:98cab322430c@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20270227T190000
+DTEND;TZID=Europe/Madrid:20270227T210000
+SUMMARY:RAFAEL DE LEÓN. EL OTRO DEL 27
+LOCATION:Gran Teatro\, Av. del Gran Capitán\, 3\, Córdoba
+DESCRIPTION:Una inmersión teatral y musical en el alma del poeta. Ciclo An
+ daluces de Ahora ‘Rafael de León. El otro del 27’ no es solo el títu
+ lo de este espectáculo\; es una justa reclamación histórica y artístic
+ a. Durante décadas\, la inmensa sombra de su éxito como letrista y autor
+  de las…\n\nGran Teatro de Córdoba\n\nhttps://teatrocordoba.es/espectac
+ ulo/rafael-de-leon-el-otro-del-27/
+CATEGORIES:Teatro y danza
+URL:https://teatrocordoba.es/espectaculo/rafael-de-leon-el-otro-del-27/
+END:VEVENT
+BEGIN:VEVENT
+UID:8c862a8394e9@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20270306T200000
+DTEND;TZID=Europe/Madrid:20270306T220000
+SUMMARY:LAS SOMBRAS DE CATALINA BÁRCENA
+LOCATION:Gran Teatro\, Av. del Gran Capitán\, 3\, Córdoba
+DESCRIPTION:Ciclo Mujer Madrid\, octubre de 1948. Tras once años de exilio
+ \, Catalina Bárcena regresa a España\, con casi sesenta años y una carr
+ era internacional consolidada. El país y el teatro han cambiado. En el ca
+ merino\, acompañada por su hija Katia\, reaparecen figuras esenciales de 
+ su…\n\nGran Teatro de Córdoba\n\nhttps://teatrocordoba.es/espectaculo/l
+ as-sombras-de-catalina-barcena/
+CATEGORIES:Teatro y danza
+URL:https://teatrocordoba.es/espectaculo/las-sombras-de-catalina-barcena/
+END:VEVENT
+BEGIN:VEVENT
+UID:6ea3fff73f93@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20270313T200000
+DTEND;TZID=Europe/Madrid:20270313T220000
+SUMMARY:DULCINEA
+LOCATION:Gran Teatro\, Av. del Gran Capitán\, 3\, Córdoba
+DESCRIPTION:PALOMA SAN BASILIO. Ciclo Mujer Ser la mujer perfecta\, modelo 
+ de educación y encanto\, dama y señora del más famoso caballero andante
+  de la historia\, es un peso que Dulcinea ya no quiere seguir soportando. 
+ En un mundo donde los ideales tienen cada vez menos cabida\, donde la éti
+ ca…\n\nGran Teatro de Córdoba\n\nhttps://teatrocordoba.es/espectaculo/d
+ ulcinea/
+CATEGORIES:Teatro y danza
+URL:https://teatrocordoba.es/espectaculo/dulcinea/
+END:VEVENT
+BEGIN:VEVENT
+UID:b297980ad3d5@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20270320T200000
+DTEND;TZID=Europe/Madrid:20270320T220000
+SUMMARY:EL PALERMASSO 2 "PUÑALES DE PLATA"
+LOCATION:Gran Teatro\, Av. del Gran Capitán\, 3\, Córdoba
+DESCRIPTION:De Antonio y Ángel Garrido. Dirección: Julio Fraga. La irreve
+ rente hermandad de “El Palermasso” está a punto de afrontar su espera
+ da salida procesional. Pero la mala gestión de la anterior Junta de Gobie
+ rno ha dejado a la cofradía dividida entre enfrentamientos\, envidias y
+ …\n\nGran Teatro de Córdoba\n\nhttps://teatrocordoba.es/espectaculo/el-
+ palermasso-2-punales-de-plata/
+CATEGORIES:Teatro y danza
+URL:https://teatrocordoba.es/espectaculo/el-palermasso-2-punales-de-plata/
+END:VEVENT
+BEGIN:VEVENT
+UID:be0b29171ce7@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20270514T200000
+DTEND;TZID=Europe/Madrid:20270514T220000
+SUMMARY:PEDRO RUIZ - TO PA NÁ
+LOCATION:Teatro Góngora\, C/ Jesús y María\, 10\, Córdoba
+DESCRIPTION:Gira 50 Aniversario. Nuevas historias\, anécdotas impactantes 
+ y un repaso\, desde el humor más corrosivo y libre\, a sus 50 años inint
+ errumpidos de trayectoria. A Pedro Ruiz le han sucedido tantas cosas a lo 
+ largo de su carrera que cuesta creerlas\, pero las cuenta\, las canta\, la
+ s…\n\nTeatro Góngora (y Sala Polifemo)\n\nhttps://teatrocordoba.es/espe
+ ctaculo/pedro-ruiz-to-pa-na/
+CATEGORIES:Teatro y danza
+URL:https://teatrocordoba.es/espectaculo/pedro-ruiz-to-pa-na/
+END:VEVENT
+BEGIN:VEVENT
+UID:0672fe4410cb@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20270515T200000
+DTEND;TZID=Europe/Madrid:20270515T220000
+SUMMARY:LARGO VIAJE HACIA LA NOCHE
+LOCATION:Gran Teatro\, Av. del Gran Capitán\, 3\, Córdoba
+DESCRIPTION:Autor: Eugene O'Neill. Adaptación: Ken Ludwig. Versión y dire
+ cción: Ernesto Caballero. En el transcurso de un solo e intenso día de v
+ erano\, la familia Tyrone se enfrenta a sus fantasmas del pasado en una ca
+ sa junto al mar. James Tyrone\, patriarca y actor veterano\, lucha contra
+ …\n\nGran Teatro de Córdoba\n\nhttps://teatrocordoba.es/espectaculo/lar
+ go-viaje-hacia-la-noche/
+CATEGORIES:Teatro y danza
+URL:https://teatrocordoba.es/espectaculo/largo-viaje-hacia-la-noche/
+END:VEVENT
+BEGIN:VEVENT
+UID:887265c6faf5@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20270520T200000
+DTEND;TZID=Europe/Madrid:20270520T220000
+SUMMARY:LA CUBANA - LA CUISINE DE MA COUSINE
+LOCATION:Gran Teatro\, Av. del Gran Capitán\, 3\, Córdoba
+DESCRIPTION:La cocina de mi prima. Idea original y dirección: Jordi Milán
+ . La Cubana vuelve a los escenarios con esta loca comedia de título afran
+ cesado: ‘La cuisine de ma cousine’ (‘La cocina de mi prima’). Un 
+ ‘vodevil culinario’ made in La Cubana que sirve\, en esta ocasión\, p
+ ara…\n\nGran Teatro de Córdoba\n\nhttps://teatrocordoba.es/espectaculo/
+ la-cubana-la-cuisine-de-ma-cousine/
+CATEGORIES:Teatro y danza
+URL:https://teatrocordoba.es/espectaculo/la-cubana-la-cuisine-de-ma-cousine
+ /
+END:VEVENT
+BEGIN:VEVENT
+UID:508f9cdc738b@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20270626T190000
+DTEND;TZID=Europe/Madrid:20270626T210000
+SUMMARY:MEDINA AZAHARA. EL MUSICAL
+LOCATION:Gran Teatro\, Av. del Gran Capitán\, 3\, Córdoba
+DESCRIPTION:Guión y dirección: Miguel de Miguel. Idea original: José Gut
+ iérrez. ‘Medina Azahara: El Musical’ es una obra original que convier
+ te los himnos legendarios de la mítica banda cordobesa en columna vertebr
+ al de una historia poética\, distópica y profundamente humana. Año 2195
+ : la…\n\nGran Teatro de Córdoba\n\nhttps://teatrocordoba.es/espectaculo
+ /medina-azahara-el-musical/
+CATEGORIES:Teatro y danza
+URL:https://teatrocordoba.es/espectaculo/medina-azahara-el-musical/
 END:VEVENT
 END:VCALENDAR

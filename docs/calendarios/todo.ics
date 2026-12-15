@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:9f347b47ccd9@agenda-cordoba
-DTSTAMP:20261215T130951Z
+DTSTAMP:20261215T131528Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261223
 SUMMARY:Cantarillo 2026
@@ -37,8 +37,24 @@ CATEGORIES:Música
 URL:https://cultura.cordoba.es/agenda-cultural/cantarillo-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:e0f5b3fffda0@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20261215T180000
+DTEND;TZID=Europe/Madrid:20261215T200000
+SUMMARY:CHRISTMAS EVE IN MILLER’S POINT
+LOCATION:Sede de la Filmoteca de Andalucía en Córdoba\, Calle Medina y Co
+ rella\, 5\, Córdoba
+DESCRIPTION:Tyler Taormina. EE.UU. 2024. 106 min. Color. v.o.s.e.\n\nFilmot
+ eca de Andalucía (sede Córdoba)\n\nhttps://www.juntadeandalucia.es/aaiic
+ c/agendaculturaldeandalucia/evento/christmas-eve-millers-point-tyler-taorm
+ ina-eeuu-2024-106-min-color-vose-0
+CATEGORIES:Cine
+URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
+ /christmas-eve-millers-point-tyler-taormina-eeuu-2024-106-min-color-vose-0
+END:VEVENT
+BEGIN:VEVENT
 UID:f30e8c094d80@agenda-cordoba
-DTSTAMP:20261215T130951Z
+DTSTAMP:20261215T131528Z
 DTSTART;TZID=Europe/Madrid:20261216T110000
 DTEND;TZID=Europe/Madrid:20261216T130000
 SUMMARY:Córdoba\, Capital Mediterránea de la Cultura y el Diálogo 2027
@@ -46,28 +62,29 @@ LOCATION:Teatro Góngora\, C/ Jesús y María\, 10\, Córdoba
 DESCRIPTION:Presentación Oficial · 16 de diciembre. Presentación Oficial
   de Córdoba\, Capital Mediterránea de la Cultura y el Diálogo 2027 — 
  Miércoles\, 16 de diciembre de 2026. 12:00 horas — Concierto de Cámara
-  (estreno mundial) “Averroes\, entre Córdoba y Marrakech”.\n\nTeatro 
- Góngora (y Sala Polifemo)\n\nhttps://teatrocordoba.es/espectaculo/cordoba
- -capital-mediterranea-cultura-dialogo-2027/
+  (estreno mundial) “Averroes\, entre Córdoba y Marrakech” \, de Santi
+ ago Báez…\n\nTeatro Góngora (y Sala Polifemo)\n\nhttps://teatrocordoba
+ .es/espectaculo/cordoba-capital-mediterranea-cultura-dialogo-2027/
 CATEGORIES:Música
 URL:https://teatrocordoba.es/espectaculo/cordoba-capital-mediterranea-cultu
  ra-dialogo-2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:d1be275eaaab@agenda-cordoba
-DTSTAMP:20261215T130951Z
+DTSTAMP:20261215T131528Z
 DTSTART;TZID=Europe/Madrid:20261216T173000
 DTEND;TZID=Europe/Madrid:20261216T193000
 SUMMARY:Preestreno del documental “El laberinto ucraniano”\, una histor
  ia de solidaridad y resilencia de la comunidad ucraniana residente en Cór
  doba
 LOCATION:Filmoteca de Andalucía\, Calle Medina y Corella\, Córdoba
-DESCRIPTION:Guion y dirección a cargo de Bartolomé Olivares\, bajo la pro
- moción y colaboración del Aula “Nicolay Masyuk” y Fundación España
- -Ucrania de la Universidad de Córdoba\, la Asociación de ucranianos en C
- órdoba y UCOdigital.\n\nUniversidad de Córdoba – UCOCultura\n\nhttps:/
- /eventos.uco.es/event_detail/163753/detail/preestreno-del-documental-lel-l
- aberinto-ucranianor-una-historia-de-solidaridad-y-resilencia-de-la-c.html
+DESCRIPTION:Guión y dirección a cargo de Bartolomé Olivares\, coordinaca
+ ión de José Manuel Recio Espejo\, bajo la promoción y colaboración del
+  Aula “Nicolay Masyuk” y Fundación España-Ucrania de la Universidad 
+ de Córdoba\, la Asociación de ucranianos en Córdoba y UCOdigital. Entra
+ da libre…\n\nUniversidad de Córdoba – UCOCultura\n\nhttps://eventos.u
+ co.es/event_detail/163753/detail/preestreno-del-documental-lel-laberinto-u
+ cranianor-una-historia-de-solidaridad-y-resilencia-de-la-c.html
 CATEGORIES:Cine
 URL:https://eventos.uco.es/event_detail/163753/detail/preestreno-del-docume
  ntal-lel-laberinto-ucranianor-una-historia-de-solidaridad-y-resilencia-de-
@@ -75,24 +92,91 @@ URL:https://eventos.uco.es/event_detail/163753/detail/preestreno-del-docume
 END:VEVENT
 BEGIN:VEVENT
 UID:14e171392c0e@agenda-cordoba
-DTSTAMP:20261215T130951Z
+DTSTAMP:20261215T131528Z
 DTSTART;TZID=Europe/Madrid:20261216T180000
 DTEND;TZID=Europe/Madrid:20261216T200000
 SUMMARY:Cinefórum "Blow out" (aula de cine de la UCO)
 LOCATION:Facultad de Filosofía y Letras (Aula Magna de la Facultad)\, Plaz
  a Cardenal Salazar\, Córdoba
 DESCRIPTION:La Facultad de Filosofía y Letras acogerá el próximo miérco
- les 16 de diciembre una sesión especial de cinefórum dedicada al cineast
- a Brian De Palma.\n\nUniversidad de Córdoba – UCOCultura\n\nhttps://eve
- ntos.uco.es/event_detail/164541/detail/cineforum-blow-out-aula-de-cine-de-
- la-uco.html
+ les 16 de diciembre una sesión especial de cinefórum en la que se presen
+ tará Los Olvidados\, un nuevo podcast sobre cine que comenzará su andadu
+ ra con un episodio dedicado al cineasta Brian De Palma. Juan Caflos Corone
+ l…\n\nUniversidad de Córdoba – UCOCultura\n\nhttps://eventos.uco.es/e
+ vent_detail/164541/detail/cineforum-blow-out-aula-de-cine-de-la-uco.html
 CATEGORIES:Cine
 URL:https://eventos.uco.es/event_detail/164541/detail/cineforum-blow-out-au
  la-de-cine-de-la-uco.html
 END:VEVENT
 BEGIN:VEVENT
+UID:fc0e97257b06@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20261216T180000
+DTEND;TZID=Europe/Madrid:20261216T200000
+SUMMARY:PLUS ULTRA
+LOCATION:Sede de la Filmoteca de Andalucía en Córdoba\, Calle Medina y Co
+ rella\, 5\, Córdoba
+DESCRIPTION:Elías Pérez. España. 2026. 70 min. Color y ByN. v.o.e.\n\nFi
+ lmoteca de Andalucía (sede Córdoba)\n\nhttps://www.juntadeandalucia.es/a
+ aiicc/agendaculturaldeandalucia/evento/plus-ultra-elias-perez-espana-2026-
+ 70-min-color-y-byn-voe
+CATEGORIES:Cine
+URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
+ /plus-ultra-elias-perez-espana-2026-70-min-color-y-byn-voe
+END:VEVENT
+BEGIN:VEVENT
+UID:1fdfc229b62e@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20261216T200000
+DTEND;TZID=Europe/Madrid:20261216T220000
+SUMMARY:TODOS NOS LLAMAMOS ALÍ
+LOCATION:Sede de la Filmoteca de Andalucía en Córdoba\, Calle Medina y Co
+ rella\, 5\, Córdoba
+DESCRIPTION:Rainer Werner Fassbinder. Alemania del Oeste. 1974. 93 min. Col
+ or. v.o.s.e.\n\nFilmoteca de Andalucía (sede Córdoba)\n\nhttps://www.jun
+ tadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/todos-nos-llamamo
+ s-ali-rainer-werner-fassbinder-alemania-del-oeste-1974-93-min-color-vose
+CATEGORIES:Cine
+URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
+ /todos-nos-llamamos-ali-rainer-werner-fassbinder-alemania-del-oeste-1974-9
+ 3-min-color-vose
+END:VEVENT
+BEGIN:VEVENT
+UID:825462966b93@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20261216T203000
+DTEND;TZID=Europe/Madrid:20261216T223000
+SUMMARY:LA CASA DE VECINAS
+LOCATION:Sede de la Filmoteca de Andalucía en Córdoba\, Calle Medina y Co
+ rella\, 5\, Córdoba
+DESCRIPTION:Laura Coca Cuadrado. España. 2026. 62 min. Color. v.o.e.\n\nFi
+ lmoteca de Andalucía (sede Córdoba)\n\nhttps://www.juntadeandalucia.es/a
+ aiicc/agendaculturaldeandalucia/evento/la-casa-de-vecinas-laura-coca-cuadr
+ ado-espana-2026-62-min-color-voe-0
+CATEGORIES:Cine
+URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
+ /la-casa-de-vecinas-laura-coca-cuadrado-espana-2026-62-min-color-voe-0
+END:VEVENT
+BEGIN:VEVENT
+UID:c6685336e5f3@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:"En tierra extraña"\, de Juan Carlos Rubio
+LOCATION:ESAD\, Escuela Superior de Arte Dramático de Córdoba\, Córdoba
+DESCRIPTION:#clublecturatextosdramaticos en colaboración con la Escuela Su
+ perior de Arte Dramático (ESAD) de Córdoba\, coordinado por la especiali
+ sta en literatura dramática Chelo Ansino. En esta sesión se comenta la o
+ bra En tierra extraña\, de Juan Carlos Rubio.\n\nESAD\, Escuela Superior 
+ de Arte Dramático de Córdoba\n\nhttps://www.juntadeandalucia.es/aaiicc/a
+ gendaculturaldeandalucia/evento/en-tierra-extrana-de-juan-carlos-rubio
+CATEGORIES:Otros
+URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
+ /en-tierra-extrana-de-juan-carlos-rubio
+END:VEVENT
+BEGIN:VEVENT
 UID:3536a492bf37@agenda-cordoba
-DTSTAMP:20261215T130951Z
+DTSTAMP:20261215T131528Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261224
 SUMMARY:Navidad Flamenca
@@ -103,8 +187,26 @@ CATEGORIES:Flamenco
 URL:https://cultura.cordoba.es/agenda-cultural/navidad-flamenca-1
 END:VEVENT
 BEGIN:VEVENT
+UID:40b46a0eaad8@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20261217T180000
+DTEND;TZID=Europe/Madrid:20261217T200000
+SUMMARY:JORNADAS SOBRE CARLOS VILLARÍAS
+LOCATION:Sede de la Filmoteca de Andalucía en Córdoba\, Calle Medina y Co
+ rella\, 5\, Córdoba
+DESCRIPTION:17 DICIEMBRE JUEVES18:00 h. Carlos Villarías: un cordobés en 
+ Hollywood / DRACULA. Tod Browning. EEUU. 1931. 74 min. ByN. v.o.s..e.Charl
+ a coloquio sobre Carlos Villarías. Conferencia por Javier Garcia PadillaP
+ osteriormente se proyectará la película 'Drácula' de Tod Browning.\n\nF
+ ilmoteca de Andalucía (sede Córdoba)\n\nhttps://www.juntadeandalucia.es/
+ aaiicc/agendaculturaldeandalucia/evento/jornadas-sobre-carlos-villarias-0
+CATEGORIES:Cine
+URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
+ /jornadas-sobre-carlos-villarias-0
+END:VEVENT
+BEGIN:VEVENT
 UID:115b3013e3a3@agenda-cordoba
-DTSTAMP:20261215T130951Z
+DTSTAMP:20261215T131528Z
 DTSTART;TZID=Europe/Madrid:20261217T200000
 DTEND;TZID=Europe/Madrid:20261217T220000
 SUMMARY:PROMESA DE ESPERANZA. ORQUESTA DE CÓRDOBA. ABONO 4
@@ -117,25 +219,81 @@ URL:https://teatrocordoba.es/espectaculo/promesa-de-esperanza-orquesta-de-c
  ordoba-abono-4-2/
 END:VEVENT
 BEGIN:VEVENT
+UID:794d7dda3971@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20261217T203000
+DTEND;TZID=Europe/Madrid:20261217T223000
+SUMMARY:EL MATRIMONIO DE MARÍA BRAUN
+LOCATION:Sede de la Filmoteca de Andalucía en Córdoba\, Calle Medina y Co
+ rella\, 5\, Córdoba
+DESCRIPTION:Rainer Werner Fassbinder. Alemania del Oeste. 1979. 119 min. Co
+ lor. v.o.s.e.\n\nFilmoteca de Andalucía (sede Córdoba)\n\nhttps://www.ju
+ ntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/el-matrimonio-de
+ -maria-braun-rainer-werner-fassbinder-alemania-del-oeste-1979-119-min-colo
+ r
+CATEGORIES:Cine
+URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
+ /el-matrimonio-de-maria-braun-rainer-werner-fassbinder-alemania-del-oeste-
+ 1979-119-min-color
+END:VEVENT
+BEGIN:VEVENT
+UID:827f8e9c1545@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20261218T173000
+DTEND;TZID=Europe/Madrid:20261218T193000
+SUMMARY:JORNADAS SOBRE CARLOS VILLARÍAS
+LOCATION:Sede de la Filmoteca de Andalucía en Córdoba\, Calle Medina y Co
+ rella\, 5\, Córdoba
+DESCRIPTION:18 DICIEMBRE VIERNES17:30 h. Carlos Villarías: un cordobés en
+  Hollywood / DRACULA. George Melford. EEUU. 1931. 104 min. ByN. v.o.e.Char
+ la coloquio sobre Carlos Villarías. Conferencia por Leslie González Pala
+ ciosPosteriormente se proyectará la película 'Drácula'\, de George…\n
+ \nFilmoteca de Andalucía (sede Córdoba)\n\nhttps://www.juntadeandalucia.
+ es/aaiicc/agendaculturaldeandalucia/evento/jornadas-sobre-carlos-villarias
+CATEGORIES:Cine
+URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
+ /jornadas-sobre-carlos-villarias
+END:VEVENT
+BEGIN:VEVENT
 UID:181705a6d9bf@agenda-cordoba
-DTSTAMP:20261215T130951Z
+DTSTAMP:20261215T131528Z
 DTSTART;TZID=Europe/Madrid:20261218T180000
 DTEND;TZID=Europe/Madrid:20261218T200000
 SUMMARY:Cinefórum "Algo para recordar" (Aula de Cine de la UCO)
 LOCATION:Facultad de Filosofía y Letras (Aula Magna de la Facultad)\, Plaz
  a Cardenal Salazar\, Córdoba
 DESCRIPTION:La Facultad de Filosofía y Letras despedirá el año con una s
- esión especial de cine navideño: "Algo para recordar"\, dirigida por Nor
- a Ephron.\n\nUniversidad de Córdoba – UCOCultura\n\nhttps://eventos.uco
- .es/event_detail/164544/detail/cineforum-algo-para-recordar-aula-de-cine-d
- e-la-uco.html
+ esión especial de cine navideño el viernes 18 de diciembre\, a las 18:00
+  horas\, en el Aula Magna. La película será "Algo para recordar" \, diri
+ gida por Nora Ephron. Actividad presentada por Victoria Aranda Arribas y
+ …\n\nUniversidad de Córdoba – UCOCultura\n\nhttps://eventos.uco.es/ev
+ ent_detail/164544/detail/cineforum-algo-para-recordar-aula-de-cine-de-la-u
+ co.html
 CATEGORIES:Cine
 URL:https://eventos.uco.es/event_detail/164544/detail/cineforum-algo-para-r
  ecordar-aula-de-cine-de-la-uco.html
 END:VEVENT
 BEGIN:VEVENT
+UID:75195e4c9005@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20261218T180700
+DTEND;TZID=Europe/Madrid:20261218T200700
+SUMMARY:Una Navidad de Cine en el Distrito Periurbano Este
+LOCATION:Distrito Periurbano Este\, Córdoba
+DESCRIPTION:🎬 Esta Navidad\, el Distrito Periurbano Este de Córdoba pro
+ pone cuatro tardes de cine en familia. Del 18 al 23 de diciembre de 2026 \
+ , cada película se proyectará en una sede distinta y todas las sesiones 
+ comenzarán a las 17:00 h . Programa de proyecciones Fecha Película Lugar
+ …\n\nCentros cívicos y distritos (Participa Córdoba)\n\nhttps://partic
+ ipa.cordoba.es/actividad/una-navidad-de-cine-en-el-distrito-periurbano-est
+ e/
+CATEGORIES:Cine
+URL:https://participa.cordoba.es/actividad/una-navidad-de-cine-en-el-distri
+ to-periurbano-este/
+END:VEVENT
+BEGIN:VEVENT
 UID:9831b811f550@agenda-cordoba
-DTSTAMP:20261215T130951Z
+DTSTAMP:20261215T131528Z
 DTSTART;TZID=Europe/Madrid:20261218T200000
 DTEND;TZID=Europe/Madrid:20261218T220000
 SUMMARY:Aula de Teatro de la UCO: Representación de tres entremeses de Mig
@@ -144,17 +302,17 @@ LOCATION:Teatro Cómico Principal\, Calle de Ambrosio de Morales\, Córdoba
 DESCRIPTION:El Aula de Teatro «Rafael Álvarez El Brujo» de la Universida
  d de Córdoba representará este viernes 18 de diciembre\, en el Teatro C
  ómico Principal\, tres entremeses del escritor Miguel de Cervantes: El ju
- ez de los divorcios\, La guarda cuidadosa y El retablo de las maravillas.\
- n\nUniversidad de Córdoba – UCOCultura\n\nhttps://eventos.uco.es/event_
- detail/164545/detail/aula-de-teatro-de-la-uco-representacion-de-tres-entre
- meses-de-miguel-de-cervantes.html
+ ez de los divorcios\, La guarda cuidadosa y El retablo de las maravillas. 
+ Tres…\n\nUniversidad de Córdoba – UCOCultura\n\nhttps://eventos.uco.e
+ s/event_detail/164545/detail/aula-de-teatro-de-la-uco-representacion-de-tr
+ es-entremeses-de-miguel-de-cervantes.html
 CATEGORIES:Teatro y danza
 URL:https://eventos.uco.es/event_detail/164545/detail/aula-de-teatro-de-la-
  uco-representacion-de-tres-entremeses-de-miguel-de-cervantes.html
 END:VEVENT
 BEGIN:VEVENT
 UID:174f496cfa41@agenda-cordoba
-DTSTAMP:20261215T130951Z
+DTSTAMP:20261215T131528Z
 DTSTART;TZID=Europe/Madrid:20261218T200000
 DTEND;TZID=Europe/Madrid:20261218T220000
 SUMMARY:TRINIDAD MONTERO "LA TRINI". Indómita
@@ -162,15 +320,45 @@ LOCATION:Teatro Góngora\, C/ Jesús y María\, 10\, Córdoba
 DESCRIPTION:La voz que no pide permiso. 30 años de carrera. INDÓMITA es u
  n proyecto artístico y escénico que celebra los 30 años de trayectoria 
  de Trinidad Montero\, La Trini\, desde una mirada femenina\, contemporáne
- a y libre.\n\nTeatro Góngora (y Sala Polifemo)\n\nhttps://teatrocordoba.e
- s/espectaculo/trinidad-montero-la-trini-indomita/
+ a y libre\, tomando como punto de partida la música tradicional andaluza
+ …\n\nTeatro Góngora (y Sala Polifemo)\n\nhttps://teatrocordoba.es/espec
+ taculo/trinidad-montero-la-trini-indomita/
 CATEGORIES:Música
 URL:https://teatrocordoba.es/espectaculo/trinidad-montero-la-trini-indomita
  /
 END:VEVENT
 BEGIN:VEVENT
+UID:a7303bda1976@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20261218T203000
+DTEND;TZID=Europe/Madrid:20261218T223000
+SUMMARY:LA CONSPIRACIÓN DEL CUERVO
+LOCATION:Sede de la Filmoteca de Andalucía en Córdoba\, Calle Medina y Co
+ rella\, 5\, Córdoba
+DESCRIPTION:Kasia Adamik. Polonia. 2025. 101 min. Color. v.o.s.e.\n\nFilmot
+ eca de Andalucía (sede Córdoba)\n\nhttps://www.juntadeandalucia.es/aaiic
+ c/agendaculturaldeandalucia/evento/la-conspiracion-del-cuervo-kasia-adamik
+ -polonia-2025-101-min-color-vose-0
+CATEGORIES:Cine
+URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
+ /la-conspiracion-del-cuervo-kasia-adamik-polonia-2025-101-min-color-vose-0
+END:VEVENT
+BEGIN:VEVENT
+UID:d625adfaa731@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20261218T213000
+DTEND;TZID=Europe/Madrid:20261218T233000
+SUMMARY:Gansos Rosas. Tributo a Guns and Roses
+LOCATION:Ambigú Axerquía\, Av. Menéndez Pidal\, Córdoba
+DESCRIPTION:Ambigú Axerquía\n\nhttps://conciertos.club/cordoba/conciertos
+ /131599-gansos-rosas-tributo-a-guns-and-roses
+CATEGORIES:Música
+URL:https://conciertos.club/cordoba/conciertos/131599-gansos-rosas-tributo-
+ a-guns-and-roses
+END:VEVENT
+BEGIN:VEVENT
 UID:75806ca1e78d@agenda-cordoba
-DTSTAMP:20261215T130951Z
+DTSTAMP:20261215T131528Z
 DTSTART;TZID=Europe/Madrid:20261219T110000
 DTEND;TZID=Europe/Madrid:20261219T130000
 SUMMARY:19 Diciembre: visita artística al patio de los Romero de Torres en
@@ -188,35 +376,85 @@ URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
  /19-diciembre-visita-artistica-al-patio-de-los-romero-de-torres-en-cordoba
 END:VEVENT
 BEGIN:VEVENT
+UID:5bcc013e610d@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20261219T180000
+DTEND;TZID=Europe/Madrid:20261219T200000
+SUMMARY:HANNA Y LAS NAVIDADES OLVIDADAS
+LOCATION:Sede de la Filmoteca de Andalucía en Córdoba\, Calle Medina y Co
+ rella\, 5\, Córdoba
+DESCRIPTION:Elena Ruiz. España. 2025. 88 min. Color. v.o.e.\n\nFilmoteca d
+ e Andalucía (sede Córdoba)\n\nhttps://www.juntadeandalucia.es/aaiicc/age
+ ndaculturaldeandalucia/evento/hanna-y-las-navidades-olvidadas-elena-ruiz-e
+ spana-2025-88-min-color-voe
+CATEGORIES:Cine
+URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
+ /hanna-y-las-navidades-olvidadas-elena-ruiz-espana-2025-88-min-color-voe
+END:VEVENT
+BEGIN:VEVENT
 UID:2998ba9ee332@agenda-cordoba
-DTSTAMP:20261215T130951Z
+DTSTAMP:20261215T131528Z
 DTSTART;TZID=Europe/Madrid:20261219T193000
 DTEND;TZID=Europe/Madrid:20261219T213000
 SUMMARY:CORO BROUWER & DIRECCIÓN PROHIBIDA
 LOCATION:Teatro Góngora\, C/ Jesús y María\, 10\, Córdoba
 DESCRIPTION:“Choral Rock” es un espectáculo que aúna dos agrupaciones
-  musicales cordobesas\, el Coro Brouwer y el grupo Dirección Prohibida.\n
- \nTeatro Góngora (y Sala Polifemo)\n\nhttps://teatrocordoba.es/espectacul
- o/coro-brouwer-direccion-prohibida/
+  musicales cordobesas\, el Coro Brouwer y el grupo Dirección Prohibida. S
+ e trata de una propuesta que busca unir dos planos totalmente diferentes y
+  alejados en el mundo de la música: por un lado\, la música coral\, de l
+ a mano…\n\nTeatro Góngora (y Sala Polifemo)\n\nhttps://teatrocordoba.es
+ /espectaculo/coro-brouwer-direccion-prohibida/
 CATEGORIES:Música
 URL:https://teatrocordoba.es/espectaculo/coro-brouwer-direccion-prohibida/
 END:VEVENT
 BEGIN:VEVENT
 UID:c7acff641303@agenda-cordoba
-DTSTAMP:20261215T130951Z
+DTSTAMP:20261215T131528Z
 DTSTART;TZID=Europe/Madrid:20261219T200000
 DTEND;TZID=Europe/Madrid:20261219T220000
 SUMMARY:GIGANTE
 LOCATION:Gran Teatro\, Av. del Gran Capitán\, 3\, Córdoba
 DESCRIPTION:Directamente desde el West End de Londres. Ganadora de 3 premio
- s Olivier 2025\, incluido el de Mejor Espectáculo.\n\nGran Teatro de Cór
- doba\n\nhttps://teatrocordoba.es/espectaculo/gigante/
+ s Olivier 2025\, incluido el de Mejor Espectáculo. La obra teatral que es
+ tá generando más debate en todas partes. Sinopsis Verano de 1983. El fam
+ oso escritor inglés Roald Dahl revisa las pruebas de su último libro…\
+ n\nGran Teatro de Córdoba\n\nhttps://teatrocordoba.es/espectaculo/gigante
+ /
 CATEGORIES:Teatro y danza
 URL:https://teatrocordoba.es/espectaculo/gigante/
 END:VEVENT
 BEGIN:VEVENT
+UID:84c95c6b74c9@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20261219T200000
+DTEND;TZID=Europe/Madrid:20261219T220000
+SUMMARY:Rancapino Chico
+LOCATION:Teatro el Brillante\, C/ San Juan Bautista de la Salle\, 7\, Córd
+ oba
+DESCRIPTION:Teatro El Brillante\n\nhttps://conciertos.club/cordoba/conciert
+ os/127756-rancapino-chico
+CATEGORIES:Flamenco
+URL:https://conciertos.club/cordoba/conciertos/127756-rancapino-chico
+END:VEVENT
+BEGIN:VEVENT
+UID:8c530c8c047c@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20261219T203000
+DTEND;TZID=Europe/Madrid:20261219T223000
+SUMMARY:EL ÚLTIMO VIKINGO
+LOCATION:Sede de la Filmoteca de Andalucía en Córdoba\, Calle Medina y Co
+ rella\, 5\, Córdoba
+DESCRIPTION:Anders Thomas Jensen. Dinamarca. 2025. 116 min. Color. v.o.s.e.
+ \n\nFilmoteca de Andalucía (sede Córdoba)\n\nhttps://www.juntadeandaluci
+ a.es/aaiicc/agendaculturaldeandalucia/evento/el-ultimo-vikingo-anders-thom
+ as-jensen-dinamarca-2025-116-min-color-vose
+CATEGORIES:Cine
+URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
+ /el-ultimo-vikingo-anders-thomas-jensen-dinamarca-2025-116-min-color-vose
+END:VEVENT
+BEGIN:VEVENT
 UID:64d21b64af3d@agenda-cordoba
-DTSTAMP:20261215T130951Z
+DTSTAMP:20261215T131528Z
 DTSTART;TZID=Europe/Madrid:20261219T223000
 DTEND;TZID=Europe/Madrid:20261220T003000
 SUMMARY:LAS RODES
@@ -227,25 +465,48 @@ CATEGORIES:Música
 URL:https://conciertos.club/cordoba/conciertos/127736-las-rodes
 END:VEVENT
 BEGIN:VEVENT
+UID:c488de663063@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261228
+SUMMARY:Navidea 2026 · Enclave Arqueológico de Ategua · 'Ategua\, lo que
+  la tierra esconde'
+LOCATION:Enclave Arqueológico de Ategua\, Carretera provincial 271 de Teba
+ \, P.K. 6.300\, Córdoba
+DESCRIPTION:El Enclave Arqueológico de Ategua participa en la programació
+ n de Navidea 2026 con la actividad "Ategua\, lo que la tierra esconde"\, u
+ na propuesta dirigida al público familiar que combina una visita guiada p
+ or el yacimiento con una actividad didáctica para los más pequeños (4 a
+ …\n\nEnclave Arqueológico de Ategua\n\nhttps://www.juntadeandalucia.es/
+ aaiicc/agendaculturaldeandalucia/evento/navidea-2026-enclave-arqueologico-
+ de-ategua-ategua-lo-que-la-tierra-esconde
+CATEGORIES:Otros
+URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
+ /navidea-2026-enclave-arqueologico-de-ategua-ategua-lo-que-la-tierra-escon
+ de
+END:VEVENT
+BEGIN:VEVENT
 UID:10dd96147d50@agenda-cordoba
-DTSTAMP:20261215T130951Z
+DTSTAMP:20261215T131528Z
 DTSTART;TZID=Europe/Madrid:20261220T123000
 DTEND;TZID=Europe/Madrid:20261220T143000
 SUMMARY:Concierto de Navidad (Orquesta Plectro de Córdoba)
 LOCATION:Parroquia de San Francisco y San Eulogio\, Calle Compás de San Fr
  ancisco\, Córdoba
 DESCRIPTION:La Orquesta de Plectro de Córdoba celebrará su 60.º aniversa
- rio con un concierto especial de Navidad en la Iglesia de San Francisco de
-  Córdoba. Entrada libre hasta completar aforo.\n\nUniversidad de Córdoba
-  – UCOCultura\n\nhttps://eventos.uco.es/event_detail/164539/detail/conci
- erto-de-navidad-orquesta-plectro-de-cordoba.html
+ rio con un concierto especial de Navidad que tendrá lugar el próximo 20 
+ de diciembre de 2026\, en la Iglesia de San Francisco de Córdoba. El conc
+ ierto contará con entrada libre hasta completar aforo. Una oportunidad pa
+ ra…\n\nUniversidad de Córdoba – UCOCultura\n\nhttps://eventos.uco.es/
+ event_detail/164539/detail/concierto-de-navidad-orquesta-plectro-de-cordob
+ a.html
 CATEGORIES:Música
 URL:https://eventos.uco.es/event_detail/164539/detail/concierto-de-navidad-
  orquesta-plectro-de-cordoba.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2566489d762a@agenda-cordoba
-DTSTAMP:20261215T130951Z
+DTSTAMP:20261215T131528Z
 DTSTART;TZID=Europe/Madrid:20261220T180000
 DTEND;TZID=Europe/Madrid:20261220T200000
 SUMMARY:Lapönia
@@ -253,45 +514,101 @@ LOCATION:Salón de Actos de la Facultad de Filosofía y Letras de la Univer
  sidad de Córdoba\, Córdoba
 DESCRIPTION:Continuamos nuestras proyecciones con una comedia que\, a trav
  és del humor y las situaciones familiares más inesperadas\, nos invita a
-  reflexionar sobre los prejuicios culturales. El próximo domingo 20 de di
- ciembre a las 18:00h proyectamos Lapönia (David Serrano\, 2016) en el Sal
- ón…\n\nAsociación Cultural CineCercano\n\nhttps://www.cinecercano.com/
- laponia-20-de-diciembre/
+  reflexionar sobre los prejuicios culturales\, la educación y las distint
+ as maneras de entender las relaciones familiares. El próximo domingo 20 d
+ e…\n\nAsociación Cultural CineCercano\n\nhttps://www.cinecercano.com/la
+ ponia-20-de-diciembre/
 CATEGORIES:Cine
 URL:https://www.cinecercano.com/laponia-20-de-diciembre/
 END:VEVENT
 BEGIN:VEVENT
 UID:31328802afdf@agenda-cordoba
-DTSTAMP:20261215T130951Z
+DTSTAMP:20261215T131528Z
 DTSTART;TZID=Europe/Madrid:20261220T190000
 DTEND;TZID=Europe/Madrid:20261220T210000
 SUMMARY:III GALA BALLET CLÁSICO MARUJA CARACUEL
 LOCATION:Teatro Góngora\, C/ Jesús y María\, 10\, Córdoba
 DESCRIPTION:El Ballet Clásico de Maruja Caracuel actuará en el Teatro Gó
- ngora a beneficio de Manos Unidas.\n\nTeatro Góngora (y Sala Polifemo)\n\
- nhttps://teatrocordoba.es/espectaculo/iii-gala-ballet-clasico-maruja-carac
- uel/
+ ngora a beneficio de Manos Unidas\, la Asociación de la Iglesia católica
+  en España para la ayuda\, promoción y desarrollo de los países en vía
+ s de desarrollo. Es\, a su vez\, una Organización No Gubernamental para e
+ l…\n\nTeatro Góngora (y Sala Polifemo)\n\nhttps://teatrocordoba.es/espe
+ ctaculo/iii-gala-ballet-clasico-maruja-caracuel/
 CATEGORIES:Teatro y danza
 URL:https://teatrocordoba.es/espectaculo/iii-gala-ballet-clasico-maruja-car
  acuel/
 END:VEVENT
 BEGIN:VEVENT
+UID:6b8d26522ad5@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20261221T180000
+DTEND;TZID=Europe/Madrid:20261221T200000
+SUMMARY:Cine Fórum: La Navidad en el Cine
+LOCATION:CCM Norte\, Córdoba
+DESCRIPTION:El Distrito Norte Sierra te invita a disfrutar de una tarde de 
+ cine dedicada a la Navidad\, en la que las películas se convierten en pro
+ tagonistas de un encuentro cultural abierto a todos los públicos. 🎬 Du
+ rante la actividad se proyectarán cortometrajes y fragmentos de película
+ s…\n\nCentros cívicos y distritos (Participa Córdoba)\n\nhttps://parti
+ cipa.cordoba.es/actividad/cine-forum-la-navidad-en-el-cine/
+CATEGORIES:Cine
+URL:https://participa.cordoba.es/actividad/cine-forum-la-navidad-en-el-cine
+ /
+END:VEVENT
+BEGIN:VEVENT
+UID:d00ad74dc5b8@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:La revista Impulso Autor en Córdoba
+LOCATION:Palacio de Viana\, Plaza de Don Gome\, 2\, Córdoba
+DESCRIPTION:LA REVISTA IMPULSO AUTOR EN CÓRDOBA22 de diciembre de 2026 · 
+ CórdobaLa Revista Cultural Impulso Autor llega a la ciudad de Córdoba co
+ n un encuentro literario y cultural de carácter especial\, de la mano de 
+ su mentor literario y ponente\, Aaron Henriques\, quien será el encargado
+  de…\n\nPalacio de Viana (Fundación Cajasur)\n\nhttps://www.juntadeanda
+ lucia.es/aaiicc/agendaculturaldeandalucia/evento/la-revista-impulso-autor-
+ en-cordoba
+CATEGORIES:Otros
+URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
+ /la-revista-impulso-autor-en-cordoba
+END:VEVENT
+BEGIN:VEVENT
+UID:f54bb566f742@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20261222T173000
+DTEND;TZID=Europe/Madrid:20261222T193000
+SUMMARY:Cartero Real en el Parque Figueroa
+LOCATION:IES López Neyra\, Córdoba
+DESCRIPTION:El Distrito Noroeste de Córdoba se prepara para recibir una de
+  las visitas más mágicas de la Navidad: ¡la llegada del Cartero Real al
+  Parque Figueroa! 👑🎄 Los más pequeños tendrán la oportunidad de e
+ ntregar sus cartas al Cartero Real con todos sus deseos e ilusiones para e
+ stas…\n\nCentros cívicos y distritos (Participa Córdoba)\n\nhttps://pa
+ rticipa.cordoba.es/actividad/cartero-real-en-el-parque-figueroa/
+CATEGORIES:Familiar
+URL:https://participa.cordoba.es/actividad/cartero-real-en-el-parque-figuer
+ oa/
+END:VEVENT
+BEGIN:VEVENT
 UID:7435718e13a4@agenda-cordoba
-DTSTAMP:20261215T130951Z
+DTSTAMP:20261215T131528Z
 DTSTART;TZID=Europe/Madrid:20261222T200000
 DTEND;TZID=Europe/Madrid:20261222T220000
 SUMMARY:LA BANDA SABINERA
 LOCATION:Gran Teatro\, Av. del Gran Capitán\, 3\, Córdoba
-DESCRIPTION:Concierto de La Banda Sabinera\, formación integrada por músi
- cos que acompañaron a Joaquín Sabina hasta su retirada de los escenarios
- .\n\nGran Teatro de Córdoba\n\nhttps://teatrocordoba.es/espectaculo/la-ba
- nda-sabinera/
+DESCRIPTION:Concierto de La Banda Sabinera\, formación integrada por Anton
+ io García de Diego\, Mara Barros\, Jaime Asúa\, Laura Gómez Palma y Pac
+ o Beneyto\, músicos que acompañaron a Joaquín Sabina hasta su retirada 
+ de los escenarios en 2025. El concierto ofrece un recorrido por el reperto
+ rio y…\n\nGran Teatro de Córdoba\n\nhttps://teatrocordoba.es/espectacul
+ o/la-banda-sabinera/
 CATEGORIES:Música
 URL:https://teatrocordoba.es/espectaculo/la-banda-sabinera/
 END:VEVENT
 BEGIN:VEVENT
 UID:19a509ada520@agenda-cordoba
-DTSTAMP:20261215T130951Z
+DTSTAMP:20261215T131528Z
 DTSTART;TZID=Europe/Madrid:20261222T200000
 DTEND;TZID=Europe/Madrid:20261222T220000
 SUMMARY:ORQUESTA DE CÓRDOBA. GALA LÍRICA DE NAVIDAD
@@ -304,24 +621,44 @@ URL:https://teatrocordoba.es/espectaculo/orquesta-de-cordoba-gala-lirica-de
  -navidad/
 END:VEVENT
 BEGIN:VEVENT
+UID:637e630db80c@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20261223T200000
+DTEND;TZID=Europe/Madrid:20261223T220000
+SUMMARY:Concierto de Gato Ventura en Córdoba
+LOCATION:Plaza José de la Torre y el Cerro\, Córdoba
+DESCRIPTION:🎸 Gato Ventura actuará en la plaza José de la Torre y el C
+ erro. Acércate a la plaza y disfruta de una noche de música en directo. 
+ 📅 Fecha y hora · Miércoles 23 de diciembre de 2026 \, a las 20:00 h .
+  📍 Lugar · Plaza José de la Torre y el Cerro \, Córdoba. Organizan 
+ · Delegación de…\n\nCentros cívicos y distritos (Participa Córdoba)\
+ n\nhttps://participa.cordoba.es/actividad/concierto-de-gato-ventura-en-cor
+ doba/
+CATEGORIES:Música
+URL:https://participa.cordoba.es/actividad/concierto-de-gato-ventura-en-cor
+ doba/
+END:VEVENT
+BEGIN:VEVENT
 UID:313e0ae69694@agenda-cordoba
-DTSTAMP:20261215T130951Z
+DTSTAMP:20261215T131528Z
 DTSTART;TZID=Europe/Madrid:20261224T110000
 DTEND;TZID=Europe/Madrid:20261224T130000
 SUMMARY:Visita de Papá Noel a Paraíso Arenal
 LOCATION:Zona Comercial de Paraíso Arenal\, Córdoba
-DESCRIPTION:¡La magia de la Navidad llega a Paraíso Arenal ! El próximo 
- 24 de diciembre\, Papá Noel hará una parada muy especial en la barriada 
- para compartir una mañana llena de ilusión con las familias del barrio.\
- n\nCentros cívicos y distritos (Participa Córdoba)\n\nhttps://participa.
- cordoba.es/actividad/visita-de-papa-noel-a-paraiso-arenal/
+DESCRIPTION:¡La magia de la Navidad llega a Paraíso Arenal ! 🎅🎄 El 
+ próximo 24 de diciembre \, Papá Noel hará una parada muy especial en la
+  barriada de Paraíso Arenal para compartir una mañana llena de ilusión\
+ , diversión y espíritu navideño con las familias del barrio. 🎁 Los m
+ ás pequeños…\n\nCentros cívicos y distritos (Participa Córdoba)\n\nh
+ ttps://participa.cordoba.es/actividad/visita-de-papa-noel-a-paraiso-arenal
+ /
 CATEGORIES:Familiar
 URL:https://participa.cordoba.es/actividad/visita-de-papa-noel-a-paraiso-ar
  enal/
 END:VEVENT
 BEGIN:VEVENT
 UID:7a189606f978@agenda-cordoba
-DTSTAMP:20261215T130951Z
+DTSTAMP:20261215T131528Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:La nueva generación K-POP\, Tributo
@@ -333,38 +670,94 @@ CATEGORIES:Música
 URL:https://www.taquilla.com/entradas/la-nueva-generacion?event=33441368
 END:VEVENT
 BEGIN:VEVENT
+UID:9d62a2fb1e81@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20261228T200000
+DTEND;TZID=Europe/Madrid:20261228T220000
+SUMMARY:10º aniversario de Alma del violín flamenco\, con Paco Montalvo
+LOCATION:Gran Teatro de Córdoba\, Avenida del Gran Capitán\, 3\, Córdoba
+DESCRIPTION:l próximo 28 de diciembre de 2026\, Paco Montalvo regresará a
+ l Gran Teatro de Córdoba para poner el broche final a una etapa muy espec
+ ial de su trayectoria. La celebración del 10º aniversario de Alma del vi
+ olín flamenco.Una década después de estrenar aquella obra en el mismo
+ …\n\nGran Teatro de Córdoba\n\nhttps://www.juntadeandalucia.es/aaiicc/a
+ gendaculturaldeandalucia/evento/10o-aniversario-de-alma-del-violin-flamenc
+ o-con-paco-montalvo
+CATEGORIES:Flamenco
+URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
+ /10o-aniversario-de-alma-del-violin-flamenco-con-paco-montalvo
+END:VEVENT
+BEGIN:VEVENT
 UID:6606f2c5e666@agenda-cordoba
-DTSTAMP:20261215T130951Z
+DTSTAMP:20261215T131528Z
 DTSTART;TZID=Europe/Madrid:20261228T200000
 DTEND;TZID=Europe/Madrid:20261228T220000
 SUMMARY:PACO MONTALVO. 10º Aniversario
 LOCATION:Gran Teatro\, Av. del Gran Capitán\, 3\, Córdoba
-DESCRIPTION:Alma del violín flamenco. Paco Montalvo regresa al Gran Teatro
-  de Córdoba para poner el broche final al 10º aniversario de Alma del vi
- olín flamenco.\n\nGran Teatro de Córdoba\n\nhttps://teatrocordoba.es/esp
- ectaculo/paco-montalvo-10-aniversario/
+DESCRIPTION:Alma del violín flamenco. El próximo 28 de diciembre de 2026\
+ , Paco Montalvo regresará al Gran Teatro de Córdoba para poner el broche
+  final a una etapa muy especial de su trayectoria. La celebración del 10
+ º aniversario de Alma del violín flamenco . Una década después de estr
+ enar…\n\nGran Teatro de Córdoba\n\nhttps://teatrocordoba.es/espectaculo
+ /paco-montalvo-10-aniversario/
 CATEGORIES:Música
 URL:https://teatrocordoba.es/espectaculo/paco-montalvo-10-aniversario/
 END:VEVENT
 BEGIN:VEVENT
+UID:31c07f66b431@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20261229T113000
+DTEND;TZID=Europe/Madrid:20261229T133000
+SUMMARY:Magic Comic con el Mago Alúa en el Distrito Norte Sierra
+LOCATION:Centro Cívico Norte\, Córdoba
+DESCRIPTION:El Mago Alúa trae al Distrito Norte Sierra Magic Comic \, un e
+ spectáculo familiar que combina trucos de magia\, humor y sorpresas. 🪄
+  El público también tendrá su papel en una mañana pensada para reírse
+  y dejarse sorprender en familia. 📅 Fecha y hora · Martes 29 de diciem
+ bre de…\n\nCentros cívicos y distritos (Participa Córdoba)\n\nhttps://
+ participa.cordoba.es/actividad/magic-comic-con-el-mago-alua-en-el-distrito
+ -norte-sierra/
+CATEGORIES:Teatro y danza
+URL:https://participa.cordoba.es/actividad/magic-comic-con-el-mago-alua-en-
+ el-distrito-norte-sierra/
+END:VEVENT
+BEGIN:VEVENT
+UID:797c08a7cd0e@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20261229T190000
+DTEND;TZID=Europe/Madrid:20261229T210000
+SUMMARY:Concierto de Càirdean en El Naranjo
+LOCATION:Casa de la Convivencia del CCM El Naranjo\, Córdoba
+DESCRIPTION:🎶 El grupo Càirdean actuará en la Casa de la Convivencia .
+  Acércate al Centro Cívico de El Naranjo para disfrutar de una tarde de 
+ música en directo en el barrio. 📅 Fecha y hora · Martes 29 de diciemb
+ re de 2026 \, a las 19:00 h . 📍 Lugar · Casa de la Convivencia del CCM
+  El Naranjo…\n\nCentros cívicos y distritos (Participa Córdoba)\n\nhtt
+ ps://participa.cordoba.es/actividad/concierto-de-cairdean-en-el-naranjo/
+CATEGORIES:Música
+URL:https://participa.cordoba.es/actividad/concierto-de-cairdean-en-el-nara
+ njo/
+END:VEVENT
+BEGIN:VEVENT
 UID:895e0a6a7441@agenda-cordoba
-DTSTAMP:20261215T130951Z
+DTSTAMP:20261215T131528Z
 DTSTART;TZID=Europe/Madrid:20261230T193000
 DTEND;TZID=Europe/Madrid:20261230T213000
 SUMMARY:CONCIERTO SINFÓNICO ORQUESTA FUNDACIÓN BARENBOIM-SAID
 LOCATION:Gran Teatro\, Av. del Gran Capitán\, 3\, Córdoba
 DESCRIPTION:Dirección musical: Maxim Emelyanychev. La Orquesta Fundación 
- Barenboim-Said\, bajo la batuta de Maxim Emelyanychev\, celebra con este c
- oncierto su debut en Córdoba.\n\nGran Teatro de Córdoba\n\nhttps://teatr
- ocordoba.es/espectaculo/concierto-sinfonico-orquesta-fundacion-barenboim-s
- aid/
+ Barenboim-Said bajo la batuta del director ruso Maxim Emelyanychev\, una d
+ e las figuras más destacadas de su generación en el panorama internacion
+ al\, celebra con este concierto su debut en Córdoba. El repertorio del…
+ \n\nGran Teatro de Córdoba\n\nhttps://teatrocordoba.es/espectaculo/concie
+ rto-sinfonico-orquesta-fundacion-barenboim-said/
 CATEGORIES:Música
 URL:https://teatrocordoba.es/espectaculo/concierto-sinfonico-orquesta-funda
  cion-barenboim-said/
 END:VEVENT
 BEGIN:VEVENT
 UID:439fd1ddd343@agenda-cordoba
-DTSTAMP:20261215T130951Z
+DTSTAMP:20261215T131528Z
 DTSTART;TZID=Europe/Madrid:20270101T200000
 DTEND;TZID=Europe/Madrid:20270101T220000
 SUMMARY:CONCIERTO DE AÑO NUEVO
@@ -377,64 +770,92 @@ URL:https://teatrocordoba.es/espectaculo/concierto-de-ano-nuevo-4/
 END:VEVENT
 BEGIN:VEVENT
 UID:36ff6accf592@agenda-cordoba
-DTSTAMP:20261215T130951Z
+DTSTAMP:20261215T131528Z
 DTSTART;TZID=Europe/Madrid:20270102T183000
 DTEND;TZID=Europe/Madrid:20270102T203000
 SUMMARY:DESCUBRIENDO A MAKI POPPING
 LOCATION:Teatro Góngora\, C/ Jesús y María\, 10\, Córdoba
-DESCRIPTION:Un espectáculo de cine. Con Macarena Gómez (Maky Popping)\, M
- ikel Hennet\, Pablo Salinas al piano y el Joven Ballet de Córdoba.\n\nTea
- tro Góngora (y Sala Polifemo)\n\nhttps://teatrocordoba.es/espectaculo/des
- cubriendo-a-maki-popping/var/ri-1.l-L1
+DESCRIPTION:Un espectáculo de cine. Macarena Gómez ( Maky Popping)\, Mich
+ ael (Mikel Hennet)\, Pablo Salinas ( piano)\, Alba G.Sinoga (Cornie y Casc
+ anueces) Joven Ballet de Córdoba: Lola Ming\, Alba Gómez\, Jimena Mangas
+ \, Alba de Sotomayor\, Daniela Bellido\,Silvia Rodríguez\, Laura Ruz y Ad
+ riana…\n\nTeatro Góngora (y Sala Polifemo)\n\nhttps://teatrocordoba.es/
+ espectaculo/descubriendo-a-maki-popping/var/ri-1.l-L1
 CATEGORIES:Cine
 URL:https://teatrocordoba.es/espectaculo/descubriendo-a-maki-popping/var/ri
  -1.l-L1
 END:VEVENT
 BEGIN:VEVENT
 UID:56587bd56d9a@agenda-cordoba
-DTSTAMP:20261215T130951Z
+DTSTAMP:20261215T131528Z
 DTSTART;TZID=Europe/Madrid:20270104T200000
 DTEND;TZID=Europe/Madrid:20270104T220000
 SUMMARY:El Cascanueces
 LOCATION:Gran Teatro\, Av. del Gran Capitán\, 3\, Córdoba
-DESCRIPTION:Ballet Clásico Internacional. Música: P. Tchaikovsky. Coreogr
- afía: M. Petipá (versión A. Sharáev). Director General: Andrey Sharaev
- .\n\nGran Teatro de Córdoba\n\nhttps://teatrocordoba.es/espectaculo/el-ca
- scanueces-3/
+DESCRIPTION:Ballet Clásico Internacional. Música: P. Tchaikovsky Coreogra
+ fía: M. Petipá (versión A. Sharáev) Director General: Andrey Sharaev\n
+ \nGran Teatro de Córdoba\n\nhttps://teatrocordoba.es/espectaculo/el-casca
+ nueces-3/
 CATEGORIES:Teatro y danza
 URL:https://teatrocordoba.es/espectaculo/el-cascanueces-3/
 END:VEVENT
 BEGIN:VEVENT
 UID:d10ecfafa5c0@agenda-cordoba
-DTSTAMP:20261215T130951Z
+DTSTAMP:20261215T131528Z
 DTSTART;TZID=Europe/Madrid:20270109T200000
 DTEND;TZID=Europe/Madrid:20270109T220000
 SUMMARY:YERMA
 LOCATION:Gran Teatro\, Av. del Gran Capitán\, 3\, Córdoba
 DESCRIPTION:De Federico García Lorca. Versión y dirección: Eduardo Vasco
- . El Gran Teatro abre su programación teatral de 2027 sumándose a los 10
- 0 años de la generación del 27 y homenajeando a Federico García Lorca.\
- n\nGran Teatro de Córdoba\n\nhttps://teatrocordoba.es/espectaculo/yerma/
+ . El Gran Teatro de Córdoba abre su programación teatral de 2027 sumánd
+ ose a la efeméride de los 100 años de la generación del 27 y homenajean
+ do a Federico García Lorca (1898-1936)\, una de las voces más relevantes
+  de…\n\nGran Teatro de Córdoba\n\nhttps://teatrocordoba.es/espectaculo/
+ yerma/
 CATEGORIES:Teatro y danza
 URL:https://teatrocordoba.es/espectaculo/yerma/
 END:VEVENT
 BEGIN:VEVENT
+UID:ffc21df5ae29@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20270109T210000
+DTEND;TZID=Europe/Madrid:20270109T230000
+SUMMARY:Memocracia
+LOCATION:Ambigú Axerquía\, Av. Menéndez Pidal\, Córdoba
+DESCRIPTION:Ambigú Axerquía\n\nhttps://conciertos.club/cordoba/conciertos
+ /127760-memocracia
+CATEGORIES:Música
+URL:https://conciertos.club/cordoba/conciertos/127760-memocracia
+END:VEVENT
+BEGIN:VEVENT
 UID:d69f32d18441@agenda-cordoba
-DTSTAMP:20261215T130951Z
+DTSTAMP:20261215T131528Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:De Simba a Kiara - Tributo al Rey León
 LOCATION:Teatro El Brillante\, C/ San Juan Bautista de la Salle\, 7\, Córd
  oba
 DESCRIPTION:Teatro El Brillante\n\nhttps://www.taquilla.com/entradas/de-sim
- ba-a-kiara-el-tributo-a-el-rey-leon
+ ba-a-kiara-el-tributo-a-el-rey-leon?event=33513064
 CATEGORIES:Teatro y danza
 URL:https://www.taquilla.com/entradas/de-simba-a-kiara-el-tributo-a-el-rey-
- leon
+ leon?event=33513064
+END:VEVENT
+BEGIN:VEVENT
+UID:3d3a9d4e9e42@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20270114T190000
+DTEND;TZID=Europe/Madrid:20270114T210000
+SUMMARY:Nuevo Berlín
+LOCATION:Hangar\, Av. de la Libertad\, 2\, Córdoba
+DESCRIPTION:Sala Hangar\n\nhttps://conciertos.club/cordoba/conciertos/13160
+ 7-nuevo-berlin
+CATEGORIES:Música
+URL:https://conciertos.club/cordoba/conciertos/131607-nuevo-berlin
 END:VEVENT
 BEGIN:VEVENT
 UID:5560ed2f2f88@agenda-cordoba
-DTSTAMP:20261215T130951Z
+DTSTAMP:20261215T131528Z
 DTSTART;TZID=Europe/Madrid:20270114T200000
 DTEND;TZID=Europe/Madrid:20270114T220000
 SUMMARY:A CIELO ABIERTO. ORQUESTA DE CÓRDOBA. ABONO 5
@@ -448,36 +869,65 @@ URL:https://teatrocordoba.es/espectaculo/a-cielo-abierto-orquesta-de-cordob
 END:VEVENT
 BEGIN:VEVENT
 UID:0b8d3e02a578@agenda-cordoba
-DTSTAMP:20261215T130951Z
+DTSTAMP:20261215T131528Z
 DTSTART;TZID=Europe/Madrid:20270115T200000
 DTEND;TZID=Europe/Madrid:20270115T220000
 SUMMARY:MEJOR NO DECIRLO
 LOCATION:Gran Teatro\, Av. del Gran Capitán\, 3\, Córdoba
 DESCRIPTION:De Salomé Lelouch. Con Imanol Arias y María Barranco. Imanol 
  Arias y María Barranco protagonizan el estreno de la comedia ‘Mejor no 
- decirlo’ de Salomé Lelouch\, con dirección de Claudio Tolcachir.\n\nGr
- an Teatro de Córdoba\n\nhttps://teatrocordoba.es/espectaculo/mejor-no-dec
- irlo/
+ decirlo’ de Salomé Lelouch\, con dirección de Claudio Tolcachir y prod
+ ucción general de Pablo Kompel\, 11 T’AI Creaciones y Pentación Espect
+ áculos…\n\nGran Teatro de Córdoba\n\nhttps://teatrocordoba.es/espectac
+ ulo/mejor-no-decirlo/
 CATEGORIES:Teatro y danza
 URL:https://teatrocordoba.es/espectaculo/mejor-no-decirlo/
 END:VEVENT
 BEGIN:VEVENT
+UID:5adc389e1e08@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20270115T200000
+DTEND;TZID=Europe/Madrid:20270115T220000
+SUMMARY:Repartiendo Estopa. Tributo a Estopa + Hablando en Plata. Tributo a
+  Melendi
+LOCATION:Sala M100\, Av. de Chinales\, 18\, Córdoba
+DESCRIPTION:Sala M100\n\nhttps://conciertos.club/cordoba/conciertos/131637-
+ repartiendo-estopa-tributo-a-estopa-hablando-en-plata-tributo-a-melendi
+CATEGORIES:Música
+URL:https://conciertos.club/cordoba/conciertos/131637-repartiendo-estopa-tr
+ ibuto-a-estopa-hablando-en-plata-tributo-a-melendi
+END:VEVENT
+BEGIN:VEVENT
 UID:d85a0a5f4af5@agenda-cordoba
-DTSTAMP:20261215T130951Z
+DTSTAMP:20261215T131528Z
 DTSTART;TZID=Europe/Madrid:20270117T120000
 DTEND;TZID=Europe/Madrid:20270117T140000
 SUMMARY:IMAGINANDO EL QUIJOTE
 LOCATION:Teatro Góngora\, C/ Jesús y María\, 10\, Córdoba
 DESCRIPTION:Butaca Familiar. "Vamos al teatro". Por la compañía Escena Tr
- ece. En una calurosa tarde de verano\, el viejo perro de Don Quijote langu
- idece encerrado en la bodega.\n\nTeatro Góngora (y Sala Polifemo)\n\nhttp
- s://teatrocordoba.es/espectaculo/imaginando-el-quijote/
+ ece En una calurosa tarde de verano\, el viejo perro de Don Quijote langui
+ dece encerrado en la bodega. Un joven zorro acompañado por su fiel amiga 
+ La señora corneja lo visitan periódicamente\, y para hacerle más…\n\n
+ Teatro Góngora (y Sala Polifemo)\n\nhttps://teatrocordoba.es/espectaculo/
+ imaginando-el-quijote/
 CATEGORIES:Familiar
 URL:https://teatrocordoba.es/espectaculo/imaginando-el-quijote/
 END:VEVENT
 BEGIN:VEVENT
+UID:c56c3c1810be@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20270117T120000
+DTEND;TZID=Europe/Madrid:20270117T140000
+SUMMARY:La Bella y la Bestia
+LOCATION:Teatro Avanti\, C/ María Auxiliadora\, 17\, Córdoba
+DESCRIPTION:Teatro Avanti\n\nhttps://conciertos.club/cordoba/conciertos/127
+ 752-la-bella-y-la-bestia
+CATEGORIES:Música
+URL:https://conciertos.club/cordoba/conciertos/127752-la-bella-y-la-bestia
+END:VEVENT
+BEGIN:VEVENT
 UID:07c1cb38a92f@agenda-cordoba
-DTSTAMP:20261215T130951Z
+DTSTAMP:20261215T131528Z
 DTSTART;TZID=Europe/Madrid:20270122T210000
 DTEND;TZID=Europe/Madrid:20270122T230000
 SUMMARY:Benito Kamelas
@@ -488,89 +938,1285 @@ CATEGORIES:Música
 URL:https://conciertos.club/cordoba/conciertos/127161-benito-kamelas
 END:VEVENT
 BEGIN:VEVENT
+UID:8e7184e4f5b7@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20270122T210000
+DTEND;TZID=Europe/Madrid:20270122T230000
+SUMMARY:VIEJA TORTUGA + INDÍHENA
+LOCATION:Sala M100\, Av. de Chinales\, 18\, Córdoba
+DESCRIPTION:Sala M100\n\nhttps://conciertos.club/cordoba/conciertos/127726-
+ vieja-tortuga-indihena
+CATEGORIES:Música
+URL:https://conciertos.club/cordoba/conciertos/127726-vieja-tortuga-indihen
+ a
+END:VEVENT
+BEGIN:VEVENT
+UID:3e129ac3c37a@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20270123T200000
+DTEND;TZID=Europe/Madrid:20270123T220000
+SUMMARY:Cora Yako
+LOCATION:Sala Impala\, Av. de Chinales\, 64\, Córdoba
+DESCRIPTION:Sala Impala (y Sala 2 Impala)\n\nhttps://conciertos.club/cordob
+ a/conciertos/127747-cora-yako
+CATEGORIES:Música
+URL:https://conciertos.club/cordoba/conciertos/127747-cora-yako
+END:VEVENT
+BEGIN:VEVENT
+UID:9bb1fbbf5105@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20270123T223000
+DTEND;TZID=Europe/Madrid:20270124T003000
+SUMMARY:Los Zigarros
+LOCATION:Sala Impala\, Av. de Chinales\, 64\, Córdoba
+DESCRIPTION:Sala Impala (y Sala 2 Impala)\n\nhttps://conciertos.club/cordob
+ a/conciertos/131658-los-zigarros
+CATEGORIES:Música
+URL:https://conciertos.club/cordoba/conciertos/131658-los-zigarros
+END:VEVENT
+BEGIN:VEVENT
 UID:af8afae6a1b5@agenda-cordoba
-DTSTAMP:20261215T130951Z
+DTSTAMP:20261215T131528Z
 DTSTART;TZID=Europe/Madrid:20270129T200000
 DTEND;TZID=Europe/Madrid:20270129T220000
 SUMMARY:LA REDENCIÓN
 LOCATION:Teatro Góngora\, C/ Jesús y María\, 10\, Córdoba
 DESCRIPTION:Autora\, directora y productora: Ana Merino. La humanidad está
   a punto de acabar con la naturaleza y\, en una central de tratamiento de 
- residuos frente al océano\, dos mujeres y tres hombres se enfrentan a sus
-  deseos y a sus miedos.\n\nTeatro Góngora (y Sala Polifemo)\n\nhttps://te
- atrocordoba.es/espectaculo/la-redencion/
+ residuos frente al océano pestilente\, dos mujeres y tres hombres se enfr
+ entan a sus deseos y a sus miedos. En esa suerte de exilio\, donde hasta
+ …\n\nTeatro Góngora (y Sala Polifemo)\n\nhttps://teatrocordoba.es/espec
+ taculo/la-redencion/
 CATEGORIES:Teatro y danza
 URL:https://teatrocordoba.es/espectaculo/la-redencion/
 END:VEVENT
 BEGIN:VEVENT
+UID:8d55ead6a5b7@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20270129T210000
+DTEND;TZID=Europe/Madrid:20270129T230000
+SUMMARY:Íñigo Quintero
+LOCATION:Sala Impala\, Av. de Chinales\, 64\, Córdoba
+DESCRIPTION:Sala Impala (y Sala 2 Impala)\n\nhttps://conciertos.club/cordob
+ a/conciertos/118954-inigo-quintero
+CATEGORIES:Música
+URL:https://conciertos.club/cordoba/conciertos/118954-inigo-quintero
+END:VEVENT
+BEGIN:VEVENT
+UID:c88988e421ee@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20270204T190000
+DTEND;TZID=Europe/Madrid:20270204T210000
+SUMMARY:BILBAO KUNG FU + RAMEN!
+LOCATION:Hangar\, Av. de la Libertad\, 2\, Córdoba
+DESCRIPTION:Sala Hangar\n\nhttps://conciertos.club/cordoba/conciertos/13160
+ 6-bilbao-kung-fu-ramen
+CATEGORIES:Música
+URL:https://conciertos.club/cordoba/conciertos/131606-bilbao-kung-fu-ramen
+END:VEVENT
+BEGIN:VEVENT
 UID:a6f2e81f0e87@agenda-cordoba
-DTSTAMP:20261215T130951Z
+DTSTAMP:20261215T131528Z
 DTSTART;TZID=Europe/Madrid:20270205T200000
 DTEND;TZID=Europe/Madrid:20270205T220000
 SUMMARY:LENGUA DE LUZ
 LOCATION:Gran Teatro\, Av. del Gran Capitán\, 3\, Córdoba
 DESCRIPTION:Góngora y el 27: un diálogo escénico entre siglos. Cuatro si
  glos después\, la palabra de Luis de Góngora conserva intacta su capacid
- ad de sorprender y deslumbrar.\n\nGran Teatro de Córdoba\n\nhttps://teatr
- ocordoba.es/espectaculo/lengua-de-luz/
+ ad de sorprender y deslumbrar. Lengua de luz nace de esa vigencia y del di
+ álogo que su poesía estableció\, tres siglos más tarde\, con la Genera
+ ción…\n\nGran Teatro de Córdoba\n\nhttps://teatrocordoba.es/espectacul
+ o/lengua-de-luz/
 CATEGORIES:Música
 URL:https://teatrocordoba.es/espectaculo/lengua-de-luz/
 END:VEVENT
 BEGIN:VEVENT
+UID:08aa5cb221a0@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20270205T210000
+DTEND;TZID=Europe/Madrid:20270205T230000
+SUMMARY:Linkoln Park. Tributo a Linkin Park
+LOCATION:Sala M100\, Av. de Chinales\, 18\, Córdoba
+DESCRIPTION:Sala M100\n\nhttps://conciertos.club/cordoba/conciertos/113816-
+ linkoln-park-tributo-a-linkin-park
+CATEGORIES:Música
+URL:https://conciertos.club/cordoba/conciertos/113816-linkoln-park-tributo-
+ a-linkin-park
+END:VEVENT
+BEGIN:VEVENT
+UID:6441ecf1c7b7@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20270206T210000
+DTEND;TZID=Europe/Madrid:20270206T230000
+SUMMARY:Blake
+LOCATION:Sala Impala\, Av. de Chinales\, 64\, Córdoba
+DESCRIPTION:Sala Impala (y Sala 2 Impala)\n\nhttps://conciertos.club/cordob
+ a/conciertos/131758-blake
+CATEGORIES:Música
+URL:https://conciertos.club/cordoba/conciertos/131758-blake
+END:VEVENT
+BEGIN:VEVENT
+UID:99015e7317ef@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20270207T120000
+DTEND;TZID=Europe/Madrid:20270207T140000
+SUMMARY:Grupo Piruleta
+LOCATION:Teatro Avanti\, C/ María Auxiliadora\, 17\, Córdoba
+DESCRIPTION:Teatro Avanti\n\nhttps://conciertos.club/cordoba/conciertos/131
+ 605-grupo-piruleta
+CATEGORIES:Música
+URL:https://conciertos.club/cordoba/conciertos/131605-grupo-piruleta
+END:VEVENT
+BEGIN:VEVENT
 UID:5fdcaf6c0f97@agenda-cordoba
-DTSTAMP:20261215T130951Z
+DTSTAMP:20261215T131528Z
 DTSTART;TZID=Europe/Madrid:20270207T120000
 DTEND;TZID=Europe/Madrid:20270207T140000
 SUMMARY:LA ORQUESTA ESCONDIDA
 LOCATION:Teatro Góngora\, C/ Jesús y María\, 10\, Córdoba
 DESCRIPTION:Butaca Familiar. Conciertos familiares y didácticos. Espectác
  ulo vibrante y emotivo que\, con la música clásica como hilo conductor\,
-  sumerge al espectador en el universo cotidiano de una orquesta sinfónica
- .\n\nTeatro Góngora (y Sala Polifemo)\n\nhttps://teatrocordoba.es/especta
- culo/la-orquesta-escondida/
+  sumerge al espectador\, quien también puede participar\, en el universo 
+ cotidiano de una orquesta sinfónica. Presentadores: Dúo Vibra-tó: Joaqu
+ ín…\n\nTeatro Góngora (y Sala Polifemo)\n\nhttps://teatrocordoba.es/es
+ pectaculo/la-orquesta-escondida/
 CATEGORIES:Familiar
 URL:https://teatrocordoba.es/espectaculo/la-orquesta-escondida/
 END:VEVENT
 BEGIN:VEVENT
 UID:082449ec80e2@agenda-cordoba
-DTSTAMP:20261215T130951Z
+DTSTAMP:20261215T131528Z
 DTSTART;TZID=Europe/Madrid:20270210T200000
 DTEND;TZID=Europe/Madrid:20270210T220000
 SUMMARY:EL LAGO DE LOS CISNES
 LOCATION:Gran Teatro\, Av. del Gran Capitán\, 3\, Córdoba
-DESCRIPTION:Ballet de Kiev. Música: Piotr Tchaikovsky. Ballet de Kiev\, ba
- ilando desde el corazón. Este espectáculo aporta fondos económicos a UN
- ICEF para apoyar su trabajo en la emergencia de Ucrania.\n\nGran Teatro de
-  Córdoba\n\nhttps://teatrocordoba.es/espectaculo/el-lago-de-los-cisnes-3/
+DESCRIPTION:Ballet de Kiev. Música: Piotr Tchaikovsky. BALLET DE KIEV\, BA
+ ILANDO DESDE EL CORAZÓN Este espectáculo aporta fondos económicos a UNI
+ CEF para apoyar su trabajo en la emergencia de UCRANIA. La gira del Ballet
+  de Kiev de 2022 por España quedó marcada en la memoria de todos nosotro
+ s…\n\nGran Teatro de Córdoba\n\nhttps://teatrocordoba.es/espectaculo/el
+ -lago-de-los-cisnes-3/
 CATEGORIES:Teatro y danza
 URL:https://teatrocordoba.es/espectaculo/el-lago-de-los-cisnes-3/
 END:VEVENT
 BEGIN:VEVENT
+UID:ff826d020847@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20270212T190000
+DTEND;TZID=Europe/Madrid:20270212T210000
+SUMMARY:Tributo a Frank Sinatra y Louis Armstrong The Jazz Room
+LOCATION:Long Rock Córdoba\, C/ Teniente Braulio Laportilla\, 6\, Córdoba
+DESCRIPTION:Long Rock\n\nhttps://conciertos.club/cordoba/conciertos/118733-
+ tributo-a-frank-sinatra-y-louis-armstrong-the-jazz-room
+CATEGORIES:Música
+URL:https://conciertos.club/cordoba/conciertos/118733-tributo-a-frank-sinat
+ ra-y-louis-armstrong-the-jazz-room
+END:VEVENT
+BEGIN:VEVENT
 UID:57b1d72e5f46@agenda-cordoba
-DTSTAMP:20261215T130951Z
+DTSTAMP:20261215T131528Z
 DTSTART;TZID=Europe/Madrid:20270212T200000
 DTEND;TZID=Europe/Madrid:20270212T220000
 SUMMARY:CAFÉ QUIJANO
 LOCATION:Gran Teatro\, Av. del Gran Capitán\, 3\, Córdoba
-DESCRIPTION:En concierto. Gira Final Miami Tour 2027. Café Quijano es uno 
- de los grupos más singulares y reconocibles de la música española conte
- mporánea.\n\nGran Teatro de Córdoba\n\nhttps://teatrocordoba.es/espectac
+DESCRIPTION:En concierto. Gira Final Miami Tour 2027 Café Quijano es uno d
+ e los grupos más singulares y reconocibles de la música española contem
+ poránea. Nacido en León y formado por los hermanos Manuel\, Óscar y Ra
+ úl Quijano \, el trío surgió en 1997 con un estilo propio que mezclaba:
+  el pop…\n\nGran Teatro de Córdoba\n\nhttps://teatrocordoba.es/espectac
  ulo/cafe-quijano-2/
 CATEGORIES:Música
 URL:https://teatrocordoba.es/espectaculo/cafe-quijano-2/
 END:VEVENT
 BEGIN:VEVENT
+UID:5f7fe2538b95@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20270212T200000
+DTEND;TZID=Europe/Madrid:20270212T220000
+SUMMARY:FARRA
+LOCATION:Teatro Góngora\, C/ Jesús y María\, 10\, Córdoba
+DESCRIPTION:Teatro\, música y circo. Dirección: Lucas Escobedo. ‘Farra
+ ’ es una celebración escénica donde el teatro\, la música en directo 
+ y las artes del circo se funden en una fiesta vibrante y conmovedora. Un h
+ omenaje al encuentro\, a las ganas de celebrar y a la risa compartida que 
+ surge…\n\nTeatro Góngora (y Sala Polifemo)\n\nhttps://teatrocordoba.es/
+ espectaculo/farra/
+CATEGORIES:Teatro y danza
+URL:https://teatrocordoba.es/espectaculo/farra/
+END:VEVENT
+BEGIN:VEVENT
+UID:17a161e734b6@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20270212T203000
+DTEND;TZID=Europe/Madrid:20270212T223000
+SUMMARY:El Altar del Holocausto
+LOCATION:Sala Impala\, Av. de Chinales\, 64\, Córdoba
+DESCRIPTION:Sala Impala (y Sala 2 Impala)\n\nhttps://conciertos.club/cordob
+ a/conciertos/128358-el-altar-del-holocausto
+CATEGORIES:Música
+URL:https://conciertos.club/cordoba/conciertos/128358-el-altar-del-holocaus
+ to
+END:VEVENT
+BEGIN:VEVENT
+UID:59319269d316@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20270212T210000
+DTEND;TZID=Europe/Madrid:20270212T230000
+SUMMARY:Niña Polaca
+LOCATION:Sala Impala\, Av. de Chinales\, 64\, Córdoba
+DESCRIPTION:Sala Impala (y Sala 2 Impala)\n\nhttps://conciertos.club/cordob
+ a/conciertos/120467-nina-polaca
+CATEGORIES:Música
+URL:https://conciertos.club/cordoba/conciertos/120467-nina-polaca
+END:VEVENT
+BEGIN:VEVENT
+UID:4c30a18fc63c@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20270213T200000
+DTEND;TZID=Europe/Madrid:20270213T220000
+SUMMARY:LA COMEDIA DE LA OLLA
+LOCATION:Gran Teatro\, Av. del Gran Capitán\, 3\, Córdoba
+DESCRIPTION:De Plauto. Versión: Antonio Prieto. Dirección: Juan Luis Ibor
+ ra. La avaricia es sin duda uno de los grandes temas universales de los cl
+ ásicos. En esta ocasión\, la adaptación de la inmortal ‘Aulularia’ 
+ o ‘La Comedia de la Olla’ de Plauto nos sumerge a través del enredo e
+ n una…\n\nGran Teatro de Córdoba\n\nhttps://teatrocordoba.es/espectacul
+ o/la-comedia-de-la-olla/
+CATEGORIES:Teatro y danza
+URL:https://teatrocordoba.es/espectaculo/la-comedia-de-la-olla/
+END:VEVENT
+BEGIN:VEVENT
+UID:d84d0f0b2a34@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20270213T200000
+DTEND;TZID=Europe/Madrid:20270213T220000
+SUMMARY:Tributo a Creedence Clearwater Revival
+LOCATION:Ambigú Axerquía\, Av. Menéndez Pidal\, Córdoba
+DESCRIPTION:Ambigú Axerquía\n\nhttps://conciertos.club/cordoba/conciertos
+ /131655-tributo-a-creedence-clearwater-revival
+CATEGORIES:Música
+URL:https://conciertos.club/cordoba/conciertos/131655-tributo-a-creedence-c
+ learwater-revival
+END:VEVENT
+BEGIN:VEVENT
+UID:e4c1f7914fa7@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20270213T210000
+DTEND;TZID=Europe/Madrid:20270213T230000
+SUMMARY:Drugos
+LOCATION:Sala Impala\, Av. de Chinales\, 64\, Córdoba
+DESCRIPTION:Sala Impala (y Sala 2 Impala)\n\nhttps://conciertos.club/cordob
+ a/conciertos/129039-drugos
+CATEGORIES:Música
+URL:https://conciertos.club/cordoba/conciertos/129039-drugos
+END:VEVENT
+BEGIN:VEVENT
+UID:81414bb9eed0@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20270213T210000
+DTEND;TZID=Europe/Madrid:20270213T230000
+SUMMARY:Funambulista
+LOCATION:Sala M100\, Av. de Chinales\, 18\, Córdoba
+DESCRIPTION:Sala M100\n\nhttps://conciertos.club/cordoba/conciertos/113817-
+ funambulista
+CATEGORIES:Música
+URL:https://conciertos.club/cordoba/conciertos/113817-funambulista
+END:VEVENT
+BEGIN:VEVENT
+UID:f9148257b5e4@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20270213T210000
+DTEND;TZID=Europe/Madrid:20270213T230000
+SUMMARY:Los Pecadores Música de Carnaval
+LOCATION:Teatro el Brillante\, C/ San Juan Bautista de la Salle\, 7\, Córd
+ oba
+DESCRIPTION:Teatro El Brillante\n\nhttps://conciertos.club/cordoba/conciert
+ os/131650-los-pecadores-musica-de-carnaval
+CATEGORIES:Música
+URL:https://conciertos.club/cordoba/conciertos/131650-los-pecadores-musica-
+ de-carnaval
+END:VEVENT
+BEGIN:VEVENT
+UID:6e87c7b6e913@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20270213T220000
+DTEND;TZID=Europe/Madrid:20270214T000000
+SUMMARY:Los Enemigos
+LOCATION:Sala Impala\, Av. de Chinales\, 64\, Córdoba
+DESCRIPTION:Sala Impala (y Sala 2 Impala)\n\nhttps://conciertos.club/cordob
+ a/conciertos/124489-los-enemigos
+CATEGORIES:Música
+URL:https://conciertos.club/cordoba/conciertos/124489-los-enemigos
+END:VEVENT
+BEGIN:VEVENT
+UID:7c2c0743f874@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20270214T120000
+DTEND;TZID=Europe/Madrid:20270214T140000
+SUMMARY:EL BOSQUE DE COCO
+LOCATION:Teatro Góngora\, C/ Jesús y María\, 10\, Córdoba
+DESCRIPTION:Butaca Familiar. "Vamos al teatro". Por la compañía La Buena 
+ Compañía El bosque de Coco surge de la necesidad de abordar un tema de s
+ uma actualidad e importancia como es la salud mental infantil\, fundamenta
+ l para el desarrollo y bienestar general de los niños/as y jóvenes. Desd
+ e…\n\nTeatro Góngora (y Sala Polifemo)\n\nhttps://teatrocordoba.es/espe
+ ctaculo/el-bosque-de-coco/
+CATEGORIES:Familiar
+URL:https://teatrocordoba.es/espectaculo/el-bosque-de-coco/
+END:VEVENT
+BEGIN:VEVENT
+UID:3acc8e4007db@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20270214T200000
+DTEND;TZID=Europe/Madrid:20270214T220000
+SUMMARY:Tributo a Creedence Clearwater Revival
+LOCATION:Ambigú Axerquía\, Av. Menéndez Pidal\, Córdoba
+DESCRIPTION:Ambigú Axerquía\n\nhttps://conciertos.club/cordoba/conciertos
+ /127759-tributo-a-creedence-clearwater-revival
+CATEGORIES:Música
+URL:https://conciertos.club/cordoba/conciertos/127759-tributo-a-creedence-c
+ learwater-revival
+END:VEVENT
+BEGIN:VEVENT
+UID:c69d651d482e@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20270219T200000
+DTEND;TZID=Europe/Madrid:20270219T220000
+SUMMARY:GALA DE ZARZUELA. AINHOA ARTETA Y JOSÉ BROS
+LOCATION:Gran Teatro\, Av. del Gran Capitán\, 3\, Córdoba
+DESCRIPTION:Ainhoa Arteta y José Bros · Orquesta de Córdoba. El Gran Tea
+ tro de Córdoba acoge una noche inolvidable dedicada al género lírico es
+ pañol por excelencia con la Gala de Zarzuela \, protagonizada por dos de 
+ las figuras más aclamadas y de mayor proyección internacional de nuestro
+ …\n\nGran Teatro de Córdoba\n\nhttps://teatrocordoba.es/espectaculo/gal
+ a-de-zarzuela-ainhoa-arteta-y-jose-bros/
+CATEGORIES:Música
+URL:https://teatrocordoba.es/espectaculo/gala-de-zarzuela-ainhoa-arteta-y-j
+ ose-bros/
+END:VEVENT
+BEGIN:VEVENT
+UID:4810dd8aea92@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20270219T200000
+DTEND;TZID=Europe/Madrid:20270219T220000
+SUMMARY:Marky Ramone
+LOCATION:Ambigú Axerquía\, Av. Menéndez Pidal\, Córdoba
+DESCRIPTION:Ambigú Axerquía\n\nhttps://conciertos.club/cordoba/conciertos
+ /131654-marky-ramone
+CATEGORIES:Música
+URL:https://conciertos.club/cordoba/conciertos/131654-marky-ramone
+END:VEVENT
+BEGIN:VEVENT
+UID:989674f92d9b@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20270219T203000
+DTEND;TZID=Europe/Madrid:20270219T223000
+SUMMARY:Attitude For Destruction. Tributo a Guns N' Roses
+LOCATION:Sala Impala\, Av. de Chinales\, 64\, Córdoba
+DESCRIPTION:Sala Impala (y Sala 2 Impala)\n\nhttps://conciertos.club/cordob
+ a/conciertos/131604-attitude-for-destruction-tributo-a-guns-n-roses
+CATEGORIES:Música
+URL:https://conciertos.club/cordoba/conciertos/131604-attitude-for-destruct
+ ion-tributo-a-guns-n-roses
+END:VEVENT
+BEGIN:VEVENT
+UID:ef1af7f6a663@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20270219T210000
+DTEND;TZID=Europe/Madrid:20270219T230000
+SUMMARY:Blanca la Almendrita
+LOCATION:Long Rock Córdoba\, C/ Teniente Braulio Laportilla\, 6\, Córdoba
+DESCRIPTION:Long Rock\n\nhttps://conciertos.club/cordoba/conciertos/131603-
+ blanca-la-almendrita
+CATEGORIES:Música
+URL:https://conciertos.club/cordoba/conciertos/131603-blanca-la-almendrita
+END:VEVENT
+BEGIN:VEVENT
+UID:f13853a8df08@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20270219T210000
+DTEND;TZID=Europe/Madrid:20270219T230000
+SUMMARY:El Chojín
+LOCATION:Sala M100\, Av. de Chinales\, 18\, Córdoba
+DESCRIPTION:Sala M100\n\nhttps://conciertos.club/cordoba/conciertos/113818-
+ el-chojin
+CATEGORIES:Música
+URL:https://conciertos.club/cordoba/conciertos/113818-el-chojin
+END:VEVENT
+BEGIN:VEVENT
+UID:dee0e52e38fc@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20270220T190000
+DTEND;TZID=Europe/Madrid:20270220T210000
+SUMMARY:II CERTAMEN YA SUENA A SEMANA SANTA
+LOCATION:Gran Teatro\, Av. del Gran Capitán\, 3\, Córdoba
+DESCRIPTION:Banda CCTT Tres Caídas de Triana · Banda CCTT Rosario de Cád
+ iz. El Gran Teatro de Córdoba acoge el II Certamen ‘Ya suena a Semana S
+ anta’ \, un encuentro musical de primer nivel que reúne a dos de las fo
+ rmaciones más prestigiosas\, laureadas y aclamadas del panorama cofrade
+ …\n\nGran Teatro de Córdoba\n\nhttps://teatrocordoba.es/espectaculo/ii-
+ certamen-ya-suena-a-semana-santa/
+CATEGORIES:Música
+URL:https://teatrocordoba.es/espectaculo/ii-certamen-ya-suena-a-semana-sant
+ a/
+END:VEVENT
+BEGIN:VEVENT
+UID:19081cd0c0e7@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20270220T210000
+DTEND;TZID=Europe/Madrid:20270220T230000
+SUMMARY:Naomi Santos
+LOCATION:Sala M100\, Av. de Chinales\, 18\, Córdoba
+DESCRIPTION:Sala M100\n\nhttps://conciertos.club/cordoba/conciertos/131636-
+ naomi-santos
+CATEGORIES:Flamenco
+URL:https://conciertos.club/cordoba/conciertos/131636-naomi-santos
+END:VEVENT
+BEGIN:VEVENT
+UID:c08cbb36df8c@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20270221T120000
+DTEND;TZID=Europe/Madrid:20270221T140000
+SUMMARY:La Cenicienta. El Musical
+LOCATION:Teatro Avanti\, C/ María Auxiliadora\, 17\, Córdoba
+DESCRIPTION:Teatro Avanti\n\nhttps://conciertos.club/cordoba/conciertos/131
+ 617-la-cenicienta-el-musical
+CATEGORIES:Música
+URL:https://conciertos.club/cordoba/conciertos/131617-la-cenicienta-el-musi
+ cal
+END:VEVENT
+BEGIN:VEVENT
+UID:d6d6138f71d7@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270227
+SUMMARY:El fuego en la nieve
+LOCATION:Gran Teatro de Córdoba\, Avenida del Gran Capitán\, 3\, Córdoba
+DESCRIPTION:6º CONCIERTO TEMPORADA ABONO 26-27date_range25 - 26 febrero 20
+ 27roomGRAN TEATRO DE CÓRDOBADescripciónEL FUEGO EN LA NIEVE\n\nGran Teat
+ ro de Córdoba\n\nhttps://www.juntadeandalucia.es/aaiicc/agendaculturaldea
+ ndalucia/evento/el-fuego-en-la-nieve
+CATEGORIES:Teatro y danza
+URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
+ /el-fuego-en-la-nieve
+END:VEVENT
+BEGIN:VEVENT
+UID:6b19983bfab4@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20270225T190000
+DTEND;TZID=Europe/Madrid:20270225T210000
+SUMMARY:BALEIA BALEIA BALEIA & MIKE SUN
+LOCATION:Hangar\, Av. de la Libertad\, 2\, Córdoba
+DESCRIPTION:Sala Hangar\n\nhttps://conciertos.club/cordoba/conciertos/13161
+ 6-baleia-baleia-baleia-mike-sun
+CATEGORIES:Música
+URL:https://conciertos.club/cordoba/conciertos/131616-baleia-baleia-baleia-
+ mike-sun
+END:VEVENT
+BEGIN:VEVENT
+UID:dc8302cd29ff@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20270225T200000
+DTEND;TZID=Europe/Madrid:20270225T220000
+SUMMARY:EL FUEGO EN LA NIEVE. ORQUESTA DE CÓRDOBA. ABONO 6
+LOCATION:Gran Teatro\, Av. del Gran Capitán\, 3\, Córdoba
+DESCRIPTION:Temporada 2026/2027. 'EL FUEGO EN LA NIEVE. ORQUESTA DE CÓRDOB
+ A. ABONO 6'\n\nGran Teatro de Córdoba\n\nhttps://teatrocordoba.es/especta
+ culo/el-fuego-en-la-nieve-orquesta-de-cordoba-abono-6/
+CATEGORIES:Música
+URL:https://teatrocordoba.es/espectaculo/el-fuego-en-la-nieve-orquesta-de-c
+ ordoba-abono-6/
+END:VEVENT
+BEGIN:VEVENT
+UID:00e7780a86c7@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20270225T200000
+DTEND;TZID=Europe/Madrid:20270225T220000
+SUMMARY:TRES
+LOCATION:Teatro Góngora\, C/ Jesús y María\, 10\, Córdoba
+DESCRIPTION:ESTRENO. Ciclo Andaluces de Ahora Tres amigas de la infancia qu
+ e rondan los cincuenta se reúnen después de décadas sin verse. Tras pon
+ erse al día entre risas y confidencias\, descubren que a todas les falta 
+ un gran deseo por cumplir: ser madres antes de que el reloj biológico se
+ …\n\nTeatro Góngora (y Sala Polifemo)\n\nhttps://teatrocordoba.es/espec
+ taculo/tres/
+CATEGORIES:Teatro y danza
+URL:https://teatrocordoba.es/espectaculo/tres/
+END:VEVENT
+BEGIN:VEVENT
+UID:98cab322430c@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20270227T190000
+DTEND;TZID=Europe/Madrid:20270227T210000
+SUMMARY:RAFAEL DE LEÓN. EL OTRO DEL 27
+LOCATION:Gran Teatro\, Av. del Gran Capitán\, 3\, Córdoba
+DESCRIPTION:Una inmersión teatral y musical en el alma del poeta. Ciclo An
+ daluces de Ahora ‘Rafael de León. El otro del 27’ no es solo el títu
+ lo de este espectáculo\; es una justa reclamación histórica y artístic
+ a. Durante décadas\, la inmensa sombra de su éxito como letrista y autor
+  de las…\n\nGran Teatro de Córdoba\n\nhttps://teatrocordoba.es/espectac
+ ulo/rafael-de-leon-el-otro-del-27/
+CATEGORIES:Teatro y danza
+URL:https://teatrocordoba.es/espectaculo/rafael-de-leon-el-otro-del-27/
+END:VEVENT
+BEGIN:VEVENT
+UID:919664087cfb@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20270227T203000
+DTEND;TZID=Europe/Madrid:20270227T223000
+SUMMARY:De Acero. Tributo a Extremoduro
+LOCATION:Sala Impala\, Av. de Chinales\, 64\, Córdoba
+DESCRIPTION:Sala Impala (y Sala 2 Impala)\n\nhttps://conciertos.club/cordob
+ a/conciertos/127731-de-acero-tributo-a-extremoduro
+CATEGORIES:Música
+URL:https://conciertos.club/cordoba/conciertos/127731-de-acero-tributo-a-ex
+ tremoduro
+END:VEVENT
+BEGIN:VEVENT
+UID:0375b32a6289@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20270227T223000
+DTEND;TZID=Europe/Madrid:20270228T003000
+SUMMARY:Miguel Campello
+LOCATION:Sala Impala\, Av. de Chinales\, 64\, Córdoba
+DESCRIPTION:Sala Impala (y Sala 2 Impala)\n\nhttps://conciertos.club/cordob
+ a/conciertos/120352-miguel-campello
+CATEGORIES:Música
+URL:https://conciertos.club/cordoba/conciertos/120352-miguel-campello
+END:VEVENT
+BEGIN:VEVENT
+UID:f30b4962dc60@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20270304T190000
+DTEND;TZID=Europe/Madrid:20270304T210000
+SUMMARY:P. A. Barham & The Varlets
+LOCATION:Hangar\, Av. de la Libertad\, 2\, Córdoba
+DESCRIPTION:Sala Hangar\n\nhttps://conciertos.club/cordoba/conciertos/13161
+ 5-p-a-barham-the-varlets
+CATEGORIES:Música
+URL:https://conciertos.club/cordoba/conciertos/131615-p-a-barham-the-varlet
+ s
+END:VEVENT
+BEGIN:VEVENT
+UID:55a878d7347b@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20270304T200000
+DTEND;TZID=Europe/Madrid:20270304T220000
+SUMMARY:...Y NADA VOLVERÁ A SER IGUAL. ORQUESTA DE CÓRDOBA. ABONO 7
+LOCATION:Gran Teatro\, Av. del Gran Capitán\, 3\, Córdoba
+DESCRIPTION:Temporada 2026/2027. '...Y NADA VOLVERÁ A SER IGUAL. ORQUESTA 
+ DE CÓRDOBA. ABONO 7'\n\nGran Teatro de Córdoba\n\nhttps://teatrocordoba.
+ es/espectaculo/a-cielo-abierto-orquesta-de-cordoba-abono-5-copy/
+CATEGORIES:Música
+URL:https://teatrocordoba.es/espectaculo/a-cielo-abierto-orquesta-de-cordob
+ a-abono-5-copy/
+END:VEVENT
+BEGIN:VEVENT
+UID:bb403532ed01@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20270305T200000
+DTEND;TZID=Europe/Madrid:20270305T220000
+SUMMARY:American Rock Punk
+LOCATION:Sala M100\, Av. de Chinales\, 18\, Córdoba
+DESCRIPTION:Sala M100\n\nhttps://conciertos.club/cordoba/conciertos/131635-
+ american-rock-punk
+CATEGORIES:Música
+URL:https://conciertos.club/cordoba/conciertos/131635-american-rock-punk
+END:VEVENT
+BEGIN:VEVENT
+UID:2a5cd67ae313@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20270305T200000
+DTEND;TZID=Europe/Madrid:20270305T220000
+SUMMARY:EL DIARIO DE ANA FRANK
+LOCATION:Teatro Góngora\, C/ Jesús y María\, 10\, Córdoba
+DESCRIPTION:Mono ópera de Grigori Frid. Soprano: Auxiliadora Toledano. Cic
+ lo Mujer ‘El diario de Ana Frank’\, mono ópera del compositor ruso Gr
+ igori Frid\, transforma las páginas del célebre diario en un conmovedor 
+ monólogo musical para una única soprano. A través de 21 escenas de gran
+ …\n\nTeatro Góngora (y Sala Polifemo)\n\nhttps://teatrocordoba.es/espec
+ taculo/el-diario-de-ana-frank/
+CATEGORIES:Música
+URL:https://teatrocordoba.es/espectaculo/el-diario-de-ana-frank/
+END:VEVENT
+BEGIN:VEVENT
+UID:0969fc495e58@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20270305T220000
+DTEND;TZID=Europe/Madrid:20270306T000000
+SUMMARY:Nito Serrano y Lapurasangre
+LOCATION:Jazz Cafe\, C/ Rodríguez Marín\, 7\, Córdoba
+DESCRIPTION:Jazz Café\n\nhttps://conciertos.club/cordoba/conciertos/129646
+ -nito-serrano-y-lapurasangre
+CATEGORIES:Música
+URL:https://conciertos.club/cordoba/conciertos/129646-nito-serrano-y-lapura
+ sangre
+END:VEVENT
+BEGIN:VEVENT
+UID:341f9d791d52@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20270306T200000
+DTEND;TZID=Europe/Madrid:20270306T220000
+SUMMARY:Héroes. El Culto. Tributo a Héroes del Silencio
+LOCATION:Sala M100\, Av. de Chinales\, 18\, Córdoba
+DESCRIPTION:Sala M100\n\nhttps://conciertos.club/cordoba/conciertos/120193-
+ heroes-el-culto-tributo-a-heroes-del-silencio
+CATEGORIES:Música
+URL:https://conciertos.club/cordoba/conciertos/120193-heroes-el-culto-tribu
+ to-a-heroes-del-silencio
+END:VEVENT
+BEGIN:VEVENT
+UID:8c862a8394e9@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20270306T200000
+DTEND;TZID=Europe/Madrid:20270306T220000
+SUMMARY:LAS SOMBRAS DE CATALINA BÁRCENA
+LOCATION:Gran Teatro\, Av. del Gran Capitán\, 3\, Córdoba
+DESCRIPTION:Ciclo Mujer Madrid\, octubre de 1948. Tras once años de exilio
+ \, Catalina Bárcena regresa a España\, con casi sesenta años y una carr
+ era internacional consolidada. El país y el teatro han cambiado. En el ca
+ merino\, acompañada por su hija Katia\, reaparecen figuras esenciales de 
+ su…\n\nGran Teatro de Córdoba\n\nhttps://teatrocordoba.es/espectaculo/l
+ as-sombras-de-catalina-barcena/
+CATEGORIES:Teatro y danza
+URL:https://teatrocordoba.es/espectaculo/las-sombras-de-catalina-barcena/
+END:VEVENT
+BEGIN:VEVENT
+UID:3553a5b7474c@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20270306T223000
+DTEND;TZID=Europe/Madrid:20270307T003000
+SUMMARY:Marwan
+LOCATION:Sala Impala\, Av. de Chinales\, 64\, Córdoba
+DESCRIPTION:Sala Impala (y Sala 2 Impala)\n\nhttps://conciertos.club/cordob
+ a/conciertos/131332-marwan
+CATEGORIES:Música
+URL:https://conciertos.club/cordoba/conciertos/131332-marwan
+END:VEVENT
+BEGIN:VEVENT
+UID:cc50f030badc@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20270311T204500
+DTEND;TZID=Europe/Madrid:20270311T224500
+SUMMARY:Mercedes Cañas
+LOCATION:Sala Impala\, Av. de Chinales\, 64\, Córdoba
+DESCRIPTION:Sala Impala (y Sala 2 Impala)\n\nhttps://conciertos.club/cordob
+ a/conciertos/130491-mercedes-canas
+CATEGORIES:Música
+URL:https://conciertos.club/cordoba/conciertos/130491-mercedes-canas
+END:VEVENT
+BEGIN:VEVENT
+UID:b7796f3a66bd@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20270312T203000
+DTEND;TZID=Europe/Madrid:20270312T223000
+SUMMARY:Carrascos. Tributo a Manuel Carrasco + La Oreja Van Pop. Tributo a 
+ La Oreja de Van Gogh
+LOCATION:Sala M100\, Av. de Chinales\, 18\, Córdoba
+DESCRIPTION:Sala M100\n\nhttps://conciertos.club/cordoba/conciertos/131614-
+ carrascos-tributo-a-manuel-carrasco-la-oreja-van-pop-tributo-a-la-oreja-de
+ -van-gogh
+CATEGORIES:Música
+URL:https://conciertos.club/cordoba/conciertos/131614-carrascos-tributo-a-m
+ anuel-carrasco-la-oreja-van-pop-tributo-a-la-oreja-de-van-gogh
+END:VEVENT
+BEGIN:VEVENT
+UID:e33aafcaa50f@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20270312T220000
+DTEND;TZID=Europe/Madrid:20270313T000000
+SUMMARY:Music. Tributo a Madonna
+LOCATION:Long Rock Córdoba\, C/ Teniente Braulio Laportilla\, 6\, Córdoba
+DESCRIPTION:Long Rock\n\nhttps://conciertos.club/cordoba/conciertos/131613-
+ music-tributo-a-madonna
+CATEGORIES:Música
+URL:https://conciertos.club/cordoba/conciertos/131613-music-tributo-a-madon
+ na
+END:VEVENT
+BEGIN:VEVENT
+UID:6ea3fff73f93@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20270313T200000
+DTEND;TZID=Europe/Madrid:20270313T220000
+SUMMARY:DULCINEA
+LOCATION:Gran Teatro\, Av. del Gran Capitán\, 3\, Córdoba
+DESCRIPTION:PALOMA SAN BASILIO. Ciclo Mujer Ser la mujer perfecta\, modelo 
+ de educación y encanto\, dama y señora del más famoso caballero andante
+  de la historia\, es un peso que Dulcinea ya no quiere seguir soportando. 
+ En un mundo donde los ideales tienen cada vez menos cabida\, donde la éti
+ ca…\n\nGran Teatro de Córdoba\n\nhttps://teatrocordoba.es/espectaculo/d
+ ulcinea/
+CATEGORIES:Teatro y danza
+URL:https://teatrocordoba.es/espectaculo/dulcinea/
+END:VEVENT
+BEGIN:VEVENT
+UID:1e0871df6dd7@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20270313T213000
+DTEND;TZID=Europe/Madrid:20270313T233000
+SUMMARY:LA ÚLTIMA FILA Tributo a El Último de la Fila y Manolo García
+LOCATION:Sala M100\, Av. de Chinales\, 18\, Córdoba
+DESCRIPTION:Sala M100\n\nhttps://conciertos.club/cordoba/conciertos/131645-
+ la-ultima-fila-tributo-a-el-ultimo-de-la-fila-y-manolo-garcia
+CATEGORIES:Música
+URL:https://conciertos.club/cordoba/conciertos/131645-la-ultima-fila-tribut
+ o-a-el-ultimo-de-la-fila-y-manolo-garcia
+END:VEVENT
+BEGIN:VEVENT
+UID:ff6a5992d023@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20270314T120000
+DTEND;TZID=Europe/Madrid:20270314T140000
+SUMMARY:BAMBI\, UNA VIDA EN EL BOSQUE
+LOCATION:Teatro Góngora\, C/ Jesús y María\, 10\, Córdoba
+DESCRIPTION:Butaca Familiar. "Vamos al teatro". Por la compañía Luna Teat
+ ro Danza Bambi es una obra de teatro de títeres y objetos basada en la no
+ vela original de Bambi\, una vida en el bosque de Félix Salten\, una nove
+ la lírica y profunda que relata la vida de un joven corzo hasta que se…
+ \n\nTeatro Góngora (y Sala Polifemo)\n\nhttps://teatrocordoba.es/espectac
+ ulo/bambi-una-vida-en-el-bosque/
+CATEGORIES:Familiar
+URL:https://teatrocordoba.es/espectaculo/bambi-una-vida-en-el-bosque/
+END:VEVENT
+BEGIN:VEVENT
+UID:faf76cfb9122@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20270314T180000
+DTEND;TZID=Europe/Madrid:20270314T200000
+SUMMARY:Aladdin. El musical
+LOCATION:Teatro Avanti\, C/ María Auxiliadora\, 17\, Córdoba
+DESCRIPTION:Teatro Avanti\n\nhttps://conciertos.club/cordoba/conciertos/131
+ 611-aladdin-el-musical
+CATEGORIES:Música
+URL:https://conciertos.club/cordoba/conciertos/131611-aladdin-el-musical
+END:VEVENT
+BEGIN:VEVENT
+UID:5692d11e29dd@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20270318T200000
+DTEND;TZID=Europe/Madrid:20270318T220000
+SUMMARY:UN ACTO DE AMOR. ORQUESTA DE CÓRDOBA. ABONO 8
+LOCATION:Gran Teatro\, Av. del Gran Capitán\, 3\, Córdoba
+DESCRIPTION:Temporada 2026/2027. 'UN ACTO DE AMOR. ORQUESTA DE CÓRDOBA. AB
+ ONO 8'\n\nGran Teatro de Córdoba\n\nhttps://teatrocordoba.es/espectaculo/
+ un-acto-de-amor-orquesta-de-cordoba-abono-8/
+CATEGORIES:Música
+URL:https://teatrocordoba.es/espectaculo/un-acto-de-amor-orquesta-de-cordob
+ a-abono-8/
+END:VEVENT
+BEGIN:VEVENT
+UID:48fac932edaa@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20270319T210000
+DTEND;TZID=Europe/Madrid:20270319T230000
+SUMMARY:#80sEnEspañol Mescalina
+LOCATION:Sala M100\, Av. de Chinales\, 18\, Córdoba
+DESCRIPTION:Sala M100\n\nhttps://conciertos.club/cordoba/conciertos/124155-
+ 80senespanol-mescalina
+CATEGORIES:Música
+URL:https://conciertos.club/cordoba/conciertos/124155-80senespanol-mescalin
+ a
+END:VEVENT
+BEGIN:VEVENT
+UID:b297980ad3d5@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20270320T200000
+DTEND;TZID=Europe/Madrid:20270320T220000
+SUMMARY:EL PALERMASSO 2 "PUÑALES DE PLATA"
+LOCATION:Gran Teatro\, Av. del Gran Capitán\, 3\, Córdoba
+DESCRIPTION:De Antonio y Ángel Garrido. Dirección: Julio Fraga. La irreve
+ rente hermandad de “El Palermasso” está a punto de afrontar su espera
+ da salida procesional. Pero la mala gestión de la anterior Junta de Gobie
+ rno ha dejado a la cofradía dividida entre enfrentamientos\, envidias y
+ …\n\nGran Teatro de Córdoba\n\nhttps://teatrocordoba.es/espectaculo/el-
+ palermasso-2-punales-de-plata/
+CATEGORIES:Teatro y danza
+URL:https://teatrocordoba.es/espectaculo/el-palermasso-2-punales-de-plata/
+END:VEVENT
+BEGIN:VEVENT
+UID:137b233d92b0@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20270325T190000
+DTEND;TZID=Europe/Madrid:20270325T210000
+SUMMARY:DOOM! NO YELBEK + THE SOLAR BABY
+LOCATION:Hangar\, Av. de la Libertad\, 2\, Córdoba
+DESCRIPTION:Sala Hangar\n\nhttps://conciertos.club/cordoba/conciertos/13161
+ 0-doom-no-yelbek-the-solar-baby
+CATEGORIES:Música
+URL:https://conciertos.club/cordoba/conciertos/131610-doom-no-yelbek-the-so
+ lar-baby
+END:VEVENT
+BEGIN:VEVENT
+UID:fa60d74b8af6@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20270403T210000
+DTEND;TZID=Europe/Madrid:20270403T230000
+SUMMARY:Alejandro Astola
+LOCATION:Sala Impala\, Av. de Chinales\, 64\, Córdoba
+DESCRIPTION:Sala Impala (y Sala 2 Impala)\n\nhttps://conciertos.club/cordob
+ a/conciertos/119420-alejandro-astola
+CATEGORIES:Música
+URL:https://conciertos.club/cordoba/conciertos/119420-alejandro-astola
+END:VEVENT
+BEGIN:VEVENT
+UID:200c9a002334@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20270403T210000
+DTEND;TZID=Europe/Madrid:20270403T230000
+SUMMARY:Jarfaiter
+LOCATION:Sala M100\, Av. de Chinales\, 18\, Córdoba
+DESCRIPTION:Sala M100\n\nhttps://conciertos.club/cordoba/conciertos/131773-
+ jarfaiter
+CATEGORIES:Música
+URL:https://conciertos.club/cordoba/conciertos/131773-jarfaiter
+END:VEVENT
+BEGIN:VEVENT
+UID:6b4e54bd4c77@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20270409T193000
+DTEND;TZID=Europe/Madrid:20270409T213000
+SUMMARY:Santero y Los Muchachos
+LOCATION:Long Rock Córdoba\, C/ Teniente Braulio Laportilla\, 6\, Córdoba
+DESCRIPTION:Long Rock\n\nhttps://conciertos.club/cordoba/conciertos/131537-
+ santero-y-los-muchachos
+CATEGORIES:Música
+URL:https://conciertos.club/cordoba/conciertos/131537-santero-y-los-muchach
+ os
+END:VEVENT
+BEGIN:VEVENT
+UID:71fedffae34a@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20270409T210000
+DTEND;TZID=Europe/Madrid:20270409T230000
+SUMMARY:Melodic Hard Rock Tribute Fest
+LOCATION:Sala M100\, Av. de Chinales\, 18\, Córdoba
+DESCRIPTION:Sala M100\n\nhttps://conciertos.club/cordoba/conciertos/131643-
+ melodic-hard-rock-tribute-fest
+CATEGORIES:Música
+URL:https://conciertos.club/cordoba/conciertos/131643-melodic-hard-rock-tri
+ bute-fest
+END:VEVENT
+BEGIN:VEVENT
+UID:764581004285@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20270410T213000
+DTEND;TZID=Europe/Madrid:20270410T233000
+SUMMARY:Tributo a Miguel Bosé
+LOCATION:Sala M100\, Av. de Chinales\, 18\, Córdoba
+DESCRIPTION:Sala M100\n\nhttps://conciertos.club/cordoba/conciertos/127725-
+ tributo-a-miguel-bose
+CATEGORIES:Música
+URL:https://conciertos.club/cordoba/conciertos/127725-tributo-a-miguel-bose
+END:VEVENT
+BEGIN:VEVENT
+UID:5ecb1891fcfb@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20270415T190000
+DTEND;TZID=Europe/Madrid:20270415T210000
+SUMMARY:TROPIKOSUR + FLYING CUMBIAS
+LOCATION:Hangar\, Av. de la Libertad\, 2\, Córdoba
+DESCRIPTION:Sala Hangar\n\nhttps://conciertos.club/cordoba/conciertos/13160
+ 9-tropikosur-flying-cumbias
+CATEGORIES:Música
+URL:https://conciertos.club/cordoba/conciertos/131609-tropikosur-flying-cum
+ bias
+END:VEVENT
+BEGIN:VEVENT
+UID:0bc903c4e92f@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20270417T213000
+DTEND;TZID=Europe/Madrid:20270417T233000
+SUMMARY:Tributo a Miguel Bosé
+LOCATION:Sala M100\, Av. de Chinales\, 18\, Córdoba
+DESCRIPTION:Sala M100\n\nhttps://conciertos.club/cordoba/conciertos/131642-
+ tributo-a-miguel-bose
+CATEGORIES:Música
+URL:https://conciertos.club/cordoba/conciertos/131642-tributo-a-miguel-bose
+END:VEVENT
+BEGIN:VEVENT
+UID:45412e38a53b@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20270422T200000
+DTEND;TZID=Europe/Madrid:20270422T220000
+SUMMARY:LA EDAD DE LAS MARAVILLAS. ORQUESTA DE CÓRDOBA. ABONO 9
+LOCATION:Gran Teatro\, Av. del Gran Capitán\, 3\, Córdoba
+DESCRIPTION:Temporada 2026/2027. 'LA EDAD DE LAS MARAVILLAS. ORQUESTA DE C
+ ÓRDOBA. ABONO 9'\n\nGran Teatro de Córdoba\n\nhttps://teatrocordoba.es/e
+ spectaculo/la-edad-de-las-maravillas-orquesta-de-cordoba-abono-8/
+CATEGORIES:Música
+URL:https://teatrocordoba.es/espectaculo/la-edad-de-las-maravillas-orquesta
+ -de-cordoba-abono-8/
+END:VEVENT
+BEGIN:VEVENT
+UID:0134d7e9112d@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20270424T200000
+DTEND;TZID=Europe/Madrid:20270424T220000
+SUMMARY:GONGORIANA
+LOCATION:Gran Teatro\, Av. del Gran Capitán\, 3\, Córdoba
+DESCRIPTION:Estreno Absoluto. En el 400 Aniversario del fallecimiento de G
+ óngora. Un viaje al universo de Luis de Góngora a través de la música\
+ , la palabra y la imagen. La voz de Pablo García-López y la música de T
+ iento Nuovo \, bajo la dirección musical de Ignacio Prego \, se integran 
+ en una…\n\nGran Teatro de Córdoba\n\nhttps://teatrocordoba.es/espectacu
+ lo/gongoriana/
+CATEGORIES:Música
+URL:https://teatrocordoba.es/espectaculo/gongoriana/
+END:VEVENT
+BEGIN:VEVENT
+UID:f0cec6d9323a@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20270424T200000
+DTEND;TZID=Europe/Madrid:20270424T220000
+SUMMARY:MAESTROS DEL ROCK XL
+LOCATION:Sala M100\, Av. de Chinales\, 18\, Córdoba
+DESCRIPTION:Sala M100\n\nhttps://conciertos.club/cordoba/conciertos/131641-
+ maestros-del-rock-xl
+CATEGORIES:Música
+URL:https://conciertos.club/cordoba/conciertos/131641-maestros-del-rock-xl
+END:VEVENT
+BEGIN:VEVENT
+UID:3c83bfe2d211@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20270425T120000
+DTEND;TZID=Europe/Madrid:20270425T140000
+SUMMARY:A LA GLORIA CON GLORIA FUERTES
+LOCATION:Teatro Góngora\, C/ Jesús y María\, 10\, Córdoba
+DESCRIPTION:Butaca Familiar. "Vamos al teatro". Por la compañía Teatro de
+  Malta En A la Gloria con Gloria Fuertes es una obra de Teatro Infantil en
+  clave de clown de la compañía Teatro de Malta. Dos personajes\, Doña P
+ ito Pitra y el señor Antropelli\, se embarcan en una misión: conseguir q
+ ue…\n\nTeatro Góngora (y Sala Polifemo)\n\nhttps://teatrocordoba.es/esp
+ ectaculo/a-la-gloria-con-gloria-fuertes/
+CATEGORIES:Familiar
+URL:https://teatrocordoba.es/espectaculo/a-la-gloria-con-gloria-fuertes/
+END:VEVENT
+BEGIN:VEVENT
+UID:772939259ec5@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20270429T213000
+DTEND;TZID=Europe/Madrid:20270429T233000
+SUMMARY:Luis Fercán
+LOCATION:Long Rock Córdoba\, C/ Teniente Braulio Laportilla\, 6\, Córdoba
+DESCRIPTION:Long Rock\n\nhttps://conciertos.club/cordoba/conciertos/131653-
+ luis-fercan
+CATEGORIES:Música
+URL:https://conciertos.club/cordoba/conciertos/131653-luis-fercan
+END:VEVENT
+BEGIN:VEVENT
+UID:4cbeeb877955@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20270502T120000
+DTEND;TZID=Europe/Madrid:20270502T140000
+SUMMARY:LA MÚSICA TAMBIÉN SE CUENTA
+LOCATION:Teatro Góngora\, C/ Jesús y María\, 10\, Córdoba
+DESCRIPTION:Butaca Familiar. Conciertos familiares y didácticos. Una idea 
+ original de Joaquín Haro\, clarinete solista de la Orquesta de Córdoba. 
+ Se trata de una iniciativa educativa y musical en colaboración con la Del
+ egación de Educación e Infancia del Ayuntamiento de Córdoba. Una…\n\n
+ Teatro Góngora (y Sala Polifemo)\n\nhttps://teatrocordoba.es/espectaculo/
+ la-musica-tambien-se-cuenta/
+CATEGORIES:Familiar
+URL:https://teatrocordoba.es/espectaculo/la-musica-tambien-se-cuenta/
+END:VEVENT
+BEGIN:VEVENT
+UID:b2f9bed531d1@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20270506T190000
+DTEND;TZID=Europe/Madrid:20270506T210000
+SUMMARY:PARFAVAR + WAYNE
+LOCATION:Hangar\, Av. de la Libertad\, 2\, Córdoba
+DESCRIPTION:Sala Hangar\n\nhttps://conciertos.club/cordoba/conciertos/13160
+ 8-parfavar-wayne
+CATEGORIES:Música
+URL:https://conciertos.club/cordoba/conciertos/131608-parfavar-wayne
+END:VEVENT
+BEGIN:VEVENT
+UID:6d4719f275f0@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20270508T213000
+DTEND;TZID=Europe/Madrid:20270508T233000
+SUMMARY:#RaízLatina Mescalina
+LOCATION:Sala M100\, Av. de Chinales\, 18\, Córdoba
+DESCRIPTION:Sala M100\n\nhttps://conciertos.club/cordoba/conciertos/124252-
+ raizlatina-mescalina
+CATEGORIES:Música
+URL:https://conciertos.club/cordoba/conciertos/124252-raizlatina-mescalina
+END:VEVENT
+BEGIN:VEVENT
+UID:49782ef638cd@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20270513T200000
+DTEND;TZID=Europe/Madrid:20270513T220000
+SUMMARY:GEOMETRÍA SALVAJE. ORQUESTA DE CÓRDOBA. ABONO 10
+LOCATION:Gran Teatro\, Av. del Gran Capitán\, 3\, Córdoba
+DESCRIPTION:Temporada 2026/2027. 'GEOMETRÍA SALVAJE. ORQUESTA DE CÓRDOBA.
+  ABONO 10'\n\nGran Teatro de Córdoba\n\nhttps://teatrocordoba.es/espectac
+ ulo/geometria-salvaje-orquesta-de-cordoba-abono-9/
+CATEGORIES:Música
+URL:https://teatrocordoba.es/espectaculo/geometria-salvaje-orquesta-de-cord
+ oba-abono-9/
+END:VEVENT
+BEGIN:VEVENT
+UID:be0b29171ce7@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20270514T200000
+DTEND;TZID=Europe/Madrid:20270514T220000
+SUMMARY:PEDRO RUIZ - TO PA NÁ
+LOCATION:Teatro Góngora\, C/ Jesús y María\, 10\, Córdoba
+DESCRIPTION:Gira 50 Aniversario. Nuevas historias\, anécdotas impactantes 
+ y un repaso\, desde el humor más corrosivo y libre\, a sus 50 años inint
+ errumpidos de trayectoria. A Pedro Ruiz le han sucedido tantas cosas a lo 
+ largo de su carrera que cuesta creerlas\, pero las cuenta\, las canta\, la
+ s…\n\nTeatro Góngora (y Sala Polifemo)\n\nhttps://teatrocordoba.es/espe
+ ctaculo/pedro-ruiz-to-pa-na/
+CATEGORIES:Teatro y danza
+URL:https://teatrocordoba.es/espectaculo/pedro-ruiz-to-pa-na/
+END:VEVENT
+BEGIN:VEVENT
+UID:0672fe4410cb@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20270515T200000
+DTEND;TZID=Europe/Madrid:20270515T220000
+SUMMARY:LARGO VIAJE HACIA LA NOCHE
+LOCATION:Gran Teatro\, Av. del Gran Capitán\, 3\, Córdoba
+DESCRIPTION:Autor: Eugene O'Neill. Adaptación: Ken Ludwig. Versión y dire
+ cción: Ernesto Caballero. En el transcurso de un solo e intenso día de v
+ erano\, la familia Tyrone se enfrenta a sus fantasmas del pasado en una ca
+ sa junto al mar. James Tyrone\, patriarca y actor veterano\, lucha contra
+ …\n\nGran Teatro de Córdoba\n\nhttps://teatrocordoba.es/espectaculo/lar
+ go-viaje-hacia-la-noche/
+CATEGORIES:Teatro y danza
+URL:https://teatrocordoba.es/espectaculo/largo-viaje-hacia-la-noche/
+END:VEVENT
+BEGIN:VEVENT
+UID:cebf14006f10@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20270516T120000
+DTEND;TZID=Europe/Madrid:20270516T140000
+SUMMARY:MISTERIO EN LA ORQUESTA
+LOCATION:Teatro Góngora\, C/ Jesús y María\, 10\, Córdoba
+DESCRIPTION:Butaca Familiar. Conciertos familiares y didácticos. Evaristo 
+ se convierte en detective en una historia musical llena de intriga: sobre 
+ el atril del director aparece una partitura manchada por un extraño líqu
+ ido\, desencadenando un enigma que deberá resolverse a lo largo del…\n\
+ nTeatro Góngora (y Sala Polifemo)\n\nhttps://teatrocordoba.es/espectaculo
+ /misterio-en-la-orquesta/
+CATEGORIES:Familiar
+URL:https://teatrocordoba.es/espectaculo/misterio-en-la-orquesta/
+END:VEVENT
+BEGIN:VEVENT
+UID:887265c6faf5@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20270520T200000
+DTEND;TZID=Europe/Madrid:20270520T220000
+SUMMARY:LA CUBANA - LA CUISINE DE MA COUSINE
+LOCATION:Gran Teatro\, Av. del Gran Capitán\, 3\, Córdoba
+DESCRIPTION:La cocina de mi prima. Idea original y dirección: Jordi Milán
+ . La Cubana vuelve a los escenarios con esta loca comedia de título afran
+ cesado: ‘La cuisine de ma cousine’ (‘La cocina de mi prima’). Un 
+ ‘vodevil culinario’ made in La Cubana que sirve\, en esta ocasión\, p
+ ara…\n\nGran Teatro de Córdoba\n\nhttps://teatrocordoba.es/espectaculo/
+ la-cubana-la-cuisine-de-ma-cousine/
+CATEGORIES:Teatro y danza
+URL:https://teatrocordoba.es/espectaculo/la-cubana-la-cuisine-de-ma-cousine
+ /
+END:VEVENT
+BEGIN:VEVENT
+UID:aede8f26612c@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20270603T200000
+DTEND;TZID=Europe/Madrid:20270603T220000
+SUMMARY:CONTRASTE DE RESISTENCIA. ORQUESTA DE CÓRDOBA. ABONO 11
+LOCATION:Gran Teatro\, Av. del Gran Capitán\, 3\, Córdoba
+DESCRIPTION:Temporada 2026/2027. 'CONTRASTE DE RESISTENCIA. ORQUESTA DE CÓ
+ RDOBA. ABONO 11'\n\nGran Teatro de Córdoba\n\nhttps://teatrocordoba.es/es
+ pectaculo/contraste-de-resistencia-orquesta-de-cordoba-abono-9/
+CATEGORIES:Música
+URL:https://teatrocordoba.es/espectaculo/contraste-de-resistencia-orquesta-
+ de-cordoba-abono-9/
+END:VEVENT
+BEGIN:VEVENT
+UID:8a2bc56c6c76@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20270604T210000
+DTEND;TZID=Europe/Madrid:20270604T230000
+SUMMARY:SFDK
+LOCATION:Plaza de Toros de Córdoba\, Gran Vía Parque\, Córdoba
+DESCRIPTION:Plaza de Toros de Los Califas\n\nhttps://conciertos.club/cordob
+ a/conciertos/129241-sfdk
+CATEGORIES:Música
+URL:https://conciertos.club/cordoba/conciertos/129241-sfdk
+END:VEVENT
+BEGIN:VEVENT
 UID:1cf3f6a837e0@agenda-cordoba
-DTSTAMP:20261215T130951Z
+DTSTAMP:20261215T131528Z
 DTSTART;TZID=Europe/Madrid:20270611T220000
 DTEND;TZID=Europe/Madrid:20270612T000000
 SUMMARY:FILM SYMPHONY ORCHESTRA
 LOCATION:Teatro de la Axerquía\, Av. Menéndez Pidal\, Córdoba
-DESCRIPTION:Odisea. ODISEA – Film Symphony Orchestra presenta su nueva gr
- an gira de conciertos bajo la dirección de Constantino Martínez-Orts.\n\
- nTeatro de la Axerquía\n\nhttps://teatrocordoba.es/espectaculo/film-symph
- ony-orchestra/
+DESCRIPTION:Odisea. ODISEA – Film Symphony Orchestra Prepárate para vivi
+ r una aventura inolvidable. Film Symphony Orchestra presenta ODISEA \, su 
+ nueva gran gira de conciertos bajo la dirección de Constantino Martínez-
+ Orts: un viaje emocionante a través de las bandas sonoras que nos hiciero
+ n…\n\nTeatro de la Axerquía\n\nhttps://teatrocordoba.es/espectaculo/fil
+ m-symphony-orchestra/
 CATEGORIES:Música
 URL:https://teatrocordoba.es/espectaculo/film-symphony-orchestra/
+END:VEVENT
+BEGIN:VEVENT
+UID:42da6c7eff41@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20270612T210000
+DTEND;TZID=Europe/Madrid:20270612T230000
+SUMMARY:Siloé
+LOCATION:Plaza de Toros de Córdoba\, Gran Vía Parque\, Córdoba
+DESCRIPTION:Plaza de Toros de Los Califas\n\nhttps://conciertos.club/cordob
+ a/conciertos/128246-siloe
+CATEGORIES:Música
+URL:https://conciertos.club/cordoba/conciertos/128246-siloe
+END:VEVENT
+BEGIN:VEVENT
+UID:eea4fc35d5b6@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20270617T200000
+DTEND;TZID=Europe/Madrid:20270617T220000
+SUMMARY:MÚSICA PARA RENACER. ORQUESTA DE CÓRDOBA. ABONO 12
+LOCATION:Gran Teatro\, Av. del Gran Capitán\, 3\, Córdoba
+DESCRIPTION:Temporada 2026/2027. 'MÚSICA PARA RENACER. ORQUESTA DE CÓRDOB
+ A. ABONO 12'\n\nGran Teatro de Córdoba\n\nhttps://teatrocordoba.es/espect
+ aculo/musica-para-renacer-orquesta-de-cordoba-abono-12/
+CATEGORIES:Música
+URL:https://teatrocordoba.es/espectaculo/musica-para-renacer-orquesta-de-co
+ rdoba-abono-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:daf975d327eb@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20270617T220000
+DTEND;TZID=Europe/Madrid:20270618T000000
+SUMMARY:AGUILERA Y MENI
+LOCATION:Teatro de la Axerquía\, Av. Menéndez Pidal\, Córdoba
+DESCRIPTION:Nueva Misión: Impro-sible. «Aguilera y Meni: Nueva Misión Im
+ pro-sible» es un espectáculo de humor e improvisación completamente in
+ édito\, concebido con contenidos y propuesta escénica totalmente renovad
+ os. No se trata de una repetición de ediciones anteriores\, sino de un sh
+ ow…\n\nTeatro de la Axerquía\n\nhttps://teatrocordoba.es/espectaculo/ag
+ uilera-y-meni/
+CATEGORIES:Otros
+URL:https://teatrocordoba.es/espectaculo/aguilera-y-meni/
+END:VEVENT
+BEGIN:VEVENT
+UID:a133bceb2e6d@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20270618T220000
+DTEND;TZID=Europe/Madrid:20270619T000000
+SUMMARY:Córdoba Live Lucho RK
+LOCATION:Recinto Ferial El Arenal\, El Arenal\, Córdoba
+DESCRIPTION:Recinto Ferial El Arenal\n\nhttps://conciertos.club/cordoba/con
+ ciertos/133188-cordoba-live-lucho-rk
+CATEGORIES:Música
+URL:https://conciertos.club/cordoba/conciertos/133188-cordoba-live-lucho-rk
+END:VEVENT
+BEGIN:VEVENT
+UID:69c954ba85f7@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20270619T210000
+DTEND;TZID=Europe/Madrid:20270619T230000
+SUMMARY:Córdoba Live Pecos
+LOCATION:Plaza de Toros de Córdoba\, Gran Vía Parque\, Córdoba
+DESCRIPTION:Plaza de Toros de Los Califas\n\nhttps://conciertos.club/cordob
+ a/conciertos/131003-cordoba-live-pecos
+CATEGORIES:Música
+URL:https://conciertos.club/cordoba/conciertos/131003-cordoba-live-pecos
+END:VEVENT
+BEGIN:VEVENT
+UID:508f9cdc738b@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20270626T190000
+DTEND;TZID=Europe/Madrid:20270626T210000
+SUMMARY:MEDINA AZAHARA. EL MUSICAL
+LOCATION:Gran Teatro\, Av. del Gran Capitán\, 3\, Córdoba
+DESCRIPTION:Guión y dirección: Miguel de Miguel. Idea original: José Gut
+ iérrez. ‘Medina Azahara: El Musical’ es una obra original que convier
+ te los himnos legendarios de la mítica banda cordobesa en columna vertebr
+ al de una historia poética\, distópica y profundamente humana. Año 2195
+ : la…\n\nGran Teatro de Córdoba\n\nhttps://teatrocordoba.es/espectaculo
+ /medina-azahara-el-musical/
+CATEGORIES:Teatro y danza
+URL:https://teatrocordoba.es/espectaculo/medina-azahara-el-musical/
+END:VEVENT
+BEGIN:VEVENT
+UID:67bc93e1fb37@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20270626T220000
+DTEND;TZID=Europe/Madrid:20270627T000000
+SUMMARY:Luis Fonsi
+LOCATION:Plaza de Toros de Córdoba\, Gran Vía Parque\, Córdoba
+DESCRIPTION:Plaza de Toros de Los Califas\n\nhttps://conciertos.club/cordob
+ a/conciertos/131056-luis-fonsi
+CATEGORIES:Música
+URL:https://conciertos.club/cordoba/conciertos/131056-luis-fonsi
+END:VEVENT
+BEGIN:VEVENT
+UID:00ba90233427@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20270710T210000
+DTEND;TZID=Europe/Madrid:20270710T230000
+SUMMARY:Córdoba Live Melendi
+LOCATION:Plaza de Toros de Córdoba\, Gran Vía Parque\, Córdoba
+DESCRIPTION:Plaza de Toros de Los Califas\n\nhttps://conciertos.club/cordob
+ a/conciertos/130157-cordoba-live-melendi
+CATEGORIES:Música
+URL:https://conciertos.club/cordoba/conciertos/130157-cordoba-live-melendi
+END:VEVENT
+BEGIN:VEVENT
+UID:c8165a8a1ed3@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20270715T220000
+DTEND;TZID=Europe/Madrid:20270716T000000
+SUMMARY:Córdoba Live Alejandro Sanz
+LOCATION:Plaza de Toros de Córdoba\, Gran Vía Parque\, Córdoba
+DESCRIPTION:Plaza de Toros de Los Califas\n\nhttps://conciertos.club/cordob
+ a/conciertos/131088-cordoba-live-alejandro-sanz
+CATEGORIES:Música
+URL:https://conciertos.club/cordoba/conciertos/131088-cordoba-live-alejandr
+ o-sanz
+END:VEVENT
+BEGIN:VEVENT
+UID:724387608b1a@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20271009T210000
+DTEND;TZID=Europe/Madrid:20271009T230000
+SUMMARY:El Barrio
+LOCATION:Plaza de Toros de Córdoba\, Gran Vía Parque\, Córdoba
+DESCRIPTION:Plaza de Toros de Los Califas\n\nhttps://conciertos.club/cordob
+ a/conciertos/120238-el-barrio
+CATEGORIES:Música
+URL:https://conciertos.club/cordoba/conciertos/120238-el-barrio
+END:VEVENT
+BEGIN:VEVENT
+UID:7624f57b5787@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20271030T210000
+DTEND;TZID=Europe/Madrid:20271030T230000
+SUMMARY:Tierra Santa
+LOCATION:Sala M100\, Av. de Chinales\, 18\, Córdoba
+DESCRIPTION:Sala M100\n\nhttps://conciertos.club/cordoba/conciertos/131640-
+ tierra-santa
+CATEGORIES:Música
+URL:https://conciertos.club/cordoba/conciertos/131640-tierra-santa
+END:VEVENT
+BEGIN:VEVENT
+UID:2951e9cef265@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20271126T210000
+DTEND;TZID=Europe/Madrid:20271126T230000
+SUMMARY:Walls
+LOCATION:Sala M100\, Av. de Chinales\, 18\, Córdoba
+DESCRIPTION:Sala M100\n\nhttps://conciertos.club/cordoba/conciertos/131639-
+ walls
+CATEGORIES:Música
+URL:https://conciertos.club/cordoba/conciertos/131639-walls
 END:VEVENT
 END:VCALENDAR

@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-15T13:23",
+ "generado": "2026-12-15T14:12",
  "eventos": [
   {
    "titulo": "MANOLETE, SU LEGADO",
@@ -11,6 +11,7 @@
    "categoria": "Exposiciones",
    "imagen": "https://cultura.cordoba.es/agenda-cultural/manolete-su-legado/@@images/image/preview",
    "es_periodo": true,
+   "infantil": false,
    "id": "65fa0dbd6e34"
   },
   {
@@ -23,9 +24,14 @@
    "lugar": "Centro de Creación Contemporánea de Andalucía, C3A",
    "direccion": "C/ Carmen Olmedo Checa, s/n",
    "categoria": "Otros",
+   "etiquetas": [
+    "Gratis"
+   ],
    "imagen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/sites/default/files/styles/large/public/2026-10/picadura_tarantula_c3a_foto_JuanLopez.jpg.webp?itok=jJDTqzi6",
    "descripcion": "El Centro de Creación Contemporánea de Andalucía (C3A) presenta la exposición \"La picadura de la tarántula: sur y folclore\", comisariada por Lluís Alexandre Casanovas Blanco. La muestra puede visitarse del 16 de octubre de 2026 al 28 de marzo de 2027 en el espacio Sata T4.",
    "es_periodo": true,
+   "gratis": true,
+   "infantil": false,
    "id": "aed12b63952d"
   },
   {
@@ -38,6 +44,7 @@
    "categoria": "Flamenco",
    "imagen": "https://cultura.cordoba.es/agenda-cultural/matinales-y-zambombas-flamencas/@@images/image/preview",
    "es_periodo": true,
+   "infantil": false,
    "id": "9ddcd39f0d03"
   },
   {
@@ -50,9 +57,14 @@
    "lugar": "Sala Vimcorsa",
    "direccion": "Calle Ángel Saavedra, 9",
    "categoria": "Exposiciones",
+   "etiquetas": [
+    "Gratis"
+   ],
    "imagen": "https://cultura.cordoba.es/agenda-cultural/cordoba-romana-la-ciudad-oculta/@@images/image/preview",
    "descripcion": "La exposición\"Córdoba romana. La ciudad oculta\" propone un recorrido por la historia de la ciudad desde época prerromana hasta su consolidación como capital de la provincia romana de la Bética. Concebida para todos los públicos, la muestra combina investigación histórica…",
    "es_periodo": true,
+   "gratis": true,
+   "infantil": false,
    "id": "a9ca225c4ee7"
   },
   {
@@ -65,9 +77,14 @@
    "lugar": "Escuela de Arte Mateo Inurria",
    "direccion": "Plaza de la Trinidad, 1",
    "categoria": "Exposiciones",
+   "etiquetas": [
+    "Gratis"
+   ],
    "imagen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/sites/default/files/styles/large/public/2026-11/Cartel_P%C3%A1gina_1.jpg.webp?itok=abnUP4Zt",
    "descripcion": "Exposición RUINAS OCULTAS. Notas sobre el desvelo en la Sala de Exposiciones Mateo Inurria de Córdoba.",
    "es_periodo": true,
+   "gratis": true,
+   "infantil": false,
    "id": "8a1747b5ddc7"
   },
   {
@@ -80,9 +97,14 @@
    "lugar": "Hesperia Córdoba",
    "direccion": "Avenida Fray Albino, 1",
    "categoria": "Exposiciones",
+   "etiquetas": [
+    "Gratis"
+   ],
    "imagen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/sites/default/files/styles/large/public/2026-11/pantalla.png.webp?itok=U6-EEow0",
    "descripcion": "Hesperia Córdoba acoge una exposición de belenes tradicionales organizada en colaboración con la Asociación Cultural Belenista de Córdoba, una iniciativa que invita a conocer una de las manifestaciones más representativas de las celebraciones navideñas.La muestra reúne tres…",
    "es_periodo": true,
+   "gratis": true,
+   "infantil": false,
    "id": "ce6b669b0ac9"
   },
   {
@@ -95,9 +117,14 @@
    "lugar": "Conjunto Arqueológico de Madinat al-Zahra",
    "direccion": "Carretera Palma del Río Km 5, 5",
    "categoria": "Otros",
+   "etiquetas": [
+    "Gratis"
+   ],
    "imagen": "cultura//aaiicc/agendaculturaldeandalucia/media/22547/edit",
    "descripcion": "Programación de actividades en el CONJUNTO ARQUEOLÓGICO MADINAT AL-ZAHRA durante el mes de diciembre: Exposiciones temporales “La memoria revelada de Madinat al-Zahra (1911-1982)”Fecha y hora: Horario de apertura del Museo.Público: Público general",
    "es_periodo": true,
+   "gratis": true,
+   "infantil": false,
    "id": "94c16851311f"
   },
   {
@@ -110,24 +137,15 @@
    "lugar": "Museo Arqueológico de Córdoba",
    "direccion": "Plaza Jerónimo Páez, 7",
    "categoria": "Otros",
+   "etiquetas": [
+    "Gratis"
+   ],
    "imagen": "cultura//aaiicc/agendaculturaldeandalucia/media/13902/edit",
    "descripcion": "Programación de actividades en el MUSEO ARQUEOLÓGICO Y ETNOLÓGICO DE CÓRDOBA durante el mes de diciembre:",
    "es_periodo": true,
+   "gratis": true,
+   "infantil": false,
    "id": "73ea1c870965"
-  },
-  {
-   "titulo": "Programación de actividades en el Museo de Bellas Artes de Córdoba",
-   "inicio": "2026-12-01",
-   "entidad": "Museo de Bellas Artes de Córdoba",
-   "fuente": "junta",
-   "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/programacion-de-actividades-en-el-museo-de-bellas-artes-de-cordoba",
-   "fin": "2026-12-31",
-   "lugar": "Museo de Bellas Artes de Córdoba",
-   "direccion": "Plaza del Potro, 1",
-   "categoria": "Otros",
-   "imagen": "cultura//aaiicc/agendaculturaldeandalucia/media/13903/edit",
-   "es_periodo": true,
-   "id": "50fa674b884e"
   },
   {
    "titulo": "XXXIV Muestra de Corales Cordobesas",
@@ -139,6 +157,7 @@
    "categoria": "Música",
    "imagen": "https://cultura.cordoba.es/agenda-cultural/xxxiv-muestra-de-corales-cordobesas/@@images/image/preview",
    "es_periodo": true,
+   "infantil": false,
    "id": "f9bc5327a8a8"
   },
   {
@@ -151,6 +170,7 @@
    "categoria": "Otros",
    "imagen": "https://cultura.cordoba.es/agenda-cultural/cultura-en-red-diciembre-2026/@@images/image/preview",
    "es_periodo": true,
+   "infantil": false,
    "id": "973337869f02"
   },
   {
@@ -163,6 +183,7 @@
    "categoria": "Familiar",
    "imagen": "https://cultura.cordoba.es/agenda-cultural/erase-una-vez-2026/@@images/image/preview",
    "es_periodo": true,
+   "infantil": true,
    "id": "c31854a35cd1"
   },
   {
@@ -175,6 +196,7 @@
    "categoria": "Música",
    "imagen": "https://cultura.cordoba.es/agenda-cultural/cantarillo-2026/@@images/image/preview",
    "es_periodo": true,
+   "infantil": false,
    "id": "9f347b47ccd9"
   },
   {
@@ -187,6 +209,7 @@
    "categoria": "Familiar",
    "imagen": "https://cultura.cordoba.es/agenda-cultural/navidad-en-el-taurino-2026/@@images/image/preview",
    "es_periodo": true,
+   "infantil": true,
    "id": "17d8e1011399"
   },
   {
@@ -199,7 +222,21 @@
    "categoria": "Exposiciones",
    "imagen": "https://cultura.cordoba.es/agenda-cultural/exposicion-photo-art/@@images/image/preview",
    "es_periodo": true,
+   "infantil": false,
    "id": "78a118282450"
+  },
+  {
+   "titulo": "Subvenciones de la Delegación de Cultura",
+   "inicio": "2026-12-15",
+   "entidad": "Ayuntamiento – Delegación de Cultura y Patrimonio Histórico",
+   "fuente": "ayuntamiento",
+   "url": "https://cultura.cordoba.es/agenda-cultural/subvenciones-a-entidades-sin-animo-de-lucro-para-proyectos-vinculados-a-la-capitalidad-mediterranea-de-la-cultura-y-el-dialogo-de-2027-de-la-delegacion-de-cultura-y-patrimonio-historico",
+   "fin": "2027-01-11",
+   "categoria": "Otros",
+   "imagen": "https://cultura.cordoba.es/agenda-cultural/subvenciones-a-entidades-sin-animo-de-lucro-para-proyectos-vinculados-a-la-capitalidad-mediterranea-de-la-cultura-y-el-dialogo-de-2027-de-la-delegacion-de-cultura-y-patrimonio-historico/@@images/image/preview",
+   "es_periodo": true,
+   "infantil": false,
+   "id": "afcf343b2a80"
   },
   {
    "titulo": "CHRISTMAS EVE IN MILLER’S POINT",
@@ -210,9 +247,14 @@
    "lugar": "Sede de la Filmoteca de Andalucía en Córdoba",
    "direccion": "Calle Medina y Corella, 5",
    "categoria": "Cine",
+   "etiquetas": [
+    "Precio 0,90€"
+   ],
    "imagen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/sites/default/files/styles/large/public/2026-11/7d99d3eef81ba83862c0dd88450230bb60a31d1331d61fb27126d3275c4e19f0_0.jpg.webp?itok=zDLIXGH3",
    "descripcion": "Tyler Taormina. EE.UU. 2024. 106 min. Color. v.o.s.e.",
    "es_periodo": false,
+   "gratis": false,
+   "infantil": false,
    "id": "e0f5b3fffda0"
   },
   {
@@ -231,6 +273,7 @@
    "imagen": "https://teatrocordoba.es/wp-content/uploads/2026/12/logo-ayuntamiento-cordoba-capitalidad-2027.png",
    "descripcion": "Presentación Oficial · 16 de diciembre. Presentación Oficial de Córdoba, Capital Mediterránea de la Cultura y el Diálogo 2027 — Miércoles, 16 de diciembre de 2026. 12:00 horas — Concierto de Cámara (estreno mundial) “Averroes, entre Córdoba y Marrakech” , de Santiago Báez…",
    "es_periodo": false,
+   "infantil": false,
    "id": "f30e8c094d80"
   },
   {
@@ -245,6 +288,8 @@
    "imagen": "https://eventos.uco.es/_files/_event/_163753/_header_img/_248395.jpe",
    "descripcion": "Guión y dirección a cargo de Bartolomé Olivares, coordinacaión de José Manuel Recio Espejo, bajo la promoción y colaboración del Aula “Nicolay Masyuk” y Fundación España-Ucrania de la Universidad de Córdoba, la Asociación de ucranianos en Córdoba y UCOdigital. Entrada libre…",
    "es_periodo": false,
+   "gratis": true,
+   "infantil": false,
    "id": "d1be275eaaab"
   },
   {
@@ -259,6 +304,7 @@
    "imagen": "https://eventos.uco.es/_files/_event/_164541/_header_img/_249710.jpe",
    "descripcion": "La Facultad de Filosofía y Letras acogerá el próximo miércoles 16 de diciembre una sesión especial de cinefórum en la que se presentará Los Olvidados, un nuevo podcast sobre cine que comenzará su andadura con un episodio dedicado al cineasta Brian De Palma. Juan Caflos Coronel…",
    "es_periodo": false,
+   "infantil": false,
    "id": "14e171392c0e"
   },
   {
@@ -270,9 +316,14 @@
    "lugar": "Sede de la Filmoteca de Andalucía en Córdoba",
    "direccion": "Calle Medina y Corella, 5",
    "categoria": "Cine",
+   "etiquetas": [
+    "Precio 0,90€"
+   ],
    "imagen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/sites/default/files/styles/large/public/2026-11/ba3db7_6f2172a45da0447b84a168f01273fb8b~mv2.jpg.webp?itok=VGc6ACsN",
    "descripcion": "Elías Pérez. España. 2026. 70 min. Color y ByN. v.o.e.",
    "es_periodo": false,
+   "gratis": false,
+   "infantil": false,
    "id": "fc0e97257b06"
   },
   {
@@ -284,9 +335,14 @@
    "lugar": "Sede de la Filmoteca de Andalucía en Córdoba",
    "direccion": "Calle Medina y Corella, 5",
    "categoria": "Cine",
+   "etiquetas": [
+    "Precio 0,90€"
+   ],
    "imagen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/sites/default/files/styles/large/public/2026-11/Todos%20nos%20llamamos%20Ali%20%281%29.jpg.webp?itok=qdIxSB2s",
    "descripcion": "Rainer Werner Fassbinder. Alemania del Oeste. 1974. 93 min. Color. v.o.s.e.",
    "es_periodo": false,
+   "gratis": false,
+   "infantil": false,
    "id": "1fdfc229b62e"
   },
   {
@@ -298,9 +354,14 @@
    "lugar": "Sede de la Filmoteca de Andalucía en Córdoba",
    "direccion": "Calle Medina y Corella, 5",
    "categoria": "Cine",
+   "etiquetas": [
+    "Precio 0,90€"
+   ],
    "imagen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/sites/default/files/styles/large/public/2026-11/Cartel_La%20casa%20de%20vecinas_VF_page-0001%20%281%29.jpg.webp?itok=A0x4sZc3",
    "descripcion": "Laura Coca Cuadrado. España. 2026. 62 min. Color. v.o.e.",
    "es_periodo": false,
+   "gratis": false,
+   "infantil": false,
    "id": "825462966b93"
   },
   {
@@ -314,6 +375,7 @@
    "imagen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/sites/default/files/styles/large/public/external_images/En%2520tierra%2520CL%2520C%25C3%25B3rdobarrss.jpg.webp?itok=liKMeEgB",
    "descripcion": "#clublecturatextosdramaticos en colaboración con la Escuela Superior de Arte Dramático (ESAD) de Córdoba, coordinado por la especialista en literatura dramática Chelo Ansino. En esta sesión se comenta la obra En tierra extraña, de Juan Carlos Rubio.",
    "es_periodo": false,
+   "infantil": false,
    "id": "c6685336e5f3"
   },
   {
@@ -329,6 +391,7 @@
    "imagen": "https://eventos.uco.es/_files/_event/_164546/_header_img/_249714.jpe",
    "descripcion": "La Biblioteca Provincial de Córdoba acoge, del 17 de diciembre de 2026 al 9 de enero de 2027, la exposición de astrofotografía «El universo que aún podemos salvar», una muestra que invita a contemplar la belleza del cosmos y a reflexionar sobre la necesidad de proteger nuestros…",
    "es_periodo": true,
+   "infantil": false,
    "id": "dc1ef0811869"
   },
   {
@@ -341,6 +404,7 @@
    "categoria": "Flamenco",
    "imagen": "https://cultura.cordoba.es/agenda-cultural/navidad-flamenca-1/@@images/image/preview",
    "es_periodo": true,
+   "infantil": false,
    "id": "3536a492bf37"
   },
   {
@@ -352,9 +416,14 @@
    "lugar": "Sede de la Filmoteca de Andalucía en Córdoba",
    "direccion": "Calle Medina y Corella, 5",
    "categoria": "Cine",
+   "etiquetas": [
+    "Gratis"
+   ],
    "imagen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/sites/default/files/styles/large/public/2026-09/Carlos%20Villar%C3%ADas%20-%2007.jpg.webp?itok=GSm9Vbkk",
    "descripcion": "17 DICIEMBRE JUEVES18:00 h. Carlos Villarías: un cordobés en Hollywood / DRACULA. Tod Browning. EEUU. 1931. 74 min. ByN. v.o.s..e.Charla coloquio sobre Carlos Villarías. Conferencia por Javier Garcia PadillaPosteriormente se proyectará la película 'Drácula' de Tod Browning.",
    "es_periodo": false,
+   "gratis": true,
+   "infantil": false,
    "id": "40b46a0eaad8"
   },
   {
@@ -373,6 +442,7 @@
    "imagen": "https://teatrocordoba.es/wp-content/uploads/2026/07/concierto17dic.jpeg",
    "descripcion": "Temporada 2026/2027. 'PROMESA DE ESPERANZA. ORQUESTA DE CÓRDOBA. ABONO 4'",
    "es_periodo": false,
+   "infantil": false,
    "id": "115b3013e3a3"
   },
   {
@@ -384,9 +454,14 @@
    "lugar": "Sede de la Filmoteca de Andalucía en Córdoba",
    "direccion": "Calle Medina y Corella, 5",
    "categoria": "Cine",
+   "etiquetas": [
+    "Precio 0,90€"
+   ],
    "imagen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/sites/default/files/styles/large/public/2026-11/images-original_0.webp?itok=hs-rNTek",
    "descripcion": "Rainer Werner Fassbinder. Alemania del Oeste. 1979. 119 min. Color. v.o.s.e.",
    "es_periodo": false,
+   "gratis": false,
+   "infantil": false,
    "id": "794d7dda3971"
   },
   {
@@ -398,9 +473,14 @@
    "lugar": "Sede de la Filmoteca de Andalucía en Córdoba",
    "direccion": "Calle Medina y Corella, 5",
    "categoria": "Cine",
+   "etiquetas": [
+    "Gratis"
+   ],
    "imagen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/sites/default/files/styles/large/public/2026-09/Carlos%20Villar%C3%ADas%20-%2007.jpg.webp?itok=GSm9Vbkk",
    "descripcion": "18 DICIEMBRE VIERNES17:30 h. Carlos Villarías: un cordobés en Hollywood / DRACULA. George Melford. EEUU. 1931. 104 min. ByN. v.o.e.Charla coloquio sobre Carlos Villarías. Conferencia por Leslie González PalaciosPosteriormente se proyectará la película 'Drácula', de George…",
    "es_periodo": false,
+   "gratis": true,
+   "infantil": false,
    "id": "827f8e9c1545"
   },
   {
@@ -415,7 +495,22 @@
    "imagen": "https://eventos.uco.es/_files/_event/_164544/_header_img/_249712.jpe",
    "descripcion": "La Facultad de Filosofía y Letras despedirá el año con una sesión especial de cine navideño el viernes 18 de diciembre, a las 18:00 horas, en el Aula Magna. La película será \"Algo para recordar\" , dirigida por Nora Ephron. Actividad presentada por Victoria Aranda Arribas y…",
    "es_periodo": false,
+   "infantil": false,
    "id": "181705a6d9bf"
+  },
+  {
+   "titulo": "Una Navidad de Cine en el Distrito Periurbano Este",
+   "inicio": "2026-12-18T18:07",
+   "entidad": "Centros cívicos y distritos (Participa Córdoba)",
+   "fuente": "participa",
+   "url": "https://participa.cordoba.es/actividad/una-navidad-de-cine-en-el-distrito-periurbano-este/",
+   "lugar": "Distrito Periurbano Este",
+   "categoria": "Cine",
+   "imagen": "https://participa.cordoba.es/wp-content/uploads/2026/12/una-navidad-de-cine-distrito-periurbano-este-cordoba-2026.webp",
+   "descripcion": "🎬 Esta Navidad, el Distrito Periurbano Este de Córdoba propone cuatro tardes de cine en familia. Del 18 al 23 de diciembre de 2026 , cada película se proyectará en una sede distinta y todas las sesiones comenzarán a las 17:00 h . Programa de proyecciones Fecha Película Lugar…",
+   "es_periodo": false,
+   "infantil": false,
+   "id": "75195e4c9005"
   },
   {
    "titulo": "Aula de Teatro de la UCO: Representación de tres entremeses de Miguel de Cervantes",
@@ -429,6 +524,7 @@
    "imagen": "https://eventos.uco.es/_files/_event/_164545/_header_img/_249713.jpe",
    "descripcion": "El Aula de Teatro «Rafael Álvarez El Brujo» de la Universidad de Córdoba representará este viernes 18 de diciembre, en el Teatro Cómico Principal, tres entremeses del escritor Miguel de Cervantes: El juez de los divorcios, La guarda cuidadosa y El retablo de las maravillas. Tres…",
    "es_periodo": false,
+   "infantil": false,
    "id": "9831b811f550"
   },
   {
@@ -447,6 +543,7 @@
    "imagen": "https://teatrocordoba.es/wp-content/uploads/2022/01/cartel-la-trini-vertical-web.jpg",
    "descripcion": "La voz que no pide permiso. 30 años de carrera. INDÓMITA es un proyecto artístico y escénico que celebra los 30 años de trayectoria de Trinidad Montero, La Trini, desde una mirada femenina, contemporánea y libre, tomando como punto de partida la música tradicional andaluza…",
    "es_periodo": false,
+   "infantil": false,
    "id": "174f496cfa41"
   },
   {
@@ -458,9 +555,14 @@
    "lugar": "Sede de la Filmoteca de Andalucía en Córdoba",
    "direccion": "Calle Medina y Corella, 5",
    "categoria": "Cine",
+   "etiquetas": [
+    "Precio 0,90€"
+   ],
    "imagen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/sites/default/files/styles/large/public/2026-11/images%20%281%29.jpg.webp?itok=u15dnv_i",
    "descripcion": "Kasia Adamik. Polonia. 2025. 101 min. Color. v.o.s.e.",
    "es_periodo": false,
+   "gratis": false,
+   "infantil": false,
    "id": "a7303bda1976"
   },
   {
@@ -478,6 +580,8 @@
    ],
    "imagen": "https://doc.conciertos.club/doc/c/2026/gansosrosase_20261218.jpg",
    "es_periodo": false,
+   "gratis": false,
+   "infantil": false,
    "id": "d625adfaa731"
   },
   {
@@ -489,9 +593,14 @@
    "lugar": "Patio de Romero de Torres",
    "direccion": "Plaza del Potro, 1",
    "categoria": "Otros",
+   "etiquetas": [
+    "Gratis"
+   ],
    "imagen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/sites/default/files/styles/large/public/2026-12/Screenshot%202026-12-13%20at%2023-46-05%20UNIVERSIDAD%20DE%20C%C3%93RDOBA%20-%20Cartel.%20Visita%20art%C3%ADstica%20al%20patio%20de%20los%20Romero%20de%20Torres.pdf_.png.webp?itok=t4kbPGYZ",
    "descripcion": "Visita artística de la Asociación Cordobesa Arte, Arqueología e Historia con motivo de la apertura extraordinaria del patio casa familiar Romero de Torres en Córdoba y la presencia del socio Juanjo Garlo desarrollando su labor de gestión cultural y pintura en directo en el patio.",
    "es_periodo": false,
+   "gratis": true,
+   "infantil": true,
    "id": "75806ca1e78d"
   },
   {
@@ -503,9 +612,14 @@
    "lugar": "Sede de la Filmoteca de Andalucía en Córdoba",
    "direccion": "Calle Medina y Corella, 5",
    "categoria": "Cine",
+   "etiquetas": [
+    "Precio 0,90€"
+   ],
    "imagen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/sites/default/files/styles/large/public/2026-11/hanna-y-las-navidades-olvidadas-imagen-1-1000x600.jpg.webp?itok=3ysUEzvn",
    "descripcion": "Elena Ruiz. España. 2025. 88 min. Color. v.o.e.",
    "es_periodo": false,
+   "gratis": false,
+   "infantil": false,
    "id": "5bcc013e610d"
   },
   {
@@ -524,6 +638,7 @@
    "imagen": "https://teatrocordoba.es/wp-content/uploads/2026/10/Cartel-Choral-Rock.png",
    "descripcion": "“Choral Rock” es un espectáculo que aúna dos agrupaciones musicales cordobesas, el Coro Brouwer y el grupo Dirección Prohibida. Se trata de una propuesta que busca unir dos planos totalmente diferentes y alejados en el mundo de la música: por un lado, la música coral, de la mano…",
    "es_periodo": false,
+   "infantil": false,
    "id": "2998ba9ee332"
   },
   {
@@ -542,6 +657,7 @@
    "imagen": "https://teatrocordoba.es/wp-content/uploads/2026/07/GEGANT_MI-ELECCIO╠uN-4_Pou-12-de-13-copia.jpg",
    "descripcion": "Directamente desde el West End de Londres. Ganadora de 3 premios Olivier 2025, incluido el de Mejor Espectáculo. La obra teatral que está generando más debate en todas partes. Sinopsis Verano de 1983. El famoso escritor inglés Roald Dahl revisa las pruebas de su último libro…",
    "es_periodo": false,
+   "infantil": false,
    "id": "c7acff641303"
   },
   {
@@ -559,6 +675,8 @@
    ],
    "imagen": "https://doc.conciertos.club/doc/c/2026/elcantepor_20261219.jpg",
    "es_periodo": false,
+   "gratis": false,
+   "infantil": false,
    "id": "84c95c6b74c9"
   },
   {
@@ -570,9 +688,14 @@
    "lugar": "Sede de la Filmoteca de Andalucía en Córdoba",
    "direccion": "Calle Medina y Corella, 5",
    "categoria": "Cine",
+   "etiquetas": [
+    "Precio 0,90€"
+   ],
    "imagen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/sites/default/files/styles/large/public/2026-11/card_0_3_550x310.webp?itok=l4Dp_SS7",
    "descripcion": "Anders Thomas Jensen. Dinamarca. 2025. 116 min. Color. v.o.s.e.",
    "es_periodo": false,
+   "gratis": false,
+   "infantil": false,
    "id": "8c530c8c047c"
   },
   {
@@ -590,6 +713,8 @@
    ],
    "imagen": "https://doc.conciertos.club/doc/c/2026/conciertol_20261219.jpg",
    "es_periodo": false,
+   "gratis": false,
+   "infantil": false,
    "id": "64d21b64af3d"
   },
   {
@@ -602,9 +727,14 @@
    "lugar": "Enclave Arqueológico de Ategua",
    "direccion": "Carretera provincial 271 de Teba, P.K. 6.300",
    "categoria": "Otros",
+   "etiquetas": [
+    "Gratis"
+   ],
    "imagen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/sites/default/files/styles/large/public/2026-12/navidea_2026_20_%2027_ategua.jpeg.webp?itok=iBZJioR3",
    "descripcion": "El Enclave Arqueológico de Ategua participa en la programación de Navidea 2026 con la actividad \"Ategua, lo que la tierra esconde\", una propuesta dirigida al público familiar que combina una visita guiada por el yacimiento con una actividad didáctica para los más pequeños (4 a…",
    "es_periodo": true,
+   "gratis": true,
+   "infantil": true,
    "id": "c488de663063"
   },
   {
@@ -619,6 +749,8 @@
    "imagen": "https://eventos.uco.es/_files/_event/_164539/_header_img/_249707.jpe",
    "descripcion": "La Orquesta de Plectro de Córdoba celebrará su 60.º aniversario con un concierto especial de Navidad que tendrá lugar el próximo 20 de diciembre de 2026, en la Iglesia de San Francisco de Córdoba. El concierto contará con entrada libre hasta completar aforo. Una oportunidad para…",
    "es_periodo": false,
+   "gratis": true,
+   "infantil": false,
    "id": "10dd96147d50"
   },
   {
@@ -632,6 +764,7 @@
    "imagen": "https://www.cinecercano.com/wp-content/uploads/2026/11/01774351762303-scaled-e1796030911554.jpg",
    "descripcion": "Continuamos nuestras proyecciones con una comedia que, a través del humor y las situaciones familiares más inesperadas, nos invita a reflexionar sobre los prejuicios culturales, la educación y las distintas maneras de entender las relaciones familiares. El próximo domingo 20 de…",
    "es_periodo": false,
+   "infantil": true,
    "id": "2566489d762a"
   },
   {
@@ -649,7 +782,22 @@
    "imagen": "https://teatrocordoba.es/wp-content/uploads/2026/10/GT2.jpg",
    "descripcion": "El Ballet Clásico de Maruja Caracuel actuará en el Teatro Góngora a beneficio de Manos Unidas, la Asociación de la Iglesia católica en España para la ayuda, promoción y desarrollo de los países en vías de desarrollo. Es, a su vez, una Organización No Gubernamental para el…",
    "es_periodo": false,
+   "infantil": false,
    "id": "31328802afdf"
+  },
+  {
+   "titulo": "Cine Fórum: La Navidad en el Cine",
+   "inicio": "2026-12-21T18:00",
+   "entidad": "Centros cívicos y distritos (Participa Córdoba)",
+   "fuente": "participa",
+   "url": "https://participa.cordoba.es/actividad/cine-forum-la-navidad-en-el-cine/",
+   "lugar": "CCM Norte",
+   "categoria": "Cine",
+   "imagen": "https://participa.cordoba.es/wp-content/uploads/2026/12/cine-forum-la-navidad-en-el-cine-distrito-norte-sierra.webp",
+   "descripcion": "El Distrito Norte Sierra te invita a disfrutar de una tarde de cine dedicada a la Navidad, en la que las películas se convierten en protagonistas de un encuentro cultural abierto a todos los públicos. 🎬 Durante la actividad se proyectarán cortometrajes y fragmentos de películas…",
+   "es_periodo": false,
+   "infantil": false,
+   "id": "6b8d26522ad5"
   },
   {
    "titulo": "La revista Impulso Autor en Córdoba",
@@ -660,10 +808,29 @@
    "lugar": "Palacio de Viana",
    "direccion": "Plaza de Don Gome, 2",
    "categoria": "Otros",
+   "etiquetas": [
+    "Gratis"
+   ],
    "imagen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/sites/default/files/styles/large/public/2026-10/WhatsApp%20Image%202026-10-07%20at%2011.46.32.jpeg.webp?itok=B_eLbvuM",
    "descripcion": "LA REVISTA IMPULSO AUTOR EN CÓRDOBA22 de diciembre de 2026 · CórdobaLa Revista Cultural Impulso Autor llega a la ciudad de Córdoba con un encuentro literario y cultural de carácter especial, de la mano de su mentor literario y ponente, Aaron Henriques, quien será el encargado de…",
    "es_periodo": false,
+   "gratis": true,
+   "infantil": false,
    "id": "d00ad74dc5b8"
+  },
+  {
+   "titulo": "Cartero Real en el Parque Figueroa",
+   "inicio": "2026-12-22T17:30",
+   "entidad": "Centros cívicos y distritos (Participa Córdoba)",
+   "fuente": "participa",
+   "url": "https://participa.cordoba.es/actividad/cartero-real-en-el-parque-figueroa/",
+   "lugar": "IES López Neyra",
+   "categoria": "Familiar",
+   "imagen": "https://participa.cordoba.es/wp-content/uploads/2026/12/cartero-real-parque-figueroa-distrito-noroeste.webp",
+   "descripcion": "El Distrito Noroeste de Córdoba se prepara para recibir una de las visitas más mágicas de la Navidad: ¡la llegada del Cartero Real al Parque Figueroa! 👑🎄 Los más pequeños tendrán la oportunidad de entregar sus cartas al Cartero Real con todos sus deseos e ilusiones para estas…",
+   "es_periodo": false,
+   "infantil": true,
+   "id": "f54bb566f742"
   },
   {
    "titulo": "LA BANDA SABINERA",
@@ -680,6 +847,7 @@
    "imagen": "https://teatrocordoba.es/wp-content/uploads/2026/11/banda_sabinera_cordoba_1080x1080.jpg",
    "descripcion": "Concierto de La Banda Sabinera, formación integrada por Antonio García de Diego, Mara Barros, Jaime Asúa, Laura Gómez Palma y Paco Beneyto, músicos que acompañaron a Joaquín Sabina hasta su retirada de los escenarios en 2025. El concierto ofrece un recorrido por el repertorio y…",
    "es_periodo": false,
+   "infantil": false,
    "id": "7435718e13a4"
   },
   {
@@ -698,7 +866,36 @@
    "imagen": "https://teatrocordoba.es/wp-content/uploads/2026/07/Mariola-Cantarero-soprano-Navidad-22-diciembre-26.jpg",
    "descripcion": "Concierto Extraordinario. Temp. 26/27. 'ORQUESTA DE CÓRDOBA. GALA LÍRICA DE NAVIDAD'",
    "es_periodo": false,
+   "infantil": false,
    "id": "19a509ada520"
+  },
+  {
+   "titulo": "Concierto de Gato Ventura en Córdoba",
+   "inicio": "2026-12-23T20:00",
+   "entidad": "Centros cívicos y distritos (Participa Córdoba)",
+   "fuente": "participa",
+   "url": "https://participa.cordoba.es/actividad/concierto-de-gato-ventura-en-cordoba/",
+   "lugar": "Plaza José de la Torre y el Cerro",
+   "categoria": "Música",
+   "imagen": "https://participa.cordoba.es/wp-content/uploads/2026/12/concierto-gato-ventura-cordoba-diciembre-2026.webp",
+   "descripcion": "🎸 Gato Ventura actuará en la plaza José de la Torre y el Cerro. Acércate a la plaza y disfruta de una noche de música en directo. 📅 Fecha y hora · Miércoles 23 de diciembre de 2026 , a las 20:00 h . 📍 Lugar · Plaza José de la Torre y el Cerro , Córdoba. Organizan · Delegación de…",
+   "es_periodo": false,
+   "infantil": false,
+   "id": "637e630db80c"
+  },
+  {
+   "titulo": "Visita de Papá Noel a Paraíso Arenal",
+   "inicio": "2026-12-24T11:00",
+   "entidad": "Centros cívicos y distritos (Participa Córdoba)",
+   "fuente": "participa",
+   "url": "https://participa.cordoba.es/actividad/visita-de-papa-noel-a-paraiso-arenal/",
+   "lugar": "Zona Comercial de Paraíso Arenal",
+   "categoria": "Familiar",
+   "imagen": "https://participa.cordoba.es/wp-content/uploads/2026/12/visita-papa-noel-paraiso-arenal-cordoba.webp",
+   "descripcion": "¡La magia de la Navidad llega a Paraíso Arenal ! 🎅🎄 El próximo 24 de diciembre , Papá Noel hará una parada muy especial en la barriada de Paraíso Arenal para compartir una mañana llena de ilusión, diversión y espíritu navideño con las familias del barrio. 🎁 Los más pequeños…",
+   "es_periodo": false,
+   "infantil": true,
+   "id": "313e0ae69694"
   },
   {
    "titulo": "La nueva generación K-POP, Tributo",
@@ -714,6 +911,8 @@
    ],
    "imagen": "https://www.taquilla.com/data/images/t/70/la-nueva-generacion.jpg",
    "es_periodo": false,
+   "gratis": false,
+   "infantil": false,
    "id": "7a189606f978"
   },
   {
@@ -728,6 +927,7 @@
    "imagen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/sites/default/files/styles/large/public/2026-08/20260714102730_1784017650.0831paco.jpeg.webp?itok=9qKmEjBb",
    "descripcion": "l próximo 28 de diciembre de 2026, Paco Montalvo regresará al Gran Teatro de Córdoba para poner el broche final a una etapa muy especial de su trayectoria. La celebración del 10º aniversario de Alma del violín flamenco.Una década después de estrenar aquella obra en el mismo…",
    "es_periodo": false,
+   "infantil": false,
    "id": "9d62a2fb1e81"
   },
   {
@@ -747,7 +947,36 @@
    "imagen": "https://teatrocordoba.es/wp-content/uploads/2026/07/Storie-1080-x-1920-MONTALVO-DIC2026.jpg",
    "descripcion": "Alma del violín flamenco. El próximo 28 de diciembre de 2026, Paco Montalvo regresará al Gran Teatro de Córdoba para poner el broche final a una etapa muy especial de su trayectoria. La celebración del 10º aniversario de Alma del violín flamenco . Una década después de estrenar…",
    "es_periodo": false,
+   "infantil": false,
    "id": "6606f2c5e666"
+  },
+  {
+   "titulo": "Magic Comic con el Mago Alúa en el Distrito Norte Sierra",
+   "inicio": "2026-12-29T11:30",
+   "entidad": "Centros cívicos y distritos (Participa Córdoba)",
+   "fuente": "participa",
+   "url": "https://participa.cordoba.es/actividad/magic-comic-con-el-mago-alua-en-el-distrito-norte-sierra/",
+   "lugar": "Centro Cívico Norte",
+   "categoria": "Teatro y danza",
+   "imagen": "https://participa.cordoba.es/wp-content/uploads/2026/12/magic-comic-mago-alua-distrito-norte-sierra-cordoba-2026.webp",
+   "descripcion": "El Mago Alúa trae al Distrito Norte Sierra Magic Comic , un espectáculo familiar que combina trucos de magia, humor y sorpresas. 🪄 El público también tendrá su papel en una mañana pensada para reírse y dejarse sorprender en familia. 📅 Fecha y hora · Martes 29 de diciembre de…",
+   "es_periodo": false,
+   "infantil": true,
+   "id": "31c07f66b431"
+  },
+  {
+   "titulo": "Concierto de Càirdean en El Naranjo",
+   "inicio": "2026-12-29T19:00",
+   "entidad": "Centros cívicos y distritos (Participa Córdoba)",
+   "fuente": "participa",
+   "url": "https://participa.cordoba.es/actividad/concierto-de-cairdean-en-el-naranjo/",
+   "lugar": "Casa de la Convivencia del CCM El Naranjo",
+   "categoria": "Música",
+   "imagen": "https://participa.cordoba.es/wp-content/uploads/2026/12/concierto-cairdean-el-naranjo-cordoba-2026.webp",
+   "descripcion": "🎶 El grupo Càirdean actuará en la Casa de la Convivencia . Acércate al Centro Cívico de El Naranjo para disfrutar de una tarde de música en directo en el barrio. 📅 Fecha y hora · Martes 29 de diciembre de 2026 , a las 19:00 h . 📍 Lugar · Casa de la Convivencia del CCM El Naranjo…",
+   "es_periodo": false,
+   "infantil": false,
+   "id": "797c08a7cd0e"
   },
   {
    "titulo": "CONCIERTO SINFÓNICO ORQUESTA FUNDACIÓN BARENBOIM-SAID",
@@ -765,21 +994,8 @@
    "imagen": "https://teatrocordoba.es/wp-content/uploads/2026/07/c-Andrej-Grilc-02872-2048x1365-1.jpg",
    "descripcion": "Dirección musical: Maxim Emelyanychev. La Orquesta Fundación Barenboim-Said bajo la batuta del director ruso Maxim Emelyanychev, una de las figuras más destacadas de su generación en el panorama internacional, celebra con este concierto su debut en Córdoba. El repertorio del…",
    "es_periodo": false,
+   "infantil": false,
    "id": "895e0a6a7441"
-  },
-  {
-   "titulo": "Concierto Sinfónico de la Orquesta Fundación Baremboim-Said",
-   "inicio": "2026-12-30T19:30",
-   "entidad": "Gran Teatro de Córdoba",
-   "fuente": "junta",
-   "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/concierto-sinfonico-de-la-orquesta-fundacion-baremboim-said",
-   "lugar": "Gran Teatro de Córdoba",
-   "direccion": "Avenida del Gran Capitán, 3",
-   "categoria": "Teatro y danza",
-   "imagen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/sites/default/files/styles/large/public/2026-08/20260715165833_1784127513.9312baremboi.jpg.webp?itok=Eyex14fM",
-   "descripcion": "La Orquesta Fundación Barenboim-Said bajo la batuta del director ruso Maxim Emelyanychev, una de las figuras más destacadas de su generación en el panorama internacional, celebra con este concierto su debut en Córdoba. El repertorio del concierto estará dedicado a cuatro grandes…",
-   "es_periodo": false,
-   "id": "d77a88d554ed"
   },
   {
    "titulo": "CONCIERTO DE AÑO NUEVO",
@@ -799,6 +1015,7 @@
    "imagen": "https://teatrocordoba.es/wp-content/uploads/2026/07/Ano-Nuevo-Natalia-Labourdette-scaled.jpg",
    "descripcion": "Temporada 2026/2027. 'CONCIERTO DE AÑO NUEVO'",
    "es_periodo": true,
+   "infantil": false,
    "id": "439fd1ddd343"
   },
   {
@@ -816,6 +1033,7 @@
    "imagen": "https://teatrocordoba.es/wp-content/uploads/2026/11/Maky.jpg",
    "descripcion": "Un espectáculo de cine. Macarena Gómez ( Maky Popping), Michael (Mikel Hennet), Pablo Salinas ( piano), Alba G.Sinoga (Cornie y Cascanueces) Joven Ballet de Córdoba: Lola Ming, Alba Gómez, Jimena Mangas, Alba de Sotomayor, Daniela Bellido,Silvia Rodríguez, Laura Ruz y Adriana…",
    "es_periodo": false,
+   "infantil": false,
    "id": "36ff6accf592"
   },
   {
@@ -834,6 +1052,7 @@
    "imagen": "https://teatrocordoba.es/wp-content/uploads/2026/11/Cascanueces_Cordoba_post_1080x1080_con-texto.jpg",
    "descripcion": "Ballet Clásico Internacional. Música: P. Tchaikovsky Coreografía: M. Petipá (versión A. Sharáev) Director General: Andrey Sharaev",
    "es_periodo": false,
+   "infantil": false,
    "id": "56587bd56d9a"
   },
   {
@@ -853,6 +1072,7 @@
    "imagen": "https://teatrocordoba.es/wp-content/uploads/2026/11/yerma.webp",
    "descripcion": "De Federico García Lorca. Versión y dirección: Eduardo Vasco. El Gran Teatro de Córdoba abre su programación teatral de 2027 sumándose a la efeméride de los 100 años de la generación del 27 y homenajeando a Federico García Lorca (1898-1936), una de las voces más relevantes de…",
    "es_periodo": false,
+   "infantil": false,
    "id": "d10ecfafa5c0"
   },
   {
@@ -870,6 +1090,8 @@
    ],
    "imagen": "https://doc.conciertos.club/doc/c/2027/memocracia_20270109.jpg",
    "es_periodo": false,
+   "gratis": false,
+   "infantil": false,
    "id": "ffc21df5ae29"
   },
   {
@@ -886,6 +1108,8 @@
    ],
    "imagen": "https://www.taquilla.com/data/images/t/a0/de-simba-a-kiara-el-tributo-a-el-rey-leon.jpg",
    "es_periodo": false,
+   "gratis": false,
+   "infantil": false,
    "id": "d69f32d18441"
   },
   {
@@ -902,6 +1126,8 @@
     "Desde 8€"
    ],
    "es_periodo": false,
+   "gratis": false,
+   "infantil": false,
    "id": "3d3a9d4e9e42"
   },
   {
@@ -919,6 +1145,7 @@
    "imagen": "https://teatrocordoba.es/wp-content/uploads/2026/07/Abono-5.jpg",
    "descripcion": "Temporada 2026/2027. 'A CIELO ABIERTO. ORQUESTA DE CÓRDOBA. ABONO 5'",
    "es_periodo": false,
+   "infantil": false,
    "id": "5560ed2f2f88"
   },
   {
@@ -938,6 +1165,7 @@
    "imagen": "https://teatrocordoba.es/wp-content/uploads/2026/11/mejor_no_decirlo.jpg",
    "descripcion": "De Salomé Lelouch. Con Imanol Arias y María Barranco. Imanol Arias y María Barranco protagonizan el estreno de la comedia ‘Mejor no decirlo’ de Salomé Lelouch, con dirección de Claudio Tolcachir y producción general de Pablo Kompel, 11 T’AI Creaciones y Pentación Espectáculos…",
    "es_periodo": true,
+   "infantil": false,
    "id": "0b8d3e02a578"
   },
   {
@@ -954,6 +1182,7 @@
    ],
    "imagen": "https://doc.conciertos.club/doc/c/2027/festivalpart_20270115.jpg",
    "es_periodo": false,
+   "infantil": false,
    "id": "5adc389e1e08"
   },
   {
@@ -972,6 +1201,7 @@
    "imagen": "https://teatrocordoba.es/wp-content/uploads/2026/09/img171-scaled.jpg",
    "descripcion": "Butaca Familiar. \"Vamos al teatro\". Por la compañía Escena Trece En una calurosa tarde de verano, el viejo perro de Don Quijote languidece encerrado en la bodega. Un joven zorro acompañado por su fiel amiga La señora corneja lo visitan periódicamente, y para hacerle más…",
    "es_periodo": false,
+   "infantil": true,
    "id": "d85a0a5f4af5"
   },
   {
@@ -989,6 +1219,8 @@
    ],
    "imagen": "https://doc.conciertos.club/doc/c/2027/labellayla_20270117.jpg",
    "es_periodo": false,
+   "gratis": false,
+   "infantil": false,
    "id": "c56c3c1810be"
   },
   {
@@ -1006,6 +1238,8 @@
    ],
    "imagen": "https://doc.conciertos.club/doc/c/2027/benitokame_20270122.jpg",
    "es_periodo": false,
+   "gratis": false,
+   "infantil": false,
    "id": "07c1cb38a92f"
   },
   {
@@ -1023,6 +1257,8 @@
    ],
    "imagen": "https://doc.conciertos.club/doc/c/2027/festivalin_20270122.jpg",
    "es_periodo": false,
+   "gratis": false,
+   "infantil": false,
    "id": "8e7184e4f5b7"
   },
   {
@@ -1040,6 +1276,8 @@
    ],
    "imagen": "https://doc.conciertos.club/doc/c/2027/corayako_20270123.jpg",
    "es_periodo": false,
+   "gratis": false,
+   "infantil": false,
    "id": "3e129ac3c37a"
   },
   {
@@ -1057,6 +1295,8 @@
    ],
    "imagen": "https://conciertos.club/doc/a/2017/a_loszigarros.jpg",
    "es_periodo": false,
+   "gratis": false,
+   "infantil": false,
    "id": "9bb1fbbf5105"
   },
   {
@@ -1075,6 +1315,7 @@
    "imagen": "https://teatrocordoba.es/wp-content/uploads/2026/11/la_redencion.jpg",
    "descripcion": "Autora, directora y productora: Ana Merino. La humanidad está a punto de acabar con la naturaleza y, en una central de tratamiento de residuos frente al océano pestilente, dos mujeres y tres hombres se enfrentan a sus deseos y a sus miedos. En esa suerte de exilio, donde hasta…",
    "es_periodo": false,
+   "infantil": false,
    "id": "af8afae6a1b5"
   },
   {
@@ -1092,6 +1333,8 @@
    ],
    "imagen": "https://conciertos.club/doc/a/2026/a_inigoquintero.jpg",
    "es_periodo": false,
+   "gratis": false,
+   "infantil": false,
    "id": "8d55ead6a5b7"
   },
   {
@@ -1109,6 +1352,8 @@
    ],
    "imagen": "https://doc.conciertos.club/doc/c/2027/moshbilbaoku_20270204.jpg",
    "es_periodo": false,
+   "gratis": false,
+   "infantil": false,
    "id": "c88988e421ee"
   },
   {
@@ -1129,6 +1374,7 @@
    "imagen": "https://teatrocordoba.es/wp-content/uploads/2026/11/img46-scaled.jpg",
    "descripcion": "Góngora y el 27: un diálogo escénico entre siglos. Cuatro siglos después, la palabra de Luis de Góngora conserva intacta su capacidad de sorprender y deslumbrar. Lengua de luz nace de esa vigencia y del diálogo que su poesía estableció, tres siglos más tarde, con la Generación…",
    "es_periodo": false,
+   "infantil": false,
    "id": "a6f2e81f0e87"
   },
   {
@@ -1145,6 +1391,7 @@
    ],
    "imagen": "https://conciertos.club/doc/a/2023/a_linkolnpark.jpg",
    "es_periodo": false,
+   "infantil": false,
    "id": "08aa5cb221a0"
   },
   {
@@ -1161,6 +1408,7 @@
    ],
    "imagen": "https://doc.conciertos.club/doc/c/2026/poster-1795726005.jpg",
    "es_periodo": false,
+   "infantil": false,
    "id": "6441ecf1c7b7"
   },
   {
@@ -1178,6 +1426,8 @@
    ],
    "imagen": "https://doc.conciertos.club/doc/c/2027/cantajuegosb_20270207.jpg",
    "es_periodo": false,
+   "gratis": false,
+   "infantil": false,
    "id": "99015e7317ef"
   },
   {
@@ -1196,6 +1446,7 @@
    "imagen": "https://teatrocordoba.es/wp-content/uploads/2026/09/VIBRA-TO-1-Alta-familiar-1-7-febrero-2027-scaled.jpg",
    "descripcion": "Butaca Familiar. Conciertos familiares y didácticos. Espectáculo vibrante y emotivo que, con la música clásica como hilo conductor, sumerge al espectador, quien también puede participar, en el universo cotidiano de una orquesta sinfónica. Presentadores: Dúo Vibra-tó: Joaquín…",
    "es_periodo": false,
+   "infantil": true,
    "id": "5fdcaf6c0f97"
   },
   {
@@ -1214,6 +1465,7 @@
    "imagen": "https://teatrocordoba.es/wp-content/uploads/2026/11/el_lago_de_los_cisnes-scaled.jpeg",
    "descripcion": "Ballet de Kiev. Música: Piotr Tchaikovsky. BALLET DE KIEV, BAILANDO DESDE EL CORAZÓN Este espectáculo aporta fondos económicos a UNICEF para apoyar su trabajo en la emergencia de UCRANIA. La gira del Ballet de Kiev de 2022 por España quedó marcada en la memoria de todos nosotros…",
    "es_periodo": false,
+   "infantil": false,
    "id": "082449ec80e2"
   },
   {
@@ -1231,6 +1483,8 @@
    ],
    "imagen": "https://applications-media.feverup.com/image/upload/f_auto,w_550,h_550/fever2/plan/photo/b065e57e-31ca-11f1-940d-2a9e9698c145.jpg",
    "es_periodo": false,
+   "gratis": false,
+   "infantil": false,
    "id": "ff826d020847"
   },
   {
@@ -1250,6 +1504,7 @@
    "imagen": "https://teatrocordoba.es/wp-content/uploads/2026/11/cafe_quijano_cartel.jpg",
    "descripcion": "En concierto. Gira Final Miami Tour 2027 Café Quijano es uno de los grupos más singulares y reconocibles de la música española contemporánea. Nacido en León y formado por los hermanos Manuel, Óscar y Raúl Quijano , el trío surgió en 1997 con un estilo propio que mezclaba: el pop…",
    "es_periodo": false,
+   "infantil": false,
    "id": "57b1d72e5f46"
   },
   {
@@ -1269,6 +1524,7 @@
    "imagen": "https://teatrocordoba.es/wp-content/uploads/2026/11/farra.jpg",
    "descripcion": "Teatro, música y circo. Dirección: Lucas Escobedo. ‘Farra’ es una celebración escénica donde el teatro, la música en directo y las artes del circo se funden en una fiesta vibrante y conmovedora. Un homenaje al encuentro, a las ganas de celebrar y a la risa compartida que surge…",
    "es_periodo": false,
+   "infantil": false,
    "id": "5f7fe2538b95"
   },
   {
@@ -1286,6 +1542,8 @@
    ],
    "imagen": "https://doc.conciertos.club/doc/c/2026/el-altar-del-holocausto-en-cordoba20270212.jpg",
    "es_periodo": false,
+   "gratis": false,
+   "infantil": false,
    "id": "17a161e734b6"
   },
   {
@@ -1303,6 +1561,8 @@
    ],
    "imagen": "https://conciertos.club/doc/a/2020/a_ninapolaca.jpg",
    "es_periodo": false,
+   "gratis": false,
+   "infantil": true,
    "id": "59319269d316"
   },
   {
@@ -1322,6 +1582,7 @@
    "imagen": "https://teatrocordoba.es/wp-content/uploads/2026/11/comedia_de_la_olla.jpg",
    "descripcion": "De Plauto. Versión: Antonio Prieto. Dirección: Juan Luis Iborra. La avaricia es sin duda uno de los grandes temas universales de los clásicos. En esta ocasión, la adaptación de la inmortal ‘Aulularia’ o ‘La Comedia de la Olla’ de Plauto nos sumerge a través del enredo en una…",
    "es_periodo": false,
+   "infantil": false,
    "id": "4c30a18fc63c"
   },
   {
@@ -1339,6 +1600,8 @@
    ],
    "imagen": "https://doc.conciertos.club/doc/c/2027/clearwatercr_20270213.jpg",
    "es_periodo": false,
+   "gratis": false,
+   "infantil": false,
    "id": "d84d0f0b2a34"
   },
   {
@@ -1356,6 +1619,8 @@
    ],
    "imagen": "https://doc.conciertos.club/doc/c/2027/drugos_20270122.jpg",
    "es_periodo": false,
+   "gratis": false,
+   "infantil": false,
    "id": "e4c1f7914fa7"
   },
   {
@@ -1372,6 +1637,7 @@
    ],
    "imagen": "https://conciertos.club/doc/a/2017/a_funambulista.jpg",
    "es_periodo": false,
+   "infantil": false,
    "id": "81414bb9eed0"
   },
   {
@@ -1389,6 +1655,8 @@
    ],
    "imagen": "https://doc.conciertos.club/doc/c/2027/lospecadores_20270213.jpg",
    "es_periodo": false,
+   "gratis": false,
+   "infantil": false,
    "id": "f9148257b5e4"
   },
   {
@@ -1406,6 +1674,8 @@
    ],
    "imagen": "https://doc.conciertos.club/doc/c/2027/losenemigo_20270116.jpg",
    "es_periodo": false,
+   "gratis": false,
+   "infantil": false,
    "id": "6e87c7b6e913"
   },
   {
@@ -1424,6 +1694,7 @@
    "imagen": "https://teatrocordoba.es/wp-content/uploads/2026/09/2025-001-EL-BOSQUE-DE-COCO-039-copia.jpg",
    "descripcion": "Butaca Familiar. \"Vamos al teatro\". Por la compañía La Buena Compañía El bosque de Coco surge de la necesidad de abordar un tema de suma actualidad e importancia como es la salud mental infantil, fundamental para el desarrollo y bienestar general de los niños/as y jóvenes. Desde…",
    "es_periodo": false,
+   "infantil": true,
    "id": "7c2c0743f874"
   },
   {
@@ -1441,6 +1712,8 @@
    ],
    "imagen": "https://doc.conciertos.club/doc/c/2027/clearwater_20270214.jpg",
    "es_periodo": false,
+   "gratis": false,
+   "infantil": false,
    "id": "3acc8e4007db"
   },
   {
@@ -1462,6 +1735,7 @@
    "imagen": "https://teatrocordoba.es/wp-content/uploads/2026/11/gala_zarzuela_cartel.jpg",
    "descripcion": "Ainhoa Arteta y José Bros · Orquesta de Córdoba. El Gran Teatro de Córdoba acoge una noche inolvidable dedicada al género lírico español por excelencia con la Gala de Zarzuela , protagonizada por dos de las figuras más aclamadas y de mayor proyección internacional de nuestro…",
    "es_periodo": false,
+   "infantil": false,
    "id": "c69d651d482e"
   },
   {
@@ -1479,6 +1753,8 @@
    ],
    "imagen": "https://doc.conciertos.club/doc/c/2027/markyramoneu_20270219.jpg",
    "es_periodo": false,
+   "gratis": false,
+   "infantil": false,
    "id": "4810dd8aea92"
   },
   {
@@ -1495,6 +1771,8 @@
     "Desde 12€"
    ],
    "es_periodo": false,
+   "gratis": false,
+   "infantil": false,
    "id": "989674f92d9b"
   },
   {
@@ -1512,6 +1790,8 @@
    ],
    "imagen": "https://doc.conciertos.club/doc/c/2027/blancalaalme_20270219.jpg",
    "es_periodo": false,
+   "gratis": false,
+   "infantil": false,
    "id": "ef1af7f6a663"
   },
   {
@@ -1528,6 +1808,7 @@
    ],
    "imagen": "https://conciertos.club/doc/a/2017/a_elchojin.jpg",
    "es_periodo": false,
+   "infantil": false,
    "id": "f13853a8df08"
   },
   {
@@ -1545,6 +1826,7 @@
    "imagen": "https://teatrocordoba.es/wp-content/uploads/2026/11/ya_suena_semana_santa_destacada.png",
    "descripcion": "Banda CCTT Tres Caídas de Triana · Banda CCTT Rosario de Cádiz. El Gran Teatro de Córdoba acoge el II Certamen ‘Ya suena a Semana Santa’ , un encuentro musical de primer nivel que reúne a dos de las formaciones más prestigiosas, laureadas y aclamadas del panorama cofrade…",
    "es_periodo": false,
+   "infantil": false,
    "id": "dee0e52e38fc"
   },
   {
@@ -1561,6 +1843,7 @@
    ],
    "imagen": "https://doc.conciertos.club/doc/c/2027/naomisantos_20270220.jpg",
    "es_periodo": false,
+   "infantil": false,
    "id": "19081cd0c0e7"
   },
   {
@@ -1578,7 +1861,25 @@
    ],
    "imagen": "https://doc.conciertos.club/doc/c/2027/lacenicienta_20270221.jpg",
    "es_periodo": false,
+   "gratis": false,
+   "infantil": false,
    "id": "c08cbb36df8c"
+  },
+  {
+   "titulo": "El fuego en la nieve",
+   "inicio": "2027-02-25",
+   "entidad": "Gran Teatro de Córdoba",
+   "fuente": "junta",
+   "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/el-fuego-en-la-nieve",
+   "fin": "2027-02-26",
+   "lugar": "Gran Teatro de Córdoba",
+   "direccion": "Avenida del Gran Capitán, 3",
+   "categoria": "Teatro y danza",
+   "imagen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/sites/default/files/styles/large/public/2026-12/fuego_nieve.jpg.webp?itok=CrQ7uyEL",
+   "descripcion": "6º CONCIERTO TEMPORADA ABONO 26-27date_range25 - 26 febrero 2027roomGRAN TEATRO DE CÓRDOBADescripciónEL FUEGO EN LA NIEVE",
+   "es_periodo": true,
+   "infantil": false,
+   "id": "d6d6138f71d7"
   },
   {
    "titulo": "BALEIA BALEIA BALEIA & MIKE SUN",
@@ -1595,6 +1896,8 @@
    ],
    "imagen": "https://doc.conciertos.club/doc/c/2027/moshbaleiaba_20270225.jpg",
    "es_periodo": false,
+   "gratis": false,
+   "infantil": false,
    "id": "6b19983bfab4"
   },
   {
@@ -1613,6 +1916,7 @@
    "imagen": "https://teatrocordoba.es/wp-content/uploads/2026/07/Anabel-Castillo.jpg",
    "descripcion": "Temporada 2026/2027. 'EL FUEGO EN LA NIEVE. ORQUESTA DE CÓRDOBA. ABONO 6'",
    "es_periodo": true,
+   "infantil": false,
    "id": "dc8302cd29ff"
   },
   {
@@ -1633,6 +1937,7 @@
    "imagen": "https://teatrocordoba.es/wp-content/uploads/2026/11/tres-scaled.jpg",
    "descripcion": "ESTRENO. Ciclo Andaluces de Ahora Tres amigas de la infancia que rondan los cincuenta se reúnen después de décadas sin verse. Tras ponerse al día entre risas y confidencias, descubren que a todas les falta un gran deseo por cumplir: ser madres antes de que el reloj biológico se…",
    "es_periodo": true,
+   "infantil": false,
    "id": "00e7780a86c7"
   },
   {
@@ -1652,6 +1957,7 @@
    "imagen": "https://teatrocordoba.es/wp-content/uploads/2026/11/rafael_de_leon-scaled.jpg",
    "descripcion": "Una inmersión teatral y musical en el alma del poeta. Ciclo Andaluces de Ahora ‘Rafael de León. El otro del 27’ no es solo el título de este espectáculo; es una justa reclamación histórica y artística. Durante décadas, la inmensa sombra de su éxito como letrista y autor de las…",
    "es_periodo": false,
+   "infantil": false,
    "id": "98cab322430c"
   },
   {
@@ -1669,6 +1975,8 @@
    ],
    "imagen": "https://doc.conciertos.club/doc/c/2027/deaceroant_20270227.jpg",
    "es_periodo": false,
+   "gratis": false,
+   "infantil": false,
    "id": "919664087cfb"
   },
   {
@@ -1686,6 +1994,8 @@
    ],
    "imagen": "https://doc.conciertos.club/doc/c/2026/P0cnaZsLWAjj20270227.jpg",
    "es_periodo": false,
+   "gratis": false,
+   "infantil": false,
    "id": "0375b32a6289"
   },
   {
@@ -1703,6 +2013,8 @@
    ],
    "imagen": "https://doc.conciertos.club/doc/c/2027/moshjohnnyma_20270304.jpg",
    "es_periodo": false,
+   "gratis": false,
+   "infantil": false,
    "id": "f30b4962dc60"
   },
   {
@@ -1720,6 +2032,7 @@
    "imagen": "https://teatrocordoba.es/wp-content/uploads/2026/07/Salvador-Vazquez-scaled.jpg",
    "descripcion": "Temporada 2026/2027. '...Y NADA VOLVERÁ A SER IGUAL. ORQUESTA DE CÓRDOBA. ABONO 7'",
    "es_periodo": false,
+   "infantil": false,
    "id": "55a878d7347b"
   },
   {
@@ -1736,6 +2049,7 @@
    ],
    "imagen": "https://doc.conciertos.club/doc/c/2027/americanrock_20270305.jpg",
    "es_periodo": false,
+   "infantil": false,
    "id": "bb403532ed01"
   },
   {
@@ -1756,6 +2070,7 @@
    "imagen": "https://teatrocordoba.es/wp-content/uploads/2026/11/El-diario-de-Ana-Frank-de-Grigori-Frid-_MG_3744-scaled-1.jpg",
    "descripcion": "Mono ópera de Grigori Frid. Soprano: Auxiliadora Toledano. Ciclo Mujer ‘El diario de Ana Frank’, mono ópera del compositor ruso Grigori Frid, transforma las páginas del célebre diario en un conmovedor monólogo musical para una única soprano. A través de 21 escenas de gran…",
    "es_periodo": false,
+   "infantil": false,
    "id": "2a5cd67ae313"
   },
   {
@@ -1773,6 +2088,8 @@
    ],
    "imagen": "https://doc.conciertos.club/doc/c/2027/lapurasangre_20270305.jpg",
    "es_periodo": false,
+   "gratis": false,
+   "infantil": false,
    "id": "0969fc495e58"
   },
   {
@@ -1789,6 +2106,7 @@
    ],
    "imagen": "https://doc.conciertos.club/doc/c/2027/heroeselcu_20270306.jpg",
    "es_periodo": false,
+   "infantil": false,
    "id": "341f9d791d52"
   },
   {
@@ -1808,6 +2126,7 @@
    "imagen": "https://teatrocordoba.es/wp-content/uploads/2026/11/catalina_barcena-scaled.jpg",
    "descripcion": "Ciclo Mujer Madrid, octubre de 1948. Tras once años de exilio, Catalina Bárcena regresa a España, con casi sesenta años y una carrera internacional consolidada. El país y el teatro han cambiado. En el camerino, acompañada por su hija Katia, reaparecen figuras esenciales de su…",
    "es_periodo": false,
+   "infantil": false,
    "id": "8c862a8394e9"
   },
   {
@@ -1825,6 +2144,8 @@
    ],
    "imagen": "https://doc.conciertos.club/doc/c/2027/conciertomar_20270306.jpg",
    "es_periodo": false,
+   "gratis": false,
+   "infantil": false,
    "id": "3553a5b7474c"
   },
   {
@@ -1842,6 +2163,8 @@
    ],
    "imagen": "https://doc.conciertos.club/doc/c/2027/mercedescana_20270311.jpg",
    "es_periodo": false,
+   "gratis": false,
+   "infantil": false,
    "id": "cc50f030badc"
   },
   {
@@ -1859,6 +2182,8 @@
    ],
    "imagen": "https://doc.conciertos.club/doc/c/2027/carrascosore_20270312.jpg",
    "es_periodo": false,
+   "gratis": false,
+   "infantil": false,
    "id": "b7796f3a66bd"
   },
   {
@@ -1876,6 +2201,8 @@
    ],
    "imagen": "https://doc.conciertos.club/doc/c/2027/musictributo_20270312.jpg",
    "es_periodo": false,
+   "gratis": false,
+   "infantil": false,
    "id": "e33aafcaa50f"
   },
   {
@@ -1894,6 +2221,7 @@
    "imagen": "https://teatrocordoba.es/wp-content/uploads/2026/11/dulcinea-scaled.jpg",
    "descripcion": "PALOMA SAN BASILIO. Ciclo Mujer Ser la mujer perfecta, modelo de educación y encanto, dama y señora del más famoso caballero andante de la historia, es un peso que Dulcinea ya no quiere seguir soportando. En un mundo donde los ideales tienen cada vez menos cabida, donde la ética…",
    "es_periodo": false,
+   "infantil": false,
    "id": "6ea3fff73f93"
   },
   {
@@ -1910,6 +2238,7 @@
    ],
    "imagen": "https://doc.conciertos.club/doc/c/2027/laultimafila_20270313.jpg",
    "es_periodo": false,
+   "infantil": false,
    "id": "1e0871df6dd7"
   },
   {
@@ -1928,6 +2257,7 @@
    "imagen": "https://teatrocordoba.es/wp-content/uploads/2026/09/Picture_121_2-BAMBI.jpg",
    "descripcion": "Butaca Familiar. \"Vamos al teatro\". Por la compañía Luna Teatro Danza Bambi es una obra de teatro de títeres y objetos basada en la novela original de Bambi, una vida en el bosque de Félix Salten, una novela lírica y profunda que relata la vida de un joven corzo hasta que se…",
    "es_periodo": false,
+   "infantil": true,
    "id": "ff6a5992d023"
   },
   {
@@ -1945,6 +2275,8 @@
    ],
    "imagen": "https://doc.conciertos.club/doc/c/2027/aladdinunvia_20270314.jpg",
    "es_periodo": false,
+   "gratis": false,
+   "infantil": false,
    "id": "faf76cfb9122"
   },
   {
@@ -1963,6 +2295,7 @@
    "imagen": "https://teatrocordoba.es/wp-content/uploads/2026/07/Abono-8.jpg",
    "descripcion": "Temporada 2026/2027. 'UN ACTO DE AMOR. ORQUESTA DE CÓRDOBA. ABONO 8'",
    "es_periodo": true,
+   "infantil": false,
    "id": "5692d11e29dd"
   },
   {
@@ -1980,6 +2313,8 @@
    ],
    "imagen": "https://conciertos.club/doc/a/2025/a_mescalina.jpg",
    "es_periodo": false,
+   "gratis": false,
+   "infantil": false,
    "id": "48fac932edaa"
   },
   {
@@ -1998,6 +2333,7 @@
    "imagen": "https://teatrocordoba.es/wp-content/uploads/2026/11/el_palermasso_cartel.jpg",
    "descripcion": "De Antonio y Ángel Garrido. Dirección: Julio Fraga. La irreverente hermandad de “El Palermasso” está a punto de afrontar su esperada salida procesional. Pero la mala gestión de la anterior Junta de Gobierno ha dejado a la cofradía dividida entre enfrentamientos, envidias y…",
    "es_periodo": false,
+   "infantil": false,
    "id": "b297980ad3d5"
   },
   {
@@ -2015,6 +2351,8 @@
    ],
    "imagen": "https://doc.conciertos.club/doc/c/2027/moshdoomnoye_20270325.jpg",
    "es_periodo": false,
+   "gratis": false,
+   "infantil": false,
    "id": "137b233d92b0"
   },
   {
@@ -2031,6 +2369,8 @@
     "Desde 20€"
    ],
    "es_periodo": false,
+   "gratis": false,
+   "infantil": false,
    "id": "fa60d74b8af6"
   },
   {
@@ -2048,6 +2388,8 @@
    ],
    "imagen": "https://doc.conciertos.club/doc/c/2026/jimmy-jazz-gasteiz20270129.jpg",
    "es_periodo": false,
+   "gratis": false,
+   "infantil": false,
    "id": "200c9a002334"
   },
   {
@@ -2065,6 +2407,8 @@
    ],
    "imagen": "https://conciertos.club/doc/a/2025/a_santeroylosmuchachos.jpg",
    "es_periodo": false,
+   "gratis": false,
+   "infantil": false,
    "id": "6b4e54bd4c77"
   },
   {
@@ -2081,6 +2425,7 @@
    ],
    "imagen": "https://doc.conciertos.club/doc/c/2027/melodichardr_20270409.jpg",
    "es_periodo": false,
+   "infantil": false,
    "id": "71fedffae34a"
   },
   {
@@ -2098,6 +2443,8 @@
    ],
    "imagen": "https://doc.conciertos.club/doc/c/2027/bosemusict_20270410.jpg",
    "es_periodo": false,
+   "gratis": false,
+   "infantil": false,
    "id": "764581004285"
   },
   {
@@ -2115,6 +2462,8 @@
    ],
    "imagen": "https://doc.conciertos.club/doc/c/2027/moshtropikos_20270415.jpg",
    "es_periodo": false,
+   "gratis": false,
+   "infantil": false,
    "id": "5ecb1891fcfb"
   },
   {
@@ -2132,6 +2481,8 @@
    ],
    "imagen": "https://doc.conciertos.club/doc/c/2027/tributomigue_20270417.jpg",
    "es_periodo": false,
+   "gratis": false,
+   "infantil": false,
    "id": "0bc903c4e92f"
   },
   {
@@ -2149,6 +2500,7 @@
    "imagen": "https://teatrocordoba.es/wp-content/uploads/2026/07/Audrey-Saint-Gil.jpg",
    "descripcion": "Temporada 2026/2027. 'LA EDAD DE LAS MARAVILLAS. ORQUESTA DE CÓRDOBA. ABONO 9'",
    "es_periodo": false,
+   "infantil": false,
    "id": "45412e38a53b"
   },
   {
@@ -2168,6 +2520,7 @@
    "imagen": "https://teatrocordoba.es/wp-content/uploads/2026/11/gongoriana-horizonta-vert.png",
    "descripcion": "Estreno Absoluto. En el 400 Aniversario del fallecimiento de Góngora. Un viaje al universo de Luis de Góngora a través de la música, la palabra y la imagen. La voz de Pablo García-López y la música de Tiento Nuovo , bajo la dirección musical de Ignacio Prego , se integran en una…",
    "es_periodo": false,
+   "infantil": false,
    "id": "0134d7e9112d"
   },
   {
@@ -2184,6 +2537,7 @@
    ],
    "imagen": "https://doc.conciertos.club/doc/c/2027/maestrosdelr_20270424.jpg",
    "es_periodo": false,
+   "infantil": false,
    "id": "f0cec6d9323a"
   },
   {
@@ -2202,6 +2556,7 @@
    "imagen": "https://teatrocordoba.es/wp-content/uploads/2026/09/PRENSA-HORIZONTAL-M-2-scaled.jpg",
    "descripcion": "Butaca Familiar. \"Vamos al teatro\". Por la compañía Teatro de Malta En A la Gloria con Gloria Fuertes es una obra de Teatro Infantil en clave de clown de la compañía Teatro de Malta. Dos personajes, Doña Pito Pitra y el señor Antropelli, se embarcan en una misión: conseguir que…",
    "es_periodo": false,
+   "infantil": true,
    "id": "3c83bfe2d211"
   },
   {
@@ -2219,6 +2574,8 @@
    ],
    "imagen": "https://doc.conciertos.club/doc/c/2027/luisfercan_20270429.jpg",
    "es_periodo": false,
+   "gratis": false,
+   "infantil": false,
    "id": "772939259ec5"
   },
   {
@@ -2237,6 +2594,7 @@
    "imagen": "https://teatrocordoba.es/wp-content/uploads/2026/09/La-musica.-tambien-se-cuenta.png",
    "descripcion": "Butaca Familiar. Conciertos familiares y didácticos. Una idea original de Joaquín Haro, clarinete solista de la Orquesta de Córdoba. Se trata de una iniciativa educativa y musical en colaboración con la Delegación de Educación e Infancia del Ayuntamiento de Córdoba. Una…",
    "es_periodo": false,
+   "infantil": true,
    "id": "4cbeeb877955"
   },
   {
@@ -2254,6 +2612,8 @@
    ],
    "imagen": "https://doc.conciertos.club/doc/c/2027/moshparfavar_20270506.jpg",
    "es_periodo": false,
+   "gratis": false,
+   "infantil": false,
    "id": "b2f9bed531d1"
   },
   {
@@ -2271,6 +2631,8 @@
    ],
    "imagen": "https://conciertos.club/doc/a/2025/a_mescalina.jpg",
    "es_periodo": false,
+   "gratis": false,
+   "infantil": false,
    "id": "6d4719f275f0"
   },
   {
@@ -2289,6 +2651,7 @@
    "imagen": "https://teatrocordoba.es/wp-content/uploads/2026/07/Abono-10.jpg",
    "descripcion": "Temporada 2026/2027. 'GEOMETRÍA SALVAJE. ORQUESTA DE CÓRDOBA. ABONO 10'",
    "es_periodo": true,
+   "infantil": false,
    "id": "49782ef638cd"
   },
   {
@@ -2307,6 +2670,7 @@
    "imagen": "https://teatrocordoba.es/wp-content/uploads/2026/11/pedro_ruiz.jpg",
    "descripcion": "Gira 50 Aniversario. Nuevas historias, anécdotas impactantes y un repaso, desde el humor más corrosivo y libre, a sus 50 años ininterrumpidos de trayectoria. A Pedro Ruiz le han sucedido tantas cosas a lo largo de su carrera que cuesta creerlas, pero las cuenta, las canta, las…",
    "es_periodo": false,
+   "infantil": false,
    "id": "be0b29171ce7"
   },
   {
@@ -2326,6 +2690,7 @@
    "imagen": "https://teatrocordoba.es/wp-content/uploads/2026/11/largo_viaje-scaled.png",
    "descripcion": "Autor: Eugene O'Neill. Adaptación: Ken Ludwig. Versión y dirección: Ernesto Caballero. En el transcurso de un solo e intenso día de verano, la familia Tyrone se enfrenta a sus fantasmas del pasado en una casa junto al mar. James Tyrone, patriarca y actor veterano, lucha contra…",
    "es_periodo": false,
+   "infantil": false,
    "id": "0672fe4410cb"
   },
   {
@@ -2344,6 +2709,7 @@
    "imagen": "https://teatrocordoba.es/wp-content/uploads/2026/09/Gustavo-Moral-familiar-3-16-mayo-2027.jpeg",
    "descripcion": "Butaca Familiar. Conciertos familiares y didácticos. Evaristo se convierte en detective en una historia musical llena de intriga: sobre el atril del director aparece una partitura manchada por un extraño líquido, desencadenando un enigma que deberá resolverse a lo largo del…",
    "es_periodo": false,
+   "infantil": true,
    "id": "cebf14006f10"
   },
   {
@@ -2362,6 +2728,7 @@
    "imagen": "https://teatrocordoba.es/wp-content/uploads/2026/11/la_cubana.jpg",
    "descripcion": "La cocina de mi prima. Idea original y dirección: Jordi Milán. La Cubana vuelve a los escenarios con esta loca comedia de título afrancesado: ‘La cuisine de ma cousine’ (‘La cocina de mi prima’). Un ‘vodevil culinario’ made in La Cubana que sirve, en esta ocasión, para…",
    "es_periodo": false,
+   "infantil": false,
    "id": "887265c6faf5"
   },
   {
@@ -2379,6 +2746,7 @@
    "imagen": "https://teatrocordoba.es/wp-content/uploads/2026/07/Abono-11.jpg",
    "descripcion": "Temporada 2026/2027. 'CONTRASTE DE RESISTENCIA. ORQUESTA DE CÓRDOBA. ABONO 11'",
    "es_periodo": false,
+   "infantil": false,
    "id": "aede8f26612c"
   },
   {
@@ -2395,6 +2763,7 @@
    ],
    "imagen": "https://doc.conciertos.club/doc/c/2026/poster-1792789506.jpg",
    "es_periodo": false,
+   "infantil": false,
    "id": "8a2bc56c6c76"
   },
   {
@@ -2412,6 +2781,7 @@
    "imagen": "https://teatrocordoba.es/wp-content/uploads/2026/11/1080x1920_SIN-TEXTO.jpg",
    "descripcion": "Odisea. ODISEA – Film Symphony Orchestra Prepárate para vivir una aventura inolvidable. Film Symphony Orchestra presenta ODISEA , su nueva gran gira de conciertos bajo la dirección de Constantino Martínez-Orts: un viaje emocionante a través de las bandas sonoras que nos hicieron…",
    "es_periodo": false,
+   "infantil": false,
    "id": "1cf3f6a837e0"
   },
   {
@@ -2428,6 +2798,7 @@
    ],
    "imagen": "https://doc.conciertos.club/doc/c/2026/poster-1790844676.jpg",
    "es_periodo": false,
+   "infantil": false,
    "id": "42da6c7eff41"
   },
   {
@@ -2446,6 +2817,7 @@
    "imagen": "https://teatrocordoba.es/wp-content/uploads/2026/07/NBB-3-Nikolaj-Lund-webres-2022-scaled.jpg",
    "descripcion": "Temporada 2026/2027. 'MÚSICA PARA RENACER. ORQUESTA DE CÓRDOBA. ABONO 12'",
    "es_periodo": true,
+   "infantil": false,
    "id": "eea4fc35d5b6"
   },
   {
@@ -2460,6 +2832,7 @@
    "imagen": "https://teatrocordoba.es/wp-content/uploads/2026/10/RRSS_IG_Feed_1080x1080.jpg",
    "descripcion": "Nueva Misión: Impro-sible. «Aguilera y Meni: Nueva Misión Impro-sible» es un espectáculo de humor e improvisación completamente inédito, concebido con contenidos y propuesta escénica totalmente renovados. No se trata de una repetición de ediciones anteriores, sino de un show…",
    "es_periodo": false,
+   "infantil": false,
    "id": "daf975d327eb"
   },
   {
@@ -2477,6 +2850,8 @@
    ],
    "imagen": "https://conciertos.club/doc/a/2023/a_luchork.jpg",
    "es_periodo": false,
+   "gratis": false,
+   "infantil": false,
    "id": "a133bceb2e6d"
   },
   {
@@ -2494,6 +2869,8 @@
    ],
    "imagen": "https://doc.conciertos.club/doc/c/2026/enjoy-multiusos20270605.jpg",
    "es_periodo": false,
+   "gratis": false,
+   "infantil": false,
    "id": "69c954ba85f7"
   },
   {
@@ -2516,6 +2893,7 @@
    "imagen": "https://teatrocordoba.es/wp-content/uploads/2026/11/CUADRADO-1080x1080-1-scaled.png",
    "descripcion": "Guión y dirección: Miguel de Miguel. Idea original: José Gutiérrez. ‘Medina Azahara: El Musical’ es una obra original que convierte los himnos legendarios de la mítica banda cordobesa en columna vertebral de una historia poética, distópica y profundamente humana. Año 2195: la…",
    "es_periodo": false,
+   "infantil": false,
    "id": "508f9cdc738b"
   },
   {
@@ -2533,6 +2911,8 @@
    ],
    "imagen": "https://conciertos.club/doc/a/2020/a_luisfonsi.jpg",
    "es_periodo": false,
+   "gratis": false,
+   "infantil": false,
    "id": "67bc93e1fb37"
   },
   {
@@ -2549,6 +2929,7 @@
    ],
    "imagen": "https://doc.conciertos.club/doc/c/2026/poster-1793904362.jpg",
    "es_periodo": false,
+   "infantil": false,
    "id": "00ba90233427"
   },
   {
@@ -2566,6 +2947,8 @@
    ],
    "imagen": "https://doc.conciertos.club/doc/c/2026/estadio-fco-peraza-la-manzanilla20270612.jpg",
    "es_periodo": false,
+   "gratis": false,
+   "infantil": false,
    "id": "c8165a8a1ed3"
   },
   {
@@ -2583,6 +2966,8 @@
    ],
    "imagen": "https://doc.conciertos.club/doc/c/2027/elbarrioco_20271009.jpg",
    "es_periodo": false,
+   "gratis": false,
+   "infantil": false,
    "id": "724387608b1a"
   },
   {
@@ -2599,6 +2984,7 @@
    ],
    "imagen": "https://conciertos.club/doc/a/2026/a_tierrasanta.jpg",
    "es_periodo": false,
+   "infantil": false,
    "id": "7624f57b5787"
   },
   {
@@ -2615,6 +3001,7 @@
    ],
    "imagen": "https://doc.conciertos.club/doc/c/2027/walls_20271126.jpg",
    "es_periodo": false,
+   "infantil": false,
    "id": "2951e9cef265"
   }
  ]

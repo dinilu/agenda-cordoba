@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:3536a492bf37@agenda-cordoba
-DTSTAMP:20261215T130951Z
+DTSTAMP:20261215T131528Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261224
 SUMMARY:Navidad Flamenca
@@ -35,5 +35,48 @@ DESCRIPTION:Ayuntamiento – Delegación de Cultura y Patrimonio Histórico
  \n\nhttps://cultura.cordoba.es/agenda-cultural/navidad-flamenca-1
 CATEGORIES:Flamenco
 URL:https://cultura.cordoba.es/agenda-cultural/navidad-flamenca-1
+END:VEVENT
+BEGIN:VEVENT
+UID:84c95c6b74c9@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20261219T200000
+DTEND;TZID=Europe/Madrid:20261219T220000
+SUMMARY:Rancapino Chico
+LOCATION:Teatro el Brillante\, C/ San Juan Bautista de la Salle\, 7\, Córd
+ oba
+DESCRIPTION:Teatro El Brillante\n\nhttps://conciertos.club/cordoba/conciert
+ os/127756-rancapino-chico
+CATEGORIES:Flamenco
+URL:https://conciertos.club/cordoba/conciertos/127756-rancapino-chico
+END:VEVENT
+BEGIN:VEVENT
+UID:9d62a2fb1e81@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20261228T200000
+DTEND;TZID=Europe/Madrid:20261228T220000
+SUMMARY:10º aniversario de Alma del violín flamenco\, con Paco Montalvo
+LOCATION:Gran Teatro de Córdoba\, Avenida del Gran Capitán\, 3\, Córdoba
+DESCRIPTION:l próximo 28 de diciembre de 2026\, Paco Montalvo regresará a
+ l Gran Teatro de Córdoba para poner el broche final a una etapa muy espec
+ ial de su trayectoria. La celebración del 10º aniversario de Alma del vi
+ olín flamenco.Una década después de estrenar aquella obra en el mismo
+ …\n\nGran Teatro de Córdoba\n\nhttps://www.juntadeandalucia.es/aaiicc/a
+ gendaculturaldeandalucia/evento/10o-aniversario-de-alma-del-violin-flamenc
+ o-con-paco-montalvo
+CATEGORIES:Flamenco
+URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
+ /10o-aniversario-de-alma-del-violin-flamenco-con-paco-montalvo
+END:VEVENT
+BEGIN:VEVENT
+UID:19081cd0c0e7@agenda-cordoba
+DTSTAMP:20261215T131528Z
+DTSTART;TZID=Europe/Madrid:20270220T210000
+DTEND;TZID=Europe/Madrid:20270220T230000
+SUMMARY:Naomi Santos
+LOCATION:Sala M100\, Av. de Chinales\, 18\, Córdoba
+DESCRIPTION:Sala M100\n\nhttps://conciertos.club/cordoba/conciertos/131636-
+ naomi-santos
+CATEGORIES:Flamenco
+URL:https://conciertos.club/cordoba/conciertos/131636-naomi-santos
 END:VEVENT
 END:VCALENDAR
