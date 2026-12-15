@@ -1,48 +1,47 @@
 {
- "generado": "2026-12-15T13:06",
+ "generado": "2026-12-15T13:23",
  "fuentes": {
   "imae": {
    "nombre": "IMAE – Teatros de Córdoba",
-   "ok": false,
-   "error": "HTTPSConnectionPool(host='teatrocordoba.es', port=443): Max retries exceeded with url: /programacion/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='teatrocordoba.es', port=443) at 0x7f613db166c0>, 'Connection to teatrocordoba.es timed out. (connect timeout=30)'))",
+   "ok": true,
    "eventos": 51,
-   "actualizado": "2026-12-15T13:06"
+   "actualizado": "2026-12-15T13:23"
   },
   "uco": {
    "nombre": "Universidad de Córdoba",
    "ok": true,
    "eventos": 6,
-   "actualizado": "2026-12-15T13:06"
+   "actualizado": "2026-12-15T13:23"
   },
   "ayuntamiento": {
    "nombre": "Ayuntamiento de Córdoba – Cultura",
    "ok": true,
    "eventos": 10,
-   "actualizado": "2026-12-15T13:06"
+   "actualizado": "2026-12-15T13:23"
   },
   "junta": {
    "nombre": "Agenda Cultural de Andalucía",
    "ok": true,
    "eventos": 24,
-   "actualizado": "2026-12-15T13:06"
+   "actualizado": "2026-12-15T13:23"
   },
   "conciertos_club": {
    "nombre": "conciertos.club",
    "ok": true,
    "eventos": 68,
-   "actualizado": "2026-12-15T13:06"
+   "actualizado": "2026-12-15T13:23"
   },
   "taquilla": {
    "nombre": "taquilla.com",
    "ok": true,
    "eventos": 2,
-   "actualizado": "2026-12-15T13:06"
+   "actualizado": "2026-12-15T13:23"
   },
   "cinecercano": {
    "nombre": "CineCercano",
    "ok": true,
    "eventos": 14,
-   "actualizado": "2026-12-15T13:06"
+   "actualizado": "2026-12-15T13:23"
   }
  }
 }
