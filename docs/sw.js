@@ -3,9 +3,9 @@
      si no hay conexión, la última copia guardada.
    - Resto (páginas, estilos, ilustraciones): primero la copia guardada y se
      actualiza en segundo plano. */
-const VERSION = "agenda-v6";
-const BASICOS = ["./", "index.html", "otras.html", "datos.html", "calendarios.html", "recursos/estilos.css", "recursos/app.js",
-  "recursos/img/logo.svg", "recursos/img/cabecera.svg", "manifest.webmanifest"];
+const VERSION = "agenda-v7";
+const BASICOS = ["./", "index.html", "otras.html", "datos.html", "calendarios.html", "aviso-legal.html", "privacidad.html", "cookies.html", "recursos/estilos.css", "recursos/app.js",
+  "recursos/img/logo.svg", "recursos/fuentes/dm-sans.woff", "recursos/fuentes/lora.woff", "recursos/fuentes/lora-italic.woff", "recursos/img/cabecera.svg", "manifest.webmanifest"];
 
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(VERSION).then((c) => c.addAll(BASICOS)).then(() => self.skipWaiting()));

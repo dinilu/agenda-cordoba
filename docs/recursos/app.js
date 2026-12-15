@@ -630,7 +630,7 @@ async function paginaCalendarios() {
 
 /* ---------- arranque ---------- */
 const PAGINAS = { agenda: paginaAgenda, otras: paginaOtras, datos: paginaDatos, calendarios: paginaCalendarios };
-(PAGINAS[document.body.dataset.pagina] || (() => {}))().catch((err) => {
+(PAGINAS[document.body.dataset.pagina] || (async () => rellenarPie((await cargar("eventos").catch(() => ({}))).generado)))().catch((err) => {
   console.error(err);
   const z = $("main");
   if (z) z.insertAdjacentHTML("beforeend", `<div class="vacio"><h3>Algo ha fallado al cargar los datos</h3><p>${esc(err.message)}</p></div>`);

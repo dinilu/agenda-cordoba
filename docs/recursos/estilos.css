@@ -1,4 +1,10 @@
 /* Agenda Cultural de Córdoba — estilos */
+
+/* Fuentes servidas desde la propia web (sin conectar con Google Fonts,
+   para no enviar la IP de los visitantes a terceros). Licencia OFL. */
+@font-face { font-family: "DM Sans"; src: url("fuentes/dm-sans.woff") format("woff"); font-weight: 100 1000; font-style: normal; font-display: swap; }
+@font-face { font-family: "Lora"; src: url("fuentes/lora.woff") format("woff"); font-weight: 400 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Lora"; src: url("fuentes/lora-italic.woff") format("woff"); font-weight: 400 700; font-style: italic; font-display: swap; }
 :root {
   --crema: #FBF3E4;
   --papel: #FFFBF4;
@@ -18,7 +24,7 @@
   --pie: #2A1E17;
   --enlace: #1F4E9C;
   --radio: 18px;
-  --titulos: "Fraunces", "Georgia", serif;
+  --titulos: "Lora", "Georgia", serif;
   --texto: "DM Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
 
   --c-musica: #1F4E9C;
@@ -335,6 +341,15 @@ td.nombre { font-weight: 700; min-width: 200px; }
   .resumen button { color: #FF9C7A; }
   .tarjeta .fechas { filter: brightness(1.6); }
 }
+
+/* ---------- Textos legales ---------- */
+.legal { max-width: 75ch; margin-top: 28px; background: var(--papel); border: 1px solid var(--borde); border-radius: var(--radio); padding: clamp(18px, 4vw, 40px); }
+.legal h2 { font: 700 1.35rem/1.2 var(--titulos); margin: 28px 0 8px; }
+.legal h3 { font: 700 1.05rem var(--texto); margin: 18px 0 4px; }
+.legal p, .legal li { font-size: 1rem; }
+.legal .actualizado { color: var(--tinta-suave); font-size: .88rem; margin: 0; }
+.legal .resumen-legal { background: var(--suave); border-radius: 12px; padding: 14px 16px; }
+.legal table code { font-size: .85rem; overflow-wrap: anywhere; }
 
 /* ---------- Pie ---------- */
 footer { margin-top: 70px; background: var(--pie); color: #EADCC4; padding: 40px 0 50px; font-size: .9rem; }
