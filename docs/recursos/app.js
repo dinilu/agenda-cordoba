@@ -420,10 +420,6 @@ async function paginaAgenda() {
         if (favoritos.has(e.id)) favoritos.delete(e.id); else { favoritos.add(e.id); contar("favorito"); }
         guardarFavoritos(favoritos);
         const fav = favoritos.has(e.id);
-    const ahoraMin = minutos(horaEnCordoba());
-    const esHoy = ini === hoy && h;
-    const empezado = esHoy && minutos(h) <= ahoraMin;
-    const terminado = esHoy && minutos(h) + 90 < ahoraMin;
         accion.setAttribute("aria-pressed", String(fav));
         accion.firstChild.textContent = fav ? "★" : "☆";
         accion.title = fav ? "Quitar de favoritos" : "Guardar en favoritos";
