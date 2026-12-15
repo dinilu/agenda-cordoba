@@ -84,6 +84,26 @@ function contar(nombre) {
   try { if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: nombre, title: nombre, event: true }); } catch { /* nada */ }
 }
 
+// Registra (una vez por sesión) que la web se ha abierto como app instalada,
+// para distinguir en las estadísticas el uso de la app del uso en el navegador.
+// El contador se carga después que este script: se espera a que esté listo.
+(() => {
+  const comoApp = matchMedia("(display-mode: standalone)").matches || navigator.standalone === true;
+  if (!comoApp) return;
+  try { if (sessionStorage.getItem("agenda-cordoba:app-contada")) return; } catch { /* sin almacenamiento */ }
+  let intentos = 0;
+  const esperar = setInterval(() => {
+    intentos += 1;
+    if (window.goatcounter && window.goatcounter.count) {
+      clearInterval(esperar);
+      contar("abierta-como-app");
+      try { sessionStorage.setItem("agenda-cordoba:app-contada", "1"); } catch { /* nada */ }
+    } else if (intentos > 40) {
+      clearInterval(esperar); // sin conexión o contador bloqueado
+    }
+  }, 250);
+})();
+
 /* ---------- favoritos (solo en este navegador) ---------- */
 const FAVORITOS = "agenda-cordoba:favoritos";
 function leerFavoritos() {
