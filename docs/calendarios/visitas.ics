@@ -1,0 +1,67 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agenda Cultural de Córdoba//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Córdoba · Visitas y patrimonio
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Europe/Madrid
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:75806ca1e78d@agenda-cordoba
+DTSTAMP:20261215T140935Z
+DTSTART;TZID=Europe/Madrid:20261219T110000
+DTEND;TZID=Europe/Madrid:20261219T130000
+SUMMARY:19 Diciembre: visita artística al patio de los Romero de Torres en
+  Córdoba
+LOCATION:Patio de Romero de Torres\, Plaza del Potro\, 1\, Córdoba
+DESCRIPTION:Visita artística de la Asociación Cordobesa Arte\, Arqueolog
+ ía e Historia con motivo de la apertura extraordinaria del patio casa fam
+ iliar Romero de Torres en Córdoba y la presencia del socio Juanjo Garlo d
+ esarrollando su labor de gestión cultural y pintura en directo en el pati
+ o.\n\nPatio de Romero de Torres\n\nhttps://www.juntadeandalucia.es/aaiicc/
+ agendaculturaldeandalucia/evento/19-diciembre-visita-artistica-al-patio-de
+ -los-romero-de-torres-en-cordoba
+CATEGORIES:Visitas y patrimonio
+URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
+ /19-diciembre-visita-artistica-al-patio-de-los-romero-de-torres-en-cordoba
+END:VEVENT
+BEGIN:VEVENT
+UID:c488de663063@agenda-cordoba
+DTSTAMP:20261215T140935Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261228
+SUMMARY:Navidea 2026 · Enclave Arqueológico de Ategua · 'Ategua\, lo que
+  la tierra esconde'
+LOCATION:Enclave Arqueológico de Ategua\, Carretera provincial 271 de Teba
+ \, P.K. 6.300\, Córdoba
+DESCRIPTION:El Enclave Arqueológico de Ategua participa en la programació
+ n de Navidea 2026 con la actividad "Ategua\, lo que la tierra esconde"\, u
+ na propuesta dirigida al público familiar que combina una visita guiada p
+ or el yacimiento con una actividad didáctica para los más pequeños (4 a
+ …\n\nEnclave Arqueológico de Ategua\n\nhttps://www.juntadeandalucia.es/
+ aaiicc/agendaculturaldeandalucia/evento/navidea-2026-enclave-arqueologico-
+ de-ategua-ategua-lo-que-la-tierra-esconde
+CATEGORIES:Visitas y patrimonio
+URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
+ /navidea-2026-enclave-arqueologico-de-ategua-ategua-lo-que-la-tierra-escon
+ de
+END:VEVENT
+END:VCALENDAR

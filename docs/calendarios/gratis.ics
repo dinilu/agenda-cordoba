@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:d1be275eaaab@agenda-cordoba
-DTSTAMP:20261215T131528Z
+DTSTAMP:20261215T140935Z
 DTSTART;TZID=Europe/Madrid:20261216T173000
 DTEND;TZID=Europe/Madrid:20261216T193000
 SUMMARY:Preestreno del documental “El laberinto ucraniano”\, una histor
@@ -47,7 +47,7 @@ URL:https://eventos.uco.es/event_detail/163753/detail/preestreno-del-docume
 END:VEVENT
 BEGIN:VEVENT
 UID:40b46a0eaad8@agenda-cordoba
-DTSTAMP:20261215T131528Z
+DTSTAMP:20261215T140935Z
 DTSTART;TZID=Europe/Madrid:20261217T180000
 DTEND;TZID=Europe/Madrid:20261217T200000
 SUMMARY:JORNADAS SOBRE CARLOS VILLARÍAS
@@ -65,7 +65,7 @@ URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
 END:VEVENT
 BEGIN:VEVENT
 UID:827f8e9c1545@agenda-cordoba
-DTSTAMP:20261215T131528Z
+DTSTAMP:20261215T140935Z
 DTSTART;TZID=Europe/Madrid:20261218T173000
 DTEND;TZID=Europe/Madrid:20261218T193000
 SUMMARY:JORNADAS SOBRE CARLOS VILLARÍAS
@@ -83,7 +83,7 @@ URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
 END:VEVENT
 BEGIN:VEVENT
 UID:75806ca1e78d@agenda-cordoba
-DTSTAMP:20261215T131528Z
+DTSTAMP:20261215T140935Z
 DTSTART;TZID=Europe/Madrid:20261219T110000
 DTEND;TZID=Europe/Madrid:20261219T130000
 SUMMARY:19 Diciembre: visita artística al patio de los Romero de Torres en
@@ -96,13 +96,13 @@ DESCRIPTION:Visita artística de la Asociación Cordobesa Arte\, Arqueolog
  o.\n\nPatio de Romero de Torres\n\nhttps://www.juntadeandalucia.es/aaiicc/
  agendaculturaldeandalucia/evento/19-diciembre-visita-artistica-al-patio-de
  -los-romero-de-torres-en-cordoba
-CATEGORIES:Otros
+CATEGORIES:Visitas y patrimonio
 URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
  /19-diciembre-visita-artistica-al-patio-de-los-romero-de-torres-en-cordoba
 END:VEVENT
 BEGIN:VEVENT
 UID:c488de663063@agenda-cordoba
-DTSTAMP:20261215T131528Z
+DTSTAMP:20261215T140935Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261228
 SUMMARY:Navidea 2026 · Enclave Arqueológico de Ategua · 'Ategua\, lo que
@@ -116,14 +116,14 @@ DESCRIPTION:El Enclave Arqueológico de Ategua participa en la programació
  …\n\nEnclave Arqueológico de Ategua\n\nhttps://www.juntadeandalucia.es/
  aaiicc/agendaculturaldeandalucia/evento/navidea-2026-enclave-arqueologico-
  de-ategua-ategua-lo-que-la-tierra-esconde
-CATEGORIES:Otros
+CATEGORIES:Visitas y patrimonio
 URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
  /navidea-2026-enclave-arqueologico-de-ategua-ategua-lo-que-la-tierra-escon
  de
 END:VEVENT
 BEGIN:VEVENT
 UID:10dd96147d50@agenda-cordoba
-DTSTAMP:20261215T131528Z
+DTSTAMP:20261215T140935Z
 DTSTART;TZID=Europe/Madrid:20261220T123000
 DTEND;TZID=Europe/Madrid:20261220T143000
 SUMMARY:Concierto de Navidad (Orquesta Plectro de Córdoba)
@@ -142,7 +142,7 @@ URL:https://eventos.uco.es/event_detail/164539/detail/concierto-de-navidad-
 END:VEVENT
 BEGIN:VEVENT
 UID:d00ad74dc5b8@agenda-cordoba
-DTSTAMP:20261215T131528Z
+DTSTAMP:20261215T140935Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:La revista Impulso Autor en Córdoba
@@ -154,7 +154,7 @@ DESCRIPTION:LA REVISTA IMPULSO AUTOR EN CÓRDOBA22 de diciembre de 2026 ·
   de…\n\nPalacio de Viana (Fundación Cajasur)\n\nhttps://www.juntadeanda
  lucia.es/aaiicc/agendaculturaldeandalucia/evento/la-revista-impulso-autor-
  en-cordoba
-CATEGORIES:Otros
+CATEGORIES:Letras y pensamiento
 URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
  /la-revista-impulso-autor-en-cordoba
 END:VEVENT

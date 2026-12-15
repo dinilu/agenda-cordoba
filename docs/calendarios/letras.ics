@@ -24,4 +24,22 @@ DTSTART:19701025T030000
 RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:d00ad74dc5b8@agenda-cordoba
+DTSTAMP:20261215T140935Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:La revista Impulso Autor en Córdoba
+LOCATION:Palacio de Viana\, Plaza de Don Gome\, 2\, Córdoba
+DESCRIPTION:LA REVISTA IMPULSO AUTOR EN CÓRDOBA22 de diciembre de 2026 · 
+ CórdobaLa Revista Cultural Impulso Autor llega a la ciudad de Córdoba co
+ n un encuentro literario y cultural de carácter especial\, de la mano de 
+ su mentor literario y ponente\, Aaron Henriques\, quien será el encargado
+  de…\n\nPalacio de Viana (Fundación Cajasur)\n\nhttps://www.juntadeanda
+ lucia.es/aaiicc/agendaculturaldeandalucia/evento/la-revista-impulso-autor-
+ en-cordoba
+CATEGORIES:Letras y pensamiento
+URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
+ /la-revista-impulso-autor-en-cordoba
+END:VEVENT
 END:VCALENDAR
