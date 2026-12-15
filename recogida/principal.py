@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import json
 import sys
+import time
 import traceback
 from datetime import datetime
 from pathlib import Path
@@ -22,6 +23,18 @@ IDENTIFICADOR = {imae: "imae", uco: "uco", ayuntamiento: "ayuntamiento", junta: 
 
 RAIZ = Path(__file__).resolve().parent.parent
 DATOS = RAIZ / "docs" / "datos"
+
+
+PAUSA_REINTENTO = 90  # segundos
+
+
+def _estado_anterior() -> dict:
+    """Estado de la recogida anterior, para recordar la última lectura buena."""
+    fichero = DATOS / "estado.json"
+    try:
+        return json.loads(fichero.read_text(encoding="utf-8")).get("fuentes", {})
+    except (OSError, json.JSONDecodeError):
+        return {}
 
 
 def _anteriores() -> list[dict]:
@@ -85,25 +98,51 @@ def ejecutar(usar_muestras: bool = False) -> int:
     estado: dict[str, dict] = {}
     ahora = datetime.now(ZONA).strftime("%Y-%m-%dT%H:%M")
 
-    for lector in LECTORES:
+    estado_anterior = _estado_anterior()
+    resultados: dict[str, list[Evento]] = {}
+    errores: dict[str, Exception] = {}
+
+    def leer(lector) -> None:
         clave = IDENTIFICADOR[lector]
         try:
             eventos = _desde_muestras(lector) if usar_muestras else lector.recoger()
             if not eventos:
                 raise RuntimeError("La fuente no devolvió ningún evento")
+            resultados[clave] = eventos
+            errores.pop(clave, None)
+        except Exception as error:  # noqa: BLE001 - una fuente rota no para las demás
+            traceback.print_exc()
+            errores[clave] = error
+
+    for lector in LECTORES:
+        leer(lector)
+    # Un fallo de conexión suele ser pasajero: se reintenta al final, con pausa.
+    pendientes = [l for l in LECTORES if IDENTIFICADOR[l] in errores]
+    if pendientes and not usar_muestras:
+        time.sleep(PAUSA_REINTENTO)
+        for lector in pendientes:
+            print(f"↻ Reintentando {lector.NOMBRE}…")
+            leer(lector)
+
+    for lector in LECTORES:
+        clave = IDENTIFICADOR[lector]
+        if clave in resultados:
+            eventos = resultados[clave]
             todos.extend(eventos)
             estado[clave] = {"nombre": lector.NOMBRE, "ok": True,
                              "eventos": len(eventos), "actualizado": ahora}
             print(f"✔ {lector.NOMBRE}: {len(eventos)} eventos")
-        except Exception as error:  # noqa: BLE001 - una fuente rota no para las demás
-            traceback.print_exc()
+        else:
+            error = errores[clave]
             # Se conservan los eventos de la última recogida buena de esta fuente.
             guardados = [Evento(**{k: v for k, v in e.items()})
                          for e in anteriores if e.get("fuente") == clave]
             todos.extend(guardados)
+            previo = estado_anterior.get(clave, {})
             estado[clave] = {"nombre": lector.NOMBRE, "ok": False,
                              "error": str(error)[:300], "eventos": len(guardados),
-                             "actualizado": ahora}
+                             # Fecha de la última lectura que SÍ funcionó.
+                             "actualizado": previo.get("actualizado") if previo else None}
             print(f"✘ {lector.NOMBRE}: {error} (se mantienen {len(guardados)} eventos anteriores)")
 
     eventos = sorted(vigentes(unir(todos)), key=lambda e: (e.inicio, e.titulo))

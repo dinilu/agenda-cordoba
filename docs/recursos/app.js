@@ -278,7 +278,8 @@ async function paginaDatos() {
       <h3>${esc(f.nombre)}</h3>
       <span class="cifra">${f.eventos}</span><span class="meta">eventos leídos</span>
       <span class="meta">Última lectura correcta: ${esc(fechaHora(f.actualizado))}</span>
-      ${f.error ? `<span class="meta">Error: ${esc(f.error)}</span>` : ""}
+      ${f.ok ? "" : `<span class="meta">La web no respondió en la última recogida. Se siguen mostrando sus eventos de la última lectura correcta; se volverá a intentar en la próxima.</span>`}
+      ${f.error ? `<details class="meta"><summary>Detalle técnico</summary>${esc(f.error)}</details>` : ""}
     </article>`).join("") || `<p>Todavía no hay datos de la recogida.</p>`;
 
   const enApp = (e) => {
