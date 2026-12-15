@@ -539,7 +539,14 @@ async function paginaDatos() {
 /* ---------- instalar como app ---------- */
 function prepararInstalacion() {
   if ("serviceWorker" in navigator && location.protocol === "https:") {
-    navigator.serviceWorker.register("sw.js").catch(() => {});
+    // Si se publica una versión nueva de la web mientras está abierta, se
+    // recarga una vez para usarla (no en la primera instalación).
+    const habiaVersion = !!navigator.serviceWorker.controller;
+    let recargada = false;
+    navigator.serviceWorker.addEventListener("controllerchange", () => {
+      if (habiaVersion && !recargada) { recargada = true; location.reload(); }
+    });
+    navigator.serviceWorker.register("sw.js").then((reg) => reg.update()).catch(() => {});
   }
   const boton = $("#instalar");
   const dialogo = $("#dialogo-instalar");

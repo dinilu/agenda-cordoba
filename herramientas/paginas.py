@@ -19,6 +19,13 @@ MENU = [("index.html", "agenda", "Agenda"), ("calendarios.html", "calendarios", 
         ("otras.html", "otras", "Otras entidades"), ("datos.html", "datos", "Datos recopilados")]
 
 
+def huella(ruta):
+    """Versión corta del fichero: cambia con su contenido y obliga al
+    navegador a descargar la nueva versión de estilos y script."""
+    import hashlib
+    return hashlib.sha1((DOCS / ruta).read_bytes()).hexdigest()[:8]
+
+
 def pagina(clave, titulo, descripcion, portada, cuerpo):
     contador = (f'<script data-goatcounter="https://{GOATCOUNTER}.goatcounter.com/count" async '
                 f'src="https://gc.zgo.at/count.js"></script>') if GOATCOUNTER else ""
@@ -52,7 +59,7 @@ def pagina(clave, titulo, descripcion, portada, cuerpo):
 <meta name="apple-mobile-web-app-title" content="Agenda Córdoba">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
-<link rel="stylesheet" href="recursos/estilos.css">
+<link rel="stylesheet" href="recursos/estilos.css?v={huella("recursos/estilos.css")}">
 </head>
 <body data-pagina="{clave}">
 <header class="barra">
@@ -91,7 +98,7 @@ def pagina(clave, titulo, descripcion, portada, cuerpo):
   </div>
   <form method="dialog"><button class="boton secundario" type="submit">Cancelar</button></form>
 </dialog>
-<script src="recursos/app.js"></script>
+<script src="recursos/app.js?v={huella("recursos/app.js")}"></script>
 {contador}
 </body>
 </html>
