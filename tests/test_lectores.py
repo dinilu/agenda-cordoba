@@ -212,3 +212,42 @@ def test_calendario_ics(tmp_path):
     assert b"Exposici" not in todo  # los periodos largos solo van en exposiciones.ics
     assert "Exposición".encode() in (tmp_path / "exposiciones.ics").read_bytes()
     assert all(len(linea) <= 75 for linea in todo.split(b"\r\n"))
+
+
+def test_reclasificacion_y_descartes():
+    from recogida import clasificacion
+    institucional = Evento(titulo="Presentación oficial", inicio="2026-12-16T11:00", entidad="Teatro Góngora",
+                           fuente="imae", url="u", categoria="Música", etiquetas=["Acto Institucional", "Música"])
+    visita = Evento(titulo="19 Diciembre: visita artística al patio de los Romero de Torres", inicio="2026-12-19",
+                    entidad="Patio de Romero de Torres", fuente="junta", url="u")
+    esad = Evento(titulo="En tierra extraña", inicio="2026-12-17", entidad="ESAD Córdoba", fuente="junta", url="u")
+    expo = Evento(titulo="La picadura de la tarántula", inicio="2026-10-16", fin="2027-03-28", es_periodo=True,
+                  entidad="C3A – Centro de Creación Contemporánea de Andalucía", fuente="junta", url="u")
+    for e in (institucional, visita, esad, expo):
+        clasificacion.reclasificar(e)
+    assert [e.categoria for e in (institucional, visita, esad, expo)] == [
+        "Otros", "Visitas y patrimonio", "Teatro y danza", "Exposiciones"]
+    assert not clasificacion.es_evento(Evento(titulo="Subvenciones de la Delegación de Cultura",
+                                              inicio="2026-12-01", entidad="x", fuente="x", url="u"))
+
+
+def test_unir_con_y_sin_hora():
+    a = Evento(titulo="EL FUEGO EN LA NIEVE. ORQUESTA DE CÓRDOBA. ABONO 6", inicio="2027-01-21T20:00",
+               entidad="Gran Teatro de Córdoba", fuente="imae", url="a", lugar="Gran Teatro")
+    b = Evento(titulo="El fuego en la nieve", inicio="2027-01-21", entidad="Gran Teatro de Córdoba",
+               fuente="junta", url="b", lugar="Gran Teatro de Córdoba")
+    assert len(unir([a, b])) == 1
+
+
+def test_historico_acumula_sin_duplicar(tmp_path):
+    import json
+    from recogida import historico
+    a = Evento(titulo="Concierto", inicio="2026-12-19T22:30", entidad="Sala Impala", fuente="x", url="u")
+    b = Evento(titulo="Expo", inicio="2027-01-05", entidad="C3A", fuente="x", url="u")
+    historico.actualizar([a, b], tmp_path, "2026-12-15")
+    a.lugar = "Sala Impala"
+    historico.actualizar([a], tmp_path, "2026-12-16")
+    dic = json.loads((tmp_path / "2026-12.json").read_text())
+    assert len(dic) == 1 and dic[0]["lugar"] == "Sala Impala" and dic[0]["visto"] == "2026-12-15"
+    indice = json.loads((tmp_path / "indice.json").read_text())
+    assert indice == {"desde": "2026-12-15", "meses": {"2026-12": 1, "2027-01": 1}}

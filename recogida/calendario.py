@@ -20,6 +20,7 @@ CALENDARIOS = {
     "cine": ("Córdoba · Cine", lambda e: e.categoria == "Cine"),
     "exposiciones": ("Córdoba · Exposiciones", lambda e: e.categoria == "Exposiciones"),
     "letras": ("Córdoba · Letras y pensamiento", lambda e: e.categoria == "Letras y pensamiento"),
+    "visitas": ("Córdoba · Visitas y patrimonio", lambda e: e.categoria == "Visitas y patrimonio"),
     "familiar": ("Córdoba · Para niños y familias", lambda e: e.infantil),
     "gratis": ("Córdoba · Planes gratis", lambda e: e.gratis is True),
 }

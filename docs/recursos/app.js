@@ -10,6 +10,7 @@ const CATEGORIAS = {
   "Exposiciones": "exposiciones",
   "Letras y pensamiento": "letras",
   "Familiar": "familiar",
+  "Visitas y patrimonio": "visitas",
   "Otros": "otros",
 };
 const CUANDO = [
@@ -37,6 +38,10 @@ async function cargar(nombre) {
 function hoyEnCordoba() {
   return new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Madrid" }).format(new Date());
 }
+function horaEnCordoba() {
+  return new Intl.DateTimeFormat("es-ES", { timeZone: "Europe/Madrid", hour: "2-digit", minute: "2-digit", hour12: false }).format(new Date());
+}
+const minutos = (hhmm) => Number(hhmm.slice(0, 2)) * 60 + Number(hhmm.slice(3, 5));
 function sumarDias(dia, n) {
   const d = new Date(`${dia}T12:00:00Z`);
   d.setUTCDate(d.getUTCDate() + n);
@@ -70,6 +75,11 @@ function rango(cuando, hoy) {
     }
     default: return [hoy, "9999-12-31"];
   }
+}
+
+/* ---------- contador de uso (anónimo, solo si GoatCounter está activado) ---------- */
+function contar(nombre) {
+  try { if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: nombre, title: nombre, event: true }); } catch { /* nada */ }
 }
 
 /* ---------- favoritos (solo en este navegador) ---------- */
@@ -136,8 +146,8 @@ function elegirCalendario(e) {
   if (!dialogo || !dialogo.showModal) { window.open(enlaceGoogle(e), "_blank", "noopener"); return; }
   $("#cal-titulo").textContent = e.titulo;
   $("#cal-google").href = enlaceGoogle(e);
-  $("#cal-ics").onclick = () => { descargarIcs(e); dialogo.close(); };
-  $("#cal-google").onclick = () => dialogo.close();
+  $("#cal-ics").onclick = () => { contar("calendario-ics"); descargarIcs(e); dialogo.close(); };
+  $("#cal-google").onclick = () => { contar("calendario-google"); dialogo.close(); };
   dialogo.showModal();
 }
 
@@ -146,6 +156,7 @@ function enlaceEvento(e) {
   return `${location.origin}${location.pathname}#e-${e.id}`;
 }
 async function compartir(e) {
+  contar("compartir");
   const cuando = e.inicio.length > 10 ? `${fechaLarga(e.inicio.slice(0, 10))}, ${hora(e.inicio)}` : fechaLarga(e.inicio.slice(0, 10));
   const texto = `${e.titulo} — ${cuando}${e.lugar ? `, ${e.lugar}` : ""}`;
   const url = enlaceEvento(e);
@@ -205,6 +216,7 @@ async function paginaAgenda() {
     con: new Set((p.get("con") || "").split(",").filter(Boolean)),
   };
   const favoritos = leerFavoritos();
+  let verPasados = false;
   const EXTRAS = [
     ["gratis", "Gratis", (e) => e.gratis === true],
     ["ninos", "Para niños", (e) => !!e.infantil],
@@ -286,35 +298,59 @@ async function paginaAgenda() {
       return;
     }
 
-    let html = "";
-    if (periodos.length) {
-      html += `<h2 class="seccion-titulo" id="en-cartel">En cartel varios días</h2>
-        <p class="seccion-sub">Exposiciones, ciclos y programas que duran más de un día.</p>
-        <div class="carril">${periodos.map((e) => tarjeta(e, true)).join("")}</div>`;
-    }
+    // Hora actual en Córdoba, para separar lo que queda hoy de lo que ya pasó.
+    const ahora = minutos(horaEnCordoba());
+    const pasado = (e) => e.inicio.slice(0, 10) === hoy && hora(e.inicio) && minutos(hora(e.inicio)) + 90 < ahora;
     const porDia = new Map();
     puntuales.forEach((e) => {
       const d = e.inicio.slice(0, 10);
       if (!porDia.has(d)) porDia.set(d, []);
       porDia.get(d).push(e);
     });
-    // «Hoy» aparece siempre que el filtro de fechas lo incluya, aunque no
-    // haya actos con hora, para que quede claro qué se puede hacer hoy.
+    const deHoy = porDia.get(hoy) || [];
+    porDia.delete(hoy);
+    const yaPasados = deHoy.filter(pasado);
+    const quedan = deHoy.filter((e) => !pasado(e));
+
+    let html = "";
+    // 1) Lo que queda hoy, arriba del todo.
     const incluyeHoy = desde <= hoy && hasta >= hoy;
-    if (incluyeHoy && !porDia.has(hoy)) {
+    if (incluyeHoy) {
+      const momento = ahora < 14 * 60 ? "Hoy" : ahora < 20 * 60 ? "Esta tarde" : "Esta noche";
       const enCartelHoy = periodos.filter((e) => e.inicio.slice(0, 10) <= hoy).length;
-      html += `<h2 class="seccion-titulo">Día a día</h2>
-        <section class="dia" aria-label="Hoy"><div class="dia-cab"><h3>${esc(fechaLarga(hoy))}</h3><span class="etiqueta-dia">Hoy</span></div>
-        <p class="hoy-vacio">Hoy no hay ninguna función con hora concreta en estas fuentes${enCartelHoy ? `, pero puedes ir a <a href="#en-cartel">${enCartelHoy} ${enCartelHoy === 1 ? "exposición o programa que está" : "exposiciones y programas que están"} en cartel</a>` : ""}.</p></section>`;
-    } else if (porDia.size) html += `<h2 class="seccion-titulo">Día a día</h2>`;
+      html += `<section class="dia hoy" aria-label="Lo que queda hoy">
+        <div class="dia-cab"><h2 class="seccion-titulo">${momento} en Córdoba</h2><span class="etiqueta-dia">Lo que queda hoy</span>
+        <span class="cuenta">${esc(fechaLarga(hoy))}</span></div>`;
+      if (quedan.length) {
+        html += `<div class="rejilla">${quedan.map((e) => tarjeta(e, false)).join("")}</div>`;
+      } else {
+        html += `<p class="hoy-vacio">${deHoy.length ? "Ya no quedan más funciones con hora concreta hoy" : "Hoy no hay ninguna función con hora concreta en estas fuentes"}${enCartelHoy ? `, pero puedes ir a <a href="#en-cartel">${enCartelHoy} ${enCartelHoy === 1 ? "exposición o programa que está" : "exposiciones y programas que están"} en cartel</a>` : ""}.</p>`;
+      }
+      if (yaPasados.length) {
+        html += verPasados
+          ? `<div class="rejilla pasados">${yaPasados.map((e) => tarjeta(e, false)).join("")}</div>`
+          : `<button type="button" class="ver-pasados" id="ver-pasados">Ver ${yaPasados.length === 1 ? "la función" : `las ${yaPasados.length} funciones`} de hoy que ya ${yaPasados.length === 1 ? "ha pasado" : "han pasado"}</button>`;
+      }
+      html += `</section>`;
+    }
+    // 2) Exposiciones y programas de varios días.
+    if (periodos.length) {
+      html += `<h2 class="seccion-titulo" id="en-cartel">En cartel varios días</h2>
+        <p class="seccion-sub">Exposiciones, ciclos y programas que duran más de un día.</p>
+        <div class="carril">${periodos.map((e) => tarjeta(e, true)).join("")}</div>`;
+    }
+    // 3) Los próximos días.
+    if (porDia.size) html += `<h2 class="seccion-titulo">${incluyeHoy ? "Próximos días" : "Día a día"}</h2>`;
     for (const [dia, lista] of porDia) {
-      const marca = dia === hoy ? "Hoy" : dia === sumarDias(hoy, 1) ? "Mañana" : "";
+      const marca = dia === sumarDias(hoy, 1) ? "Mañana" : "";
       html += `<section class="dia" aria-label="${esc(fechaLarga(dia))}">
         <div class="dia-cab"><h3>${esc(fechaLarga(dia))}</h3>${marca ? `<span class="etiqueta-dia">${marca}</span>` : ""}
         <span class="cuenta">${lista.length} ${lista.length === 1 ? "plan" : "planes"}</span></div>
         <div class="rejilla">${lista.map((e) => tarjeta(e, false)).join("")}</div></section>`;
     }
     zona.innerHTML = html;
+    const boton = $("#ver-pasados");
+    if (boton) boton.onclick = () => { verPasados = true; pintar(); };
   }
 
   function tarjeta(e, periodo) {
@@ -327,9 +363,13 @@ async function paginaAgenda() {
     const etiquetas = (e.etiquetas || []).slice(0, 3).map((t) =>
       `<span class="${/últimas|agotad|pocas/i.test(t) ? "aviso" : ""}">${esc(t)}</span>`).join("");
     const fav = favoritos.has(e.id);
+    const ahoraMin = minutos(horaEnCordoba());
+    const esHoy = ini === hoy && h;
+    const empezado = esHoy && minutos(h) <= ahoraMin;
+    const terminado = esHoy && minutos(h) + 90 < ahoraMin;
     const marcas = `${e.gratis ? `<span class="gratis">Gratis</span>` : ""}${e.infantil && e.categoria !== "Familiar" ? `<span>Para niños</span>` : ""}`;
-    return `<article class="tarjeta cat-${claveCat(e.categoria)}" id="e-${esc(e.id)}">
-      <div class="imagen">${imagenEvento(e)}<span class="cat">${esc(e.categoria)}</span>${!periodo && h ? `<span class="hora">${h}</span>` : ""}</div>
+    return `<article class="tarjeta cat-${claveCat(e.categoria)}${terminado ? " pasado" : ""}" id="e-${esc(e.id)}">
+      <div class="imagen">${imagenEvento(e)}<span class="cat">${esc(e.categoria)}</span>${!periodo && h ? `<span class="hora">${h}</span>` : ""}${terminado ? `<span class="ya">Ya ha pasado</span>` : empezado ? `<span class="ya">Ha empezado</span>` : ""}</div>
       <div class="cuerpo">
         ${fechas ? `<span class="fechas">${esc(fechas)}</span>` : ""}
         <h4><a href="${esc(e.url)}" target="_blank" rel="noopener">${esc(e.titulo)}</a></h4>
@@ -356,9 +396,13 @@ async function paginaAgenda() {
       const e = porId.get(accion.dataset.id);
       if (!e) return;
       if (accion.dataset.accion === "fav") {
-        if (favoritos.has(e.id)) favoritos.delete(e.id); else favoritos.add(e.id);
+        if (favoritos.has(e.id)) favoritos.delete(e.id); else { favoritos.add(e.id); contar("favorito"); }
         guardarFavoritos(favoritos);
         const fav = favoritos.has(e.id);
+    const ahoraMin = minutos(horaEnCordoba());
+    const esHoy = ini === hoy && h;
+    const empezado = esHoy && minutos(h) <= ahoraMin;
+    const terminado = esHoy && minutos(h) + 90 < ahoraMin;
         accion.setAttribute("aria-pressed", String(fav));
         accion.firstChild.textContent = fav ? "★" : "☆";
         accion.title = fav ? "Quitar de favoritos" : "Guardar en favoritos";
@@ -374,6 +418,7 @@ async function paginaAgenda() {
     if (!b) return;
     if ("cat" in b.dataset) estado.cat = b.dataset.cat;
     if ("cuando" in b.dataset) estado.cuando = b.dataset.cuando;
+    contar(`filtro/${b.dataset.cat ?? b.dataset.cuando ?? b.dataset.con ?? ""}`);
     if ("con" in b.dataset) {
       if (estado.con.has(b.dataset.con)) estado.con.delete(b.dataset.con); else estado.con.add(b.dataset.con);
     }
@@ -387,6 +432,7 @@ async function paginaAgenda() {
     const m = location.hash.match(/^#e-([\w-]+)$/);
     if (!m) return;
     if (!document.getElementById(`e-${m[1]}`)) {
+      verPasados = true;
       Object.assign(estado, { q: "", cat: "", cuando: "todo", entidad: "", con: new Set() });
       buscador.value = ""; selector.value = ""; pintar();
     }
@@ -463,6 +509,8 @@ async function paginaDatos() {
     [principales.length, "entidades revisadas"], [activas, "ya en la agenda"], [previstas, "previstas"], [enlaces, "solo con enlace"], [vigentes.length, "eventos vigentes"],
   ].map(([n, t]) => `<div class="caja"><span class="cifra">${n}</span><span class="meta">${t}</span></div>`).join("");
 
+  estadisticas().catch((err) => { $("#est-desde").textContent = `No se han podido cargar las estadísticas (${err.message}).`; });
+
   $("#filtro-tabla").addEventListener("input", (ev2) => {
     const w = normalizar(ev2.target.value).split(/\s+/).filter(Boolean);
     document.querySelectorAll("tbody tr").forEach((tr) => { tr.hidden = !w.every((x) => tr.dataset.texto.includes(x)); });
@@ -496,11 +544,49 @@ function prepararInstalacion() {
   });
   // En móviles sin ese evento (iPhone), el botón abre las instrucciones.
   if (boton && !instalada && /iphone|ipad|ipod|android/i.test(navigator.userAgent)) boton.hidden = false;
-  window.addEventListener("appinstalled", () => { if (boton) boton.hidden = true; });
+  window.addEventListener("appinstalled", () => { contar("app-instalada"); if (boton) boton.hidden = true; });
   if (boton) boton.addEventListener("click", instalar);
   document.querySelectorAll("[data-instalar]").forEach((a) => a.addEventListener("click", instalar));
 }
 prepararInstalacion();
+
+/* ---------- estadísticas (a partir del histórico) ---------- */
+function barras(destino, filas, conColor) {
+  const max = Math.max(1, ...filas.map(([, n]) => n));
+  $(destino).innerHTML = filas.map(([nombre, n, clase]) => `<div class="barra ${clase || ""}">
+      <span class="nombre">${esc(nombre)}</span>
+      <span class="pista"><span class="relleno" style="width:${(100 * n / max).toFixed(1)}%"></span></span>
+      <span class="valor">${n}</span></div>`).join("") || `<p class="meta">Sin datos todavía.</p>`;
+}
+async function estadisticas() {
+  const indice = await cargar("historico/indice");
+  const meses = Object.keys(indice.meses).sort();
+  const lotes = await Promise.all(meses.map((m) => cargar(`historico/${m}`).catch(() => [])));
+  const todos = lotes.flat();
+  const hoy = hoyEnCordoba();
+  const celebrados = todos.filter((e) => finDe(e) < hoy).length;
+  $("#est-desde").textContent = `Todo lo que ha pasado por la agenda desde el ${fechaLarga(indice.desde)}, también lo que ya se ha celebrado. Cada evento cuenta una vez, en el mes en que empieza.`;
+  const pct = (n) => todos.length ? `${Math.round((100 * n) / todos.length)} %` : "—";
+  const gratis = todos.filter((e) => e.gratis === true).length;
+  const ninos = todos.filter((e) => e.infantil).length;
+  $("#est-cifras").innerHTML = [
+    [todos.length, "eventos registrados"], [celebrados, "ya celebrados"],
+    [pct(gratis), "son gratis"], [pct(ninos), "para niños y familias"],
+    [new Set(todos.map((e) => e.entidad)).size, "entidades con actividad"],
+  ].map(([n, t]) => `<div class="caja"><span class="cifra">${n}</span><span class="meta">${t}</span></div>`).join("");
+  const fmtMes = fmt({ month: "short", year: "numeric" });
+  barras("#est-meses", meses.map((m) => [fmtMes.format(new Date(`${m}-15T12:00:00Z`)).replace(".", ""), indice.meses[m]]));
+  const contar = (clave) => {
+    const c = new Map();
+    todos.forEach((e) => c.set(clave(e), (c.get(clave(e)) || 0) + 1));
+    return [...c.entries()].sort((a, b) => b[1] - a[1]);
+  };
+  barras("#est-categorias", contar((e) => e.categoria).map(([c, n]) => [c, n, `cat-${claveCat(c)}`]));
+  barras("#est-entidades", contar((e) => e.entidad).slice(0, 10));
+  const DIAS = ["Lunes", "Martes", "Miércoles", "Jueves", "Viernes", "Sábado", "Domingo"];
+  const porDia = contar((e) => (diaSemana(e.inicio.slice(0, 10)) + 6) % 7);
+  barras("#est-dias", DIAS.map((d, i) => [d, (porDia.find(([k]) => k === i) || [0, 0])[1]]));
+}
 
 /* =====================================================================
    Página: Calendarios para suscribirse
@@ -513,6 +599,7 @@ const CALENDARIOS = [
   ["cine", "Cine", "Filmoteca, cinefórum y ciclos.", "cine"],
   ["exposiciones", "Exposiciones", "Exposiciones y programas largos (todo el día).", "exposiciones"],
   ["letras", "Letras y pensamiento", "Presentaciones de libros, conferencias y poesía.", "letras"],
+  ["visitas", "Visitas y patrimonio", "Visitas guiadas, rutas, monumentos y yacimientos.", "visitas"],
   ["familiar", "Para niños y familias", "Actividades pensadas para los más pequeños.", "familiar"],
   ["gratis", "Planes gratis", "Lo que anuncia entrada libre o gratuita.", "otros"],
 ];

@@ -6,8 +6,11 @@ Cada mañana un proceso automático lee las webs de las entidades y la agenda se
 - **Agenda** (`index.html`): búsqueda, filtros por fecha (hoy, este finde, 7 días, 30 días), por tipo de evento y por entidad. Los filtros quedan en la dirección de la página, así que se pueden compartir.
 - En cada evento: **☆ favoritos** (se guardan en el propio móvil), **📅 añadir al calendario** (.ics) y **↗ compartir** (WhatsApp o el menú del móvil, con enlace directo al evento). Filtros extra: *Gratis*, *Para niños*, *Mañana/Tarde/Noche* y *Mis favoritos*.
 - **Calendarios** (`calendarios.html`): calendarios para suscribirse en Google Calendar, iPhone u Outlook (todo, o solo música, flamenco, cine, teatro, exposiciones, letras, para niños o gratis). Se regeneran en cada recogida en `docs/calendarios/`.
+- Arriba del todo, **lo que queda hoy** («Esta tarde/noche en Córdoba»); las funciones de hoy que ya han pasado se ocultan (se pueden ver con un botón).
+- **Modo oscuro** automático, según la configuración del móvil u ordenador.
 - Se puede **instalar como app** en el móvil y funciona sin conexión.
 - **Otras entidades** (`otras.html`): enlaces a las entidades cuya programación no se puede leer automáticamente (PDF, carteles, redes sociales…) y a otras agendas de la ciudad.
+- **Datos recopilados** (`datos.html`): incluye **estadísticas** de la oferta cultural (por mes, tipo, entidad y día de la semana) a partir del histórico que se guarda en `docs/datos/historico/`, un fichero por mes.
 - **Datos recopilados** (`datos.html`): qué entidades se revisan, cómo se recogen sus datos y cómo fue la última lectura de cada fuente.
 
 ## Fuentes
@@ -54,6 +57,10 @@ Los datos que trae el zip son una copia real de la programación del 15 de dicie
 - **Aviso sobre cultura.cordoba.es:** la web del Ayuntamiento tiene un sistema anti-robots (Incapsula). Si bloquea los servidores de GitHub, esa fuente aparecerá como fallida; las otras dos siguen funcionando.
 - **Avisos automáticos:** si una fuente falla en 3 recogidas seguidas, la tarea abre una incidencia en la pestaña *Issues* (GitHub te avisa por correo) y la cierra sola cuando vuelve a funcionar.
 - GitHub desactiva las tareas programadas de repositorios sin actividad durante 60 días. Como la tarea guarda los datos cada día, el repositorio se mantiene activo; si algún día se desactivase, basta con reactivarla en *Actions*.
+
+## Contador de visitas (opcional)
+
+La web puede contar visitas de forma anónima, sin cookies ni datos personales, con [GoatCounter](https://www.goatcounter.com) (gratuito para proyectos sin ánimo de lucro). Para activarlo, crea una cuenta, pon su código en `GOATCOUNTER` dentro de `herramientas/paginas.py` y ejecuta `python herramientas/paginas.py`. Además de las visitas, cuenta de forma anónima qué filtros se usan, cuántas veces se comparte, se añade al calendario o se guarda un favorito.
 
 ## Estructura
 

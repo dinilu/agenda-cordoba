@@ -5,12 +5,20 @@ from pathlib import Path
 DOCS = Path(__file__).resolve().parent.parent / "docs"
 # Dirección pública de la web: la usan las vistas previas al compartir enlaces.
 SITIO = "https://dinilu.github.io/agenda-cordoba/"
+# Contador de visitas sin cookies ni datos personales (GoatCounter). Vacío =
+# desactivado. Para activarlo: crea una cuenta gratuita en goatcounter.com y
+# pon aquí su código (lo que va delante de .goatcounter.com).
+GOATCOUNTER = ""
 
 MENU = [("index.html", "agenda", "Agenda"), ("calendarios.html", "calendarios", "Calendarios"),
         ("otras.html", "otras", "Otras entidades"), ("datos.html", "datos", "Datos recopilados")]
 
 
 def pagina(clave, titulo, descripcion, portada, cuerpo):
+    contador = (f'<script data-goatcounter="https://{GOATCOUNTER}.goatcounter.com/count" async '
+                f'src="https://gc.zgo.at/count.js"></script>') if GOATCOUNTER else ""
+    privacidad = ('<p>Contamos visitas de forma anónima, sin cookies ni datos personales '
+                  f'(<a href="https://{GOATCOUNTER}.goatcounter.com" rel="noopener">GoatCounter</a>).</p>') if GOATCOUNTER else ""
     menu = "".join(f'<a href="{h}"{" aria-current=\"page\"" if k == clave else ""}>{t}</a>' for h, k, t in MENU)
     return f"""<!DOCTYPE html>
 <html lang="es">
@@ -58,7 +66,7 @@ def pagina(clave, titulo, descripcion, portada, cuerpo):
 <footer>
   <div class="envoltura">
     <div><h2>Agenda Cultural de Córdoba</h2><p>Proyecto abierto y sin ánimo de lucro. Reúne la programación que publican las propias entidades; comprueba siempre los detalles en su web antes de ir.</p></div>
-    <div><h2>Actualización</h2><p>Se revisan las webs cada mañana.</p><p>Última recogida: <span id="actualizado">—</span></p></div>
+    <div><h2>Actualización</h2><p>Se revisan las webs cada mañana.</p><p>Última recogida: <span id="actualizado">—</span></p>{privacidad}</div>
     <div><h2>Más</h2><p><a href="datos.html">De dónde salen los datos</a></p><p><a href="otras.html">Entidades que solo enlazamos</a></p><p><a href="#" data-instalar>Instalar en el móvil</a></p><p><a id="repo" href="https://github.com/">Código en GitHub</a></p></div>
   </div>
 </footer>
@@ -81,6 +89,7 @@ def pagina(clave, titulo, descripcion, portada, cuerpo):
   <form method="dialog"><button class="boton secundario" type="submit">Cancelar</button></form>
 </dialog>
 <script src="recursos/app.js"></script>
+{contador}
 </body>
 </html>
 """
@@ -133,6 +142,15 @@ datos = pagina(
             "Qué entidades revisamos, cómo se recoge su programación y cómo fue la última lectura de cada web.",
             baja=True),
     """<section class="filtros"><div class="fuentes" id="cifras"></div></section>
+<h2 class="seccion-titulo">Estadísticas de la oferta cultural</h2>
+<p class="seccion-sub" id="est-desde">Todo lo que ha pasado por la agenda, también lo que ya se ha celebrado.</p>
+<div class="fuentes" id="est-cifras"></div>
+<div class="graficos">
+  <section class="caja"><h3>Eventos por mes</h3><div class="barras" id="est-meses"></div></section>
+  <section class="caja"><h3>Por tipo</h3><div class="barras" id="est-categorias"></div></section>
+  <section class="caja"><h3>Entidades con más actividad</h3><div class="barras" id="est-entidades"></div></section>
+  <section class="caja"><h3>Días de la semana</h3><div class="barras" id="est-dias"></div></section>
+</div>
 <h2 class="seccion-titulo">Estado de las fuentes</h2>
 <p class="seccion-sub">Resultado de la última recogida automática. Si una web falla, se mantienen sus últimos eventos conocidos.</p>
 <div class="fuentes" id="fuentes"></div>

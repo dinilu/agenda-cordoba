@@ -21,6 +21,7 @@ CATEGORIAS = [
     "Exposiciones",
     "Letras y pensamiento",
     "Familiar",
+    "Visitas y patrimonio",
     "Otros",
 ]
 
@@ -86,6 +87,7 @@ PISTAS = [
     (r"concierto|coro|coral|orquesta|banda|recital|m[uú]sica|jazz|sinf[oó]nic|lírica", "Música"),
     (r"poes[ií]a|libro|lectura|conferencia|encuentros|letras", "Letras y pensamiento"),
     (r"infantil|familia|ni[ñn]os", "Familiar"),
+    (r"visita guiada|visitas guiadas|\bruta\b|patrimonio|monumento|yacimiento", "Visitas y patrimonio"),
 ]
 
 

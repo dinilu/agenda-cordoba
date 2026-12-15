@@ -28,6 +28,7 @@ TIPOS = {
     451: "Exposiciones", 1435: "Flamenco",
     335: "Letras y pensamiento", 546: "Letras y pensamiento", 753: "Letras y pensamiento",
     796: "Familiar", 391: "Familiar", 339: "Familiar", 801: "Familiar", 1215: "Familiar",
+    342: "Visitas y patrimonio", 586: "Visitas y patrimonio",
     773: "Otros", 551: "Otros", 646: "Otros",
 }
 

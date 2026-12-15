@@ -15,7 +15,7 @@ from datetime import datetime
 from pathlib import Path
 
 from .fuentes import ayuntamiento, cinecercano, conciertos_club, gala, imae, junta, participa, taquilla, uco
-from . import calendario
+from . import calendario, clasificacion, historico
 from .modelo import ZONA, Evento, hoy, normalizar
 
 # Orden de preferencia: si dos fuentes publican el mismo evento, gana la primera.
@@ -56,6 +56,11 @@ def _parecidos(a: str, b: str) -> bool:
     return SequenceMatcher(None, a, b).ratio() >= 0.75
 
 
+def _misma_hora(a: Evento, b: Evento) -> bool:
+    """Misma hora, o alguno de los dos sin hora (solo fecha)."""
+    return len(a.inicio) == 10 or len(b.inicio) == 10 or a.inicio == b.inicio
+
+
 def _mismo_sitio(a: Evento, b: Evento) -> bool:
     """Sin lugar en alguno de los dos no se puede descartar; con lugar, deben
     parecerse («Sala Impala» y «Impala» sí; «Sala M100» y «Gran Teatro» no)."""
@@ -90,13 +95,15 @@ def unir(eventos: list[Evento]) -> list[Evento]:
         else:
             _completar(existente, evento)
     resultado: list[Evento] = []
-    por_momento: dict[tuple, list[Evento]] = {}
+    por_dia: dict[tuple, list[Evento]] = {}
     for evento in por_clave.values():
-        momento = (evento.inicio, evento.fin if evento.es_periodo else None)
-        candidatos = por_momento.setdefault(momento, [])
-        igual = next((c for c in candidatos if _parecidos(c.titulo, evento.titulo)
-                      and _mismo_sitio(c, evento)), None)
+        clave = (evento.inicio[:10], evento.fin if evento.es_periodo else None)
+        candidatos = por_dia.setdefault(clave, [])
+        igual = next((c for c in candidatos if _misma_hora(c, evento)
+                      and _parecidos(c.titulo, evento.titulo) and _mismo_sitio(c, evento)), None)
         if igual:
+            if len(igual.inicio) == 10 and len(evento.inicio) > 10:
+                igual.inicio = evento.inicio  # se gana la hora si el otro la sabía
             _completar(igual, evento)
         else:
             candidatos.append(evento)
@@ -194,6 +201,9 @@ def ejecutar(usar_muestras: bool = False) -> int:
                              "fallos_seguidos": previo.get("fallos_seguidos", 0) + 1}
             print(f"✘ {lector.NOMBRE}: {error} (se mantienen {len(guardados)} eventos anteriores)")
 
+    todos = [e for e in todos if clasificacion.es_evento(e)]
+    for e in todos:
+        clasificacion.reclasificar(e)
     eventos = sorted(vigentes(unir(todos)), key=lambda e: (e.inicio, e.titulo))
     (DATOS / "eventos.json").write_text(
         json.dumps({"generado": ahora, "eventos": [e.a_dict() for e in eventos]},
@@ -201,6 +211,8 @@ def ejecutar(usar_muestras: bool = False) -> int:
         encoding="utf-8",
     )
     calendario.escribir(eventos, DATOS.parent / "calendarios")
+    if not usar_muestras:
+        historico.actualizar(eventos, DATOS / "historico", ahora[:10])
     (DATOS / "estado.json").write_text(
         json.dumps({"generado": ahora, "fuentes": estado}, ensure_ascii=False, indent=1),
         encoding="utf-8",
