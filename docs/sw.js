@@ -3,7 +3,7 @@
      si no hay conexión, la última copia guardada.
    - Resto (páginas, estilos, ilustraciones): primero la copia guardada y se
      actualiza en segundo plano. */
-const VERSION = "agenda-v5";
+const VERSION = "agenda-v6";
 const BASICOS = ["./", "index.html", "otras.html", "datos.html", "calendarios.html", "recursos/estilos.css", "recursos/app.js",
   "recursos/img/logo.svg", "recursos/img/cabecera.svg", "manifest.webmanifest"];
 

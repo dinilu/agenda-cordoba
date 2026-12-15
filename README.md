@@ -45,7 +45,7 @@ No se pueden leer automáticamente la Diputación (su web responde con error 403
    ```
    (Desde la web de GitHub, *Add file → Upload files*, a veces no sube las carpetas que empiezan por punto; si pasa, crea a mano `.github/workflows/actualizar.yml` y pega su contenido).
 3. **Permite que la tarea diaria guarde los datos.** *Settings → Actions → General → Workflow permissions* → **Read and write permissions** → *Save*.
-4. **Publica la web.** *Settings → Pages* → *Source: Deploy from a branch* → rama **main**, carpeta **/docs** → *Save*. En un par de minutos estará en `https://dinilu.github.io/agenda-cordoba/`.
+4. **Publica la web.** *Settings → Pages* → *Source: Deploy from a branch* → rama **main**, carpeta **/docs** → *Save*. En un par de minutos estará en `https://dnietolugilde.com/agenda-cordoba/`.
 5. **Lanza la primera recogida.** Pestaña *Actions* → *Actualizar agenda* → *Run workflow*. A partir de ahí se ejecuta sola cada día a las 6:17 (hora de Córdoba).
 
 Los datos que trae el zip son una copia real de la programación del 15 de diciembre de 2026, para que la web se vea completa desde el primer momento. La primera ejecución los sustituye por los del día.

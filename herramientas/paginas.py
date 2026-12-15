@@ -4,11 +4,11 @@ from pathlib import Path
 
 DOCS = Path(__file__).resolve().parent.parent / "docs"
 # Dirección pública de la web: la usan las vistas previas al compartir enlaces.
-SITIO = "https://dinilu.github.io/agenda-cordoba/"
+SITIO = "https://dnietolugilde.com/agenda-cordoba/"
 # Contador de visitas sin cookies ni datos personales (GoatCounter). Vacío =
 # desactivado. Para activarlo: crea una cuenta gratuita en goatcounter.com y
 # pon aquí su código (lo que va delante de .goatcounter.com).
-GOATCOUNTER = ""
+GOATCOUNTER = "agenda-cordoba"
 
 MENU = [("index.html", "agenda", "Agenda"), ("calendarios.html", "calendarios", "Calendarios"),
         ("otras.html", "otras", "Otras entidades"), ("datos.html", "datos", "Datos recopilados")]
@@ -67,7 +67,7 @@ def pagina(clave, titulo, descripcion, portada, cuerpo):
   <div class="envoltura">
     <div><h2>Agenda Cultural de Córdoba</h2><p>Proyecto abierto y sin ánimo de lucro. Reúne la programación que publican las propias entidades; comprueba siempre los detalles en su web antes de ir.</p></div>
     <div><h2>Actualización</h2><p>Se revisan las webs cada mañana.</p><p>Última recogida: <span id="actualizado">—</span></p>{privacidad}</div>
-    <div><h2>Más</h2><p><a href="datos.html">De dónde salen los datos</a></p><p><a href="otras.html">Entidades que solo enlazamos</a></p><p><a href="#" data-instalar>Instalar en el móvil</a></p><p><a id="repo" href="https://github.com/">Código en GitHub</a></p></div>
+    <div><h2>Más</h2><p><a href="datos.html">De dónde salen los datos</a></p><p><a href="otras.html">Entidades que solo enlazamos</a></p><p><a href="#" data-instalar>Instalar en el móvil</a></p><p><a id="repo" href="https://github.com/dinilu/agenda-cordoba">Código en GitHub</a></p></div>
   </div>
 </footer>
 <dialog id="dialogo-instalar" class="dialogo">
