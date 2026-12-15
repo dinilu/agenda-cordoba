@@ -1,23 +1,48 @@
 {
- "generado": "2026-12-15T12:30",
+ "generado": "2026-12-15T13:00",
  "fuentes": {
   "imae": {
    "nombre": "IMAE – Teatros de Córdoba",
    "ok": true,
    "eventos": 51,
-   "actualizado": "2026-12-15T12:30"
+   "actualizado": "2026-12-15T13:00"
   },
   "uco": {
    "nombre": "Universidad de Córdoba",
    "ok": true,
    "eventos": 6,
-   "actualizado": "2026-12-15T12:30"
+   "actualizado": "2026-12-15T13:00"
   },
   "ayuntamiento": {
    "nombre": "Ayuntamiento de Córdoba – Cultura",
    "ok": true,
    "eventos": 10,
-   "actualizado": "2026-12-15T12:30"
+   "actualizado": "2026-12-15T13:00"
+  },
+  "junta": {
+   "nombre": "Agenda Cultural de Andalucía",
+   "ok": true,
+   "eventos": 24,
+   "actualizado": "2026-12-15T13:00"
+  },
+  "conciertos_club": {
+   "nombre": "conciertos.club",
+   "ok": true,
+   "eventos": 68,
+   "actualizado": "2026-12-15T13:00"
+  },
+  "taquilla": {
+   "nombre": "taquilla.com",
+   "ok": true,
+   "eventos": 2,
+   "actualizado": "2026-12-15T13:00"
+  },
+  "viral_agenda": {
+   "nombre": "Viral Agenda",
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://www.viralagenda.com/es/andalucia/cordoba/cordoba",
+   "eventos": 0,
+   "actualizado": "2026-12-15T13:00"
   }
  }
 }

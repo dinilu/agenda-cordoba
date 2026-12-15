@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-15T12:30",
+ "generado": "2026-12-15T13:00",
  "eventos": [
   {
    "titulo": "MANOLETE, SU LEGADO",
@@ -12,6 +12,21 @@
    "imagen": "https://cultura.cordoba.es/agenda-cultural/manolete-su-legado/@@images/image/preview",
    "es_periodo": true,
    "id": "65fa0dbd6e34"
+  },
+  {
+   "titulo": "La picadura de la tarántula: sur y folclore",
+   "inicio": "2026-10-16",
+   "entidad": "C3A – Centro de Creación Contemporánea de Andalucía",
+   "fuente": "junta",
+   "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/la-picadura-de-la-tarantula-sur-y-folclore",
+   "fin": "2027-03-28",
+   "lugar": "Centro de Creación Contemporánea de Andalucía, C3A",
+   "direccion": "C/ Carmen Olmedo Checa, s/n",
+   "categoria": "Otros",
+   "imagen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/sites/default/files/styles/large/public/2026-10/picadura_tarantula_c3a_foto_JuanLopez.jpg.webp?itok=jJDTqzi6",
+   "descripcion": "El Centro de Creación Contemporánea de Andalucía (C3A) presenta la exposición \"La picadura de la tarántula: sur y folclore\", comisariada por Lluís Alexandre Casanovas Blanco. La muestra puede visitarse del 16 de octubre de 2026 al 28 de marzo de 2027 en el espacio Sata T4.",
+   "es_periodo": true,
+   "id": "aed12b63952d"
   },
   {
    "titulo": "Matinales y zambombas flamencas",
@@ -32,10 +47,87 @@
    "fuente": "ayuntamiento",
    "url": "https://cultura.cordoba.es/agenda-cultural/cordoba-romana-la-ciudad-oculta",
    "fin": "2027-02-07",
+   "lugar": "Sala Vimcorsa",
+   "direccion": "Calle Ángel Saavedra, 9",
    "categoria": "Exposiciones",
    "imagen": "https://cultura.cordoba.es/agenda-cultural/cordoba-romana-la-ciudad-oculta/@@images/image/preview",
+   "descripcion": "La exposición\"Córdoba romana. La ciudad oculta\" propone un recorrido por la historia de la ciudad desde época prerromana hasta su consolidación como capital de la provincia romana de la Bética. Concebida para todos los públicos, la muestra combina investigación histórica…",
    "es_periodo": true,
    "id": "a9ca225c4ee7"
+  },
+  {
+   "titulo": "Exposición 'Ruinas Ocultas, notas sobre el desvelo'",
+   "inicio": "2026-11-27",
+   "entidad": "Escuela de Arte Mateo Inurria",
+   "fuente": "junta",
+   "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/exposicion-ruinas-ocultas-notas-sobre-el-desvelo",
+   "fin": "2027-01-22",
+   "lugar": "Escuela de Arte Mateo Inurria",
+   "direccion": "Plaza de la Trinidad, 1",
+   "categoria": "Exposiciones",
+   "imagen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/sites/default/files/styles/large/public/2026-11/Cartel_P%C3%A1gina_1.jpg.webp?itok=abnUP4Zt",
+   "descripcion": "Exposición RUINAS OCULTAS. Notas sobre el desvelo en la Sala de Exposiciones Mateo Inurria de Córdoba.",
+   "es_periodo": true,
+   "id": "8a1747b5ddc7"
+  },
+  {
+   "titulo": "Exposición de belenes tradicionales",
+   "inicio": "2026-11-27",
+   "entidad": "Hesperia Córdoba",
+   "fuente": "junta",
+   "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/exposicion-de-belenes-tradicionales",
+   "fin": "2027-01-08",
+   "lugar": "Hesperia Córdoba",
+   "direccion": "Avenida Fray Albino, 1",
+   "categoria": "Exposiciones",
+   "imagen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/sites/default/files/styles/large/public/2026-11/pantalla.png.webp?itok=U6-EEow0",
+   "descripcion": "Hesperia Córdoba acoge una exposición de belenes tradicionales organizada en colaboración con la Asociación Cultural Belenista de Córdoba, una iniciativa que invita a conocer una de las manifestaciones más representativas de las celebraciones navideñas.La muestra reúne tres…",
+   "es_periodo": true,
+   "id": "ce6b669b0ac9"
+  },
+  {
+   "titulo": "Programación de actividades en el Conjunto Arqueológico Madinat Al-Zahra",
+   "inicio": "2026-12-01",
+   "entidad": "Conjunto Arqueológico de Madinat al-Zahra",
+   "fuente": "junta",
+   "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/programacion-de-actividades-en-el-conjunto-arqueologico-madinat-al-zahra",
+   "fin": "2026-12-31",
+   "lugar": "Conjunto Arqueológico de Madinat al-Zahra",
+   "direccion": "Carretera Palma del Río Km 5, 5",
+   "categoria": "Otros",
+   "imagen": "cultura//aaiicc/agendaculturaldeandalucia/media/22547/edit",
+   "descripcion": "Programación de actividades en el CONJUNTO ARQUEOLÓGICO MADINAT AL-ZAHRA durante el mes de diciembre: Exposiciones temporales “La memoria revelada de Madinat al-Zahra (1911-1982)”Fecha y hora: Horario de apertura del Museo.Público: Público general",
+   "es_periodo": true,
+   "id": "94c16851311f"
+  },
+  {
+   "titulo": "Programación de actividades en el Museo Arqueológico y etnológico de Córdoba",
+   "inicio": "2026-12-01",
+   "entidad": "Museo Arqueológico y Etnológico de Córdoba",
+   "fuente": "junta",
+   "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/programacion-de-actividades-en-el-museo-arqueologico-y-etnologico-de-cordoba",
+   "fin": "2026-12-31",
+   "lugar": "Museo Arqueológico de Córdoba",
+   "direccion": "Plaza Jerónimo Páez, 7",
+   "categoria": "Otros",
+   "imagen": "cultura//aaiicc/agendaculturaldeandalucia/media/13902/edit",
+   "descripcion": "Programación de actividades en el MUSEO ARQUEOLÓGICO Y ETNOLÓGICO DE CÓRDOBA durante el mes de diciembre:",
+   "es_periodo": true,
+   "id": "73ea1c870965"
+  },
+  {
+   "titulo": "Programación de actividades en el Museo de Bellas Artes de Córdoba",
+   "inicio": "2026-12-01",
+   "entidad": "Museo de Bellas Artes de Córdoba",
+   "fuente": "junta",
+   "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/programacion-de-actividades-en-el-museo-de-bellas-artes-de-cordoba",
+   "fin": "2026-12-31",
+   "lugar": "Museo de Bellas Artes de Córdoba",
+   "direccion": "Plaza del Potro, 1",
+   "categoria": "Otros",
+   "imagen": "cultura//aaiicc/agendaculturaldeandalucia/media/13903/edit",
+   "es_periodo": true,
+   "id": "50fa674b884e"
   },
   {
    "titulo": "XXXIV Muestra de Corales Cordobesas",
@@ -110,6 +202,62 @@
    "id": "78a118282450"
   },
   {
+   "titulo": "CHRISTMAS EVE IN MILLER’S POINT. Tyler Taormina. EE.UU. 2024. 106 min. Color. v.o.s.e.",
+   "inicio": "2026-12-15",
+   "entidad": "Filmoteca de Andalucía (sede Córdoba)",
+   "fuente": "junta",
+   "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/christmas-eve-millers-point-tyler-taormina-eeuu-2024-106-min-color-vose-0",
+   "lugar": "Sede de la Filmoteca de Andalucía en Córdoba",
+   "direccion": "Calle Medina y Corella, 5",
+   "categoria": "Cine",
+   "imagen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/sites/default/files/styles/large/public/2026-11/7d99d3eef81ba83862c0dd88450230bb60a31d1331d61fb27126d3275c4e19f0_0.jpg.webp?itok=zDLIXGH3",
+   "descripcion": "Club de cine. Programa que acoge un espacio de aprendizaje, encuentro e intercambio de opiniones en torno al cine con films que alternan la actualidad y la retrospectiva, con posterior debate entre los asistentes. 15 DICIEMBRE MARTES18:00 h. Club de CineCHRISTMAS EVE IN MILLER’S…",
+   "es_periodo": false,
+   "id": "ddabd1a29634"
+  },
+  {
+   "titulo": "LA CASA DE VECINAS. Laura Coca Cuadrado. España. 2026. 62 min. Color. v.o.e.",
+   "inicio": "2026-12-16",
+   "entidad": "Filmoteca de Andalucía (sede Córdoba)",
+   "fuente": "junta",
+   "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/la-casa-de-vecinas-laura-coca-cuadrado-espana-2026-62-min-color-voe-0",
+   "lugar": "Sede de la Filmoteca de Andalucía en Córdoba",
+   "direccion": "Calle Medina y Corella, 5",
+   "categoria": "Cine",
+   "imagen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/sites/default/files/styles/large/public/2026-11/Cartel_La%20casa%20de%20vecinas_VF_page-0001%20%281%29.jpg.webp?itok=A0x4sZc3",
+   "descripcion": "16 DICIEMBRE MIÉRCOLES20:30 h. Proyección especialLA CASA DE VECINASLaura Coca Cuadrado. España. 2026. 62 min. Color. v.o.e.",
+   "es_periodo": false,
+   "id": "5224fcef5147"
+  },
+  {
+   "titulo": "PLUS ULTRA. Elías Pérez. España. 2026. 70 min. Color y ByN. v.o.e.",
+   "inicio": "2026-12-16",
+   "entidad": "Filmoteca de Andalucía (sede Córdoba)",
+   "fuente": "junta",
+   "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/plus-ultra-elias-perez-espana-2026-70-min-color-y-byn-voe",
+   "lugar": "Sede de la Filmoteca de Andalucía en Córdoba",
+   "direccion": "Calle Medina y Corella, 5",
+   "categoria": "Cine",
+   "imagen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/sites/default/files/styles/large/public/2026-11/ba3db7_6f2172a45da0447b84a168f01273fb8b~mv2.jpg.webp?itok=VGc6ACsN",
+   "descripcion": "16 DICIEMBRE MIÉRCOLES18:00 h. Proyección especialPLUS ULTRAElías Pérez. España. 2026. 70 min. Color y ByN. v.o.e.",
+   "es_periodo": false,
+   "id": "542436169a94"
+  },
+  {
+   "titulo": "TODOS NOS LLAMAMOS ALÍ. Rainer Werner Fassbinder. Alemania del Oeste. 1974. 93 min. Color. v.o.s.e.",
+   "inicio": "2026-12-16",
+   "entidad": "Filmoteca de Andalucía (sede Córdoba)",
+   "fuente": "junta",
+   "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/todos-nos-llamamos-ali-rainer-werner-fassbinder-alemania-del-oeste-1974-93-min-color-vose",
+   "lugar": "Sede de la Filmoteca de Andalucía en Córdoba",
+   "direccion": "Calle Medina y Corella, 5",
+   "categoria": "Cine",
+   "imagen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/sites/default/files/styles/large/public/2026-11/Todos%20nos%20llamamos%20Ali%20%281%29.jpg.webp?itok=qdIxSB2s",
+   "descripcion": "Rainer Werner Fassbinder fue una de las figuras más radicales y prolíficas del cine alemán de posguerra. A través de una selección de sus obras más emblemáticas, este ciclo profundiza en las complejas dinámicas de poder, los afectos y las fracturas sociales de la Alemania…",
+   "es_periodo": false,
+   "id": "a8218aefe289"
+  },
+  {
    "titulo": "Córdoba, Capital Mediterránea de la Cultura y el Diálogo 2027",
    "inicio": "2026-12-16T11:00",
    "entidad": "Teatro Góngora (y Sala Polifemo)",
@@ -156,6 +304,33 @@
    "id": "14e171392c0e"
   },
   {
+   "titulo": "\"En tierra extraña\", de Juan Carlos Rubio",
+   "inicio": "2026-12-17",
+   "entidad": "ESAD, Escuela Superior de Arte Dramático de Córdoba",
+   "fuente": "junta",
+   "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/en-tierra-extrana-de-juan-carlos-rubio",
+   "lugar": "ESAD, Escuela Superior de Arte Dramático de Córdoba",
+   "categoria": "Otros",
+   "imagen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/sites/default/files/styles/large/public/external_images/En%2520tierra%2520CL%2520C%25C3%25B3rdobarrss.jpg.webp?itok=liKMeEgB",
+   "descripcion": "#clublecturatextosdramaticos en colaboración con la Escuela Superior de Arte Dramático (ESAD) de Córdoba, coordinado por la especialista en literatura dramática Chelo Ansino. En esta sesión se comenta la obra En tierra extraña, de Juan Carlos Rubio.",
+   "es_periodo": false,
+   "id": "c6685336e5f3"
+  },
+  {
+   "titulo": "EL MATRIMONIO DE MARÍA BRAUN. Rainer Werner Fassbinder. Alemania del Oeste. 1979. 119 min. Color. v.o.s.e.",
+   "inicio": "2026-12-17",
+   "entidad": "Filmoteca de Andalucía (sede Córdoba)",
+   "fuente": "junta",
+   "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/el-matrimonio-de-maria-braun-rainer-werner-fassbinder-alemania-del-oeste-1979-119-min-color",
+   "lugar": "Sede de la Filmoteca de Andalucía en Córdoba",
+   "direccion": "Calle Medina y Corella, 5",
+   "categoria": "Cine",
+   "imagen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/sites/default/files/styles/large/public/2026-11/images-original_0.webp?itok=hs-rNTek",
+   "descripcion": "Rainer Werner Fassbinder fue una de las figuras más radicales y prolíficas del cine alemán de posguerra. A través de una selección de sus obras más emblemáticas, este ciclo profundiza en las complejas dinámicas de poder, los afectos y las fracturas sociales de la Alemania…",
+   "es_periodo": false,
+   "id": "43b4a824aba0"
+  },
+  {
    "titulo": "Exposición \"El Universo que aún podemos salvar\"",
    "inicio": "2026-12-17",
    "entidad": "Universidad de Córdoba – UCOCultura",
@@ -169,6 +344,20 @@
    "descripcion": "La Biblioteca Provincial de Córdoba acoge, del 17 de diciembre de 2026 al 9 de enero de 2027, la exposición de astrofotografía «El universo que aún podemos salvar», una muestra que invita a contemplar la belleza del cosmos y a reflexionar sobre la necesidad de proteger nuestros…",
    "es_periodo": true,
    "id": "dc1ef0811869"
+  },
+  {
+   "titulo": "JORNADAS SOBRE CARLOS VILLARÍAS",
+   "inicio": "2026-12-17",
+   "entidad": "Filmoteca de Andalucía (sede Córdoba)",
+   "fuente": "junta",
+   "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/jornadas-sobre-carlos-villarias-0",
+   "lugar": "Sede de la Filmoteca de Andalucía en Córdoba",
+   "direccion": "Calle Medina y Corella, 5",
+   "categoria": "Cine",
+   "imagen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/sites/default/files/styles/large/public/2026-09/Carlos%20Villar%C3%ADas%20-%2007.jpg.webp?itok=GSm9Vbkk",
+   "descripcion": "17 DICIEMBRE JUEVES18:00 h. Carlos Villarías: un cordobés en Hollywood / DRACULA. Tod Browning. EEUU. 1931. 74 min. ByN. v.o.s..e.Charla coloquio sobre Carlos Villarías. Conferencia por Javier Garcia PadillaPosteriormente se proyectará la película 'Drácula' de Tod Browning.",
+   "es_periodo": false,
+   "id": "40b46a0eaad8"
   },
   {
    "titulo": "Navidad Flamenca",
@@ -199,6 +388,34 @@
    "descripcion": "Temporada 2026/2027. 'PROMESA DE ESPERANZA. ORQUESTA DE CÓRDOBA. ABONO 4'",
    "es_periodo": false,
    "id": "115b3013e3a3"
+  },
+  {
+   "titulo": "JORNADAS SOBRE CARLOS VILLARÍAS",
+   "inicio": "2026-12-18",
+   "entidad": "Filmoteca de Andalucía (sede Córdoba)",
+   "fuente": "junta",
+   "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/jornadas-sobre-carlos-villarias",
+   "lugar": "Sede de la Filmoteca de Andalucía en Córdoba",
+   "direccion": "Calle Medina y Corella, 5",
+   "categoria": "Cine",
+   "imagen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/sites/default/files/styles/large/public/2026-09/Carlos%20Villar%C3%ADas%20-%2007.jpg.webp?itok=GSm9Vbkk",
+   "descripcion": "18 DICIEMBRE VIERNES17:30 h. Carlos Villarías: un cordobés en Hollywood / DRACULA. George Melford. EEUU. 1931. 104 min. ByN. v.o.e.Charla coloquio sobre Carlos Villarías. Conferencia por Leslie González PalaciosPosteriormente se proyectará la película 'Drácula', de George…",
+   "es_periodo": false,
+   "id": "827f8e9c1545"
+  },
+  {
+   "titulo": "LA CONSPIRACIÓN DEL CUERVO. Kasia Adamik. Polonia. 2025. 101 min. Color. v.o.s.e.",
+   "inicio": "2026-12-18",
+   "entidad": "Filmoteca de Andalucía (sede Córdoba)",
+   "fuente": "junta",
+   "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/la-conspiracion-del-cuervo-kasia-adamik-polonia-2025-101-min-color-vose-0",
+   "lugar": "Sede de la Filmoteca de Andalucía en Córdoba",
+   "direccion": "Calle Medina y Corella, 5",
+   "categoria": "Cine",
+   "imagen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/sites/default/files/styles/large/public/2026-11/images%20%281%29.jpg.webp?itok=u15dnv_i",
+   "descripcion": "18 DICIEMBRE VIERNES20:30 h. EstrenosLA CONSPIRACIÓN DEL CUERVOKasia Adamik. Polonia. 2025. 101 min. Color. v.o.s.e.",
+   "es_periodo": false,
+   "id": "b5b7afad2a73"
   },
   {
    "titulo": "Cinefórum \"Algo para recordar\" (Aula de Cine de la UCO)",
@@ -247,6 +464,65 @@
    "id": "174f496cfa41"
   },
   {
+   "titulo": "Gansos Rosas. Tributo a Guns and Roses",
+   "inicio": "2026-12-18T21:30",
+   "entidad": "Ambigú Axerquía",
+   "fuente": "conciertos_club",
+   "url": "https://conciertos.club/cordoba/conciertos/131599-gansos-rosas-tributo-a-guns-and-roses",
+   "lugar": "Ambigú Axerquía",
+   "direccion": "Av. Menéndez Pidal",
+   "categoria": "Música",
+   "etiquetas": [
+    "Versiones/Tributos",
+    "Desde 17,53€"
+   ],
+   "imagen": "https://doc.conciertos.club/doc/c/2026/gansosrosase_20261218.jpg",
+   "es_periodo": false,
+   "id": "d625adfaa731"
+  },
+  {
+   "titulo": "EL ÚLTIMO VIKINGO. Anders Thomas Jensen. Dinamarca. 2025. 116 min. Color. v.o.s.e.",
+   "inicio": "2026-12-19",
+   "entidad": "Filmoteca de Andalucía (sede Córdoba)",
+   "fuente": "junta",
+   "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/el-ultimo-vikingo-anders-thomas-jensen-dinamarca-2025-116-min-color-vose",
+   "lugar": "Sede de la Filmoteca de Andalucía en Córdoba",
+   "direccion": "Calle Medina y Corella, 5",
+   "categoria": "Cine",
+   "imagen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/sites/default/files/styles/large/public/2026-11/card_0_3_550x310.webp?itok=l4Dp_SS7",
+   "descripcion": "Cosecha 26 reúne algunas de las producciones cinematográficas de 2026 en un ciclo dedicado al cine de autor y la sensibilidad de realizadores con sello propio. Una panorámica diversa y estimulante a través de miradas singulares, relatos arriesgados y miradas que han dejado…",
+   "es_periodo": false,
+   "id": "6af11628aba8"
+  },
+  {
+   "titulo": "HANNA Y LAS NAVIDADES OLVIDADAS. Elena Ruiz. España. 2025. 88 min. Color. v.o.e.",
+   "inicio": "2026-12-19",
+   "entidad": "Filmoteca de Andalucía (sede Córdoba)",
+   "fuente": "junta",
+   "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/hanna-y-las-navidades-olvidadas-elena-ruiz-espana-2025-88-min-color-voe",
+   "lugar": "Sede de la Filmoteca de Andalucía en Córdoba",
+   "direccion": "Calle Medina y Corella, 5",
+   "categoria": "Cine",
+   "imagen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/sites/default/files/styles/large/public/2026-11/hanna-y-las-navidades-olvidadas-imagen-1-1000x600.jpg.webp?itok=3ysUEzvn",
+   "descripcion": "Filmoteca junior. Programa dedicado al público infantil, donde los más pequeños de la familia podrán disfrutar con sus padres de películas de ahora y de siempre. 19 DICIEMBRE SÁBADO18:00 h. Filmoteca JuniorHANNA Y LAS NAVIDADES OLVIDADAS",
+   "es_periodo": false,
+   "id": "35720f75a99e"
+  },
+  {
+   "titulo": "19 Diciembre: visita artística al patio de los Romero de Torres en Córdoba",
+   "inicio": "2026-12-19T11:00",
+   "entidad": "Patio de Romero de Torres",
+   "fuente": "junta",
+   "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/19-diciembre-visita-artistica-al-patio-de-los-romero-de-torres-en-cordoba",
+   "lugar": "Patio de Romero de Torres",
+   "direccion": "Plaza del Potro, 1",
+   "categoria": "Otros",
+   "imagen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/sites/default/files/styles/large/public/2026-12/Screenshot%202026-12-13%20at%2023-46-05%20UNIVERSIDAD%20DE%20C%C3%93RDOBA%20-%20Cartel.%20Visita%20art%C3%ADstica%20al%20patio%20de%20los%20Romero%20de%20Torres.pdf_.png.webp?itok=t4kbPGYZ",
+   "descripcion": "Visita artística de la Asociación Cordobesa Arte, Arqueología e Historia con motivo de la apertura extraordinaria del patio casa familiar Romero de Torres en Córdoba y la presencia del socio Juanjo Garlo desarrollando su labor de gestión cultural y pintura en directo en el patio.",
+   "es_periodo": false,
+   "id": "75806ca1e78d"
+  },
+  {
    "titulo": "CORO BROUWER & DIRECCIÓN PROHIBIDA",
    "inicio": "2026-12-19T19:30",
    "entidad": "Teatro Góngora (y Sala Polifemo)",
@@ -283,6 +559,55 @@
    "id": "c7acff641303"
   },
   {
+   "titulo": "Rancapino Chico",
+   "inicio": "2026-12-19T20:00",
+   "entidad": "Teatro El Brillante",
+   "fuente": "conciertos_club",
+   "url": "https://conciertos.club/cordoba/conciertos/127756-rancapino-chico",
+   "lugar": "Teatro el Brillante",
+   "direccion": "C/ San Juan Bautista de la Salle, 7",
+   "categoria": "Flamenco",
+   "etiquetas": [
+    "Flamenco/Copla",
+    "Desde 28€"
+   ],
+   "imagen": "https://doc.conciertos.club/doc/c/2026/elcantepor_20261219.jpg",
+   "es_periodo": false,
+   "id": "84c95c6b74c9"
+  },
+  {
+   "titulo": "LAS RODES",
+   "inicio": "2026-12-19T22:30",
+   "entidad": "Sala Impala (y Sala 2 Impala)",
+   "fuente": "conciertos_club",
+   "url": "https://conciertos.club/cordoba/conciertos/127736-las-rodes",
+   "lugar": "Sala Impala",
+   "direccion": "Av. de Chinales, 64",
+   "categoria": "Música",
+   "etiquetas": [
+    "Mestizaje/Fusión",
+    "Desde 22€"
+   ],
+   "imagen": "https://doc.conciertos.club/doc/c/2026/conciertol_20261219.jpg",
+   "es_periodo": false,
+   "id": "64d21b64af3d"
+  },
+  {
+   "titulo": "Navidea 2026 · Enclave Arqueológico de Ategua · 'Ategua, lo que la tierra esconde'",
+   "inicio": "2026-12-20",
+   "entidad": "Enclave Arqueológico de Ategua",
+   "fuente": "junta",
+   "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/navidea-2026-enclave-arqueologico-de-ategua-ategua-lo-que-la-tierra-esconde",
+   "fin": "2026-12-27",
+   "lugar": "Enclave Arqueológico de Ategua",
+   "direccion": "Carretera provincial 271 de Teba, P.K. 6.300",
+   "categoria": "Otros",
+   "imagen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/sites/default/files/styles/large/public/2026-12/navidea_2026_20_%2027_ategua.jpeg.webp?itok=iBZJioR3",
+   "descripcion": "El Enclave Arqueológico de Ategua participa en la programación de Navidea 2026 con la actividad \"Ategua, lo que la tierra esconde\", una propuesta dirigida al público familiar que combina una visita guiada por el yacimiento con una actividad didáctica para los más pequeños (4 a…",
+   "es_periodo": true,
+   "id": "c488de663063"
+  },
+  {
    "titulo": "Concierto de Navidad (Orquesta Plectro de Córdoba)",
    "inicio": "2026-12-20T12:30",
    "entidad": "Universidad de Córdoba – UCOCultura",
@@ -312,6 +637,20 @@
    "descripcion": "El Ballet Clásico de Maruja Caracuel actuará en el Teatro Góngora a beneficio de Manos Unidas, la Asociación de la Iglesia católica en España para la ayuda, promoción y desarrollo de los países en vías de desarrollo. Es, a su vez, una Organización No Gubernamental para el…",
    "es_periodo": false,
    "id": "31328802afdf"
+  },
+  {
+   "titulo": "La revista Impulso Autor en Córdoba",
+   "inicio": "2026-12-22",
+   "entidad": "Palacio de Viana",
+   "fuente": "junta",
+   "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/la-revista-impulso-autor-en-cordoba",
+   "lugar": "Palacio de Viana",
+   "direccion": "Plaza de Don Gome, 2",
+   "categoria": "Otros",
+   "imagen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/sites/default/files/styles/large/public/2026-10/WhatsApp%20Image%202026-10-07%20at%2011.46.32.jpeg.webp?itok=B_eLbvuM",
+   "descripcion": "LA REVISTA IMPULSO AUTOR EN CÓRDOBA22 de diciembre de 2026 · CórdobaLa Revista Cultural Impulso Autor llega a la ciudad de Córdoba con un encuentro literario y cultural de carácter especial, de la mano de su mentor literario y ponente, Aaron Henriques, quien será el encargado de…",
+   "es_periodo": false,
+   "id": "d00ad74dc5b8"
   },
   {
    "titulo": "LA BANDA SABINERA",
@@ -349,6 +688,36 @@
    "id": "19a509ada520"
   },
   {
+   "titulo": "La nueva generación K-POP, Tributo",
+   "inicio": "2026-12-27",
+   "entidad": "Teatro El Brillante",
+   "fuente": "taquilla",
+   "url": "https://www.taquilla.com/entradas/la-nueva-generacion?event=33441368",
+   "lugar": "Teatro El Brillante",
+   "direccion": "C/ San Juan Bautista de la Salle, 7",
+   "categoria": "Música",
+   "etiquetas": [
+    "Desde 19,85€"
+   ],
+   "imagen": "https://www.taquilla.com/data/images/t/70/la-nueva-generacion.jpg",
+   "es_periodo": false,
+   "id": "7a189606f978"
+  },
+  {
+   "titulo": "10º aniversario de Alma del violín flamenco, con Paco Montalvo",
+   "inicio": "2026-12-28",
+   "entidad": "Gran Teatro de Córdoba",
+   "fuente": "junta",
+   "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/10o-aniversario-de-alma-del-violin-flamenco-con-paco-montalvo",
+   "lugar": "Gran Teatro de Córdoba",
+   "direccion": "Avenida del Gran Capitán, 3",
+   "categoria": "Flamenco",
+   "imagen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/sites/default/files/styles/large/public/2026-08/20260714102730_1784017650.0831paco.jpeg.webp?itok=9qKmEjBb",
+   "descripcion": "l próximo 28 de diciembre de 2026, Paco Montalvo regresará al Gran Teatro de Córdoba para poner el broche final a una etapa muy especial de su trayectoria. La celebración del 10º aniversario de Alma del violín flamenco.Una década después de estrenar aquella obra en el mismo…",
+   "es_periodo": false,
+   "id": "9d62a2fb1e81"
+  },
+  {
    "titulo": "PACO MONTALVO. 10º Aniversario",
    "inicio": "2026-12-28T20:00",
    "entidad": "Gran Teatro de Córdoba",
@@ -366,6 +735,20 @@
    "descripcion": "Alma del violín flamenco. El próximo 28 de diciembre de 2026, Paco Montalvo regresará al Gran Teatro de Córdoba para poner el broche final a una etapa muy especial de su trayectoria. La celebración del 10º aniversario de Alma del violín flamenco . Una década después de estrenar…",
    "es_periodo": false,
    "id": "6606f2c5e666"
+  },
+  {
+   "titulo": "Concierto Sinfónico de la Orquesta Fundación Baremboim-Said",
+   "inicio": "2026-12-30",
+   "entidad": "Gran Teatro de Córdoba",
+   "fuente": "junta",
+   "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/concierto-sinfonico-de-la-orquesta-fundacion-baremboim-said",
+   "lugar": "Gran Teatro de Córdoba",
+   "direccion": "Avenida del Gran Capitán, 3",
+   "categoria": "Teatro y danza",
+   "imagen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/sites/default/files/styles/large/public/2026-08/20260715165833_1784127513.9312baremboi.jpg.webp?itok=Eyex14fM",
+   "descripcion": "La Orquesta Fundación Barenboim-Said bajo la batuta del director ruso Maxim Emelyanychev, una de las figuras más destacadas de su generación en el panorama internacional, celebra con este concierto su debut en Córdoba. El repertorio del concierto estará dedicado a cuatro grandes…",
+   "es_periodo": false,
+   "id": "d77a88d554ed"
   },
   {
    "titulo": "CONCIERTO SINFÓNICO ORQUESTA FUNDACIÓN BARENBOIM-SAID",
@@ -460,6 +843,55 @@
    "id": "d10ecfafa5c0"
   },
   {
+   "titulo": "Memocracia",
+   "inicio": "2027-01-09T21:00",
+   "entidad": "Ambigú Axerquía",
+   "fuente": "conciertos_club",
+   "url": "https://conciertos.club/cordoba/conciertos/127760-memocracia",
+   "lugar": "Ambigú Axerquía",
+   "direccion": "Av. Menéndez Pidal",
+   "categoria": "Música",
+   "etiquetas": [
+    "Punk/Hardcore",
+    "Desde 13,20€"
+   ],
+   "imagen": "https://doc.conciertos.club/doc/c/2027/memocracia_20270109.jpg",
+   "es_periodo": false,
+   "id": "ffc21df5ae29"
+  },
+  {
+   "titulo": "De Simba a Kiara - Tributo al Rey León",
+   "inicio": "2027-01-10",
+   "entidad": "Teatro El Brillante",
+   "fuente": "taquilla",
+   "url": "https://www.taquilla.com/entradas/de-simba-a-kiara-el-tributo-a-el-rey-leon?event=33513064",
+   "lugar": "Teatro El Brillante",
+   "direccion": "C/ San Juan Bautista de la Salle, 7",
+   "categoria": "Teatro y danza",
+   "etiquetas": [
+    "Desde 19,85€"
+   ],
+   "imagen": "https://www.taquilla.com/data/images/t/a0/de-simba-a-kiara-el-tributo-a-el-rey-leon.jpg",
+   "es_periodo": false,
+   "id": "d69f32d18441"
+  },
+  {
+   "titulo": "Nuevo Berlín",
+   "inicio": "2027-01-14T19:00",
+   "entidad": "Sala Hangar",
+   "fuente": "conciertos_club",
+   "url": "https://conciertos.club/cordoba/conciertos/131607-nuevo-berlin",
+   "lugar": "Hangar",
+   "direccion": "Av. de la Libertad, 2",
+   "categoria": "Música",
+   "etiquetas": [
+    "Pop-rock/Indie",
+    "Desde 8€"
+   ],
+   "es_periodo": false,
+   "id": "3d3a9d4e9e42"
+  },
+  {
    "titulo": "A CIELO ABIERTO. ORQUESTA DE CÓRDOBA. ABONO 5",
    "inicio": "2027-01-14T20:00",
    "entidad": "Gran Teatro de Córdoba",
@@ -496,6 +928,22 @@
    "id": "0b8d3e02a578"
   },
   {
+   "titulo": "Repartiendo Estopa. Tributo a Estopa + Hablando en Plata. Tributo a Melendi",
+   "inicio": "2027-01-15T20:00",
+   "entidad": "Sala M100",
+   "fuente": "conciertos_club",
+   "url": "https://conciertos.club/cordoba/conciertos/131637-repartiendo-estopa-tributo-a-estopa-hablando-en-plata-tributo-a-melendi",
+   "lugar": "Sala M100",
+   "direccion": "Av. de Chinales, 18",
+   "categoria": "Música",
+   "etiquetas": [
+    "Versiones/Tributos"
+   ],
+   "imagen": "https://doc.conciertos.club/doc/c/2027/festivalpart_20270115.jpg",
+   "es_periodo": false,
+   "id": "5adc389e1e08"
+  },
+  {
    "titulo": "IMAGINANDO EL QUIJOTE",
    "inicio": "2027-01-17T12:00",
    "entidad": "Teatro Góngora (y Sala Polifemo)",
@@ -512,6 +960,91 @@
    "descripcion": "Butaca Familiar. \"Vamos al teatro\". Por la compañía Escena Trece En una calurosa tarde de verano, el viejo perro de Don Quijote languidece encerrado en la bodega. Un joven zorro acompañado por su fiel amiga La señora corneja lo visitan periódicamente, y para hacerle más…",
    "es_periodo": false,
    "id": "d85a0a5f4af5"
+  },
+  {
+   "titulo": "La Bella y la Bestia",
+   "inicio": "2027-01-17T12:00",
+   "entidad": "Teatro Avanti",
+   "fuente": "conciertos_club",
+   "url": "https://conciertos.club/cordoba/conciertos/127752-la-bella-y-la-bestia",
+   "lugar": "Teatro Avanti",
+   "direccion": "C/ María Auxiliadora, 17",
+   "categoria": "Música",
+   "etiquetas": [
+    "Musicales/Teatro musical",
+    "Desde 15€"
+   ],
+   "imagen": "https://doc.conciertos.club/doc/c/2027/labellayla_20270117.jpg",
+   "es_periodo": false,
+   "id": "c56c3c1810be"
+  },
+  {
+   "titulo": "Benito Kamelas",
+   "inicio": "2027-01-22T21:00",
+   "entidad": "Sala Impala (y Sala 2 Impala)",
+   "fuente": "conciertos_club",
+   "url": "https://conciertos.club/cordoba/conciertos/127161-benito-kamelas",
+   "lugar": "Sala Impala",
+   "direccion": "Av. de Chinales, 64",
+   "categoria": "Música",
+   "etiquetas": [
+    "Rock/Rock Alternativo",
+    "Desde 20€"
+   ],
+   "imagen": "https://doc.conciertos.club/doc/c/2027/benitokame_20270122.jpg",
+   "es_periodo": false,
+   "id": "07c1cb38a92f"
+  },
+  {
+   "titulo": "VIEJA TORTUGA + INDÍHENA",
+   "inicio": "2027-01-22T21:00",
+   "entidad": "Sala M100",
+   "fuente": "conciertos_club",
+   "url": "https://conciertos.club/cordoba/conciertos/127726-vieja-tortuga-indihena",
+   "lugar": "Sala M100",
+   "direccion": "Av. de Chinales, 18",
+   "categoria": "Música",
+   "etiquetas": [
+    "Versiones/Tributos",
+    "Desde 11€"
+   ],
+   "imagen": "https://doc.conciertos.club/doc/c/2027/festivalin_20270122.jpg",
+   "es_periodo": false,
+   "id": "8e7184e4f5b7"
+  },
+  {
+   "titulo": "Cora Yako",
+   "inicio": "2027-01-23T20:00",
+   "entidad": "Sala Impala (y Sala 2 Impala)",
+   "fuente": "conciertos_club",
+   "url": "https://conciertos.club/cordoba/conciertos/127747-cora-yako",
+   "lugar": "Sala Impala",
+   "direccion": "Av. de Chinales, 64",
+   "categoria": "Música",
+   "etiquetas": [
+    "Pop-rock/Indie",
+    "Desde 16,50€"
+   ],
+   "imagen": "https://doc.conciertos.club/doc/c/2027/corayako_20270123.jpg",
+   "es_periodo": false,
+   "id": "3e129ac3c37a"
+  },
+  {
+   "titulo": "Los Zigarros",
+   "inicio": "2027-01-23T22:30",
+   "entidad": "Sala Impala (y Sala 2 Impala)",
+   "fuente": "conciertos_club",
+   "url": "https://conciertos.club/cordoba/conciertos/131658-los-zigarros",
+   "lugar": "Sala Impala",
+   "direccion": "Av. de Chinales, 64",
+   "categoria": "Música",
+   "etiquetas": [
+    "Rock and roll/Garage",
+    "Desde 31,90€"
+   ],
+   "imagen": "https://conciertos.club/doc/a/2017/a_loszigarros.jpg",
+   "es_periodo": false,
+   "id": "9bb1fbbf5105"
   },
   {
    "titulo": "LA REDENCIÓN",
@@ -532,6 +1065,40 @@
    "id": "af8afae6a1b5"
   },
   {
+   "titulo": "Íñigo Quintero",
+   "inicio": "2027-01-29T21:00",
+   "entidad": "Sala Impala (y Sala 2 Impala)",
+   "fuente": "conciertos_club",
+   "url": "https://conciertos.club/cordoba/conciertos/118954-inigo-quintero",
+   "lugar": "Sala Impala",
+   "direccion": "Av. de Chinales, 64",
+   "categoria": "Música",
+   "etiquetas": [
+    "Pop-rock/Indie",
+    "Desde 20€"
+   ],
+   "imagen": "https://conciertos.club/doc/a/2026/a_inigoquintero.jpg",
+   "es_periodo": false,
+   "id": "8d55ead6a5b7"
+  },
+  {
+   "titulo": "BILBAO KUNG FU + RAMEN!",
+   "inicio": "2027-02-04T19:00",
+   "entidad": "Sala Hangar",
+   "fuente": "conciertos_club",
+   "url": "https://conciertos.club/cordoba/conciertos/131606-bilbao-kung-fu-ramen",
+   "lugar": "Hangar",
+   "direccion": "Av. de la Libertad, 2",
+   "categoria": "Música",
+   "etiquetas": [
+    "Rock/Rock Alternativo",
+    "Desde 8€"
+   ],
+   "imagen": "https://doc.conciertos.club/doc/c/2027/moshbilbaoku_20270204.jpg",
+   "es_periodo": false,
+   "id": "c88988e421ee"
+  },
+  {
    "titulo": "LENGUA DE LUZ",
    "inicio": "2027-02-05T20:00",
    "entidad": "Gran Teatro de Córdoba",
@@ -550,6 +1117,55 @@
    "descripcion": "Góngora y el 27: un diálogo escénico entre siglos. Cuatro siglos después, la palabra de Luis de Góngora conserva intacta su capacidad de sorprender y deslumbrar. Lengua de luz nace de esa vigencia y del diálogo que su poesía estableció, tres siglos más tarde, con la Generación…",
    "es_periodo": false,
    "id": "a6f2e81f0e87"
+  },
+  {
+   "titulo": "Linkoln Park. Tributo a Linkin Park",
+   "inicio": "2027-02-05T21:00",
+   "entidad": "Sala M100",
+   "fuente": "conciertos_club",
+   "url": "https://conciertos.club/cordoba/conciertos/113816-linkoln-park-tributo-a-linkin-park",
+   "lugar": "Sala M100",
+   "direccion": "Av. de Chinales, 18",
+   "categoria": "Música",
+   "etiquetas": [
+    "Versiones/Tributos"
+   ],
+   "imagen": "https://conciertos.club/doc/a/2023/a_linkolnpark.jpg",
+   "es_periodo": false,
+   "id": "08aa5cb221a0"
+  },
+  {
+   "titulo": "Blake",
+   "inicio": "2027-02-06T21:00",
+   "entidad": "Sala Impala (y Sala 2 Impala)",
+   "fuente": "conciertos_club",
+   "url": "https://conciertos.club/cordoba/conciertos/131758-blake",
+   "lugar": "Sala Impala",
+   "direccion": "Av. de Chinales, 64",
+   "categoria": "Música",
+   "etiquetas": [
+    "Hip-Hop"
+   ],
+   "imagen": "https://doc.conciertos.club/doc/c/2026/poster-1795726005.jpg",
+   "es_periodo": false,
+   "id": "6441ecf1c7b7"
+  },
+  {
+   "titulo": "Grupo Piruleta",
+   "inicio": "2027-02-07T12:00",
+   "entidad": "Teatro Avanti",
+   "fuente": "conciertos_club",
+   "url": "https://conciertos.club/cordoba/conciertos/131605-grupo-piruleta",
+   "lugar": "Teatro Avanti",
+   "direccion": "C/ María Auxiliadora, 17",
+   "categoria": "Música",
+   "etiquetas": [
+    "Musicales/Teatro musical",
+    "Desde 11€"
+   ],
+   "imagen": "https://doc.conciertos.club/doc/c/2027/cantajuegosb_20270207.jpg",
+   "es_periodo": false,
+   "id": "99015e7317ef"
   },
   {
    "titulo": "LA ORQUESTA ESCONDIDA",
@@ -586,6 +1202,23 @@
    "descripcion": "Ballet de Kiev. Música: Piotr Tchaikovsky. BALLET DE KIEV, BAILANDO DESDE EL CORAZÓN Este espectáculo aporta fondos económicos a UNICEF para apoyar su trabajo en la emergencia de UCRANIA. La gira del Ballet de Kiev de 2022 por España quedó marcada en la memoria de todos nosotros…",
    "es_periodo": false,
    "id": "082449ec80e2"
+  },
+  {
+   "titulo": "Tributo a Frank Sinatra y Louis Armstrong The Jazz Room",
+   "inicio": "2027-02-12T19:00",
+   "entidad": "Long Rock",
+   "fuente": "conciertos_club",
+   "url": "https://conciertos.club/cordoba/conciertos/118733-tributo-a-frank-sinatra-y-louis-armstrong-the-jazz-room",
+   "lugar": "Long Rock Córdoba",
+   "direccion": "C/ Teniente Braulio Laportilla, 6",
+   "categoria": "Música",
+   "etiquetas": [
+    "Jazz/Swing",
+    "Desde 22€"
+   ],
+   "imagen": "https://applications-media.feverup.com/image/upload/f_auto,w_550,h_550/fever2/plan/photo/b065e57e-31ca-11f1-940d-2a9e9698c145.jpg",
+   "es_periodo": false,
+   "id": "ff826d020847"
   },
   {
    "titulo": "CAFÉ QUIJANO",
@@ -626,6 +1259,40 @@
    "id": "5f7fe2538b95"
   },
   {
+   "titulo": "El Altar del Holocausto",
+   "inicio": "2027-02-12T20:30",
+   "entidad": "Sala Impala (y Sala 2 Impala)",
+   "fuente": "conciertos_club",
+   "url": "https://conciertos.club/cordoba/conciertos/128358-el-altar-del-holocausto",
+   "lugar": "Sala Impala",
+   "direccion": "Av. de Chinales, 64",
+   "categoria": "Música",
+   "etiquetas": [
+    "Metal/Rock duro",
+    "Desde 18,56€"
+   ],
+   "imagen": "https://doc.conciertos.club/doc/c/2026/el-altar-del-holocausto-en-cordoba20270212.jpg",
+   "es_periodo": false,
+   "id": "17a161e734b6"
+  },
+  {
+   "titulo": "Niña Polaca",
+   "inicio": "2027-02-12T21:00",
+   "entidad": "Sala Impala (y Sala 2 Impala)",
+   "fuente": "conciertos_club",
+   "url": "https://conciertos.club/cordoba/conciertos/120467-nina-polaca",
+   "lugar": "Sala Impala",
+   "direccion": "Av. de Chinales, 64",
+   "categoria": "Música",
+   "etiquetas": [
+    "Pop-rock/Indie",
+    "Desde 24,20€"
+   ],
+   "imagen": "https://conciertos.club/doc/a/2020/a_ninapolaca.jpg",
+   "es_periodo": false,
+   "id": "59319269d316"
+  },
+  {
    "titulo": "LA COMEDIA DE LA OLLA",
    "inicio": "2027-02-13T20:00",
    "entidad": "Gran Teatro de Córdoba",
@@ -645,6 +1312,90 @@
    "id": "4c30a18fc63c"
   },
   {
+   "titulo": "Tributo a Creedence Clearwater Revival",
+   "inicio": "2027-02-13T20:00",
+   "entidad": "Ambigú Axerquía",
+   "fuente": "conciertos_club",
+   "url": "https://conciertos.club/cordoba/conciertos/131655-tributo-a-creedence-clearwater-revival",
+   "lugar": "Ambigú Axerquía",
+   "direccion": "Av. Menéndez Pidal",
+   "categoria": "Música",
+   "etiquetas": [
+    "Versiones/Tributos",
+    "Desde 25,25€"
+   ],
+   "imagen": "https://doc.conciertos.club/doc/c/2027/clearwatercr_20270213.jpg",
+   "es_periodo": false,
+   "id": "d84d0f0b2a34"
+  },
+  {
+   "titulo": "Drugos",
+   "inicio": "2027-02-13T21:00",
+   "entidad": "Sala Impala (y Sala 2 Impala)",
+   "fuente": "conciertos_club",
+   "url": "https://conciertos.club/cordoba/conciertos/129039-drugos",
+   "lugar": "Sala Impala",
+   "direccion": "Av. de Chinales, 64",
+   "categoria": "Música",
+   "etiquetas": [
+    "Rock/Rock Alternativo",
+    "Desde 17,60€"
+   ],
+   "imagen": "https://doc.conciertos.club/doc/c/2027/drugos_20270122.jpg",
+   "es_periodo": false,
+   "id": "e4c1f7914fa7"
+  },
+  {
+   "titulo": "Funambulista",
+   "inicio": "2027-02-13T21:00",
+   "entidad": "Sala M100",
+   "fuente": "conciertos_club",
+   "url": "https://conciertos.club/cordoba/conciertos/113817-funambulista",
+   "lugar": "Sala M100",
+   "direccion": "Av. de Chinales, 18",
+   "categoria": "Música",
+   "etiquetas": [
+    "Cantautores"
+   ],
+   "imagen": "https://conciertos.club/doc/a/2017/a_funambulista.jpg",
+   "es_periodo": false,
+   "id": "81414bb9eed0"
+  },
+  {
+   "titulo": "Los Pecadores Música de Carnaval",
+   "inicio": "2027-02-13T21:00",
+   "entidad": "Teatro El Brillante",
+   "fuente": "conciertos_club",
+   "url": "https://conciertos.club/cordoba/conciertos/131650-los-pecadores-musica-de-carnaval",
+   "lugar": "Teatro el Brillante",
+   "direccion": "C/ San Juan Bautista de la Salle, 7",
+   "categoria": "Música",
+   "etiquetas": [
+    "Otros",
+    "Desde 30€"
+   ],
+   "imagen": "https://doc.conciertos.club/doc/c/2027/lospecadores_20270213.jpg",
+   "es_periodo": false,
+   "id": "f9148257b5e4"
+  },
+  {
+   "titulo": "Los Enemigos",
+   "inicio": "2027-02-13T22:00",
+   "entidad": "Sala Impala (y Sala 2 Impala)",
+   "fuente": "conciertos_club",
+   "url": "https://conciertos.club/cordoba/conciertos/124489-los-enemigos",
+   "lugar": "Sala Impala",
+   "direccion": "Av. de Chinales, 64",
+   "categoria": "Música",
+   "etiquetas": [
+    "Rock and roll/Garage",
+    "Desde 31€"
+   ],
+   "imagen": "https://doc.conciertos.club/doc/c/2027/losenemigo_20270116.jpg",
+   "es_periodo": false,
+   "id": "6e87c7b6e913"
+  },
+  {
    "titulo": "EL BOSQUE DE COCO",
    "inicio": "2027-02-14T12:00",
    "entidad": "Teatro Góngora (y Sala Polifemo)",
@@ -661,6 +1412,23 @@
    "descripcion": "Butaca Familiar. \"Vamos al teatro\". Por la compañía La Buena Compañía El bosque de Coco surge de la necesidad de abordar un tema de suma actualidad e importancia como es la salud mental infantil, fundamental para el desarrollo y bienestar general de los niños/as y jóvenes. Desde…",
    "es_periodo": false,
    "id": "7c2c0743f874"
+  },
+  {
+   "titulo": "Tributo a Creedence Clearwater Revival",
+   "inicio": "2027-02-14T20:00",
+   "entidad": "Ambigú Axerquía",
+   "fuente": "conciertos_club",
+   "url": "https://conciertos.club/cordoba/conciertos/127759-tributo-a-creedence-clearwater-revival",
+   "lugar": "Ambigú Axerquía",
+   "direccion": "Av. Menéndez Pidal",
+   "categoria": "Música",
+   "etiquetas": [
+    "Versiones/Tributos",
+    "Desde 29,70€"
+   ],
+   "imagen": "https://doc.conciertos.club/doc/c/2027/clearwater_20270214.jpg",
+   "es_periodo": false,
+   "id": "3acc8e4007db"
   },
   {
    "titulo": "GALA DE ZARZUELA. AINHOA ARTETA Y JOSÉ BROS",
@@ -684,6 +1452,72 @@
    "id": "c69d651d482e"
   },
   {
+   "titulo": "Marky Ramone",
+   "inicio": "2027-02-19T20:00",
+   "entidad": "Ambigú Axerquía",
+   "fuente": "conciertos_club",
+   "url": "https://conciertos.club/cordoba/conciertos/131654-marky-ramone",
+   "lugar": "Ambigú Axerquía",
+   "direccion": "Av. Menéndez Pidal",
+   "categoria": "Música",
+   "etiquetas": [
+    "Punk/Hardcore",
+    "Desde 28,05€"
+   ],
+   "imagen": "https://doc.conciertos.club/doc/c/2027/markyramoneu_20270219.jpg",
+   "es_periodo": false,
+   "id": "4810dd8aea92"
+  },
+  {
+   "titulo": "Attitude For Destruction. Tributo a Guns N' Roses",
+   "inicio": "2027-02-19T20:30",
+   "entidad": "Sala Impala (y Sala 2 Impala)",
+   "fuente": "conciertos_club",
+   "url": "https://conciertos.club/cordoba/conciertos/131604-attitude-for-destruction-tributo-a-guns-n-roses",
+   "lugar": "Sala Impala",
+   "direccion": "Av. de Chinales, 64",
+   "categoria": "Música",
+   "etiquetas": [
+    "Versiones/Tributos",
+    "Desde 12€"
+   ],
+   "es_periodo": false,
+   "id": "989674f92d9b"
+  },
+  {
+   "titulo": "Blanca la Almendrita",
+   "inicio": "2027-02-19T21:00",
+   "entidad": "Long Rock",
+   "fuente": "conciertos_club",
+   "url": "https://conciertos.club/cordoba/conciertos/131603-blanca-la-almendrita",
+   "lugar": "Long Rock Córdoba",
+   "direccion": "C/ Teniente Braulio Laportilla, 6",
+   "categoria": "Música",
+   "etiquetas": [
+    "Mestizaje/Fusión",
+    "Desde 18€"
+   ],
+   "imagen": "https://doc.conciertos.club/doc/c/2027/blancalaalme_20270219.jpg",
+   "es_periodo": false,
+   "id": "ef1af7f6a663"
+  },
+  {
+   "titulo": "El Chojín",
+   "inicio": "2027-02-19T21:00",
+   "entidad": "Sala M100",
+   "fuente": "conciertos_club",
+   "url": "https://conciertos.club/cordoba/conciertos/113818-el-chojin",
+   "lugar": "Sala M100",
+   "direccion": "Av. de Chinales, 18",
+   "categoria": "Música",
+   "etiquetas": [
+    "Hip-Hop"
+   ],
+   "imagen": "https://conciertos.club/doc/a/2017/a_elchojin.jpg",
+   "es_periodo": false,
+   "id": "f13853a8df08"
+  },
+  {
    "titulo": "II CERTAMEN YA SUENA A SEMANA SANTA",
    "inicio": "2027-02-20T19:00",
    "entidad": "Gran Teatro de Córdoba",
@@ -699,6 +1533,56 @@
    "descripcion": "Banda CCTT Tres Caídas de Triana · Banda CCTT Rosario de Cádiz. El Gran Teatro de Córdoba acoge el II Certamen ‘Ya suena a Semana Santa’ , un encuentro musical de primer nivel que reúne a dos de las formaciones más prestigiosas, laureadas y aclamadas del panorama cofrade…",
    "es_periodo": false,
    "id": "dee0e52e38fc"
+  },
+  {
+   "titulo": "Naomi Santos",
+   "inicio": "2027-02-20T21:00",
+   "entidad": "Sala M100",
+   "fuente": "conciertos_club",
+   "url": "https://conciertos.club/cordoba/conciertos/131636-naomi-santos",
+   "lugar": "Sala M100",
+   "direccion": "Av. de Chinales, 18",
+   "categoria": "Flamenco",
+   "etiquetas": [
+    "Flamenco/Copla"
+   ],
+   "imagen": "https://doc.conciertos.club/doc/c/2027/naomisantos_20270220.jpg",
+   "es_periodo": false,
+   "id": "19081cd0c0e7"
+  },
+  {
+   "titulo": "La Cenicienta. El Musical",
+   "inicio": "2027-02-21T12:00",
+   "entidad": "Teatro Avanti",
+   "fuente": "conciertos_club",
+   "url": "https://conciertos.club/cordoba/conciertos/131617-la-cenicienta-el-musical",
+   "lugar": "Teatro Avanti",
+   "direccion": "C/ María Auxiliadora, 17",
+   "categoria": "Música",
+   "etiquetas": [
+    "Musicales/Teatro musical",
+    "Desde 15€"
+   ],
+   "imagen": "https://doc.conciertos.club/doc/c/2027/lacenicienta_20270221.jpg",
+   "es_periodo": false,
+   "id": "c08cbb36df8c"
+  },
+  {
+   "titulo": "BALEIA BALEIA BALEIA & MIKE SUN",
+   "inicio": "2027-02-25T19:00",
+   "entidad": "Sala Hangar",
+   "fuente": "conciertos_club",
+   "url": "https://conciertos.club/cordoba/conciertos/131616-baleia-baleia-baleia-mike-sun",
+   "lugar": "Hangar",
+   "direccion": "Av. de la Libertad, 2",
+   "categoria": "Música",
+   "etiquetas": [
+    "Rock/Rock Alternativo",
+    "Desde 8€"
+   ],
+   "imagen": "https://doc.conciertos.club/doc/c/2027/moshbaleiaba_20270225.jpg",
+   "es_periodo": false,
+   "id": "6b19983bfab4"
   },
   {
    "titulo": "EL FUEGO EN LA NIEVE. ORQUESTA DE CÓRDOBA. ABONO 6",
@@ -758,6 +1642,57 @@
    "id": "98cab322430c"
   },
   {
+   "titulo": "De Acero. Tributo a Extremoduro",
+   "inicio": "2027-02-27T20:30",
+   "entidad": "Sala Impala (y Sala 2 Impala)",
+   "fuente": "conciertos_club",
+   "url": "https://conciertos.club/cordoba/conciertos/127731-de-acero-tributo-a-extremoduro",
+   "lugar": "Sala Impala",
+   "direccion": "Av. de Chinales, 64",
+   "categoria": "Música",
+   "etiquetas": [
+    "Metal/Rock duro",
+    "Desde 19,95€"
+   ],
+   "imagen": "https://doc.conciertos.club/doc/c/2027/deaceroant_20270227.jpg",
+   "es_periodo": false,
+   "id": "919664087cfb"
+  },
+  {
+   "titulo": "Miguel Campello",
+   "inicio": "2027-02-27T22:30",
+   "entidad": "Sala Impala (y Sala 2 Impala)",
+   "fuente": "conciertos_club",
+   "url": "https://conciertos.club/cordoba/conciertos/120352-miguel-campello",
+   "lugar": "Sala Impala",
+   "direccion": "Av. de Chinales, 64",
+   "categoria": "Música",
+   "etiquetas": [
+    "Mestizaje/Fusión",
+    "Desde 33€"
+   ],
+   "imagen": "https://doc.conciertos.club/doc/c/2026/P0cnaZsLWAjj20270227.jpg",
+   "es_periodo": false,
+   "id": "0375b32a6289"
+  },
+  {
+   "titulo": "P. A. Barham & The Varlets",
+   "inicio": "2027-03-04T19:00",
+   "entidad": "Sala Hangar",
+   "fuente": "conciertos_club",
+   "url": "https://conciertos.club/cordoba/conciertos/131615-p-a-barham-the-varlets",
+   "lugar": "Hangar",
+   "direccion": "Av. de la Libertad, 2",
+   "categoria": "Música",
+   "etiquetas": [
+    "Metal/Rock duro",
+    "Desde 8€"
+   ],
+   "imagen": "https://doc.conciertos.club/doc/c/2027/moshjohnnyma_20270304.jpg",
+   "es_periodo": false,
+   "id": "f30b4962dc60"
+  },
+  {
    "titulo": "...Y NADA VOLVERÁ A SER IGUAL. ORQUESTA DE CÓRDOBA. ABONO 7",
    "inicio": "2027-03-04T20:00",
    "entidad": "Gran Teatro de Córdoba",
@@ -773,6 +1708,22 @@
    "descripcion": "Temporada 2026/2027. '...Y NADA VOLVERÁ A SER IGUAL. ORQUESTA DE CÓRDOBA. ABONO 7'",
    "es_periodo": false,
    "id": "55a878d7347b"
+  },
+  {
+   "titulo": "American Rock Punk",
+   "inicio": "2027-03-05T20:00",
+   "entidad": "Sala M100",
+   "fuente": "conciertos_club",
+   "url": "https://conciertos.club/cordoba/conciertos/131635-american-rock-punk",
+   "lugar": "Sala M100",
+   "direccion": "Av. de Chinales, 18",
+   "categoria": "Música",
+   "etiquetas": [
+    "Versiones/Tributos"
+   ],
+   "imagen": "https://doc.conciertos.club/doc/c/2027/americanrock_20270305.jpg",
+   "es_periodo": false,
+   "id": "bb403532ed01"
   },
   {
    "titulo": "EL DIARIO DE ANA FRANK",
@@ -795,6 +1746,39 @@
    "id": "2a5cd67ae313"
   },
   {
+   "titulo": "Nito Serrano y Lapurasangre",
+   "inicio": "2027-03-05T22:00",
+   "entidad": "Jazz Café",
+   "fuente": "conciertos_club",
+   "url": "https://conciertos.club/cordoba/conciertos/129646-nito-serrano-y-lapurasangre",
+   "lugar": "Jazz Cafe",
+   "direccion": "C/ Rodríguez Marín, 7",
+   "categoria": "Música",
+   "etiquetas": [
+    "Mestizaje/Fusión",
+    "Desde 15€"
+   ],
+   "imagen": "https://doc.conciertos.club/doc/c/2027/lapurasangre_20270305.jpg",
+   "es_periodo": false,
+   "id": "0969fc495e58"
+  },
+  {
+   "titulo": "Héroes. El Culto. Tributo a Héroes del Silencio",
+   "inicio": "2027-03-06T20:00",
+   "entidad": "Sala M100",
+   "fuente": "conciertos_club",
+   "url": "https://conciertos.club/cordoba/conciertos/120193-heroes-el-culto-tributo-a-heroes-del-silencio",
+   "lugar": "Sala M100",
+   "direccion": "Av. de Chinales, 18",
+   "categoria": "Música",
+   "etiquetas": [
+    "Versiones/Tributos"
+   ],
+   "imagen": "https://doc.conciertos.club/doc/c/2027/heroeselcu_20270306.jpg",
+   "es_periodo": false,
+   "id": "341f9d791d52"
+  },
+  {
    "titulo": "LAS SOMBRAS DE CATALINA BÁRCENA",
    "inicio": "2027-03-06T20:00",
    "entidad": "Gran Teatro de Córdoba",
@@ -812,6 +1796,74 @@
    "descripcion": "Ciclo Mujer Madrid, octubre de 1948. Tras once años de exilio, Catalina Bárcena regresa a España, con casi sesenta años y una carrera internacional consolidada. El país y el teatro han cambiado. En el camerino, acompañada por su hija Katia, reaparecen figuras esenciales de su…",
    "es_periodo": false,
    "id": "8c862a8394e9"
+  },
+  {
+   "titulo": "Marwan",
+   "inicio": "2027-03-06T22:30",
+   "entidad": "Sala Impala (y Sala 2 Impala)",
+   "fuente": "conciertos_club",
+   "url": "https://conciertos.club/cordoba/conciertos/131332-marwan",
+   "lugar": "Sala Impala",
+   "direccion": "Av. de Chinales, 64",
+   "categoria": "Música",
+   "etiquetas": [
+    "Cantautores",
+    "Desde 33€"
+   ],
+   "imagen": "https://doc.conciertos.club/doc/c/2027/conciertomar_20270306.jpg",
+   "es_periodo": false,
+   "id": "3553a5b7474c"
+  },
+  {
+   "titulo": "Mercedes Cañas",
+   "inicio": "2027-03-11T20:45",
+   "entidad": "Sala Impala (y Sala 2 Impala)",
+   "fuente": "conciertos_club",
+   "url": "https://conciertos.club/cordoba/conciertos/130491-mercedes-canas",
+   "lugar": "Sala Impala",
+   "direccion": "Av. de Chinales, 64",
+   "categoria": "Música",
+   "etiquetas": [
+    "Pop-rock/Indie",
+    "Desde 22€"
+   ],
+   "imagen": "https://doc.conciertos.club/doc/c/2027/mercedescana_20270311.jpg",
+   "es_periodo": false,
+   "id": "cc50f030badc"
+  },
+  {
+   "titulo": "Carrascos. Tributo a Manuel Carrasco + La Oreja Van Pop. Tributo a La Oreja de Van Gogh",
+   "inicio": "2027-03-12T20:30",
+   "entidad": "Sala M100",
+   "fuente": "conciertos_club",
+   "url": "https://conciertos.club/cordoba/conciertos/131614-carrascos-tributo-a-manuel-carrasco-la-oreja-van-pop-tributo-a-la-oreja-de-van-gogh",
+   "lugar": "Sala M100",
+   "direccion": "Av. de Chinales, 18",
+   "categoria": "Música",
+   "etiquetas": [
+    "Versiones/Tributos",
+    "Desde 15€"
+   ],
+   "imagen": "https://doc.conciertos.club/doc/c/2027/carrascosore_20270312.jpg",
+   "es_periodo": false,
+   "id": "b7796f3a66bd"
+  },
+  {
+   "titulo": "Music. Tributo a Madonna",
+   "inicio": "2027-03-12T22:00",
+   "entidad": "Long Rock",
+   "fuente": "conciertos_club",
+   "url": "https://conciertos.club/cordoba/conciertos/131613-music-tributo-a-madonna",
+   "lugar": "Long Rock Córdoba",
+   "direccion": "C/ Teniente Braulio Laportilla, 6",
+   "categoria": "Música",
+   "etiquetas": [
+    "Versiones/Tributos",
+    "Desde 10€"
+   ],
+   "imagen": "https://doc.conciertos.club/doc/c/2027/musictributo_20270312.jpg",
+   "es_periodo": false,
+   "id": "e33aafcaa50f"
   },
   {
    "titulo": "DULCINEA",
@@ -832,6 +1884,22 @@
    "id": "6ea3fff73f93"
   },
   {
+   "titulo": "LA ÚLTIMA FILA Tributo a El Último de la Fila y Manolo García",
+   "inicio": "2027-03-13T21:30",
+   "entidad": "Sala M100",
+   "fuente": "conciertos_club",
+   "url": "https://conciertos.club/cordoba/conciertos/131645-la-ultima-fila-tributo-a-el-ultimo-de-la-fila-y-manolo-garcia",
+   "lugar": "Sala M100",
+   "direccion": "Av. de Chinales, 18",
+   "categoria": "Música",
+   "etiquetas": [
+    "Versiones/Tributos"
+   ],
+   "imagen": "https://doc.conciertos.club/doc/c/2027/laultimafila_20270313.jpg",
+   "es_periodo": false,
+   "id": "1e0871df6dd7"
+  },
+  {
    "titulo": "BAMBI, UNA VIDA EN EL BOSQUE",
    "inicio": "2027-03-14T12:00",
    "entidad": "Teatro Góngora (y Sala Polifemo)",
@@ -848,6 +1916,23 @@
    "descripcion": "Butaca Familiar. \"Vamos al teatro\". Por la compañía Luna Teatro Danza Bambi es una obra de teatro de títeres y objetos basada en la novela original de Bambi, una vida en el bosque de Félix Salten, una novela lírica y profunda que relata la vida de un joven corzo hasta que se…",
    "es_periodo": false,
    "id": "ff6a5992d023"
+  },
+  {
+   "titulo": "Aladdin. El musical",
+   "inicio": "2027-03-14T18:00",
+   "entidad": "Teatro Avanti",
+   "fuente": "conciertos_club",
+   "url": "https://conciertos.club/cordoba/conciertos/131611-aladdin-el-musical",
+   "lugar": "Teatro Avanti",
+   "direccion": "C/ María Auxiliadora, 17",
+   "categoria": "Música",
+   "etiquetas": [
+    "Musicales/Teatro musical",
+    "Desde 7€"
+   ],
+   "imagen": "https://doc.conciertos.club/doc/c/2027/aladdinunvia_20270314.jpg",
+   "es_periodo": false,
+   "id": "faf76cfb9122"
   },
   {
    "titulo": "UN ACTO DE AMOR. ORQUESTA DE CÓRDOBA. ABONO 8",
@@ -868,6 +1953,23 @@
    "id": "5692d11e29dd"
   },
   {
+   "titulo": "#80sEnEspañol Mescalina",
+   "inicio": "2027-03-19T21:00",
+   "entidad": "Sala M100",
+   "fuente": "conciertos_club",
+   "url": "https://conciertos.club/cordoba/conciertos/124155-80senespanol-mescalina",
+   "lugar": "Sala M100",
+   "direccion": "Av. de Chinales, 18",
+   "categoria": "Música",
+   "etiquetas": [
+    "Versiones/Tributos",
+    "Desde 19,56€"
+   ],
+   "imagen": "https://conciertos.club/doc/a/2025/a_mescalina.jpg",
+   "es_periodo": false,
+   "id": "48fac932edaa"
+  },
+  {
    "titulo": "EL PALERMASSO 2 \"PUÑALES DE PLATA\"",
    "inicio": "2027-03-20T20:00",
    "entidad": "Gran Teatro de Córdoba",
@@ -884,6 +1986,140 @@
    "descripcion": "De Antonio y Ángel Garrido. Dirección: Julio Fraga. La irreverente hermandad de “El Palermasso” está a punto de afrontar su esperada salida procesional. Pero la mala gestión de la anterior Junta de Gobierno ha dejado a la cofradía dividida entre enfrentamientos, envidias y…",
    "es_periodo": false,
    "id": "b297980ad3d5"
+  },
+  {
+   "titulo": "DOOM! NO YELBEK + THE SOLAR BABY",
+   "inicio": "2027-03-25T19:00",
+   "entidad": "Sala Hangar",
+   "fuente": "conciertos_club",
+   "url": "https://conciertos.club/cordoba/conciertos/131610-doom-no-yelbek-the-solar-baby",
+   "lugar": "Hangar",
+   "direccion": "Av. de la Libertad, 2",
+   "categoria": "Música",
+   "etiquetas": [
+    "Metal/Rock duro",
+    "Desde 8€"
+   ],
+   "imagen": "https://doc.conciertos.club/doc/c/2027/moshdoomnoye_20270325.jpg",
+   "es_periodo": false,
+   "id": "137b233d92b0"
+  },
+  {
+   "titulo": "Alejandro Astola",
+   "inicio": "2027-04-03T21:00",
+   "entidad": "Sala Impala (y Sala 2 Impala)",
+   "fuente": "conciertos_club",
+   "url": "https://conciertos.club/cordoba/conciertos/119420-alejandro-astola",
+   "lugar": "Sala Impala",
+   "direccion": "Av. de Chinales, 64",
+   "categoria": "Música",
+   "etiquetas": [
+    "Mestizaje/Fusión",
+    "Desde 20€"
+   ],
+   "es_periodo": false,
+   "id": "fa60d74b8af6"
+  },
+  {
+   "titulo": "Jarfaiter",
+   "inicio": "2027-04-03T21:00",
+   "entidad": "Sala M100",
+   "fuente": "conciertos_club",
+   "url": "https://conciertos.club/cordoba/conciertos/131773-jarfaiter",
+   "lugar": "Sala M100",
+   "direccion": "Av. de Chinales, 18",
+   "categoria": "Música",
+   "etiquetas": [
+    "Hip-Hop",
+    "Desde 25€"
+   ],
+   "imagen": "https://doc.conciertos.club/doc/c/2026/jimmy-jazz-gasteiz20270129.jpg",
+   "es_periodo": false,
+   "id": "200c9a002334"
+  },
+  {
+   "titulo": "Santero y Los Muchachos",
+   "inicio": "2027-04-09T19:30",
+   "entidad": "Long Rock",
+   "fuente": "conciertos_club",
+   "url": "https://conciertos.club/cordoba/conciertos/131537-santero-y-los-muchachos",
+   "lugar": "Long Rock Córdoba",
+   "direccion": "C/ Teniente Braulio Laportilla, 6",
+   "categoria": "Música",
+   "etiquetas": [
+    "Americana/Folk Rock/Country",
+    "Desde 25€"
+   ],
+   "imagen": "https://conciertos.club/doc/a/2025/a_santeroylosmuchachos.jpg",
+   "es_periodo": false,
+   "id": "6b4e54bd4c77"
+  },
+  {
+   "titulo": "Melodic Hard Rock Tribute Fest",
+   "inicio": "2027-04-09T21:00",
+   "entidad": "Sala M100",
+   "fuente": "conciertos_club",
+   "url": "https://conciertos.club/cordoba/conciertos/131643-melodic-hard-rock-tribute-fest",
+   "lugar": "Sala M100",
+   "direccion": "Av. de Chinales, 18",
+   "categoria": "Música",
+   "etiquetas": [
+    "Versiones/Tributos"
+   ],
+   "imagen": "https://doc.conciertos.club/doc/c/2027/melodichardr_20270409.jpg",
+   "es_periodo": false,
+   "id": "71fedffae34a"
+  },
+  {
+   "titulo": "Tributo a Miguel Bosé",
+   "inicio": "2027-04-10T21:30",
+   "entidad": "Sala M100",
+   "fuente": "conciertos_club",
+   "url": "https://conciertos.club/cordoba/conciertos/127725-tributo-a-miguel-bose",
+   "lugar": "Sala M100",
+   "direccion": "Av. de Chinales, 18",
+   "categoria": "Música",
+   "etiquetas": [
+    "Versiones/Tributos",
+    "Desde 16,50€"
+   ],
+   "imagen": "https://doc.conciertos.club/doc/c/2027/bosemusict_20270410.jpg",
+   "es_periodo": false,
+   "id": "764581004285"
+  },
+  {
+   "titulo": "TROPIKOSUR + FLYING CUMBIAS",
+   "inicio": "2027-04-15T19:00",
+   "entidad": "Sala Hangar",
+   "fuente": "conciertos_club",
+   "url": "https://conciertos.club/cordoba/conciertos/131609-tropikosur-flying-cumbias",
+   "lugar": "Hangar",
+   "direccion": "Av. de la Libertad, 2",
+   "categoria": "Música",
+   "etiquetas": [
+    "Música Latina",
+    "Desde 10€"
+   ],
+   "imagen": "https://doc.conciertos.club/doc/c/2027/moshtropikos_20270415.jpg",
+   "es_periodo": false,
+   "id": "5ecb1891fcfb"
+  },
+  {
+   "titulo": "Tributo a Miguel Bosé",
+   "inicio": "2027-04-17T21:30",
+   "entidad": "Sala M100",
+   "fuente": "conciertos_club",
+   "url": "https://conciertos.club/cordoba/conciertos/131642-tributo-a-miguel-bose",
+   "lugar": "Sala M100",
+   "direccion": "Av. de Chinales, 18",
+   "categoria": "Música",
+   "etiquetas": [
+    "Versiones/Tributos",
+    "Desde 15€"
+   ],
+   "imagen": "https://doc.conciertos.club/doc/c/2027/tributomigue_20270417.jpg",
+   "es_periodo": false,
+   "id": "0bc903c4e92f"
   },
   {
    "titulo": "LA EDAD DE LAS MARAVILLAS. ORQUESTA DE CÓRDOBA. ABONO 9",
@@ -922,6 +2158,22 @@
    "id": "0134d7e9112d"
   },
   {
+   "titulo": "MAESTROS DEL ROCK XL",
+   "inicio": "2027-04-24T20:00",
+   "entidad": "Sala M100",
+   "fuente": "conciertos_club",
+   "url": "https://conciertos.club/cordoba/conciertos/131641-maestros-del-rock-xl",
+   "lugar": "Sala M100",
+   "direccion": "Av. de Chinales, 18",
+   "categoria": "Música",
+   "etiquetas": [
+    "Versiones/Tributos"
+   ],
+   "imagen": "https://doc.conciertos.club/doc/c/2027/maestrosdelr_20270424.jpg",
+   "es_periodo": false,
+   "id": "f0cec6d9323a"
+  },
+  {
    "titulo": "A LA GLORIA CON GLORIA FUERTES",
    "inicio": "2027-04-25T12:00",
    "entidad": "Teatro Góngora (y Sala Polifemo)",
@@ -940,6 +2192,23 @@
    "id": "3c83bfe2d211"
   },
   {
+   "titulo": "Luis Fercán",
+   "inicio": "2027-04-29T21:30",
+   "entidad": "Long Rock",
+   "fuente": "conciertos_club",
+   "url": "https://conciertos.club/cordoba/conciertos/131653-luis-fercan",
+   "lugar": "Long Rock Córdoba",
+   "direccion": "C/ Teniente Braulio Laportilla, 6",
+   "categoria": "Música",
+   "etiquetas": [
+    "Cantautores",
+    "Desde 18,70€"
+   ],
+   "imagen": "https://doc.conciertos.club/doc/c/2027/luisfercan_20270429.jpg",
+   "es_periodo": false,
+   "id": "772939259ec5"
+  },
+  {
    "titulo": "LA MÚSICA TAMBIÉN SE CUENTA",
    "inicio": "2027-05-02T12:00",
    "entidad": "Teatro Góngora (y Sala Polifemo)",
@@ -956,6 +2225,40 @@
    "descripcion": "Butaca Familiar. Conciertos familiares y didácticos. Una idea original de Joaquín Haro, clarinete solista de la Orquesta de Córdoba. Se trata de una iniciativa educativa y musical en colaboración con la Delegación de Educación e Infancia del Ayuntamiento de Córdoba. Una…",
    "es_periodo": false,
    "id": "4cbeeb877955"
+  },
+  {
+   "titulo": "PARFAVAR + WAYNE",
+   "inicio": "2027-05-06T19:00",
+   "entidad": "Sala Hangar",
+   "fuente": "conciertos_club",
+   "url": "https://conciertos.club/cordoba/conciertos/131608-parfavar-wayne",
+   "lugar": "Hangar",
+   "direccion": "Av. de la Libertad, 2",
+   "categoria": "Música",
+   "etiquetas": [
+    "Rock/Rock Alternativo",
+    "Desde 8€"
+   ],
+   "imagen": "https://doc.conciertos.club/doc/c/2027/moshparfavar_20270506.jpg",
+   "es_periodo": false,
+   "id": "b2f9bed531d1"
+  },
+  {
+   "titulo": "#RaízLatina Mescalina",
+   "inicio": "2027-05-08T21:30",
+   "entidad": "Sala M100",
+   "fuente": "conciertos_club",
+   "url": "https://conciertos.club/cordoba/conciertos/124252-raizlatina-mescalina",
+   "lugar": "Sala M100",
+   "direccion": "Av. de Chinales, 18",
+   "categoria": "Música",
+   "etiquetas": [
+    "Versiones/Tributos",
+    "Desde 19,25€"
+   ],
+   "imagen": "https://conciertos.club/doc/a/2025/a_mescalina.jpg",
+   "es_periodo": false,
+   "id": "6d4719f275f0"
   },
   {
    "titulo": "GEOMETRÍA SALVAJE. ORQUESTA DE CÓRDOBA. ABONO 10",
@@ -1066,6 +2369,22 @@
    "id": "aede8f26612c"
   },
   {
+   "titulo": "SFDK",
+   "inicio": "2027-06-04T21:00",
+   "entidad": "Plaza de Toros de Los Califas",
+   "fuente": "conciertos_club",
+   "url": "https://conciertos.club/cordoba/conciertos/129241-sfdk",
+   "lugar": "Plaza de Toros de Córdoba",
+   "direccion": "Gran Vía Parque",
+   "categoria": "Música",
+   "etiquetas": [
+    "Hip-Hop"
+   ],
+   "imagen": "https://doc.conciertos.club/doc/c/2026/poster-1792789506.jpg",
+   "es_periodo": false,
+   "id": "8a2bc56c6c76"
+  },
+  {
    "titulo": "FILM SYMPHONY ORCHESTRA",
    "inicio": "2027-06-11T22:00",
    "entidad": "Teatro de la Axerquía",
@@ -1081,6 +2400,22 @@
    "descripcion": "Odisea. ODISEA – Film Symphony Orchestra Prepárate para vivir una aventura inolvidable. Film Symphony Orchestra presenta ODISEA , su nueva gran gira de conciertos bajo la dirección de Constantino Martínez-Orts: un viaje emocionante a través de las bandas sonoras que nos hicieron…",
    "es_periodo": false,
    "id": "1cf3f6a837e0"
+  },
+  {
+   "titulo": "Siloé",
+   "inicio": "2027-06-12T21:00",
+   "entidad": "Plaza de Toros de Los Califas",
+   "fuente": "conciertos_club",
+   "url": "https://conciertos.club/cordoba/conciertos/128246-siloe",
+   "lugar": "Plaza de Toros de Córdoba",
+   "direccion": "Gran Vía Parque",
+   "categoria": "Música",
+   "etiquetas": [
+    "Pop-rock/Indie"
+   ],
+   "imagen": "https://doc.conciertos.club/doc/c/2026/poster-1790844676.jpg",
+   "es_periodo": false,
+   "id": "42da6c7eff41"
   },
   {
    "titulo": "MÚSICA PARA RENACER. ORQUESTA DE CÓRDOBA. ABONO 12",
@@ -1115,6 +2450,40 @@
    "id": "daf975d327eb"
   },
   {
+   "titulo": "Córdoba Live Lucho RK",
+   "inicio": "2027-06-18T22:00",
+   "entidad": "Recinto Ferial El Arenal",
+   "fuente": "conciertos_club",
+   "url": "https://conciertos.club/cordoba/conciertos/133188-cordoba-live-lucho-rk",
+   "lugar": "Recinto Ferial El Arenal",
+   "direccion": "El Arenal",
+   "categoria": "Música",
+   "etiquetas": [
+    "Urbana/Reggaeton/Trap",
+    "Desde 38,50€"
+   ],
+   "imagen": "https://conciertos.club/doc/a/2023/a_luchork.jpg",
+   "es_periodo": false,
+   "id": "a133bceb2e6d"
+  },
+  {
+   "titulo": "Córdoba Live Pecos",
+   "inicio": "2027-06-19T21:00",
+   "entidad": "Plaza de Toros de Los Califas",
+   "fuente": "conciertos_club",
+   "url": "https://conciertos.club/cordoba/conciertos/131003-cordoba-live-pecos",
+   "lugar": "Plaza de Toros de Córdoba",
+   "direccion": "Gran Vía Parque",
+   "categoria": "Música",
+   "etiquetas": [
+    "Música ligera",
+    "Desde 49,50€"
+   ],
+   "imagen": "https://doc.conciertos.club/doc/c/2026/enjoy-multiusos20270605.jpg",
+   "es_periodo": false,
+   "id": "69c954ba85f7"
+  },
+  {
    "titulo": "MEDINA AZAHARA. EL MUSICAL",
    "inicio": "2027-06-26T19:00",
    "entidad": "Gran Teatro de Córdoba",
@@ -1135,6 +2504,105 @@
    "descripcion": "Guión y dirección: Miguel de Miguel. Idea original: José Gutiérrez. ‘Medina Azahara: El Musical’ es una obra original que convierte los himnos legendarios de la mítica banda cordobesa en columna vertebral de una historia poética, distópica y profundamente humana. Año 2195: la…",
    "es_periodo": false,
    "id": "508f9cdc738b"
+  },
+  {
+   "titulo": "Luis Fonsi",
+   "inicio": "2027-06-26T22:00",
+   "entidad": "Plaza de Toros de Los Califas",
+   "fuente": "conciertos_club",
+   "url": "https://conciertos.club/cordoba/conciertos/131056-luis-fonsi",
+   "lugar": "Plaza de Toros de Córdoba",
+   "direccion": "Gran Vía Parque",
+   "categoria": "Música",
+   "etiquetas": [
+    "Urbana/Reggaeton/Trap",
+    "Desde 49,50€"
+   ],
+   "imagen": "https://conciertos.club/doc/a/2020/a_luisfonsi.jpg",
+   "es_periodo": false,
+   "id": "67bc93e1fb37"
+  },
+  {
+   "titulo": "Córdoba Live Melendi",
+   "inicio": "2027-07-10T21:00",
+   "entidad": "Plaza de Toros de Los Califas",
+   "fuente": "conciertos_club",
+   "url": "https://conciertos.club/cordoba/conciertos/130157-cordoba-live-melendi",
+   "lugar": "Plaza de Toros de Córdoba",
+   "direccion": "Gran Vía Parque",
+   "categoria": "Música",
+   "etiquetas": [
+    "Música ligera"
+   ],
+   "imagen": "https://doc.conciertos.club/doc/c/2026/poster-1793904362.jpg",
+   "es_periodo": false,
+   "id": "00ba90233427"
+  },
+  {
+   "titulo": "Córdoba Live Alejandro Sanz",
+   "inicio": "2027-07-15T22:00",
+   "entidad": "Plaza de Toros de Los Califas",
+   "fuente": "conciertos_club",
+   "url": "https://conciertos.club/cordoba/conciertos/131088-cordoba-live-alejandro-sanz",
+   "lugar": "Plaza de Toros de Córdoba",
+   "direccion": "Gran Vía Parque",
+   "categoria": "Música",
+   "etiquetas": [
+    "Pop Latino",
+    "Desde 88€"
+   ],
+   "imagen": "https://doc.conciertos.club/doc/c/2026/estadio-fco-peraza-la-manzanilla20270612.jpg",
+   "es_periodo": false,
+   "id": "c8165a8a1ed3"
+  },
+  {
+   "titulo": "El Barrio",
+   "inicio": "2027-10-09T21:00",
+   "entidad": "Plaza de Toros de Los Califas",
+   "fuente": "conciertos_club",
+   "url": "https://conciertos.club/cordoba/conciertos/120238-el-barrio",
+   "lugar": "Plaza de Toros de Córdoba",
+   "direccion": "Gran Vía Parque",
+   "categoria": "Música",
+   "etiquetas": [
+    "Mestizaje/Fusión",
+    "Desde 44,40€"
+   ],
+   "imagen": "https://doc.conciertos.club/doc/c/2027/elbarrioco_20271009.jpg",
+   "es_periodo": false,
+   "id": "724387608b1a"
+  },
+  {
+   "titulo": "Tierra Santa",
+   "inicio": "2027-10-30T21:00",
+   "entidad": "Sala M100",
+   "fuente": "conciertos_club",
+   "url": "https://conciertos.club/cordoba/conciertos/131640-tierra-santa",
+   "lugar": "Sala M100",
+   "direccion": "Av. de Chinales, 18",
+   "categoria": "Música",
+   "etiquetas": [
+    "Metal/Rock duro"
+   ],
+   "imagen": "https://conciertos.club/doc/a/2026/a_tierrasanta.jpg",
+   "es_periodo": false,
+   "id": "7624f57b5787"
+  },
+  {
+   "titulo": "Walls",
+   "inicio": "2027-11-26T21:00",
+   "entidad": "Sala M100",
+   "fuente": "conciertos_club",
+   "url": "https://conciertos.club/cordoba/conciertos/131639-walls",
+   "lugar": "Sala M100",
+   "direccion": "Av. de Chinales, 18",
+   "categoria": "Música",
+   "etiquetas": [
+    "Hip-Hop"
+   ],
+   "imagen": "https://doc.conciertos.club/doc/c/2027/walls_20271126.jpg",
+   "es_periodo": false,
+   "id": "2951e9cef265"
   }
  ]
 }
