@@ -65,7 +65,7 @@ def pagina(clave, titulo, descripcion, portada, cuerpo):
 <header class="barra">
   <div class="envoltura">
     <a class="marca" href="index.html"><img src="recursos/img/logo.svg" alt=""><span>Agenda Cultural<small>Córdoba · todo en un sitio</small></span></a>
-    <nav class="menu" aria-label="Secciones">{menu}<button class="instalar" id="instalar" type="button" hidden>📲 Instalar app</button></nav>
+    <nav class="menu" aria-label="Secciones">{menu}<button class="instalar" id="instalar" type="button" hidden>📲 Instalar<span class="app"> app</span></button></nav>
   </div>
 </header>
 {portada}
