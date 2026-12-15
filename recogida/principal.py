@@ -9,17 +9,19 @@ from __future__ import annotations
 import json
 import sys
 import time
+from difflib import SequenceMatcher
 import traceback
 from datetime import datetime
 from pathlib import Path
 
-from .fuentes import ayuntamiento, cinecercano, conciertos_club, imae, junta, taquilla, uco
-from .modelo import ZONA, Evento, hoy
+from .fuentes import ayuntamiento, cinecercano, conciertos_club, gala, imae, junta, participa, taquilla, uco
+from . import calendario
+from .modelo import ZONA, Evento, hoy, normalizar
 
 # Orden de preferencia: si dos fuentes publican el mismo evento, gana la primera.
-LECTORES = [imae, uco, ayuntamiento, junta, conciertos_club, taquilla, cinecercano]
+LECTORES = [imae, uco, ayuntamiento, junta, conciertos_club, taquilla, cinecercano, participa, gala]
 IDENTIFICADOR = {imae: "imae", uco: "uco", ayuntamiento: "ayuntamiento", junta: "junta",
-                 conciertos_club: "conciertos_club", taquilla: "taquilla", cinecercano: "cinecercano"}
+                 conciertos_club: "conciertos_club", taquilla: "taquilla", cinecercano: "cinecercano", participa: "participa", gala: "gala"}
 
 RAIZ = Path(__file__).resolve().parent.parent
 DATOS = RAIZ / "docs" / "datos"
@@ -47,19 +49,59 @@ def _anteriores() -> list[dict]:
         return []
 
 
+def _parecidos(a: str, b: str) -> bool:
+    a, b = normalizar(a), normalizar(b)
+    if len(a) >= 5 and len(b) >= 5 and (a in b or b in a):
+        return True
+    return SequenceMatcher(None, a, b).ratio() >= 0.75
+
+
+def _mismo_sitio(a: Evento, b: Evento) -> bool:
+    """Sin lugar en alguno de los dos no se puede descartar; con lugar, deben
+    parecerse («Sala Impala» y «Impala» sí; «Sala M100» y «Gran Teatro» no)."""
+    la, lb = normalizar(a.lugar or ""), normalizar(b.lugar or "")
+    if not la or not lb:
+        return True
+    return la in lb or lb in la or SequenceMatcher(None, la, lb).ratio() >= 0.6
+
+
+def _completar(queda: Evento, otro: Evento) -> None:
+    for campo in ("fin", "lugar", "direccion", "imagen", "descripcion", "gratis"):
+        if getattr(queda, campo) in (None, "") and getattr(otro, campo) not in (None, ""):
+            setattr(queda, campo, getattr(otro, campo))
+    queda.infantil = queda.infantil or otro.infantil
+    for etiqueta in otro.etiquetas:
+        if etiqueta not in queda.etiquetas and len(queda.etiquetas) < 5:
+            queda.etiquetas.append(etiqueta)
+
+
 def unir(eventos: list[Evento]) -> list[Evento]:
-    """Quita duplicados (mismo título normalizado y mismo día) y completa
-    los datos que le falten al evento que se queda con los del repetido."""
+    """Quita duplicados y completa los datos que le falten al evento que se
+    queda (el de la fuente más directa, que va antes en LECTORES).
+
+    Son el mismo evento: (1) mismo título normalizado y mismo día, o (2) el
+    mismo día y a la misma hora (o sin hora en ninguno) con títulos parecidos,
+    como «LAS RODES» y «Las Rodes en concierto»."""
     por_clave: dict[str, Evento] = {}
     for evento in eventos:
         existente = por_clave.get(evento.id)
         if existente is None:
             por_clave[evento.id] = evento
-            continue
-        for campo in ("fin", "lugar", "direccion", "imagen", "descripcion"):
-            if not getattr(existente, campo) and getattr(evento, campo):
-                setattr(existente, campo, getattr(evento, campo))
-    return list(por_clave.values())
+        else:
+            _completar(existente, evento)
+    resultado: list[Evento] = []
+    por_momento: dict[tuple, list[Evento]] = {}
+    for evento in por_clave.values():
+        momento = (evento.inicio, evento.fin if evento.es_periodo else None)
+        candidatos = por_momento.setdefault(momento, [])
+        igual = next((c for c in candidatos if _parecidos(c.titulo, evento.titulo)
+                      and _mismo_sitio(c, evento)), None)
+        if igual:
+            _completar(igual, evento)
+        else:
+            candidatos.append(evento)
+            resultado.append(evento)
+    return resultado
 
 
 def vigentes(eventos: list[Evento]) -> list[Evento]:
@@ -85,6 +127,11 @@ def _desde_muestras(lector) -> list[Evento]:
         return conciertos_club.leer(leer("conciertos_club.html"), "sala-impala")
     if lector is taquilla:
         return taquilla.leer(leer("taquilla.html"), "Teatro El Brillante", "C/ San Juan Bautista de la Salle, 7")
+    if lector is gala:
+        return gala.leer(json.loads(leer("gala.json")))
+    if lector is participa:
+        return [e for url, cat in participa.elegir(json.loads(leer("participa_lista.json")))[:1]
+                if (e := participa.leer_ficha(leer("participa_ficha.html"), url, cat))]
     if lector is cinecercano:
         return cinecercano.leer(json.loads(leer("cinecercano.json")))
     fichas = json.loads(leer("uco_fichas.json"))
@@ -106,7 +153,7 @@ def ejecutar(usar_muestras: bool = False) -> int:
         clave = IDENTIFICADOR[lector]
         try:
             eventos = _desde_muestras(lector) if usar_muestras else lector.recoger()
-            if not eventos:
+            if not eventos and not getattr(lector, "PUEDE_ESTAR_VACIA", False):
                 raise RuntimeError("La fuente no devolvió ningún evento")
             resultados[clave] = eventos
             errores.pop(clave, None)
@@ -129,8 +176,8 @@ def ejecutar(usar_muestras: bool = False) -> int:
         if clave in resultados:
             eventos = resultados[clave]
             todos.extend(eventos)
-            estado[clave] = {"nombre": lector.NOMBRE, "ok": True,
-                             "eventos": len(eventos), "actualizado": ahora}
+            estado[clave] = {"nombre": lector.NOMBRE, "ok": True, "eventos": len(eventos),
+                             "actualizado": ahora, "fallos_seguidos": 0}
             print(f"✔ {lector.NOMBRE}: {len(eventos)} eventos")
         else:
             error = errores[clave]
@@ -142,7 +189,9 @@ def ejecutar(usar_muestras: bool = False) -> int:
             estado[clave] = {"nombre": lector.NOMBRE, "ok": False,
                              "error": str(error)[:300], "eventos": len(guardados),
                              # Fecha de la última lectura que SÍ funcionó.
-                             "actualizado": previo.get("actualizado") if previo else None}
+                             "actualizado": previo.get("actualizado") if previo else None,
+                             # Para avisar (incidencia en GitHub) si falla varios días.
+                             "fallos_seguidos": previo.get("fallos_seguidos", 0) + 1}
             print(f"✘ {lector.NOMBRE}: {error} (se mantienen {len(guardados)} eventos anteriores)")
 
     eventos = sorted(vigentes(unir(todos)), key=lambda e: (e.inicio, e.titulo))
@@ -151,6 +200,7 @@ def ejecutar(usar_muestras: bool = False) -> int:
                    ensure_ascii=False, indent=1),
         encoding="utf-8",
     )
+    calendario.escribir(eventos, DATOS.parent / "calendarios")
     (DATOS / "estado.json").write_text(
         json.dumps({"generado": ahora, "fuentes": estado}, ensure_ascii=False, indent=1),
         encoding="utf-8",

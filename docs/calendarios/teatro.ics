@@ -1,0 +1,160 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agenda Cultural de Córdoba//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Córdoba · Teatro y danza
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Europe/Madrid
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:9831b811f550@agenda-cordoba
+DTSTAMP:20261215T130951Z
+DTSTART;TZID=Europe/Madrid:20261218T200000
+DTEND;TZID=Europe/Madrid:20261218T220000
+SUMMARY:Aula de Teatro de la UCO: Representación de tres entremeses de Mig
+ uel de Cervantes
+LOCATION:Teatro Cómico Principal\, Calle de Ambrosio de Morales\, Córdoba
+DESCRIPTION:El Aula de Teatro «Rafael Álvarez El Brujo» de la Universida
+ d de Córdoba representará este viernes 18 de diciembre\, en el Teatro C
+ ómico Principal\, tres entremeses del escritor Miguel de Cervantes: El ju
+ ez de los divorcios\, La guarda cuidadosa y El retablo de las maravillas.\
+ n\nUniversidad de Córdoba – UCOCultura\n\nhttps://eventos.uco.es/event_
+ detail/164545/detail/aula-de-teatro-de-la-uco-representacion-de-tres-entre
+ meses-de-miguel-de-cervantes.html
+CATEGORIES:Teatro y danza
+URL:https://eventos.uco.es/event_detail/164545/detail/aula-de-teatro-de-la-
+ uco-representacion-de-tres-entremeses-de-miguel-de-cervantes.html
+END:VEVENT
+BEGIN:VEVENT
+UID:c7acff641303@agenda-cordoba
+DTSTAMP:20261215T130951Z
+DTSTART;TZID=Europe/Madrid:20261219T200000
+DTEND;TZID=Europe/Madrid:20261219T220000
+SUMMARY:GIGANTE
+LOCATION:Gran Teatro\, Av. del Gran Capitán\, 3\, Córdoba
+DESCRIPTION:Directamente desde el West End de Londres. Ganadora de 3 premio
+ s Olivier 2025\, incluido el de Mejor Espectáculo.\n\nGran Teatro de Cór
+ doba\n\nhttps://teatrocordoba.es/espectaculo/gigante/
+CATEGORIES:Teatro y danza
+URL:https://teatrocordoba.es/espectaculo/gigante/
+END:VEVENT
+BEGIN:VEVENT
+UID:31328802afdf@agenda-cordoba
+DTSTAMP:20261215T130951Z
+DTSTART;TZID=Europe/Madrid:20261220T190000
+DTEND;TZID=Europe/Madrid:20261220T210000
+SUMMARY:III GALA BALLET CLÁSICO MARUJA CARACUEL
+LOCATION:Teatro Góngora\, C/ Jesús y María\, 10\, Córdoba
+DESCRIPTION:El Ballet Clásico de Maruja Caracuel actuará en el Teatro Gó
+ ngora a beneficio de Manos Unidas.\n\nTeatro Góngora (y Sala Polifemo)\n\
+ nhttps://teatrocordoba.es/espectaculo/iii-gala-ballet-clasico-maruja-carac
+ uel/
+CATEGORIES:Teatro y danza
+URL:https://teatrocordoba.es/espectaculo/iii-gala-ballet-clasico-maruja-car
+ acuel/
+END:VEVENT
+BEGIN:VEVENT
+UID:56587bd56d9a@agenda-cordoba
+DTSTAMP:20261215T130951Z
+DTSTART;TZID=Europe/Madrid:20270104T200000
+DTEND;TZID=Europe/Madrid:20270104T220000
+SUMMARY:El Cascanueces
+LOCATION:Gran Teatro\, Av. del Gran Capitán\, 3\, Córdoba
+DESCRIPTION:Ballet Clásico Internacional. Música: P. Tchaikovsky. Coreogr
+ afía: M. Petipá (versión A. Sharáev). Director General: Andrey Sharaev
+ .\n\nGran Teatro de Córdoba\n\nhttps://teatrocordoba.es/espectaculo/el-ca
+ scanueces-3/
+CATEGORIES:Teatro y danza
+URL:https://teatrocordoba.es/espectaculo/el-cascanueces-3/
+END:VEVENT
+BEGIN:VEVENT
+UID:d10ecfafa5c0@agenda-cordoba
+DTSTAMP:20261215T130951Z
+DTSTART;TZID=Europe/Madrid:20270109T200000
+DTEND;TZID=Europe/Madrid:20270109T220000
+SUMMARY:YERMA
+LOCATION:Gran Teatro\, Av. del Gran Capitán\, 3\, Córdoba
+DESCRIPTION:De Federico García Lorca. Versión y dirección: Eduardo Vasco
+ . El Gran Teatro abre su programación teatral de 2027 sumándose a los 10
+ 0 años de la generación del 27 y homenajeando a Federico García Lorca.\
+ n\nGran Teatro de Córdoba\n\nhttps://teatrocordoba.es/espectaculo/yerma/
+CATEGORIES:Teatro y danza
+URL:https://teatrocordoba.es/espectaculo/yerma/
+END:VEVENT
+BEGIN:VEVENT
+UID:d69f32d18441@agenda-cordoba
+DTSTAMP:20261215T130951Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:De Simba a Kiara - Tributo al Rey León
+LOCATION:Teatro El Brillante\, C/ San Juan Bautista de la Salle\, 7\, Córd
+ oba
+DESCRIPTION:Teatro El Brillante\n\nhttps://www.taquilla.com/entradas/de-sim
+ ba-a-kiara-el-tributo-a-el-rey-leon
+CATEGORIES:Teatro y danza
+URL:https://www.taquilla.com/entradas/de-simba-a-kiara-el-tributo-a-el-rey-
+ leon
+END:VEVENT
+BEGIN:VEVENT
+UID:0b8d3e02a578@agenda-cordoba
+DTSTAMP:20261215T130951Z
+DTSTART;TZID=Europe/Madrid:20270115T200000
+DTEND;TZID=Europe/Madrid:20270115T220000
+SUMMARY:MEJOR NO DECIRLO
+LOCATION:Gran Teatro\, Av. del Gran Capitán\, 3\, Córdoba
+DESCRIPTION:De Salomé Lelouch. Con Imanol Arias y María Barranco. Imanol 
+ Arias y María Barranco protagonizan el estreno de la comedia ‘Mejor no 
+ decirlo’ de Salomé Lelouch\, con dirección de Claudio Tolcachir.\n\nGr
+ an Teatro de Córdoba\n\nhttps://teatrocordoba.es/espectaculo/mejor-no-dec
+ irlo/
+CATEGORIES:Teatro y danza
+URL:https://teatrocordoba.es/espectaculo/mejor-no-decirlo/
+END:VEVENT
+BEGIN:VEVENT
+UID:af8afae6a1b5@agenda-cordoba
+DTSTAMP:20261215T130951Z
+DTSTART;TZID=Europe/Madrid:20270129T200000
+DTEND;TZID=Europe/Madrid:20270129T220000
+SUMMARY:LA REDENCIÓN
+LOCATION:Teatro Góngora\, C/ Jesús y María\, 10\, Córdoba
+DESCRIPTION:Autora\, directora y productora: Ana Merino. La humanidad está
+  a punto de acabar con la naturaleza y\, en una central de tratamiento de 
+ residuos frente al océano\, dos mujeres y tres hombres se enfrentan a sus
+  deseos y a sus miedos.\n\nTeatro Góngora (y Sala Polifemo)\n\nhttps://te
+ atrocordoba.es/espectaculo/la-redencion/
+CATEGORIES:Teatro y danza
+URL:https://teatrocordoba.es/espectaculo/la-redencion/
+END:VEVENT
+BEGIN:VEVENT
+UID:082449ec80e2@agenda-cordoba
+DTSTAMP:20261215T130951Z
+DTSTART;TZID=Europe/Madrid:20270210T200000
+DTEND;TZID=Europe/Madrid:20270210T220000
+SUMMARY:EL LAGO DE LOS CISNES
+LOCATION:Gran Teatro\, Av. del Gran Capitán\, 3\, Córdoba
+DESCRIPTION:Ballet de Kiev. Música: Piotr Tchaikovsky. Ballet de Kiev\, ba
+ ilando desde el corazón. Este espectáculo aporta fondos económicos a UN
+ ICEF para apoyar su trabajo en la emergencia de Ucrania.\n\nGran Teatro de
+  Córdoba\n\nhttps://teatrocordoba.es/espectaculo/el-lago-de-los-cisnes-3/
+CATEGORIES:Teatro y danza
+URL:https://teatrocordoba.es/espectaculo/el-lago-de-los-cisnes-3/
+END:VEVENT
+END:VCALENDAR

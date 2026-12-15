@@ -3,8 +3,11 @@ Uso: python herramientas/paginas.py  (solo hace falta si cambias la plantilla)""
 from pathlib import Path
 
 DOCS = Path(__file__).resolve().parent.parent / "docs"
+# Dirección pública de la web: la usan las vistas previas al compartir enlaces.
+SITIO = "https://dinilu.github.io/agenda-cordoba/"
 
-MENU = [("index.html", "agenda", "Agenda"), ("otras.html", "otras", "Otras entidades"), ("datos.html", "datos", "Datos recopilados")]
+MENU = [("index.html", "agenda", "Agenda"), ("calendarios.html", "calendarios", "Calendarios"),
+        ("otras.html", "otras", "Otras entidades"), ("datos.html", "datos", "Datos recopilados")]
 
 
 def pagina(clave, titulo, descripcion, portada, cuerpo):
@@ -18,6 +21,18 @@ def pagina(clave, titulo, descripcion, portada, cuerpo):
 <meta name="claude:search" content="Agenda cultural de una ciudad con eventos de teatro, música, flamenco, cine y exposiciones. Se busca por texto y se filtra por fecha, tipo y entidad; los eventos aparecen como tarjetas agrupadas por día. Estilo cálido en naranja y terracota con ilustraciones de arcos de herradura.">
 <meta name="description" content="{descripcion}">
 <meta name="theme-color" content="#F29E38">
+<link rel="canonical" href="{SITIO}{"" if clave == "agenda" else clave + ".html"}">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:site_name" content="Agenda Cultural de Córdoba">
+<meta property="og:title" content="{titulo}">
+<meta property="og:description" content="{descripcion}">
+<meta property="og:url" content="{SITIO}{"" if clave == "agenda" else clave + ".html"}">
+<meta property="og:image" content="{SITIO}recursos/img/compartir.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Agenda Cultural de Córdoba: ¿Qué hay hoy en Córdoba?">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="recursos/img/logo.svg" type="image/svg+xml">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="recursos/img/apple-touch-icon.png">
@@ -83,6 +98,7 @@ agenda = pagina(
   </div>
   <div class="fichas" id="fichas-cuando"><span class="rotulo">Cuándo</span></div>
   <div class="fichas" id="fichas-cat"><span class="rotulo">Qué</span></div>
+  <div class="fichas" id="fichas-extra"><span class="rotulo">Más</span></div>
 </section>
 <div class="resumen" id="resumen" aria-live="polite"></div>
 <div id="resultados"><p>Cargando la agenda…</p></div>""")
@@ -123,6 +139,23 @@ datos = pagina(
 <thead><tr><th>Fuente</th><th>Categoría</th><th>Titularidad</th><th>Ámbito</th><th>En la app</th><th>Eventos ahora</th><th>Uso</th><th>Formato</th></tr></thead>
 <tbody></tbody></table></div>""")
 
-for nombre, html in [("index.html", agenda), ("otras.html", otras), ("datos.html", datos)]:
+calendarios = pagina(
+    "calendarios", "Calendarios · Agenda Cultural de Córdoba",
+    "Suscríbete a la agenda cultural de Córdoba en Google Calendar, iPhone u Outlook: todo, o solo música, flamenco, cine, teatro, planes gratis o para niños.",
+    portada("La agenda, en <em>tu calendario</em>",
+            "Suscríbete una vez y los eventos aparecerán solos en tu calendario del móvil o del ordenador. Se actualizan cada día.",
+            baja=True),
+    """<section class="filtros"><p class="introduccion" style="margin:0">Elige un calendario y pulsa <strong>Suscribirme</strong> (iPhone, Mac, Outlook) o <strong>Google Calendar</strong>. Si tu aplicación pide una dirección, usa <strong>Copiar enlace</strong> y pégala en «Añadir calendario desde URL». Para un solo evento, usa el botón 📅 de su tarjeta en la agenda.</p></section>
+<h2 class="seccion-titulo">Elige tus calendarios</h2>
+<p class="seccion-sub">Las exposiciones largas solo van en su propio calendario, para no llenar los demás de avisos.</p>
+<div class="lista-enlaces" id="calendarios"></div>
+<h2 class="seccion-titulo">Cómo funciona</h2>
+<div class="lista-enlaces">
+<article class="caja"><h3>Google Calendar</h3><p class="motivo">El botón abre Google Calendar con el calendario listo para añadir. Google lo actualiza cada pocas horas.</p></article>
+<article class="caja"><h3>iPhone, iPad y Mac</h3><p class="motivo">«Suscribirme» abre Calendario y te pregunta si quieres suscribirte. Aparece como un calendario más, que puedes ocultar o borrar cuando quieras.</p></article>
+<article class="caja"><h3>Outlook y otros</h3><p class="motivo">Copia el enlace y añádelo como «calendario de Internet» o «suscripción».</p></article>
+</div>""")
+
+for nombre, html in [("index.html", agenda), ("calendarios.html", calendarios), ("otras.html", otras), ("datos.html", datos)]:
     (DOCS / nombre).write_text(html, encoding="utf-8")
 print("ok")

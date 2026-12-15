@@ -186,6 +186,18 @@ a:hover { color: var(--terracota); }
 .tarjeta .pie { margin-top: auto; padding-top: 8px; display: flex; gap: 6px; flex-wrap: wrap; font-size: .78rem; }
 .tarjeta .pie span { background: #F3E6CF; border-radius: 999px; padding: 2px 9px; font-weight: 600; color: var(--tinta-suave); }
 .tarjeta .pie .aviso { background: #FDE3D6; color: var(--terracota-osc); }
+.tarjeta .pie .gratis { background: #DDEFE0; color: #24553A; }
+.tarjeta .acciones { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; position: relative; z-index: 2; }
+.tarjeta .acciones button {
+  font: 600 .82rem var(--texto); color: var(--tinta); cursor: pointer;
+  background: #fff; border: 2px solid var(--borde); border-radius: 999px;
+  padding: 5px 11px; min-height: 36px; display: inline-flex; align-items: center; gap: 4px;
+}
+.tarjeta .acciones button:hover { border-color: var(--tinta-suave); }
+.tarjeta .acciones [data-accion="fav"] { color: var(--azahar); font-size: 1.05rem; padding: 3px 11px; }
+.tarjeta .acciones [data-accion="fav"][aria-pressed="true"] { background: #FFF1DA; border-color: var(--azahar); }
+.tarjeta.destacada { outline: 4px solid var(--azahar); outline-offset: 3px; }
+@media (max-width: 420px) { .tarjeta .acciones .texto { display: none; } }
 .tarjeta .fechas { font-size: .85rem; font-weight: 700; color: var(--c); }
 
 .cat-musica { --c: var(--c-musica); }
@@ -237,6 +249,12 @@ th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--bo
 th { background: #F3E6CF; font-size: .78rem; text-transform: uppercase; letter-spacing: .05em; position: sticky; top: 0; }
 tbody tr:hover { background: #FFF4E2; }
 td.nombre { font-weight: 700; min-width: 200px; }
+
+/* ---------- Calendarios ---------- */
+.cal .botones { display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; }
+.cal .botones button.boton { font: inherit; font-weight: 700; font-size: .9rem; cursor: pointer; }
+.cal h3 { display: flex; align-items: center; gap: 8px; }
+.punto-cal { width: 14px; height: 14px; border-radius: 50%; background: var(--c); flex: none; }
 
 /* ---------- Instalar como app ---------- */
 .instalar {

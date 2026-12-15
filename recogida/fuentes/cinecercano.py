@@ -17,6 +17,7 @@ from bs4 import BeautifulSoup
 from ..modelo import Evento, limpiar_texto
 from ..red import obtener
 
+PUEDE_ESTAR_VACIA = True  # puede no tener nada anunciado
 NOMBRE = "CineCercano"
 ENTIDAD = "Asociación Cultural CineCercano"
 API = "https://www.cinecercano.com/wp-json/wp/v2/posts?per_page=20&_embed=wp:featuredmedia"

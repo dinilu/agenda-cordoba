@@ -1,0 +1,281 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agenda Cultural de Córdoba//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Córdoba · Música
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Europe/Madrid
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:9f347b47ccd9@agenda-cordoba
+DTSTAMP:20261215T130951Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261223
+SUMMARY:Cantarillo 2026
+LOCATION:Córdoba
+DESCRIPTION:Ayuntamiento – Delegación de Cultura y Patrimonio Histórico
+ \n\nhttps://cultura.cordoba.es/agenda-cultural/cantarillo-2026
+CATEGORIES:Música
+URL:https://cultura.cordoba.es/agenda-cultural/cantarillo-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:f30e8c094d80@agenda-cordoba
+DTSTAMP:20261215T130951Z
+DTSTART;TZID=Europe/Madrid:20261216T110000
+DTEND;TZID=Europe/Madrid:20261216T130000
+SUMMARY:Córdoba\, Capital Mediterránea de la Cultura y el Diálogo 2027
+LOCATION:Teatro Góngora\, C/ Jesús y María\, 10\, Córdoba
+DESCRIPTION:Presentación Oficial · 16 de diciembre. Presentación Oficial
+  de Córdoba\, Capital Mediterránea de la Cultura y el Diálogo 2027 — 
+ Miércoles\, 16 de diciembre de 2026. 12:00 horas — Concierto de Cámara
+  (estreno mundial) “Averroes\, entre Córdoba y Marrakech”.\n\nTeatro 
+ Góngora (y Sala Polifemo)\n\nhttps://teatrocordoba.es/espectaculo/cordoba
+ -capital-mediterranea-cultura-dialogo-2027/
+CATEGORIES:Música
+URL:https://teatrocordoba.es/espectaculo/cordoba-capital-mediterranea-cultu
+ ra-dialogo-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:115b3013e3a3@agenda-cordoba
+DTSTAMP:20261215T130951Z
+DTSTART;TZID=Europe/Madrid:20261217T200000
+DTEND;TZID=Europe/Madrid:20261217T220000
+SUMMARY:PROMESA DE ESPERANZA. ORQUESTA DE CÓRDOBA. ABONO 4
+LOCATION:Gran Teatro\, Av. del Gran Capitán\, 3\, Córdoba
+DESCRIPTION:Temporada 2026/2027. 'PROMESA DE ESPERANZA. ORQUESTA DE CÓRDOB
+ A. ABONO 4'\n\nGran Teatro de Córdoba\n\nhttps://teatrocordoba.es/especta
+ culo/promesa-de-esperanza-orquesta-de-cordoba-abono-4-2/
+CATEGORIES:Música
+URL:https://teatrocordoba.es/espectaculo/promesa-de-esperanza-orquesta-de-c
+ ordoba-abono-4-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:174f496cfa41@agenda-cordoba
+DTSTAMP:20261215T130951Z
+DTSTART;TZID=Europe/Madrid:20261218T200000
+DTEND;TZID=Europe/Madrid:20261218T220000
+SUMMARY:TRINIDAD MONTERO "LA TRINI". Indómita
+LOCATION:Teatro Góngora\, C/ Jesús y María\, 10\, Córdoba
+DESCRIPTION:La voz que no pide permiso. 30 años de carrera. INDÓMITA es u
+ n proyecto artístico y escénico que celebra los 30 años de trayectoria 
+ de Trinidad Montero\, La Trini\, desde una mirada femenina\, contemporáne
+ a y libre.\n\nTeatro Góngora (y Sala Polifemo)\n\nhttps://teatrocordoba.e
+ s/espectaculo/trinidad-montero-la-trini-indomita/
+CATEGORIES:Música
+URL:https://teatrocordoba.es/espectaculo/trinidad-montero-la-trini-indomita
+ /
+END:VEVENT
+BEGIN:VEVENT
+UID:2998ba9ee332@agenda-cordoba
+DTSTAMP:20261215T130951Z
+DTSTART;TZID=Europe/Madrid:20261219T193000
+DTEND;TZID=Europe/Madrid:20261219T213000
+SUMMARY:CORO BROUWER & DIRECCIÓN PROHIBIDA
+LOCATION:Teatro Góngora\, C/ Jesús y María\, 10\, Córdoba
+DESCRIPTION:“Choral Rock” es un espectáculo que aúna dos agrupaciones
+  musicales cordobesas\, el Coro Brouwer y el grupo Dirección Prohibida.\n
+ \nTeatro Góngora (y Sala Polifemo)\n\nhttps://teatrocordoba.es/espectacul
+ o/coro-brouwer-direccion-prohibida/
+CATEGORIES:Música
+URL:https://teatrocordoba.es/espectaculo/coro-brouwer-direccion-prohibida/
+END:VEVENT
+BEGIN:VEVENT
+UID:64d21b64af3d@agenda-cordoba
+DTSTAMP:20261215T130951Z
+DTSTART;TZID=Europe/Madrid:20261219T223000
+DTEND;TZID=Europe/Madrid:20261220T003000
+SUMMARY:LAS RODES
+LOCATION:Sala Impala\, Av. de Chinales\, 64\, Córdoba
+DESCRIPTION:Sala Impala (y Sala 2 Impala)\n\nhttps://conciertos.club/cordob
+ a/conciertos/127736-las-rodes
+CATEGORIES:Música
+URL:https://conciertos.club/cordoba/conciertos/127736-las-rodes
+END:VEVENT
+BEGIN:VEVENT
+UID:10dd96147d50@agenda-cordoba
+DTSTAMP:20261215T130951Z
+DTSTART;TZID=Europe/Madrid:20261220T123000
+DTEND;TZID=Europe/Madrid:20261220T143000
+SUMMARY:Concierto de Navidad (Orquesta Plectro de Córdoba)
+LOCATION:Parroquia de San Francisco y San Eulogio\, Calle Compás de San Fr
+ ancisco\, Córdoba
+DESCRIPTION:La Orquesta de Plectro de Córdoba celebrará su 60.º aniversa
+ rio con un concierto especial de Navidad en la Iglesia de San Francisco de
+  Córdoba. Entrada libre hasta completar aforo.\n\nUniversidad de Córdoba
+  – UCOCultura\n\nhttps://eventos.uco.es/event_detail/164539/detail/conci
+ erto-de-navidad-orquesta-plectro-de-cordoba.html
+CATEGORIES:Música
+URL:https://eventos.uco.es/event_detail/164539/detail/concierto-de-navidad-
+ orquesta-plectro-de-cordoba.html
+END:VEVENT
+BEGIN:VEVENT
+UID:7435718e13a4@agenda-cordoba
+DTSTAMP:20261215T130951Z
+DTSTART;TZID=Europe/Madrid:20261222T200000
+DTEND;TZID=Europe/Madrid:20261222T220000
+SUMMARY:LA BANDA SABINERA
+LOCATION:Gran Teatro\, Av. del Gran Capitán\, 3\, Córdoba
+DESCRIPTION:Concierto de La Banda Sabinera\, formación integrada por músi
+ cos que acompañaron a Joaquín Sabina hasta su retirada de los escenarios
+ .\n\nGran Teatro de Córdoba\n\nhttps://teatrocordoba.es/espectaculo/la-ba
+ nda-sabinera/
+CATEGORIES:Música
+URL:https://teatrocordoba.es/espectaculo/la-banda-sabinera/
+END:VEVENT
+BEGIN:VEVENT
+UID:19a509ada520@agenda-cordoba
+DTSTAMP:20261215T130951Z
+DTSTART;TZID=Europe/Madrid:20261222T200000
+DTEND;TZID=Europe/Madrid:20261222T220000
+SUMMARY:ORQUESTA DE CÓRDOBA. GALA LÍRICA DE NAVIDAD
+LOCATION:Teatro Góngora\, C/ Jesús y María\, 10\, Córdoba
+DESCRIPTION:Concierto Extraordinario. Temp. 26/27. 'ORQUESTA DE CÓRDOBA. G
+ ALA LÍRICA DE NAVIDAD'\n\nTeatro Góngora (y Sala Polifemo)\n\nhttps://te
+ atrocordoba.es/espectaculo/orquesta-de-cordoba-gala-lirica-de-navidad/
+CATEGORIES:Música
+URL:https://teatrocordoba.es/espectaculo/orquesta-de-cordoba-gala-lirica-de
+ -navidad/
+END:VEVENT
+BEGIN:VEVENT
+UID:7a189606f978@agenda-cordoba
+DTSTAMP:20261215T130951Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:La nueva generación K-POP\, Tributo
+LOCATION:Teatro El Brillante\, C/ San Juan Bautista de la Salle\, 7\, Córd
+ oba
+DESCRIPTION:Teatro El Brillante\n\nhttps://www.taquilla.com/entradas/la-nue
+ va-generacion?event=33441368
+CATEGORIES:Música
+URL:https://www.taquilla.com/entradas/la-nueva-generacion?event=33441368
+END:VEVENT
+BEGIN:VEVENT
+UID:6606f2c5e666@agenda-cordoba
+DTSTAMP:20261215T130951Z
+DTSTART;TZID=Europe/Madrid:20261228T200000
+DTEND;TZID=Europe/Madrid:20261228T220000
+SUMMARY:PACO MONTALVO. 10º Aniversario
+LOCATION:Gran Teatro\, Av. del Gran Capitán\, 3\, Córdoba
+DESCRIPTION:Alma del violín flamenco. Paco Montalvo regresa al Gran Teatro
+  de Córdoba para poner el broche final al 10º aniversario de Alma del vi
+ olín flamenco.\n\nGran Teatro de Córdoba\n\nhttps://teatrocordoba.es/esp
+ ectaculo/paco-montalvo-10-aniversario/
+CATEGORIES:Música
+URL:https://teatrocordoba.es/espectaculo/paco-montalvo-10-aniversario/
+END:VEVENT
+BEGIN:VEVENT
+UID:895e0a6a7441@agenda-cordoba
+DTSTAMP:20261215T130951Z
+DTSTART;TZID=Europe/Madrid:20261230T193000
+DTEND;TZID=Europe/Madrid:20261230T213000
+SUMMARY:CONCIERTO SINFÓNICO ORQUESTA FUNDACIÓN BARENBOIM-SAID
+LOCATION:Gran Teatro\, Av. del Gran Capitán\, 3\, Córdoba
+DESCRIPTION:Dirección musical: Maxim Emelyanychev. La Orquesta Fundación 
+ Barenboim-Said\, bajo la batuta de Maxim Emelyanychev\, celebra con este c
+ oncierto su debut en Córdoba.\n\nGran Teatro de Córdoba\n\nhttps://teatr
+ ocordoba.es/espectaculo/concierto-sinfonico-orquesta-fundacion-barenboim-s
+ aid/
+CATEGORIES:Música
+URL:https://teatrocordoba.es/espectaculo/concierto-sinfonico-orquesta-funda
+ cion-barenboim-said/
+END:VEVENT
+BEGIN:VEVENT
+UID:439fd1ddd343@agenda-cordoba
+DTSTAMP:20261215T130951Z
+DTSTART;TZID=Europe/Madrid:20270101T200000
+DTEND;TZID=Europe/Madrid:20270101T220000
+SUMMARY:CONCIERTO DE AÑO NUEVO
+LOCATION:Gran Teatro\, Av. del Gran Capitán\, 3\, Córdoba
+DESCRIPTION:Temporada 2026/2027. 'CONCIERTO DE AÑO NUEVO'\n\nGran Teatro d
+ e Córdoba\n\nhttps://teatrocordoba.es/espectaculo/concierto-de-ano-nuevo-
+ 4/
+CATEGORIES:Música
+URL:https://teatrocordoba.es/espectaculo/concierto-de-ano-nuevo-4/
+END:VEVENT
+BEGIN:VEVENT
+UID:5560ed2f2f88@agenda-cordoba
+DTSTAMP:20261215T130951Z
+DTSTART;TZID=Europe/Madrid:20270114T200000
+DTEND;TZID=Europe/Madrid:20270114T220000
+SUMMARY:A CIELO ABIERTO. ORQUESTA DE CÓRDOBA. ABONO 5
+LOCATION:Gran Teatro\, Av. del Gran Capitán\, 3\, Córdoba
+DESCRIPTION:Temporada 2026/2027. 'A CIELO ABIERTO. ORQUESTA DE CÓRDOBA. AB
+ ONO 5'\n\nGran Teatro de Córdoba\n\nhttps://teatrocordoba.es/espectaculo/
+ a-cielo-abierto-orquesta-de-cordoba-abono-5/
+CATEGORIES:Música
+URL:https://teatrocordoba.es/espectaculo/a-cielo-abierto-orquesta-de-cordob
+ a-abono-5/
+END:VEVENT
+BEGIN:VEVENT
+UID:07c1cb38a92f@agenda-cordoba
+DTSTAMP:20261215T130951Z
+DTSTART;TZID=Europe/Madrid:20270122T210000
+DTEND;TZID=Europe/Madrid:20270122T230000
+SUMMARY:Benito Kamelas
+LOCATION:Sala Impala\, Av. de Chinales\, 64\, Córdoba
+DESCRIPTION:Sala Impala (y Sala 2 Impala)\n\nhttps://conciertos.club/cordob
+ a/conciertos/127161-benito-kamelas
+CATEGORIES:Música
+URL:https://conciertos.club/cordoba/conciertos/127161-benito-kamelas
+END:VEVENT
+BEGIN:VEVENT
+UID:a6f2e81f0e87@agenda-cordoba
+DTSTAMP:20261215T130951Z
+DTSTART;TZID=Europe/Madrid:20270205T200000
+DTEND;TZID=Europe/Madrid:20270205T220000
+SUMMARY:LENGUA DE LUZ
+LOCATION:Gran Teatro\, Av. del Gran Capitán\, 3\, Córdoba
+DESCRIPTION:Góngora y el 27: un diálogo escénico entre siglos. Cuatro si
+ glos después\, la palabra de Luis de Góngora conserva intacta su capacid
+ ad de sorprender y deslumbrar.\n\nGran Teatro de Córdoba\n\nhttps://teatr
+ ocordoba.es/espectaculo/lengua-de-luz/
+CATEGORIES:Música
+URL:https://teatrocordoba.es/espectaculo/lengua-de-luz/
+END:VEVENT
+BEGIN:VEVENT
+UID:57b1d72e5f46@agenda-cordoba
+DTSTAMP:20261215T130951Z
+DTSTART;TZID=Europe/Madrid:20270212T200000
+DTEND;TZID=Europe/Madrid:20270212T220000
+SUMMARY:CAFÉ QUIJANO
+LOCATION:Gran Teatro\, Av. del Gran Capitán\, 3\, Córdoba
+DESCRIPTION:En concierto. Gira Final Miami Tour 2027. Café Quijano es uno 
+ de los grupos más singulares y reconocibles de la música española conte
+ mporánea.\n\nGran Teatro de Córdoba\n\nhttps://teatrocordoba.es/espectac
+ ulo/cafe-quijano-2/
+CATEGORIES:Música
+URL:https://teatrocordoba.es/espectaculo/cafe-quijano-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:1cf3f6a837e0@agenda-cordoba
+DTSTAMP:20261215T130951Z
+DTSTART;TZID=Europe/Madrid:20270611T220000
+DTEND;TZID=Europe/Madrid:20270612T000000
+SUMMARY:FILM SYMPHONY ORCHESTRA
+LOCATION:Teatro de la Axerquía\, Av. Menéndez Pidal\, Córdoba
+DESCRIPTION:Odisea. ODISEA – Film Symphony Orchestra presenta su nueva gr
+ an gira de conciertos bajo la dirección de Constantino Martínez-Orts.\n\
+ nTeatro de la Axerquía\n\nhttps://teatrocordoba.es/espectaculo/film-symph
+ ony-orchestra/
+CATEGORIES:Música
+URL:https://teatrocordoba.es/espectaculo/film-symphony-orchestra/
+END:VEVENT
+END:VCALENDAR

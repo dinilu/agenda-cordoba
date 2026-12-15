@@ -72,6 +72,60 @@ function rango(cuando, hoy) {
   }
 }
 
+/* ---------- favoritos (solo en este navegador) ---------- */
+const FAVORITOS = "agenda-cordoba:favoritos";
+function leerFavoritos() {
+  try { return new Set(JSON.parse(localStorage.getItem(FAVORITOS) || "[]")); } catch { return new Set(); }
+}
+function guardarFavoritos(conjunto) {
+  try { localStorage.setItem(FAVORITOS, JSON.stringify([...conjunto])); } catch { /* sin almacenamiento */ }
+}
+
+/* ---------- calendario (.ics) ---------- */
+function textoIcs(t) {
+  return String(t ?? "").replace(/\\/g, "\\\\").replace(/\n/g, "\\n").replace(/([,;])/g, "\\$1");
+}
+function eventoIcs(e) {
+  const compacto = (d) => d.replace(/[-:]/g, "");
+  const lineas = ["BEGIN:VEVENT", `UID:${e.id}@agenda-cordoba`,
+    `DTSTAMP:${new Date().toISOString().replace(/[-:]/g, "").slice(0, 15)}Z`];
+  if (e.inicio.length > 10) {
+    const fin = new Date(`${e.inicio}:00Z`); fin.setUTCHours(fin.getUTCHours() + 2);
+    lineas.push(`DTSTART;TZID=Europe/Madrid:${compacto(e.inicio)}00`,
+      `DTEND;TZID=Europe/Madrid:${compacto(fin.toISOString().slice(0, 16))}00`);
+  } else {
+    lineas.push(`DTSTART;VALUE=DATE:${compacto(e.inicio)}`, `DTEND;VALUE=DATE:${compacto(sumarDias(finDe(e), 1))}`);
+  }
+  lineas.push(`SUMMARY:${textoIcs(e.titulo)}`,
+    `LOCATION:${textoIcs([e.lugar, e.direccion, "Córdoba"].filter(Boolean).join(", "))}`,
+    `DESCRIPTION:${textoIcs([e.descripcion, e.entidad, e.url].filter(Boolean).join("\n\n"))}`,
+    `URL:${e.url}`, "END:VEVENT");
+  return lineas;
+}
+function descargarIcs(e) {
+  const texto = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Agenda Cultural de Córdoba//ES", "CALSCALE:GREGORIAN",
+    ...eventoIcs(e), "END:VCALENDAR"].join("\r\n");
+  const enlace = document.createElement("a");
+  enlace.href = URL.createObjectURL(new Blob([texto], { type: "text/calendar;charset=utf-8" }));
+  enlace.download = `${normalizar(e.titulo).replace(/[^a-z0-9]+/g, "-").slice(0, 50) || "evento"}.ics`;
+  document.body.appendChild(enlace); enlace.click(); enlace.remove();
+  setTimeout(() => URL.revokeObjectURL(enlace.href), 5000);
+}
+
+/* ---------- compartir ---------- */
+function enlaceEvento(e) {
+  return `${location.origin}${location.pathname}#e-${e.id}`;
+}
+async function compartir(e) {
+  const cuando = e.inicio.length > 10 ? `${fechaLarga(e.inicio.slice(0, 10))}, ${hora(e.inicio)}` : fechaLarga(e.inicio.slice(0, 10));
+  const texto = `${e.titulo} — ${cuando}${e.lugar ? `, ${e.lugar}` : ""}`;
+  const url = enlaceEvento(e);
+  if (navigator.share) {
+    try { await navigator.share({ title: e.titulo, text: texto, url }); return; } catch (err) { if (err && err.name === "AbortError") return; }
+  }
+  window.open(`https://wa.me/?text=${encodeURIComponent(`${texto}\n${url}`)}`, "_blank", "noopener");
+}
+
 /* ---------- pie común ---------- */
 function rellenarPie(generado) {
   const el = $("#actualizado");
@@ -119,7 +173,24 @@ async function paginaAgenda() {
     cat: p.get("cat") || "",
     cuando: p.get("cuando") || "todo",
     entidad: p.get("entidad") || "",
+    con: new Set((p.get("con") || "").split(",").filter(Boolean)),
   };
+  const favoritos = leerFavoritos();
+  const EXTRAS = [
+    ["gratis", "Gratis", (e) => e.gratis === true],
+    ["ninos", "Para niños", (e) => !!e.infantil],
+    ["manana", "Mañana", (e) => franja(e) === "manana"],
+    ["tarde", "Tarde", (e) => franja(e) === "tarde"],
+    ["noche", "Noche", (e) => franja(e) === "noche"],
+    ["favoritos", "★ Mis favoritos", (e) => favoritos.has(e.id)],
+  ];
+  // Mañana: antes de las 14 h; tarde: hasta las 20 h; noche: desde las 20 h.
+  function franja(e) {
+    const h = hora(e.inicio);
+    if (!h || e.es_periodo) return "";
+    const n = Number(h.slice(0, 2));
+    return n < 14 ? "manana" : n < 20 ? "tarde" : "noche";
+  }
 
   // Fichas de categoría (solo las que tienen eventos) y fechas.
   const cuenta = {};
@@ -130,6 +201,8 @@ async function paginaAgenda() {
       `<button class="ficha" data-cat="${esc(c)}" type="button" style="--c:var(--c-${claveCat(c)})"><span class="punto"></span>${esc(c)} <span class="num">${cuenta[c]}</span></button>`).join(""));
   $("#fichas-cuando").insertAdjacentHTML("beforeend",
     CUANDO.map(([v, t]) => `<button class="ficha" data-cuando="${v}" type="button">${t}</button>`).join(""));
+  $("#fichas-extra").insertAdjacentHTML("beforeend",
+    EXTRAS.map(([v, t]) => `<button class="ficha" data-con="${v}" type="button">${t}</button>`).join(""));
 
   const entidades = [...new Set(eventos.map((e) => e.entidad))].sort((a, b) => a.localeCompare(b, "es"));
   const selector = $("#entidad");
@@ -145,6 +218,7 @@ async function paginaAgenda() {
     if (estado.cat) q.set("cat", estado.cat);
     if (estado.cuando !== "todo") q.set("cuando", estado.cuando);
     if (estado.entidad) q.set("entidad", estado.entidad);
+    if (estado.con.size) q.set("con", [...estado.con].join(","));
     const s = q.toString();
     try { history.replaceState(null, "", s ? `?${s}` : location.pathname); } catch { /* vista previa sin URL propia */ }
   }
@@ -152,6 +226,9 @@ async function paginaAgenda() {
   function pintar() {
     document.querySelectorAll("[data-cat]").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.cat === estado.cat)));
     document.querySelectorAll("[data-cuando]").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.cuando === estado.cuando)));
+    document.querySelectorAll("[data-con]").forEach((b) => b.setAttribute("aria-pressed", String(estado.con.has(b.dataset.con))));
+    const franjas = ["manana", "tarde", "noche"].filter((f) => estado.con.has(f));
+    const otros = EXTRAS.filter(([v]) => estado.con.has(v) && !franjas.includes(v)).map(([, , f]) => f);
 
     const [desde, hasta] = rango(estado.cuando, hoy);
     const palabras = normalizar(estado.q).split(/\s+/).filter(Boolean);
@@ -159,21 +236,24 @@ async function paginaAgenda() {
       (!estado.cat || e.categoria === estado.cat) &&
       (!estado.entidad || e.entidad === estado.entidad) &&
       palabras.every((w) => e._texto.includes(w)) &&
+      otros.every((f) => f(e)) &&
+      (!franjas.length || franjas.includes(franja(e))) &&
       e.inicio.slice(0, 10) <= hasta && finDe(e) >= desde &&
       (e.es_periodo || e.inicio.slice(0, 10) >= desde));
 
     const periodos = visibles.filter((e) => e.es_periodo).sort((a, b) => finDe(a).localeCompare(finDe(b)));
     const puntuales = visibles.filter((e) => !e.es_periodo).sort((a, b) => a.inicio.localeCompare(b.inicio));
 
-    const filtrado = estado.q || estado.cat || estado.entidad || estado.cuando !== "todo";
+    const filtrado = estado.q || estado.cat || estado.entidad || estado.cuando !== "todo" || estado.con.size;
     $("#resumen").innerHTML =
       `<p><strong>${visibles.length}</strong> ${visibles.length === 1 ? "plan" : "planes"}${filtrado ? " con estos filtros" : " en la agenda"}</p>` +
       (filtrado ? `<button type="button" id="limpiar">Quitar filtros</button>` : "");
     const limpiar = $("#limpiar");
-    if (limpiar) limpiar.onclick = () => { Object.assign(estado, { q: "", cat: "", cuando: "todo", entidad: "" }); buscador.value = ""; selector.value = ""; actualizar(); };
+    if (limpiar) limpiar.onclick = () => { Object.assign(estado, { q: "", cat: "", cuando: "todo", entidad: "", con: new Set() }); buscador.value = ""; selector.value = ""; actualizar(); };
 
     if (!visibles.length) {
-      zona.innerHTML = `<div class="vacio"><img src="${IMG}cat-otros.svg" alt=""><h3>Nada por aquí… de momento</h3><p>Prueba con otras fechas o quita algún filtro.</p></div>`;
+      const sinFavs = estado.con.has("favoritos") && !favoritos.size;
+      zona.innerHTML = `<div class="vacio"><img src="${IMG}cat-otros.svg" alt=""><h3>${sinFavs ? "Aún no tienes favoritos" : "Nada por aquí… de momento"}</h3><p>${sinFavs ? "Pulsa la ☆ de cualquier evento para guardarlo aquí. Se guardan en este dispositivo." : "Prueba con otras fechas o quita algún filtro."}</p></div>`;
       return;
     }
 
@@ -217,14 +297,21 @@ async function paginaAgenda() {
     }
     const etiquetas = (e.etiquetas || []).slice(0, 3).map((t) =>
       `<span class="${/últimas|agotad|pocas/i.test(t) ? "aviso" : ""}">${esc(t)}</span>`).join("");
-    return `<article class="tarjeta cat-${claveCat(e.categoria)}">
+    const fav = favoritos.has(e.id);
+    const marcas = `${e.gratis ? `<span class="gratis">Gratis</span>` : ""}${e.infantil && e.categoria !== "Familiar" ? `<span>Para niños</span>` : ""}`;
+    return `<article class="tarjeta cat-${claveCat(e.categoria)}" id="e-${esc(e.id)}">
       <div class="imagen">${imagenEvento(e)}<span class="cat">${esc(e.categoria)}</span>${!periodo && h ? `<span class="hora">${h}</span>` : ""}</div>
       <div class="cuerpo">
         ${fechas ? `<span class="fechas">${esc(fechas)}</span>` : ""}
         <h4><a href="${esc(e.url)}" target="_blank" rel="noopener">${esc(e.titulo)}</a></h4>
         ${e.lugar ? `<span class="lugar">${esc(e.lugar)}</span>` : ""}
         ${e.descripcion ? `<p class="desc">${esc(e.descripcion)}</p>` : ""}
-        <div class="pie"><span>${esc(e.entidad)}</span>${etiquetas}${!h && !periodo ? `<span>Consulta el horario</span>` : ""}</div>
+        <div class="pie"><span>${esc(e.entidad)}</span>${marcas}${etiquetas}${!h && !periodo ? `<span>Consulta el horario</span>` : ""}</div>
+        <div class="acciones">
+          <button type="button" data-accion="fav" data-id="${esc(e.id)}" aria-pressed="${fav}" title="${fav ? "Quitar de favoritos" : "Guardar en favoritos"}">${fav ? "★" : "☆"}<span class="oculto"> Favorito</span></button>
+          <button type="button" data-accion="ics" data-id="${esc(e.id)}" title="Añadir a mi calendario">📅<span class="texto"> Calendario</span></button>
+          <button type="button" data-accion="compartir" data-id="${esc(e.id)}" title="Compartir">↗<span class="texto"> Compartir</span></button>
+        </div>
       </div></article>`;
   }
 
@@ -233,14 +320,54 @@ async function paginaAgenda() {
   let pausa;
   buscador.addEventListener("input", () => { clearTimeout(pausa); pausa = setTimeout(() => { estado.q = buscador.value.trim(); actualizar(); }, 150); });
   selector.addEventListener("change", () => { estado.entidad = selector.value; actualizar(); });
+  const porId = new Map(eventos.map((e) => [e.id, e]));
   document.addEventListener("click", (ev) => {
-    const b = ev.target.closest("[data-cat],[data-cuando]");
+    const accion = ev.target.closest("[data-accion]");
+    if (accion) {
+      const e = porId.get(accion.dataset.id);
+      if (!e) return;
+      if (accion.dataset.accion === "fav") {
+        if (favoritos.has(e.id)) favoritos.delete(e.id); else favoritos.add(e.id);
+        guardarFavoritos(favoritos);
+        const fav = favoritos.has(e.id);
+        accion.setAttribute("aria-pressed", String(fav));
+        accion.firstChild.textContent = fav ? "★" : "☆";
+        accion.title = fav ? "Quitar de favoritos" : "Guardar en favoritos";
+        if (estado.con.has("favoritos")) pintar();
+      } else if (accion.dataset.accion === "ics") {
+        descargarIcs(e);
+      } else {
+        compartir(e);
+      }
+      return;
+    }
+    const b = ev.target.closest("[data-cat],[data-cuando],[data-con]");
     if (!b) return;
     if ("cat" in b.dataset) estado.cat = b.dataset.cat;
     if ("cuando" in b.dataset) estado.cuando = b.dataset.cuando;
+    if ("con" in b.dataset) {
+      if (estado.con.has(b.dataset.con)) estado.con.delete(b.dataset.con); else estado.con.add(b.dataset.con);
+    }
     actualizar();
   });
   pintar();
+
+  // Enlace compartido a un evento (#e-<id>): se muestra resaltado aunque
+  // la URL traiga otros filtros.
+  function irAEvento() {
+    const m = location.hash.match(/^#e-([\w-]+)$/);
+    if (!m) return;
+    if (!document.getElementById(`e-${m[1]}`)) {
+      Object.assign(estado, { q: "", cat: "", cuando: "todo", entidad: "", con: new Set() });
+      buscador.value = ""; selector.value = ""; pintar();
+    }
+    const tarjetaEl = document.getElementById(`e-${m[1]}`);
+    if (!tarjetaEl) return;
+    tarjetaEl.classList.add("destacada");
+    tarjetaEl.scrollIntoView({ behavior: "smooth", block: "center" });
+  }
+  irAEvento();
+  window.addEventListener("hashchange", irAEvento);
 }
 
 /* =====================================================================
@@ -346,8 +473,47 @@ function prepararInstalacion() {
 }
 prepararInstalacion();
 
+/* =====================================================================
+   Página: Calendarios para suscribirse
+   ===================================================================== */
+const CALENDARIOS = [
+  ["todo", "Toda la agenda", "Todo lo que recoge la app.", "otros"],
+  ["musica", "Música", "Conciertos de salas, teatros, orquesta y ciclos.", "musica"],
+  ["flamenco", "Flamenco", "Recitales, peñas, zambombas y festivales.", "flamenco"],
+  ["teatro", "Teatro y danza", "Teatro, danza, monólogos y circo.", "teatro"],
+  ["cine", "Cine", "Filmoteca, cinefórum y ciclos.", "cine"],
+  ["exposiciones", "Exposiciones", "Exposiciones y programas largos (todo el día).", "exposiciones"],
+  ["letras", "Letras y pensamiento", "Presentaciones de libros, conferencias y poesía.", "letras"],
+  ["familiar", "Para niños y familias", "Actividades pensadas para los más pequeños.", "familiar"],
+  ["gratis", "Planes gratis", "Lo que anuncia entrada libre o gratuita.", "otros"],
+];
+async function paginaCalendarios() {
+  const ev = await cargar("eventos").catch(() => ({}));
+  rellenarPie(ev.generado);
+  const carpeta = new URL("calendarios/", location.href).href;
+  $("#calendarios").innerHTML = CALENDARIOS.map(([clave, nombre, texto, cat]) => {
+    const https = `${carpeta}${clave}.ics`;
+    const webcal = https.replace(/^https?:/, "webcal:");
+    const google = `https://calendar.google.com/calendar/r?cid=${encodeURIComponent(webcal)}`;
+    return `<article class="caja cal cat-${cat}">
+      <h3><span class="punto-cal"></span>${esc(nombre)}</h3>
+      <p class="motivo">${esc(texto)}</p>
+      <div class="botones">
+        <a class="boton" href="${esc(webcal)}">Suscribirme</a>
+        <a class="boton secundario" href="${esc(google)}" target="_blank" rel="noopener">Google Calendar</a>
+        <button class="boton secundario" type="button" data-copiar="${esc(https)}">Copiar enlace</button>
+      </div></article>`;
+  }).join("");
+  document.addEventListener("click", async (e) => {
+    const b = e.target.closest("[data-copiar]");
+    if (!b) return;
+    try { await navigator.clipboard.writeText(b.dataset.copiar); b.textContent = "¡Copiado!"; }
+    catch { prompt("Copia este enlace:", b.dataset.copiar); }
+  });
+}
+
 /* ---------- arranque ---------- */
-const PAGINAS = { agenda: paginaAgenda, otras: paginaOtras, datos: paginaDatos };
+const PAGINAS = { agenda: paginaAgenda, otras: paginaOtras, datos: paginaDatos, calendarios: paginaCalendarios };
 (PAGINAS[document.body.dataset.pagina] || (() => {}))().catch((err) => {
   console.error(err);
   const z = $("main");

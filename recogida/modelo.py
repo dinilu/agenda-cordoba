@@ -40,6 +40,8 @@ class Evento:
     imagen: str | None = None
     descripcion: str | None = None
     es_periodo: bool = False  # exposiciones y ciclos de varios días
+    gratis: bool | None = None  # None: la fuente no lo dice
+    infantil: bool = False  # pensado para niños o familias
     id: str = ""
 
     def __post_init__(self) -> None:
@@ -50,6 +52,14 @@ class Evento:
             self.categoria = "Otros"
         if not self.id:
             self.id = clave_evento(self.titulo, self.inicio)
+        texto = " ".join([self.titulo, self.descripcion or "", " ".join(self.etiquetas)])
+        if self.gratis is None:
+            if _GRATIS.search(texto):
+                self.gratis = True
+            elif _PRECIO.search(" ".join(self.etiquetas)):
+                self.gratis = False
+        if not self.infantil:
+            self.infantil = self.categoria == "Familiar" or bool(_INFANTIL.search(texto))
 
     def dia_inicio(self) -> date:
         return date.fromisoformat(self.inicio[:10])
@@ -60,6 +70,11 @@ class Evento:
     def a_dict(self) -> dict:
         datos = asdict(self)
         return {k: v for k, v in datos.items() if v not in (None, [], "")}
+
+
+_GRATIS = re.compile(r"gratu[ií]t|entrada libre|acceso libre|libre hasta completar|\bgratis\b", re.I)
+_PRECIO = re.compile(r"(?:desde|precio)\s*:?\s*(?!0(?:[,.]0+)?\s*€)\d", re.I)
+_INFANTIL = re.compile(r"infantil|familiar|\bni[ñn]o|\bni[ñn]as?\b|peques|t[ií]teres|cuentacuentos|marioneta", re.I)
 
 
 # Pistas en el título o el subtítulo cuando la fuente no da un género útil.

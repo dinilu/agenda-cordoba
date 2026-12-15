@@ -1,0 +1,113 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agenda Cultural de Córdoba//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Córdoba · Cine
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Europe/Madrid
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:d1be275eaaab@agenda-cordoba
+DTSTAMP:20261215T130951Z
+DTSTART;TZID=Europe/Madrid:20261216T173000
+DTEND;TZID=Europe/Madrid:20261216T193000
+SUMMARY:Preestreno del documental “El laberinto ucraniano”\, una histor
+ ia de solidaridad y resilencia de la comunidad ucraniana residente en Cór
+ doba
+LOCATION:Filmoteca de Andalucía\, Calle Medina y Corella\, Córdoba
+DESCRIPTION:Guion y dirección a cargo de Bartolomé Olivares\, bajo la pro
+ moción y colaboración del Aula “Nicolay Masyuk” y Fundación España
+ -Ucrania de la Universidad de Córdoba\, la Asociación de ucranianos en C
+ órdoba y UCOdigital.\n\nUniversidad de Córdoba – UCOCultura\n\nhttps:/
+ /eventos.uco.es/event_detail/163753/detail/preestreno-del-documental-lel-l
+ aberinto-ucranianor-una-historia-de-solidaridad-y-resilencia-de-la-c.html
+CATEGORIES:Cine
+URL:https://eventos.uco.es/event_detail/163753/detail/preestreno-del-docume
+ ntal-lel-laberinto-ucranianor-una-historia-de-solidaridad-y-resilencia-de-
+ la-c.html
+END:VEVENT
+BEGIN:VEVENT
+UID:14e171392c0e@agenda-cordoba
+DTSTAMP:20261215T130951Z
+DTSTART;TZID=Europe/Madrid:20261216T180000
+DTEND;TZID=Europe/Madrid:20261216T200000
+SUMMARY:Cinefórum "Blow out" (aula de cine de la UCO)
+LOCATION:Facultad de Filosofía y Letras (Aula Magna de la Facultad)\, Plaz
+ a Cardenal Salazar\, Córdoba
+DESCRIPTION:La Facultad de Filosofía y Letras acogerá el próximo miérco
+ les 16 de diciembre una sesión especial de cinefórum dedicada al cineast
+ a Brian De Palma.\n\nUniversidad de Córdoba – UCOCultura\n\nhttps://eve
+ ntos.uco.es/event_detail/164541/detail/cineforum-blow-out-aula-de-cine-de-
+ la-uco.html
+CATEGORIES:Cine
+URL:https://eventos.uco.es/event_detail/164541/detail/cineforum-blow-out-au
+ la-de-cine-de-la-uco.html
+END:VEVENT
+BEGIN:VEVENT
+UID:181705a6d9bf@agenda-cordoba
+DTSTAMP:20261215T130951Z
+DTSTART;TZID=Europe/Madrid:20261218T180000
+DTEND;TZID=Europe/Madrid:20261218T200000
+SUMMARY:Cinefórum "Algo para recordar" (Aula de Cine de la UCO)
+LOCATION:Facultad de Filosofía y Letras (Aula Magna de la Facultad)\, Plaz
+ a Cardenal Salazar\, Córdoba
+DESCRIPTION:La Facultad de Filosofía y Letras despedirá el año con una s
+ esión especial de cine navideño: "Algo para recordar"\, dirigida por Nor
+ a Ephron.\n\nUniversidad de Córdoba – UCOCultura\n\nhttps://eventos.uco
+ .es/event_detail/164544/detail/cineforum-algo-para-recordar-aula-de-cine-d
+ e-la-uco.html
+CATEGORIES:Cine
+URL:https://eventos.uco.es/event_detail/164544/detail/cineforum-algo-para-r
+ ecordar-aula-de-cine-de-la-uco.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2566489d762a@agenda-cordoba
+DTSTAMP:20261215T130951Z
+DTSTART;TZID=Europe/Madrid:20261220T180000
+DTEND;TZID=Europe/Madrid:20261220T200000
+SUMMARY:Lapönia
+LOCATION:Salón de Actos de la Facultad de Filosofía y Letras de la Univer
+ sidad de Córdoba\, Córdoba
+DESCRIPTION:Continuamos nuestras proyecciones con una comedia que\, a trav
+ és del humor y las situaciones familiares más inesperadas\, nos invita a
+  reflexionar sobre los prejuicios culturales. El próximo domingo 20 de di
+ ciembre a las 18:00h proyectamos Lapönia (David Serrano\, 2016) en el Sal
+ ón…\n\nAsociación Cultural CineCercano\n\nhttps://www.cinecercano.com/
+ laponia-20-de-diciembre/
+CATEGORIES:Cine
+URL:https://www.cinecercano.com/laponia-20-de-diciembre/
+END:VEVENT
+BEGIN:VEVENT
+UID:36ff6accf592@agenda-cordoba
+DTSTAMP:20261215T130951Z
+DTSTART;TZID=Europe/Madrid:20270102T183000
+DTEND;TZID=Europe/Madrid:20270102T203000
+SUMMARY:DESCUBRIENDO A MAKI POPPING
+LOCATION:Teatro Góngora\, C/ Jesús y María\, 10\, Córdoba
+DESCRIPTION:Un espectáculo de cine. Con Macarena Gómez (Maky Popping)\, M
+ ikel Hennet\, Pablo Salinas al piano y el Joven Ballet de Córdoba.\n\nTea
+ tro Góngora (y Sala Polifemo)\n\nhttps://teatrocordoba.es/espectaculo/des
+ cubriendo-a-maki-popping/var/ri-1.l-L1
+CATEGORIES:Cine
+URL:https://teatrocordoba.es/espectaculo/descubriendo-a-maki-popping/var/ri
+ -1.l-L1
+END:VEVENT
+END:VCALENDAR

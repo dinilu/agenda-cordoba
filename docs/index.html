@@ -7,6 +7,18 @@
 <meta name="claude:search" content="Agenda cultural de una ciudad con eventos de teatro, música, flamenco, cine y exposiciones. Se busca por texto y se filtra por fecha, tipo y entidad; los eventos aparecen como tarjetas agrupadas por día. Estilo cálido en naranja y terracota con ilustraciones de arcos de herradura.">
 <meta name="description" content="Conciertos, teatro, flamenco, cine y exposiciones en Córdoba, reunidos cada día desde las webs de teatros, Ayuntamiento y Universidad.">
 <meta name="theme-color" content="#F29E38">
+<link rel="canonical" href="https://dinilu.github.io/agenda-cordoba/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:site_name" content="Agenda Cultural de Córdoba">
+<meta property="og:title" content="Agenda Cultural de Córdoba">
+<meta property="og:description" content="Conciertos, teatro, flamenco, cine y exposiciones en Córdoba, reunidos cada día desde las webs de teatros, Ayuntamiento y Universidad.">
+<meta property="og:url" content="https://dinilu.github.io/agenda-cordoba/">
+<meta property="og:image" content="https://dinilu.github.io/agenda-cordoba/recursos/img/compartir.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Agenda Cultural de Córdoba: ¿Qué hay hoy en Córdoba?">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="recursos/img/logo.svg" type="image/svg+xml">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="recursos/img/apple-touch-icon.png">
@@ -22,7 +34,7 @@
 <header class="barra">
   <div class="envoltura">
     <a class="marca" href="index.html"><img src="recursos/img/logo.svg" alt=""><span>Agenda Cultural<small>Córdoba · todo en un sitio</small></span></a>
-    <nav class="menu" aria-label="Secciones"><a href="index.html" aria-current="page">Agenda</a><a href="otras.html">Otras entidades</a><a href="datos.html">Datos recopilados</a><button class="instalar" id="instalar" type="button" hidden>📲 Instalar app</button></nav>
+    <nav class="menu" aria-label="Secciones"><a href="index.html" aria-current="page">Agenda</a><a href="calendarios.html">Calendarios</a><a href="otras.html">Otras entidades</a><a href="datos.html">Datos recopilados</a><button class="instalar" id="instalar" type="button" hidden>📲 Instalar app</button></nav>
   </div>
 </header>
 <section class="portada">
@@ -37,6 +49,7 @@
   </div>
   <div class="fichas" id="fichas-cuando"><span class="rotulo">Cuándo</span></div>
   <div class="fichas" id="fichas-cat"><span class="rotulo">Qué</span></div>
+  <div class="fichas" id="fichas-extra"><span class="rotulo">Más</span></div>
 </section>
 <div class="resumen" id="resumen" aria-live="polite"></div>
 <div id="resultados"><p>Cargando la agenda…</p></div>

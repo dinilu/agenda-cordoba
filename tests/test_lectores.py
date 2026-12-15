@@ -3,7 +3,7 @@
 from pathlib import Path
 
 from recogida.filtros import es_de_cordoba
-from recogida.fuentes import cinecercano, conciertos_club, junta, taquilla, ayuntamiento, imae, uco
+from recogida.fuentes import cinecercano, conciertos_club, gala, junta, participa, taquilla, ayuntamiento, imae, uco
 from recogida.modelo import Evento
 from recogida.principal import unir
 
@@ -156,3 +156,59 @@ def test_cinecercano_fecha_hora_y_lugar_desde_el_texto():
     assert laponia.inicio == "2026-12-20T18:00"
     assert laponia.lugar.startswith("Salón de Actos de la Facultad de Filosofía y Letras")
     assert eventos[1].inicio == "2026-11-29T19:30"
+
+
+def test_unir_detecta_duplicados_con_titulo_distinto():
+    a = Evento(titulo="LAS RODES", inicio="2026-12-19T22:30", entidad="Sala Impala", fuente="conciertos_club", url="a")
+    b = Evento(titulo="Las Rodes en concierto", inicio="2026-12-19T22:30", entidad="Sala Impala", fuente="otra", url="b",
+               descripcion="Gira de presentación")
+    c = Evento(titulo="Otro grupo", inicio="2026-12-19T22:30", entidad="Sala M100", fuente="x", url="c")
+    d = Evento(titulo="Las Rodes acústico", inicio="2026-12-19T22:30", entidad="Gran Teatro", fuente="y", url="d",
+               lugar="Gran Teatro")
+    a.lugar = "Sala Impala"
+    unidos = unir([a, b, c, d])
+    assert [e.titulo for e in unidos] == ["LAS RODES", "Otro grupo", "Las Rodes acústico"]
+    assert unidos[0].descripcion == "Gira de presentación"
+
+
+def test_gratis_e_infantil():
+    assert Evento(titulo="Concierto", inicio="2027-01-01", entidad="x", fuente="x", url="u",
+                  descripcion="Entrada libre hasta completar aforo").gratis is True
+    assert Evento(titulo="Concierto", inicio="2027-01-01", entidad="x", fuente="x", url="u",
+                  etiquetas=["Desde 22€"]).gratis is False
+    assert Evento(titulo="Concierto", inicio="2027-01-01", entidad="x", fuente="x", url="u").gratis is None
+    assert Evento(titulo="Títeres en la plaza", inicio="2027-01-01", entidad="x", fuente="x", url="u").infantil
+
+
+def test_participa_solo_actividades_culturales():
+    import json
+    elegidas = participa.elegir(json.loads(leer("participa_lista.json")))
+    assert [c for _, c in elegidas] == ["Familiar"]  # el curso para asociaciones queda fuera
+    evento = participa.leer_ficha(leer("participa_ficha.html"), elegidas[0][0], "Familiar")
+    assert evento.inicio == "2026-12-24T11:00"
+    assert evento.lugar == "Zona Comercial de Paraíso Arenal"
+    assert evento.infantil
+
+
+def test_gala_solo_actos_en_cordoba():
+    import json
+    eventos = gala.leer(json.loads(leer("gala.json")))
+    assert [e.titulo for e in eventos] == ["Ben Clark presenta el poemario «Semiótica nuclear» en la Fundación"]
+    assert eventos[0].inicio == "2026-10-21T19:00"
+    assert eventos[0].categoria == "Letras y pensamiento"
+
+
+def test_calendario_ics(tmp_path):
+    from recogida import calendario
+    e = Evento(titulo="Concierto; con, comas", inicio="2026-12-19T22:30", entidad="Sala Impala",
+               fuente="x", url="https://ejemplo.es", lugar="Sala Impala", categoria="Música",
+               descripcion="Una descripción bastante larga " * 5)
+    larga = Evento(titulo="Exposición", inicio="2026-10-01", fin="2027-02-01", entidad="x",
+                   fuente="x", url="u", categoria="Exposiciones", es_periodo=True)
+    calendario.escribir([e, larga], tmp_path)
+    todo = (tmp_path / "todo.ics").read_bytes()
+    assert b"DTSTART;TZID=Europe/Madrid:20261219T223000" in todo
+    assert "SUMMARY:Concierto\; con\\, comas".encode() in todo
+    assert b"Exposici" not in todo  # los periodos largos solo van en exposiciones.ics
+    assert "Exposición".encode() in (tmp_path / "exposiciones.ics").read_bytes()
+    assert all(len(linea) <= 75 for linea in todo.split(b"\r\n"))

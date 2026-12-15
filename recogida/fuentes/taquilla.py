@@ -15,6 +15,7 @@ from ..filtros import es_de_cordoba
 from ..modelo import Evento, categoria_por_texto
 from ..red import obtener
 
+PUEDE_ESTAR_VACIA = True  # puede no tener nada anunciado
 NOMBRE = "taquilla.com"
 TEATROS = {
     "https://www.taquilla.com/cordoba/teatro-el-brillante-cordoba":

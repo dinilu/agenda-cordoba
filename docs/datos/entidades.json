@@ -440,15 +440,16 @@
    "formato": "HTML con fichas"
   },
   {
-   "nombre": "Participa Córdoba – actividades",
-   "incorporada": false,
-   "seccion": "Enlace: otras agendas",
-   "motivo": "Actividades de asociaciones y centros cívicos, por distrito.",
-   "categoria": "Agregador",
+   "nombre": "Centros cívicos y distritos (Participa Córdoba)",
+   "incorporada": true,
+   "seccion": "Agenda de eventos",
+   "motivo": "Fuente directa: API de WordPress de participa.cordoba.es; solo actividades culturales (conciertos, cine, teatro, exposiciones, infantiles).",
+   "categoria": "Organismo público",
    "web": "https://participa.cordoba.es/",
    "titularidad": "Municipal",
-   "direccion": "Varios",
-   "formato": "HTML con fichas"
+   "direccion": "Centros cívicos de los distritos",
+   "formato": "Datos estructurados",
+   "lector": "participa"
   },
   {
    "nombre": "taquilla.com – Córdoba",
@@ -461,6 +462,52 @@
    "direccion": "Varios",
    "formato": "HTML con fichas",
    "lector": "taquilla"
+  },
+  {
+   "nombre": "Fundación Antonio Gala",
+   "incorporada": true,
+   "seccion": "Agenda de eventos",
+   "motivo": "Fuente directa: API de su calendario (The Events Calendar); solo actos en Córdoba.",
+   "categoria": "Fundación / consorcio",
+   "web": "https://www.fundacionantoniogala.org/actividades",
+   "titularidad": "Fundación privada",
+   "direccion": "C/ Ambrosio de Morales, 20",
+   "formato": "Datos estructurados",
+   "lector": "gala"
+  },
+  {
+   "nombre": "FLORA – Festival Internacional de las Flores",
+   "incorporada": false,
+   "seccion": "Enlace: otras agendas",
+   "motivo": "Festival de octubre. Su programación llega también vía la Agenda Cultural de Andalucía y el Ayuntamiento.",
+   "categoria": "Festival",
+   "web": "https://festivalflora.com/",
+   "titularidad": "Privada (Zizai Cultura) con el Ayuntamiento",
+   "direccion": "Patios del centro histórico",
+   "formato": "De temporada"
+  },
+  {
+   "nombre": "La Noche Blanca del Flamenco",
+   "incorporada": false,
+   "seccion": "Enlace: otras agendas",
+   "motivo": "Una noche de junio. Su programa llega vía el Ayuntamiento y la Agenda Cultural de Andalucía.",
+   "categoria": "Festival",
+   "web": "https://www.spain.info/es/agenda/noche-blanca-flamenco/",
+   "titularidad": "Municipal",
+   "direccion": "Plazas del centro histórico",
+   "formato": "De temporada"
+  },
+  {
+   "nombre": "Cine de verano Coliseo San Andrés",
+   "incorporada": true,
+   "seccion": "Agenda de eventos",
+   "motivo": "De temporada (junio a septiembre). Vía la Agenda Cultural de Andalucía, que publica su temporada.",
+   "categoria": "Cine",
+   "web": "https://www.juntadeandalucia.es/cultura/agendaculturaldeandalucia/evento/cines-de-verano-en-cordoba-coliseo-de-san-andres",
+   "titularidad": "Privada",
+   "direccion": "C/ Fernán Pérez de Oliva, 6",
+   "formato": "Vía otra fuente",
+   "lector": "junta"
   }
  ]
 }

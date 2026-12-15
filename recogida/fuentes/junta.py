@@ -115,6 +115,10 @@ def leer_ficha(html: str, tarjeta: dict) -> Evento:
         if ". " in titulo and titulo.split(". ", 1)[0].isupper():
             titulo, ficha = titulo.split(". ", 1)
             descripcion = ficha
+    etiquetas = []
+    precio = re.search(r"\b(Gratuit[ao]|Entrada libre)\b|Precio\s+(\d+(?:,\d+)?\s*€)", texto)
+    if precio:
+        etiquetas.append("Gratis" if precio.group(1) else f"Precio {precio.group(2)}")
     imagen = (datos.get("image") or {}).get("url") if isinstance(datos.get("image"), dict) else datos.get("image")
     return Evento(
         titulo=titulo,
@@ -129,6 +133,7 @@ def leer_ficha(html: str, tarjeta: dict) -> Evento:
         imagen=imagen or tarjeta.get("imagen"),
         descripcion=descripcion,
         es_periodo=es_periodo,
+        etiquetas=etiquetas,
     )
 
 
