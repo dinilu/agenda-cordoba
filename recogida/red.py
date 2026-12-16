@@ -49,3 +49,19 @@ def obtener(url: str, *, metodo: str = "GET", datos: dict | None = None,
             time.sleep(pausa * intento * 2)
     assert ultimo_error is not None
     raise ultimo_error
+
+
+def descargar(url: str, *, intentos: int = 3, pausa: float = 1.0) -> bytes:
+    """Como obtener(), pero devuelve los bytes (para PDF y otros ficheros)."""
+    ultimo_error: Exception | None = None
+    for intento in range(1, intentos + 1):
+        try:
+            respuesta = _sesion.get(url, timeout=60)
+            respuesta.raise_for_status()
+            time.sleep(pausa)
+            return respuesta.content
+        except requests.RequestException as error:
+            ultimo_error = error
+            time.sleep(pausa * intento * 2)
+    assert ultimo_error is not None
+    raise ultimo_error

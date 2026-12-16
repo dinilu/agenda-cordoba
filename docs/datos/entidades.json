@@ -168,14 +168,15 @@
   },
   {
    "nombre": "Biblioteca Provincial (Grupo Cántico)",
-   "incorporada": false,
-   "seccion": "Enlace: otras entidades",
-   "motivo": "Solo publica su programación en PDF mensual.",
+   "incorporada": true,
+   "seccion": "Agenda de eventos",
+   "motivo": "Fuente directa: PDF mensual de actividades que la Junta enlaza desde la Agenda Cultural de Andalucía; solo actividades abiertas al público (sin clubes de lectura ni visitas escolares).",
    "categoria": "Biblioteca",
    "web": "https://www.bibliotecasdeandalucia.es/web/biblioteca-del-estado-publica-provincial-de-cordoba",
    "titularidad": "Junta de Andalucía",
-   "direccion": "Avda. de América",
-   "formato": "PDF / imágenes"
+   "direccion": "Avda. de América, s/n",
+   "formato": "PDF (texto)",
+   "lector": "biblioteca"
   },
   {
    "nombre": "Conjunto Arqueológico Madinat al-Zahra",

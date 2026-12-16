@@ -3,7 +3,7 @@
 from pathlib import Path
 
 from recogida.filtros import es_de_cordoba
-from recogida.fuentes import cinecercano, conciertos_club, gala, junta, participa, taquilla, ayuntamiento, imae, uco
+from recogida.fuentes import biblioteca, cinecercano, conciertos_club, gala, junta, participa, taquilla, ayuntamiento, imae, uco
 from recogida.modelo import Evento
 from recogida.principal import unir
 
@@ -251,3 +251,16 @@ def test_historico_acumula_sin_duplicar(tmp_path):
     assert len(dic) == 1 and dic[0]["lugar"] == "Sala Impala" and dic[0]["visto"] == "2026-12-15"
     indice = json.loads((tmp_path / "indice.json").read_text())
     assert indice == {"desde": "2026-12-15", "meses": {"2026-12": 1, "2027-01": 1}}
+
+
+def test_biblioteca_pdf_solo_actividades_abiertas():
+    eventos = biblioteca.leer_texto(leer("biblioteca_pdf.txt"), "https://ejemplo/pdf")
+    titulos = [e.titulo for e in eventos]
+    # Fuera: club de lectura (grupo cerrado) y visita de grupo escolar.
+    assert not any("Club" in t or "Visita guiada" in t for t in titulos)
+    concierto = next(e for e in eventos if e.titulo.startswith("Concierto de cámara"))
+    assert concierto.inicio == "2026-12-13T12:30" and concierto.categoria == "Música"
+    assert concierto.gratis and concierto.lugar == "Biblioteca Grupo Cántico (Biblioteca infantil)"
+    cuento = next(e for e in eventos if e.titulo.startswith("Cuentacuentos"))
+    assert cuento.infantil and cuento.categoria == "Familiar"
+    assert "Bach" in concierto.descripcion

@@ -67,7 +67,13 @@ def leer_listado(html: str) -> list[dict]:
         espacio = tarjeta.select_one(".text-accent a")
         texto_espacio = limpiar_texto(espacio.get_text()) if espacio else ""
         sitio, _, localidad = texto_espacio.rpartition(" - ")
-        if not fechas or not es_de_cordoba(f"{sitio}, {localidad}") or "provincia" in normalizar(sitio):
+        # «Córdoba y provincia» son programas de toda la provincia; ojo, que
+        # «Biblioteca Provincial» sí es de la capital (por eso, palabra entera).
+        if not fechas or not es_de_cordoba(f"{sitio}, {localidad}") or re.search(r"\bprovincia\b", normalizar(sitio)):
+            continue
+        # La programación mensual de la Biblioteca Provincial se lee entera,
+        # actividad por actividad, en el lector «biblioteca» (desde su PDF).
+        if re.search(r"programacion de actividades en la bpe", normalizar(titular.get_text())):
             continue
         inicio, fin = fechas[0], fechas[-1]
         if (fin - inicio).days > DURACION_MAXIMA_DIAS:

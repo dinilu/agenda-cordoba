@@ -14,14 +14,14 @@ import traceback
 from datetime import datetime
 from pathlib import Path
 
-from .fuentes import ayuntamiento, cinecercano, conciertos_club, gala, imae, junta, participa, taquilla, uco
+from .fuentes import ayuntamiento, biblioteca, cinecercano, conciertos_club, gala, imae, junta, participa, taquilla, uco
 from . import calendario, clasificacion, historico
 from .modelo import ZONA, Evento, hoy, normalizar
 
 # Orden de preferencia: si dos fuentes publican el mismo evento, gana la primera.
-LECTORES = [imae, uco, ayuntamiento, junta, conciertos_club, taquilla, cinecercano, participa, gala]
+LECTORES = [imae, uco, ayuntamiento, junta, conciertos_club, taquilla, cinecercano, participa, gala, biblioteca]
 IDENTIFICADOR = {imae: "imae", uco: "uco", ayuntamiento: "ayuntamiento", junta: "junta",
-                 conciertos_club: "conciertos_club", taquilla: "taquilla", cinecercano: "cinecercano", participa: "participa", gala: "gala"}
+                 conciertos_club: "conciertos_club", taquilla: "taquilla", cinecercano: "cinecercano", participa: "participa", gala: "gala", biblioteca: "biblioteca"}
 
 RAIZ = Path(__file__).resolve().parent.parent
 DATOS = RAIZ / "docs" / "datos"
@@ -134,6 +134,8 @@ def _desde_muestras(lector) -> list[Evento]:
         return conciertos_club.leer(leer("conciertos_club.html"), "sala-impala")
     if lector is taquilla:
         return taquilla.leer(leer("taquilla.html"), "Teatro El Brillante", "C/ San Juan Bautista de la Salle, 7")
+    if lector is biblioteca:
+        return biblioteca.leer_texto(leer("biblioteca_pdf.txt"), "https://www.juntadeandalucia.es/ejemplo.pdf")
     if lector is gala:
         return gala.leer(json.loads(leer("gala.json")))
     if lector is participa:
