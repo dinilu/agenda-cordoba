@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-16T11:06",
+ "generado": "2026-12-16T16:38",
  "eventos": [
   {
    "titulo": "MANOLETE, SU LEGADO",
@@ -1131,6 +1131,21 @@
    "id": "d69f32d18441"
   },
   {
+   "titulo": "Conferencia \"Vida y muerte de las mujeres en la Hispania romana”",
+   "inicio": "2027-01-12T19:00",
+   "entidad": "Universidad de Córdoba – UCOCultura",
+   "fuente": "uco",
+   "url": "https://eventos.uco.es/event_detail/161668/detail/conferencia-vida-y-muerte-de-las-mujeres-en-la-hispania-romanar.html",
+   "lugar": "Diputación Provincial de Córdoba",
+   "direccion": "Plaza de Colón",
+   "categoria": "Letras y pensamiento",
+   "imagen": "https://eventos.uco.es/_files/_event/_161668/_header_img/_244748.jpe",
+   "descripcion": "Dentro del programa en torno a la exposición «Córdoba romana. La ciudad oculta», organizada por el Ayuntamiento de Córdoba en colaboración con la Universidad de Córdoba, y comisariada por el profesor Desiderio Vaquerizo Gil, tendrá lugar la conferencia “Vida y muerte de las…",
+   "es_periodo": false,
+   "infantil": false,
+   "id": "d792816e9f72"
+  },
+  {
    "titulo": "Nuevo Berlín",
    "inicio": "2027-01-14T19:00",
    "entidad": "Sala Hangar",
@@ -1242,6 +1257,21 @@
    "id": "c56c3c1810be"
   },
   {
+   "titulo": "Conferencia “La danza en época romana. Textos, imágenes, pervivencias”",
+   "inicio": "2027-01-19T19:00",
+   "entidad": "Universidad de Córdoba – UCOCultura",
+   "fuente": "uco",
+   "url": "https://eventos.uco.es/event_detail/161669/detail/conferencia-lla-danza-en-epoca-romana-textos-imagenes-pervivenciasr.html",
+   "lugar": "Diputación Provincial de Córdoba",
+   "direccion": "Plaza de Colón",
+   "categoria": "Teatro y danza",
+   "imagen": "https://eventos.uco.es/_files/_event/_161669/_header_img/_244749.jpe",
+   "descripcion": "Dentro del programa en torno a la exposición «Córdoba romana. La ciudad oculta», organizada por el Ayuntamiento de Córdoba en colaboración con la Universidad de Córdoba, y comisariada por el profesor Desiderio Vaquerizo Gil, tendrá lugar la conferencia “La danza en época romana…",
+   "es_periodo": false,
+   "infantil": false,
+   "id": "2ce5c54ae370"
+  },
+  {
    "titulo": "Benito Kamelas",
    "inicio": "2027-01-22T21:00",
    "entidad": "Sala Impala (y Sala 2 Impala)",
@@ -1318,6 +1348,21 @@
    "id": "9bb1fbbf5105"
   },
   {
+   "titulo": "Conferencia “Roma sigue entre nosotros… Pervivencias institucionales, jurídicas y culturales de la antigua Roma en nuestros días”",
+   "inicio": "2027-01-26T19:00",
+   "entidad": "Universidad de Córdoba – UCOCultura",
+   "fuente": "uco",
+   "url": "https://eventos.uco.es/event_detail/161670/detail/conferencia-lroma-sigue-entre-nosotrosh-pervivencias-institucionales-juridicas-y-culturales-de-la-a.html",
+   "lugar": "Diputación Provincial de Córdoba",
+   "direccion": "Plaza de Colón",
+   "categoria": "Letras y pensamiento",
+   "imagen": "https://eventos.uco.es/_files/_event/_161670/_header_img/_244751.jpe",
+   "descripcion": "Dentro del programa en torno a la exposición «Córdoba romana. La ciudad oculta», organizada por el Ayuntamiento de Córdoba en colaboración con la Universidad de Córdoba, y comisariada por el profesor Desiderio Vaquerizo Gil, tendrá lugar la conferencia “Roma sigue entre…",
+   "es_periodo": false,
+   "infantil": false,
+   "id": "9beaf6a67f48"
+  },
+  {
    "titulo": "Córdoba. Encuentro con Rafael Herrera en torno al libro 'Maestra vida'",
    "inicio": "2027-01-27T19:00",
    "entidad": "Biblioteca Provincial (Grupo Cántico)",
@@ -1373,6 +1418,21 @@
    "gratis": false,
    "infantil": false,
    "id": "8d55ead6a5b7"
+  },
+  {
+   "titulo": "Conferencia “Arqueología y divulgación: en busca de un imaginario común”",
+   "inicio": "2027-02-03T19:00",
+   "entidad": "Universidad de Córdoba – UCOCultura",
+   "fuente": "uco",
+   "url": "https://eventos.uco.es/event_detail/161671/detail/conferencianlarqueologia-y-divulgacion-en-busca-de-un-imaginario-comunr.html",
+   "lugar": "Diputación Provincial de Córdoba",
+   "direccion": "Plaza de Colón",
+   "categoria": "Letras y pensamiento",
+   "imagen": "https://eventos.uco.es/_files/_event/_161671/_header_img/_244754.jpe",
+   "descripcion": "Dentro del programa en torno a la exposición «Córdoba romana. La ciudad oculta», organizada por el Ayuntamiento de Córdoba en colaboración con la Universidad de Córdoba, y comisariada por el profesor Desiderio Vaquerizo Gil, tendrá lugar la conferencia “Arqueología y…",
+   "es_periodo": false,
+   "infantil": false,
+   "id": "965b0f880e4c"
   },
   {
    "titulo": "BILBAO KUNG FU + RAMEN!",

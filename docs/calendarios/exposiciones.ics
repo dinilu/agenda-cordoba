@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:65fa0dbd6e34@agenda-cordoba
-DTSTAMP:20261216T101146Z
+DTSTAMP:20261216T154140Z
 DTSTART;VALUE=DATE:20261008
 DTEND;VALUE=DATE:20270301
 SUMMARY:MANOLETE\, SU LEGADO
@@ -38,7 +38,7 @@ URL:https://cultura.cordoba.es/agenda-cultural/manolete-su-legado
 END:VEVENT
 BEGIN:VEVENT
 UID:aed12b63952d@agenda-cordoba
-DTSTAMP:20261216T101146Z
+DTSTAMP:20261216T154140Z
 DTSTART;VALUE=DATE:20261016
 DTEND;VALUE=DATE:20270329
 SUMMARY:La picadura de la tarántula: sur y folclore
@@ -57,7 +57,7 @@ URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
 END:VEVENT
 BEGIN:VEVENT
 UID:a9ca225c4ee7@agenda-cordoba
-DTSTAMP:20261216T101146Z
+DTSTAMP:20261216T154140Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20270208
 SUMMARY:Córdoba romana. La ciudad oculta.
@@ -74,7 +74,7 @@ URL:https://cultura.cordoba.es/agenda-cultural/cordoba-romana-la-ciudad-ocu
 END:VEVENT
 BEGIN:VEVENT
 UID:8a1747b5ddc7@agenda-cordoba
-DTSTAMP:20261216T101146Z
+DTSTAMP:20261216T154140Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20270123
 SUMMARY:Exposición 'Ruinas Ocultas\, notas sobre el desvelo'
@@ -90,7 +90,7 @@ URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
 END:VEVENT
 BEGIN:VEVENT
 UID:ce6b669b0ac9@agenda-cordoba
-DTSTAMP:20261216T101146Z
+DTSTAMP:20261216T154140Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20270109
 SUMMARY:Exposición de belenes tradicionales
@@ -107,7 +107,7 @@ URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
 END:VEVENT
 BEGIN:VEVENT
 UID:94c16851311f@agenda-cordoba
-DTSTAMP:20261216T101146Z
+DTSTAMP:20261216T154140Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20270101
 SUMMARY:Programación de actividades en el Conjunto Arqueológico Madinat A
@@ -127,7 +127,7 @@ URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
 END:VEVENT
 BEGIN:VEVENT
 UID:73ea1c870965@agenda-cordoba
-DTSTAMP:20261216T101146Z
+DTSTAMP:20261216T154140Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20270101
 SUMMARY:Programación de actividades en el Museo Arqueológico y etnológic
@@ -146,7 +146,7 @@ URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
 END:VEVENT
 BEGIN:VEVENT
 UID:78a118282450@agenda-cordoba
-DTSTAMP:20261216T101146Z
+DTSTAMP:20261216T154140Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20270111
 SUMMARY:Exposición PHOTO ART
@@ -158,7 +158,7 @@ URL:https://cultura.cordoba.es/agenda-cultural/exposicion-photo-art
 END:VEVENT
 BEGIN:VEVENT
 UID:dc1ef0811869@agenda-cordoba
-DTSTAMP:20261216T101146Z
+DTSTAMP:20261216T154140Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20270110
 SUMMARY:Exposición "El Universo que aún podemos salvar"

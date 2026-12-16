@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:d00ad74dc5b8@agenda-cordoba
-DTSTAMP:20261216T101146Z
+DTSTAMP:20261216T154140Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:La revista Impulso Autor en Córdoba
@@ -43,8 +43,46 @@ URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
  /la-revista-impulso-autor-en-cordoba
 END:VEVENT
 BEGIN:VEVENT
+UID:d792816e9f72@agenda-cordoba
+DTSTAMP:20261216T154140Z
+DTSTART;TZID=Europe/Madrid:20270112T190000
+DTEND;TZID=Europe/Madrid:20270112T210000
+SUMMARY:Conferencia "Vida y muerte de las mujeres en la Hispania romana”
+LOCATION:Diputación Provincial de Córdoba\, Plaza de Colón\, Córdoba
+DESCRIPTION:Dentro del programa en torno a la exposición «Córdoba romana
+ . La ciudad oculta»\, organizada por el Ayuntamiento de Córdoba en colab
+ oración con la Universidad de Córdoba\, y comisariada por el profesor De
+ siderio Vaquerizo Gil\, tendrá lugar la conferencia “Vida y muerte de l
+ as…\n\nUniversidad de Córdoba – UCOCultura\n\nhttps://eventos.uco.es/
+ event_detail/161668/detail/conferencia-vida-y-muerte-de-las-mujeres-en-la-
+ hispania-romanar.html
+CATEGORIES:Letras y pensamiento
+URL:https://eventos.uco.es/event_detail/161668/detail/conferencia-vida-y-mu
+ erte-de-las-mujeres-en-la-hispania-romanar.html
+END:VEVENT
+BEGIN:VEVENT
+UID:9beaf6a67f48@agenda-cordoba
+DTSTAMP:20261216T154140Z
+DTSTART;TZID=Europe/Madrid:20270126T190000
+DTEND;TZID=Europe/Madrid:20270126T210000
+SUMMARY:Conferencia “Roma sigue entre nosotros… Pervivencias institucio
+ nales\, jurídicas y culturales de la antigua Roma en nuestros días”
+LOCATION:Diputación Provincial de Córdoba\, Plaza de Colón\, Córdoba
+DESCRIPTION:Dentro del programa en torno a la exposición «Córdoba romana
+ . La ciudad oculta»\, organizada por el Ayuntamiento de Córdoba en colab
+ oración con la Universidad de Córdoba\, y comisariada por el profesor De
+ siderio Vaquerizo Gil\, tendrá lugar la conferencia “Roma sigue entre
+ …\n\nUniversidad de Córdoba – UCOCultura\n\nhttps://eventos.uco.es/ev
+ ent_detail/161670/detail/conferencia-lroma-sigue-entre-nosotrosh-pervivenc
+ ias-institucionales-juridicas-y-culturales-de-la-a.html
+CATEGORIES:Letras y pensamiento
+URL:https://eventos.uco.es/event_detail/161670/detail/conferencia-lroma-sig
+ ue-entre-nosotrosh-pervivencias-institucionales-juridicas-y-culturales-de-
+ la-a.html
+END:VEVENT
+BEGIN:VEVENT
 UID:a0cd5a157946@agenda-cordoba
-DTSTAMP:20261216T101146Z
+DTSTAMP:20261216T154140Z
 DTSTART;TZID=Europe/Madrid:20270127T190000
 DTEND;TZID=Europe/Madrid:20270127T210000
 SUMMARY:Córdoba. Encuentro con Rafael Herrera en torno al libro 'Maestra v
@@ -60,5 +98,24 @@ DESCRIPTION:El Centro Andaluz de las Letras les invita al encuentro con Raf
 CATEGORIES:Letras y pensamiento
 URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
  /cordoba-encuentro-con-rafael-herrera-en-torno-al-libro-maestra-vida
+END:VEVENT
+BEGIN:VEVENT
+UID:965b0f880e4c@agenda-cordoba
+DTSTAMP:20261216T154140Z
+DTSTART;TZID=Europe/Madrid:20270203T190000
+DTEND;TZID=Europe/Madrid:20270203T210000
+SUMMARY:Conferencia “Arqueología y divulgación: en busca de un imaginar
+ io común”
+LOCATION:Diputación Provincial de Córdoba\, Plaza de Colón\, Córdoba
+DESCRIPTION:Dentro del programa en torno a la exposición «Córdoba romana
+ . La ciudad oculta»\, organizada por el Ayuntamiento de Córdoba en colab
+ oración con la Universidad de Córdoba\, y comisariada por el profesor De
+ siderio Vaquerizo Gil\, tendrá lugar la conferencia “Arqueología y…\
+ n\nUniversidad de Córdoba – UCOCultura\n\nhttps://eventos.uco.es/event_
+ detail/161671/detail/conferencianlarqueologia-y-divulgacion-en-busca-de-un
+ -imaginario-comunr.html
+CATEGORIES:Letras y pensamiento
+URL:https://eventos.uco.es/event_detail/161671/detail/conferencianlarqueolo
+ gia-y-divulgacion-en-busca-de-un-imaginario-comunr.html
 END:VEVENT
 END:VCALENDAR
