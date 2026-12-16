@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-16T10:04",
+ "generado": "2026-12-16T11:06",
  "eventos": [
   {
    "titulo": "MANOLETE, SU LEGADO",
@@ -431,6 +431,20 @@
    "gratis": false,
    "infantil": false,
    "id": "794d7dda3971"
+  },
+  {
+   "titulo": "Narración Oral de Cuentos con Nacho Terceño",
+   "inicio": "2026-12-18T17:00",
+   "entidad": "Centros cívicos y distritos (Participa Córdoba)",
+   "fuente": "participa",
+   "url": "https://participa.cordoba.es/actividad/narracion-oral-de-cuentos-con-nacho-terceno/",
+   "lugar": "Casa de la Convivencia",
+   "categoria": "Familiar",
+   "imagen": "https://participa.cordoba.es/wp-content/uploads/2026/12/narracion-oral-cuentos-nacho-terceno-el-naranjo-cordoba.webp",
+   "descripcion": "📖 ¡Una tarde llena de imaginación, historias y magia navideña! El narrador oral Nacho Terceño (@nachetecuenta) nos invita a disfrutar de una divertida sesión de cuentacuentos en El Naranjo, una actividad para compartir en familia y acercar a los más pequeños al maravilloso mundo…",
+   "es_periodo": false,
+   "infantil": true,
+   "id": "320ab08550d7"
   },
   {
    "titulo": "JORNADAS SOBRE CARLOS VILLARÍAS",
