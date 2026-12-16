@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-16T09:59",
+ "generado": "2026-12-16T10:04",
  "eventos": [
   {
    "titulo": "MANOLETE, SU LEGADO",
@@ -838,6 +838,24 @@
    "id": "19a509ada520"
   },
   {
+   "titulo": "Cuentacuentos “La Navidad en el mundo”. Cuentacuentos cuentapies",
+   "inicio": "2026-12-23T12:00",
+   "entidad": "Biblioteca Provincial (Grupo Cántico)",
+   "fuente": "biblioteca",
+   "url": "https://www.juntadeandalucia.es/sites/default/files/inline-files/2026/11/C%C3%B3rdoba.pdf",
+   "lugar": "Biblioteca Grupo Cántico (Biblioteca infantil)",
+   "direccion": "Avda. de América, s/n",
+   "categoria": "Familiar",
+   "etiquetas": [
+    "Gratis"
+   ],
+   "descripcion": "Cuentacuentos. “La Navidad en el mundo”, con Cuentacuentos cuentapies. ¡Se acerca la Navidad! Y con ella unos días realmente mágicos, días de encuentros y convivencia, de risas compartidas entre grandes y pequeños. Días de escuchar historias de los que vienen de lejos y reunirse…",
+   "es_periodo": false,
+   "gratis": true,
+   "infantil": true,
+   "id": "32d49632de32"
+  },
+  {
    "titulo": "Concierto de Gato Ventura en Córdoba",
    "inicio": "2026-12-23T20:00",
    "entidad": "Centros cívicos y distritos (Participa Córdoba)",
@@ -882,6 +900,24 @@
    "gratis": false,
    "infantil": false,
    "id": "7a189606f978"
+  },
+  {
+   "titulo": "Taller navideño “Ya vienen los Reyes Magos”. Isabel Umbría-Imualandia",
+   "inicio": "2026-12-28T11:30",
+   "entidad": "Biblioteca Provincial (Grupo Cántico)",
+   "fuente": "biblioteca",
+   "url": "https://www.juntadeandalucia.es/sites/default/files/inline-files/2026/11/C%C3%B3rdoba.pdf",
+   "lugar": "Biblioteca Grupo Cántico (Taller infantil)",
+   "direccion": "Avda. de América, s/n",
+   "categoria": "Otros",
+   "etiquetas": [
+    "Gratis"
+   ],
+   "descripcion": "Taller navideño “Ya vienen los Reyes Magos”. Isabel Umbría-Imualandia. En esta actividad se contarán historias de los Reyes Magos y la Navidad para que las niñas y niños descubran los secretos de Sus Majestades y Las personas que los ayudaron en su gran viaje. Luego se preparará",
+   "es_periodo": false,
+   "gratis": true,
+   "infantil": true,
+   "id": "eb5528332a87"
   },
   {
    "titulo": "10º aniversario de Alma del violín flamenco, con Paco Montalvo",

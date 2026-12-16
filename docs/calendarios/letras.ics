@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:d00ad74dc5b8@agenda-cordoba
-DTSTAMP:20261216T090411Z
+DTSTAMP:20261216T091006Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:La revista Impulso Autor en Córdoba
@@ -44,7 +44,7 @@ URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
 END:VEVENT
 BEGIN:VEVENT
 UID:a0cd5a157946@agenda-cordoba
-DTSTAMP:20261216T090411Z
+DTSTAMP:20261216T091006Z
 DTSTART;TZID=Europe/Madrid:20270127T190000
 DTEND;TZID=Europe/Madrid:20270127T210000
 SUMMARY:Córdoba. Encuentro con Rafael Herrera en torno al libro 'Maestra v
