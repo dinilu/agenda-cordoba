@@ -205,7 +205,7 @@
    "nombre": "Palacio de Viana (Fundación Cajasur)",
    "incorporada": true,
    "seccion": "Agenda de eventos",
-   "motivo": "Vía la Agenda Cultural de Andalucía (cobertura parcial).",
+   "motivo": "Vía la Agenda Cultural de Andalucía y conciertos.club (cobertura parcial).",
    "categoria": "Fundación / consorcio",
    "web": "https://www.palaciodeviana.com/",
    "titularidad": "Fundación privada",
@@ -215,14 +215,15 @@
   },
   {
    "nombre": "Real Círculo de la Amistad",
-   "incorporada": false,
-   "seccion": "Enlace: otras entidades",
-   "motivo": "No publica una agenda abierta; parte de su actividad es solo para socios.",
+   "incorporada": true,
+   "seccion": "Agenda de eventos",
+   "motivo": "Vía conciertos.club (sus conciertos abiertos al público). El resto de su actividad no se publica de forma abierta.",
    "categoria": "Fundación / consorcio",
    "web": "https://turismodecordoba.org/circulo-de-la-amistad-circle-of-friendship",
    "titularidad": "Entidad privada",
    "direccion": "C/ Alfonso XIII, 14",
-   "formato": "Sin agenda pública"
+   "formato": "Solo vía terceros",
+   "lector": "conciertos_club"
   },
   {
    "nombre": "Conservatorio Superior de Música Rafael Orozco",
@@ -509,6 +510,18 @@
    "direccion": "C/ Fernán Pérez de Oliva, 6",
    "formato": "Vía otra fuente",
    "lector": "junta"
+  },
+  {
+   "nombre": "Hospes Palacio del Bailío",
+   "incorporada": true,
+   "seccion": "Agenda de eventos",
+   "motivo": "Vía conciertos.club (conciertos en el hotel).",
+   "categoria": "Sala de conciertos",
+   "web": "https://conciertos.club/cordoba/locales/hospes-palacio-del-bailio",
+   "titularidad": "Privada",
+   "direccion": "C/ Ramírez de las Casas Deza, 10-12",
+   "formato": "Solo vía terceros",
+   "lector": "conciertos_club"
   }
  ]
 }

@@ -31,6 +31,9 @@ SALAS = {
     "recinto-ferial-el-arenal": ("Recinto Ferial El Arenal", "El Arenal"),
     "teatro-avanti": ("Teatro Avanti", "C/ María Auxiliadora, 17"),
     "teatro-el-brillante": ("Teatro El Brillante", "C/ San Juan Bautista de la Salle, 7"),
+    "palacio-de-viana": ("Palacio de Viana (Fundación Cajasur)", "Plaza de Don Gome, 2"),
+    "real-circulo-de-la-amistad-de-cordoba": ("Real Círculo de la Amistad", "C/ Alfonso XIII, 14"),
+    "hospes-palacio-del-bailio": ("Hospes Palacio del Bailío", "C/ Ramírez de las Casas Deza, 10-12"),
 }
 
 
