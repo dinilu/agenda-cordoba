@@ -279,3 +279,11 @@ def test_uco_tipos_ampliados_y_filtro_cultural():
     assert not uco.es_cultural_abierto("Seminario de investigación en biología de plantas", "")
     assert not uco.es_cultural_abierto("Curso de LinkedIn para la mejora de la empleabilidad", "")
     assert not uco.es_cultural_abierto("Reunión del consejo de departamento", "")
+
+
+def test_conferencias_van_a_letras():
+    from recogida import clasificacion
+    e = Evento(titulo="Conferencia «La danza en época romana»", inicio="2027-01-19T19:00",
+               entidad="x", fuente="uco", url="u", categoria="Teatro y danza")
+    clasificacion.reclasificar(e)
+    assert e.categoria == "Letras y pensamiento"

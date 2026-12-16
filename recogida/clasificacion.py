@@ -39,6 +39,10 @@ def reclasificar(e: Evento) -> None:
     if "acto institucional" in etiquetas:
         e.categoria = "Otros"
         return
+    # Una conferencia sobre danza o cine sigue siendo una conferencia.
+    if re.match(r"(conferencia|charla|coloquio|mesa redonda|tertulia)\b", titulo):
+        e.categoria = "Letras y pensamiento"
+        return
     if "musicales" in etiquetas or "teatro musical" in etiquetas:
         e.categoria = "Teatro y danza"
     for clave, categoria in POR_ENTIDAD:
