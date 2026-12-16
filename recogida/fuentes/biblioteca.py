@@ -24,7 +24,13 @@ from ..red import descargar, obtener
 NOMBRE = "Biblioteca Provincial (Grupo Cántico)"
 ENTIDAD = "Biblioteca Provincial (Grupo Cántico)"
 SITIO = "https://www.juntadeandalucia.es"
-BUSCADOR = SITIO + "/aaiicc/agendaculturaldeandalucia/buscador?text=Biblioteca%20Provincial%20de%20C%C3%B3rdoba&province=1440"
+# Dónde buscar la ficha mensual: el buscador (con una sola palabra, porque
+# con varias devuelve resultados que no tienen nada que ver) y la página del
+# espacio de la biblioteca.
+LISTADOS = [
+    SITIO + "/aaiicc/agendaculturaldeandalucia/buscador?text=biblioteca&province=1440",
+    SITIO + "/aaiicc/agendaculturaldeandalucia/espacios/biblioteca-publica-del-estado-biblioteca-provincial-de-cordoba",
+]
 DIRECCION = "Avda. de América, s/n"
 PUEDE_ESTAR_VACIA = True  # p. ej. en agosto o si aún no se ha publicado el PDF del mes
 
@@ -84,10 +90,15 @@ def leer_texto(texto: str, url: str) -> list[Evento]:
 
 def _pdfs_del_mes() -> list[str]:
     """Enlaces a los PDF desde las fichas de programación de la Agenda Cultural."""
-    listado = BeautifulSoup(obtener(BUSCADOR), "html.parser")
-    fichas = {a["href"] for a in listado.select(".headline a[href*='/evento/']")
-              if "programacion de actividades" in normalizar(a.get_text())
-              and "biblioteca provincial" in normalizar(a.get_text())}
+    fichas = set()
+    for direccion in LISTADOS:
+        try:
+            listado = BeautifulSoup(obtener(direccion), "html.parser")
+        except Exception:  # noqa: BLE001 - basta con que funcione uno de los dos
+            continue
+        fichas |= {a["href"] for a in listado.select("a[href*='/evento/']")
+                   if "programacion de actividades" in normalizar(a.get_text())
+                   and "biblioteca provincial" in normalizar(a.get_text())}
     pdfs = []
     for ficha in fichas:
         html = BeautifulSoup(obtener(SITIO + ficha if ficha.startswith("/") else ficha), "html.parser")
