@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-15T15:06",
+ "generado": "2026-12-16T09:59",
  "eventos": [
   {
    "titulo": "MANOLETE, SU LEGADO",
@@ -224,25 +224,6 @@
    "es_periodo": true,
    "infantil": false,
    "id": "78a118282450"
-  },
-  {
-   "titulo": "CHRISTMAS EVE IN MILLER’S POINT",
-   "inicio": "2026-12-15T18:00",
-   "entidad": "Filmoteca de Andalucía (sede Córdoba)",
-   "fuente": "junta",
-   "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/christmas-eve-millers-point-tyler-taormina-eeuu-2024-106-min-color-vose-0",
-   "lugar": "Sede de la Filmoteca de Andalucía en Córdoba",
-   "direccion": "Calle Medina y Corella, 5",
-   "categoria": "Cine",
-   "etiquetas": [
-    "Precio 0,90€"
-   ],
-   "imagen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/sites/default/files/styles/large/public/2026-11/7d99d3eef81ba83862c0dd88450230bb60a31d1331d61fb27126d3275c4e19f0_0.jpg.webp?itok=zDLIXGH3",
-   "descripcion": "Tyler Taormina. EE.UU. 2024. 106 min. Color. v.o.s.e.",
-   "es_periodo": false,
-   "gratis": false,
-   "infantil": false,
-   "id": "e0f5b3fffda0"
   },
   {
    "titulo": "Córdoba, Capital Mediterránea de la Cultura y el Diálogo 2027",
@@ -1285,6 +1266,25 @@
    "gratis": false,
    "infantil": false,
    "id": "9bb1fbbf5105"
+  },
+  {
+   "titulo": "Córdoba. Encuentro con Rafael Herrera en torno al libro 'Maestra vida'",
+   "inicio": "2027-01-27T19:00",
+   "entidad": "Biblioteca Provincial (Grupo Cántico)",
+   "fuente": "junta",
+   "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/cordoba-encuentro-con-rafael-herrera-en-torno-al-libro-maestra-vida",
+   "lugar": "Biblioteca Pública 'Grupo Cántico'",
+   "direccion": "Avda. de América s/n",
+   "categoria": "Letras y pensamiento",
+   "etiquetas": [
+    "Gratis"
+   ],
+   "imagen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/sites/default/files/styles/large/public/external_images/portada_maestra_vida_page-0001.jpg.webp?itok=buFsqU-v",
+   "descripcion": "El Centro Andaluz de las Letras les invita al encuentro con Rafael Herrera en torno al libro Maestra vida (Catulo, Horacio y Lucrecio), con la traducción y selección del mismo autor, e ilustraciones de May Gañán (Cuadernos Grupo de Oxford).",
+   "es_periodo": false,
+   "gratis": true,
+   "infantil": false,
+   "id": "a0cd5a157946"
   },
   {
    "titulo": "LA REDENCIÓN",

@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:d1be275eaaab@agenda-cordoba
-DTSTAMP:20261215T140935Z
+DTSTAMP:20261216T090411Z
 DTSTART;TZID=Europe/Madrid:20261216T173000
 DTEND;TZID=Europe/Madrid:20261216T193000
 SUMMARY:Preestreno del documental “El laberinto ucraniano”\, una histor
@@ -47,7 +47,7 @@ URL:https://eventos.uco.es/event_detail/163753/detail/preestreno-del-docume
 END:VEVENT
 BEGIN:VEVENT
 UID:40b46a0eaad8@agenda-cordoba
-DTSTAMP:20261215T140935Z
+DTSTAMP:20261216T090411Z
 DTSTART;TZID=Europe/Madrid:20261217T180000
 DTEND;TZID=Europe/Madrid:20261217T200000
 SUMMARY:JORNADAS SOBRE CARLOS VILLARÍAS
@@ -65,7 +65,7 @@ URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
 END:VEVENT
 BEGIN:VEVENT
 UID:827f8e9c1545@agenda-cordoba
-DTSTAMP:20261215T140935Z
+DTSTAMP:20261216T090411Z
 DTSTART;TZID=Europe/Madrid:20261218T173000
 DTEND;TZID=Europe/Madrid:20261218T193000
 SUMMARY:JORNADAS SOBRE CARLOS VILLARÍAS
@@ -83,7 +83,7 @@ URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
 END:VEVENT
 BEGIN:VEVENT
 UID:75806ca1e78d@agenda-cordoba
-DTSTAMP:20261215T140935Z
+DTSTAMP:20261216T090411Z
 DTSTART;TZID=Europe/Madrid:20261219T110000
 DTEND;TZID=Europe/Madrid:20261219T130000
 SUMMARY:19 Diciembre: visita artística al patio de los Romero de Torres en
@@ -102,7 +102,7 @@ URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
 END:VEVENT
 BEGIN:VEVENT
 UID:c488de663063@agenda-cordoba
-DTSTAMP:20261215T140935Z
+DTSTAMP:20261216T090411Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261228
 SUMMARY:Navidea 2026 · Enclave Arqueológico de Ategua · 'Ategua\, lo que
@@ -123,7 +123,7 @@ URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
 END:VEVENT
 BEGIN:VEVENT
 UID:10dd96147d50@agenda-cordoba
-DTSTAMP:20261215T140935Z
+DTSTAMP:20261216T090411Z
 DTSTART;TZID=Europe/Madrid:20261220T123000
 DTEND;TZID=Europe/Madrid:20261220T143000
 SUMMARY:Concierto de Navidad (Orquesta Plectro de Córdoba)
@@ -142,7 +142,7 @@ URL:https://eventos.uco.es/event_detail/164539/detail/concierto-de-navidad-
 END:VEVENT
 BEGIN:VEVENT
 UID:d00ad74dc5b8@agenda-cordoba
-DTSTAMP:20261215T140935Z
+DTSTAMP:20261216T090411Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:La revista Impulso Autor en Córdoba
@@ -157,5 +157,24 @@ DESCRIPTION:LA REVISTA IMPULSO AUTOR EN CÓRDOBA22 de diciembre de 2026 ·
 CATEGORIES:Letras y pensamiento
 URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
  /la-revista-impulso-autor-en-cordoba
+END:VEVENT
+BEGIN:VEVENT
+UID:a0cd5a157946@agenda-cordoba
+DTSTAMP:20261216T090411Z
+DTSTART;TZID=Europe/Madrid:20270127T190000
+DTEND;TZID=Europe/Madrid:20270127T210000
+SUMMARY:Córdoba. Encuentro con Rafael Herrera en torno al libro 'Maestra v
+ ida'
+LOCATION:Biblioteca Pública 'Grupo Cántico'\, Avda. de América s/n\, Có
+ rdoba
+DESCRIPTION:El Centro Andaluz de las Letras les invita al encuentro con Raf
+ ael Herrera en torno al libro Maestra vida (Catulo\, Horacio y Lucrecio)\,
+  con la traducción y selección del mismo autor\, e ilustraciones de May 
+ Gañán (Cuadernos Grupo de Oxford).\n\nBiblioteca Provincial (Grupo Cánt
+ ico)\n\nhttps://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/e
+ vento/cordoba-encuentro-con-rafael-herrera-en-torno-al-libro-maestra-vida
+CATEGORIES:Letras y pensamiento
+URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
+ /cordoba-encuentro-con-rafael-herrera-en-torno-al-libro-maestra-vida
 END:VEVENT
 END:VCALENDAR

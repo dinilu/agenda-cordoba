@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:d00ad74dc5b8@agenda-cordoba
-DTSTAMP:20261215T140935Z
+DTSTAMP:20261216T090411Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:La revista Impulso Autor en Córdoba
@@ -41,5 +41,24 @@ DESCRIPTION:LA REVISTA IMPULSO AUTOR EN CÓRDOBA22 de diciembre de 2026 ·
 CATEGORIES:Letras y pensamiento
 URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
  /la-revista-impulso-autor-en-cordoba
+END:VEVENT
+BEGIN:VEVENT
+UID:a0cd5a157946@agenda-cordoba
+DTSTAMP:20261216T090411Z
+DTSTART;TZID=Europe/Madrid:20270127T190000
+DTEND;TZID=Europe/Madrid:20270127T210000
+SUMMARY:Córdoba. Encuentro con Rafael Herrera en torno al libro 'Maestra v
+ ida'
+LOCATION:Biblioteca Pública 'Grupo Cántico'\, Avda. de América s/n\, Có
+ rdoba
+DESCRIPTION:El Centro Andaluz de las Letras les invita al encuentro con Raf
+ ael Herrera en torno al libro Maestra vida (Catulo\, Horacio y Lucrecio)\,
+  con la traducción y selección del mismo autor\, e ilustraciones de May 
+ Gañán (Cuadernos Grupo de Oxford).\n\nBiblioteca Provincial (Grupo Cánt
+ ico)\n\nhttps://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/e
+ vento/cordoba-encuentro-con-rafael-herrera-en-torno-al-libro-maestra-vida
+CATEGORIES:Letras y pensamiento
+URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
+ /cordoba-encuentro-con-rafael-herrera-en-torno-al-libro-maestra-vida
 END:VEVENT
 END:VCALENDAR
