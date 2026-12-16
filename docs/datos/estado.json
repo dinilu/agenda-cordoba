@@ -1,74 +1,74 @@
 {
- "generado": "2026-12-16T16:42",
+ "generado": "2026-12-16T16:56",
  "fuentes": {
   "imae": {
    "nombre": "IMAE – Teatros de Córdoba",
    "ok": true,
    "eventos": 51,
-   "actualizado": "2026-12-16T16:42",
+   "actualizado": "2026-12-16T16:56",
    "fallos_seguidos": 0
   },
   "uco": {
    "nombre": "Universidad de Córdoba",
    "ok": true,
    "eventos": 10,
-   "actualizado": "2026-12-16T16:42",
+   "actualizado": "2026-12-16T16:56",
    "fallos_seguidos": 0
   },
   "ayuntamiento": {
    "nombre": "Ayuntamiento de Córdoba – Cultura",
    "ok": true,
    "eventos": 11,
-   "actualizado": "2026-12-16T16:42",
+   "actualizado": "2026-12-16T16:56",
    "fallos_seguidos": 0
   },
   "junta": {
    "nombre": "Agenda Cultural de Andalucía",
    "ok": true,
    "eventos": 25,
-   "actualizado": "2026-12-16T16:42",
+   "actualizado": "2026-12-16T16:56",
    "fallos_seguidos": 0
   },
   "conciertos_club": {
    "nombre": "conciertos.club",
    "ok": true,
    "eventos": 68,
-   "actualizado": "2026-12-16T16:42",
+   "actualizado": "2026-12-16T16:56",
    "fallos_seguidos": 0
   },
   "taquilla": {
    "nombre": "taquilla.com",
    "ok": true,
    "eventos": 2,
-   "actualizado": "2026-12-16T16:42",
+   "actualizado": "2026-12-16T16:56",
    "fallos_seguidos": 0
   },
   "cinecercano": {
    "nombre": "CineCercano",
    "ok": true,
    "eventos": 14,
-   "actualizado": "2026-12-16T16:42",
+   "actualizado": "2026-12-16T16:56",
    "fallos_seguidos": 0
   },
   "participa": {
    "nombre": "Participa Córdoba",
    "ok": true,
    "eventos": 9,
-   "actualizado": "2026-12-16T16:42",
+   "actualizado": "2026-12-16T16:56",
    "fallos_seguidos": 0
   },
   "gala": {
    "nombre": "Fundación Antonio Gala",
    "ok": true,
    "eventos": 0,
-   "actualizado": "2026-12-16T16:42",
+   "actualizado": "2026-12-16T16:56",
    "fallos_seguidos": 0
   },
   "biblioteca": {
    "nombre": "Biblioteca Provincial (Grupo Cántico)",
    "ok": true,
    "eventos": 2,
-   "actualizado": "2026-12-16T16:42",
+   "actualizado": "2026-12-16T16:56",
    "fallos_seguidos": 0
   }
  }
