@@ -264,3 +264,18 @@ def test_biblioteca_pdf_solo_actividades_abiertas():
     cuento = next(e for e in eventos if e.titulo.startswith("Cuentacuentos"))
     assert cuento.infantil and cuento.categoria == "Familiar"
     assert "Bach" in concierto.descripcion
+
+
+def test_uco_tipos_ampliados_y_filtro_cultural():
+    # Desplegable construido para la prueba con la misma forma que el de la portada.
+    html = """<select name="type"><option value="-1">Todos los tipos</option>
+      <option value="367">Eventos culturales</option><option value="500">Conferencias</option>
+      <option value="501">Congresos</option><option value="502">Presentaciones de libros</option>
+      <option value="503">Cursos</option><option value="504">Deportes</option></select>
+      <select name="campus"><option value="7">Rabanales</option></select>"""
+    assert uco.tipos_ampliados(html) == {500: "Conferencias", 502: "Presentaciones de libros"}
+    assert uco.es_cultural_abierto("Conferencia «Nudos borgeanos, poesía y matemáticas»", "Cosmopoética 2026")
+    assert uco.es_cultural_abierto("Paisajes y flora de Córdoba en textos históricos", "Acceso libre hasta completar aforo")
+    assert not uco.es_cultural_abierto("Seminario de investigación en biología de plantas", "")
+    assert not uco.es_cultural_abierto("Curso de LinkedIn para la mejora de la empleabilidad", "")
+    assert not uco.es_cultural_abierto("Reunión del consejo de departamento", "")

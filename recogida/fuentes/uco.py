@@ -36,6 +36,55 @@ TIPOS = {
     11: "Exposiciones",    # Exposición
 }
 
+# Además de esos tipos fijos, se buscan en el desplegable de la portada los
+# tipos cuyo nombre suene a actividad cultural abierta (conferencias,
+# presentaciones, rutas, recitales…). Sus eventos pasan un filtro extra para
+# dejar fuera lo académico o interno (congresos, seminarios, cursos…).
+TIPOS_AMPLIADOS = re.compile(
+    r"conferenc|charla|presentaci|ruta|visita|ciclo|recital|concierto|teatro|danza|m[uú]sica"
+    r"|festival|literat|poes|lectura|divulgaci|cultur|patrimonio|arte|tertulia|mesa redonda", re.I)
+TIPOS_EXCLUIDOS = re.compile(r"congreso|seminari|curso|deport|tesis|m[aá]ster|doctor|oferta|empleo|beca", re.I)
+
+_ACADEMICO = re.compile(
+    r"congreso|seminari|simposio|symposium|workshop|webinar|tesis|defensa de|m[aá]ster|doctorad|"
+    r"\bcurso\b|convocatoria|emprend|empleabilidad|linkedin|partido|deport|liga\b|"
+    r"proyecto de investigaci|grupo de investigaci|transferencia|jornadas? t[eé]cnicas?|"
+    r"comunidad universitaria|personal (docente|de administraci)|estudiantes de", re.I)
+_CULTURAL = re.compile(
+    r"poes|poet|literat|libro|novela|ensayo|presentaci|recital|concierto|m[uú]sica|teatro|danza|"
+    r"cine|document|exposici|\barte|art[ií]st|patrimonio|historia|ruta|visita|flamenco|"
+    r"cosmopo[eé]tica|flora|memoria|filosof|divulgaci|astronom|ciencia en|caf[eé] con ciencia|"
+    r"acceso libre|entrada libre|abierto al p[uú]blico", re.I)
+
+
+def es_cultural_abierto(titulo: str, descripcion: str | None) -> bool:
+    """Para los tipos ampliados: cultural y pensado para cualquier persona."""
+    texto = f"{titulo} {descripcion or ''}"
+    return not _ACADEMICO.search(texto) and bool(_CULTURAL.search(texto))
+
+
+def tipos_de_portada(html: str) -> dict[int, str]:
+    """Opciones del desplegable de tipos de la portada: {valor: nombre}."""
+    sopa = BeautifulSoup(html, "html.parser")
+    tipos: dict[int, str] = {}
+    for selector in sopa.select("select"):
+        opciones = selector.select("option[value]")
+        nombre = " ".join([selector.get("name", ""), selector.get("id", "")] +
+                          [o.get_text() for o in opciones[:1]]).lower()
+        if "tipo" not in nombre and "type" not in nombre:
+            continue
+        for o in opciones:
+            valor = (o.get("value") or "").strip()
+            if valor.lstrip("-").isdigit() and int(valor) > 0:
+                tipos[int(valor)] = limpiar_texto(o.get_text())
+    return tipos
+
+
+def tipos_ampliados(html: str) -> dict[int, str]:
+    return {v: n for v, n in tipos_de_portada(html).items()
+            if v not in TIPOS and TIPOS_AMPLIADOS.search(n) and not TIPOS_EXCLUIDOS.search(n)}
+
+
 def _categoria(titulo: str, tipo: int) -> str:
     if TIPOS.get(tipo, "Otros") != "Otros":
         return TIPOS[tipo]
@@ -116,7 +165,13 @@ def recoger() -> list[Evento]:
     eventos: list[Evento] = []
     vistos: set[str] = set()
     pendientes: list[tuple[str, int]] = []
-    for tipo in TIPOS:
+    extra: dict[int, str] = {}
+    try:
+        extra = tipos_ampliados(obtener(BASE + "/"))
+    except Exception as error:  # noqa: BLE001 - si falla, se siguen leyendo los tipos fijos
+        _aviso(f"no se pudieron leer los tipos de la portada: {error}")
+    _aviso("tipos ampliados: " + (", ".join(f"{v} {n}" for v, n in extra.items()) or "ninguno"))
+    for tipo in [*TIPOS, *extra]:
         respuesta = obtener(
             FILTRO,
             metodo="POST",
@@ -151,6 +206,9 @@ def recoger() -> list[Evento]:
             _aviso(f"sin evento en {url} (JSON-LD: {'sí' if tiene_ld else 'no'}, {len(html)} caracteres)")
             continue
         if solo_culturales and evento.categoria == "Otros":
+            continue
+        if tipo in extra and not es_cultural_abierto(evento.titulo, evento.descripcion):
+            _aviso(f"descartado (no cultural o no abierto): {evento.titulo[:70]}")
             continue
         eventos.append(evento)
     return eventos
