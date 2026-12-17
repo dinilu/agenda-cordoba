@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-16T16:56",
+ "generado": "2026-12-17T12:39",
  "eventos": [
   {
    "titulo": "MANOLETE, SU LEGADO",
@@ -226,113 +226,6 @@
    "id": "78a118282450"
   },
   {
-   "titulo": "Córdoba, Capital Mediterránea de la Cultura y el Diálogo 2027",
-   "inicio": "2026-12-16T11:00",
-   "entidad": "Teatro Góngora (y Sala Polifemo)",
-   "fuente": "imae",
-   "url": "https://teatrocordoba.es/espectaculo/cordoba-capital-mediterranea-cultura-dialogo-2027/",
-   "lugar": "Teatro Góngora",
-   "direccion": "C/ Jesús y María, 10",
-   "categoria": "Otros",
-   "etiquetas": [
-    "Acto Institucional",
-    "Música"
-   ],
-   "imagen": "https://teatrocordoba.es/wp-content/uploads/2026/12/logo-ayuntamiento-cordoba-capitalidad-2027.png",
-   "descripcion": "Presentación Oficial · 16 de diciembre. Presentación Oficial de Córdoba, Capital Mediterránea de la Cultura y el Diálogo 2027 — Miércoles, 16 de diciembre de 2026. 12:00 horas — Concierto de Cámara (estreno mundial) “Averroes, entre Córdoba y Marrakech” , de Santiago Báez…",
-   "es_periodo": false,
-   "infantil": false,
-   "id": "f30e8c094d80"
-  },
-  {
-   "titulo": "Preestreno del documental “El laberinto ucraniano”, una historia de solidaridad y resilencia de la comunidad ucraniana residente en Córdoba",
-   "inicio": "2026-12-16T17:30",
-   "entidad": "Universidad de Córdoba – UCOCultura",
-   "fuente": "uco",
-   "url": "https://eventos.uco.es/event_detail/163753/detail/preestreno-del-documental-lel-laberinto-ucranianor-una-historia-de-solidaridad-y-resilencia-de-la-c.html",
-   "lugar": "Filmoteca de Andalucía",
-   "direccion": "Calle Medina y Corella",
-   "categoria": "Cine",
-   "imagen": "https://eventos.uco.es/_files/_event/_163753/_header_img/_248395.jpe",
-   "descripcion": "Guión y dirección a cargo de Bartolomé Olivares, coordinacaión de José Manuel Recio Espejo, bajo la promoción y colaboración del Aula “Nicolay Masyuk” y Fundación España-Ucrania de la Universidad de Córdoba, la Asociación de ucranianos en Córdoba y UCOdigital. Entrada libre…",
-   "es_periodo": false,
-   "gratis": true,
-   "infantil": false,
-   "id": "d1be275eaaab"
-  },
-  {
-   "titulo": "Cinefórum \"Blow out\" (Aula de Cine de la UCO)",
-   "inicio": "2026-12-16T18:00",
-   "entidad": "Universidad de Córdoba – UCOCultura",
-   "fuente": "uco",
-   "url": "https://eventos.uco.es/event_detail/164541/detail/cineforum-blow-out-aula-de-cine-de-la-uco.html",
-   "lugar": "Facultad de Filosofía y Letras (Aula Magna de la Facultad)",
-   "direccion": "Plaza Cardenal Salazar",
-   "categoria": "Cine",
-   "imagen": "https://eventos.uco.es/_files/_event/_164541/_header_img/_249710.jpe",
-   "descripcion": "La Facultad de Filosofía y Letras acogerá el próximo miércoles 16 de diciembre una sesión especial de cinefórum en la que se presentará Los Olvidados, un nuevo podcast sobre cine que comenzará su andadura con un episodio dedicado al cineasta Brian De Palma. Juan Caflos Coronel…",
-   "es_periodo": false,
-   "infantil": false,
-   "id": "14e171392c0e"
-  },
-  {
-   "titulo": "PLUS ULTRA",
-   "inicio": "2026-12-16T18:00",
-   "entidad": "Filmoteca de Andalucía (sede Córdoba)",
-   "fuente": "junta",
-   "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/plus-ultra-elias-perez-espana-2026-70-min-color-y-byn-voe",
-   "lugar": "Sede de la Filmoteca de Andalucía en Córdoba",
-   "direccion": "Calle Medina y Corella, 5",
-   "categoria": "Cine",
-   "etiquetas": [
-    "Precio 0,90€"
-   ],
-   "imagen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/sites/default/files/styles/large/public/2026-11/ba3db7_6f2172a45da0447b84a168f01273fb8b~mv2.jpg.webp?itok=VGc6ACsN",
-   "descripcion": "Elías Pérez. España. 2026. 70 min. Color y ByN. v.o.e.",
-   "es_periodo": false,
-   "gratis": false,
-   "infantil": false,
-   "id": "fc0e97257b06"
-  },
-  {
-   "titulo": "TODOS NOS LLAMAMOS ALÍ",
-   "inicio": "2026-12-16T20:00",
-   "entidad": "Filmoteca de Andalucía (sede Córdoba)",
-   "fuente": "junta",
-   "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/todos-nos-llamamos-ali-rainer-werner-fassbinder-alemania-del-oeste-1974-93-min-color-vose",
-   "lugar": "Sede de la Filmoteca de Andalucía en Córdoba",
-   "direccion": "Calle Medina y Corella, 5",
-   "categoria": "Cine",
-   "etiquetas": [
-    "Precio 0,90€"
-   ],
-   "imagen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/sites/default/files/styles/large/public/2026-11/Todos%20nos%20llamamos%20Ali%20%281%29.jpg.webp?itok=qdIxSB2s",
-   "descripcion": "Rainer Werner Fassbinder. Alemania del Oeste. 1974. 93 min. Color. v.o.s.e.",
-   "es_periodo": false,
-   "gratis": false,
-   "infantil": false,
-   "id": "1fdfc229b62e"
-  },
-  {
-   "titulo": "LA CASA DE VECINAS",
-   "inicio": "2026-12-16T20:30",
-   "entidad": "Filmoteca de Andalucía (sede Córdoba)",
-   "fuente": "junta",
-   "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/la-casa-de-vecinas-laura-coca-cuadrado-espana-2026-62-min-color-voe-0",
-   "lugar": "Sede de la Filmoteca de Andalucía en Córdoba",
-   "direccion": "Calle Medina y Corella, 5",
-   "categoria": "Cine",
-   "etiquetas": [
-    "Precio 0,90€"
-   ],
-   "imagen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/sites/default/files/styles/large/public/2026-11/Cartel_La%20casa%20de%20vecinas_VF_page-0001%20%281%29.jpg.webp?itok=A0x4sZc3",
-   "descripcion": "Laura Coca Cuadrado. España. 2026. 62 min. Color. v.o.e.",
-   "es_periodo": false,
-   "gratis": false,
-   "infantil": false,
-   "id": "825462966b93"
-  },
-  {
    "titulo": "\"En tierra extraña\", de Juan Carlos Rubio",
    "inicio": "2026-12-17",
    "entidad": "ESAD, Escuela Superior de Arte Dramático de Córdoba",
@@ -345,22 +238,6 @@
    "es_periodo": false,
    "infantil": false,
    "id": "c6685336e5f3"
-  },
-  {
-   "titulo": "Exposición \"El Universo que aún podemos salvar\"",
-   "inicio": "2026-12-17",
-   "entidad": "Universidad de Córdoba – UCOCultura",
-   "fuente": "uco",
-   "url": "https://eventos.uco.es/event_detail/164546/detail/exposicion-el-universo-que-aun-podemos-salvar.html",
-   "fin": "2027-01-09",
-   "lugar": "Biblioteca Pública 'Grupo Cántico' de Córdoba",
-   "direccion": "Avenida de América",
-   "categoria": "Exposiciones",
-   "imagen": "https://eventos.uco.es/_files/_event/_164546/_header_img/_249714.jpe",
-   "descripcion": "La Biblioteca Provincial de Córdoba acoge, del 17 de diciembre de 2026 al 9 de enero de 2027, la exposición de astrofotografía «El universo que aún podemos salvar», una muestra que invita a contemplar la belleza del cosmos y a reflexionar sobre la necesidad de proteger nuestros…",
-   "es_periodo": true,
-   "infantil": false,
-   "id": "dc1ef0811869"
   },
   {
    "titulo": "Navidad Flamenca",
@@ -431,6 +308,20 @@
    "gratis": false,
    "infantil": false,
    "id": "794d7dda3971"
+  },
+  {
+   "titulo": "Centro de Documentación Europea de Córdoba: \"Democracia viva: Ciudadanía activa ante los retos del futuro\"",
+   "inicio": "2026-12-18T09:00",
+   "entidad": "Universidad de Córdoba – UCOCultura",
+   "fuente": "uco",
+   "url": "https://eventos.uco.es/event_detail/164650/detail/centro-de-documentacion-europea-de-cordoba-democracia-viva-ciudadania-activa-ante-los-retos-del-fut.html",
+   "lugar": "Córdoba",
+   "categoria": "Otros",
+   "imagen": "https://eventos.uco.es/_files/_event/_164650/_header_img/_249941.jpe",
+   "descripcion": "Más información en https://www.diariocordoba.com/sociedad/2026/12/04/democracia-viva-fortalecerla-137128521.html(https://www.diariocordoba.com/sociedad/2026/12/04/democracia-viva-fortalecerla-137128521.html) La democracia no se defiende solo en las urnas. Se construye cada día…",
+   "es_periodo": false,
+   "infantil": false,
+   "id": "98b5db436cef"
   },
   {
    "titulo": "Narración Oral de Cuentos con Nacho Terceño",
@@ -1399,6 +1290,24 @@
    "es_periodo": false,
    "infantil": false,
    "id": "af8afae6a1b5"
+  },
+  {
+   "titulo": "MANOLO MORERA. ¡¡¡ESPABILA!!!",
+   "inicio": "2027-01-29T21:00",
+   "entidad": "Gran Teatro de Córdoba",
+   "fuente": "imae",
+   "url": "https://teatrocordoba.es/espectaculo/manolo-morera-espabila/",
+   "lugar": "Gran Teatro",
+   "direccion": "Av. del Gran Capitán, 3",
+   "categoria": "Otros",
+   "etiquetas": [
+    "Carnaval"
+   ],
+   "imagen": "https://teatrocordoba.es/wp-content/uploads/2026/12/morera_espabila_2027_destacada.jpg",
+   "descripcion": "Gala Prefinal. El Gran Teatro de Córdoba acoge dentro de la Gala Prefinal del Carnaval el nuevo monólogo de Manolo Morera , ¡¡¡Espabila!!! , una cita con el humor blanco, la agilidad mental y las carcajadas aseguradas en la que el artista gaditano se mete en la piel de un…",
+   "es_periodo": false,
+   "infantil": false,
+   "id": "7e56b2474906"
   },
   {
    "titulo": "Íñigo Quintero",

@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:d00ad74dc5b8@agenda-cordoba
-DTSTAMP:20261216T155858Z
+DTSTAMP:20261217T114446Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:La revista Impulso Autor en Córdoba
@@ -44,7 +44,7 @@ URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
 END:VEVENT
 BEGIN:VEVENT
 UID:d792816e9f72@agenda-cordoba
-DTSTAMP:20261216T155858Z
+DTSTAMP:20261217T114446Z
 DTSTART;TZID=Europe/Madrid:20270112T190000
 DTEND;TZID=Europe/Madrid:20270112T210000
 SUMMARY:Conferencia "Vida y muerte de las mujeres en la Hispania romana”
@@ -62,7 +62,7 @@ URL:https://eventos.uco.es/event_detail/161668/detail/conferencia-vida-y-mu
 END:VEVENT
 BEGIN:VEVENT
 UID:2ce5c54ae370@agenda-cordoba
-DTSTAMP:20261216T155858Z
+DTSTAMP:20261217T114446Z
 DTSTART;TZID=Europe/Madrid:20270119T190000
 DTEND;TZID=Europe/Madrid:20270119T210000
 SUMMARY:Conferencia “La danza en época romana. Textos\, imágenes\, perv
@@ -81,7 +81,7 @@ URL:https://eventos.uco.es/event_detail/161669/detail/conferencia-lla-danza
 END:VEVENT
 BEGIN:VEVENT
 UID:9beaf6a67f48@agenda-cordoba
-DTSTAMP:20261216T155858Z
+DTSTAMP:20261217T114446Z
 DTSTART;TZID=Europe/Madrid:20270126T190000
 DTEND;TZID=Europe/Madrid:20270126T210000
 SUMMARY:Conferencia “Roma sigue entre nosotros… Pervivencias institucio
@@ -101,7 +101,7 @@ URL:https://eventos.uco.es/event_detail/161670/detail/conferencia-lroma-sig
 END:VEVENT
 BEGIN:VEVENT
 UID:a0cd5a157946@agenda-cordoba
-DTSTAMP:20261216T155858Z
+DTSTAMP:20261217T114446Z
 DTSTART;TZID=Europe/Madrid:20270127T190000
 DTEND;TZID=Europe/Madrid:20270127T210000
 SUMMARY:Córdoba. Encuentro con Rafael Herrera en torno al libro 'Maestra v
@@ -120,7 +120,7 @@ URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
 END:VEVENT
 BEGIN:VEVENT
 UID:965b0f880e4c@agenda-cordoba
-DTSTAMP:20261216T155858Z
+DTSTAMP:20261217T114446Z
 DTSTART;TZID=Europe/Madrid:20270203T190000
 DTEND;TZID=Europe/Madrid:20270203T210000
 SUMMARY:Conferencia “Arqueología y divulgación: en busca de un imaginar
