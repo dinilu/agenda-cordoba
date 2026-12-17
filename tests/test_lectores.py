@@ -1,5 +1,6 @@
 """Pruebas de los lectores con muestras reales de cada web (sin conexión)."""
 
+import json
 from pathlib import Path
 
 from recogida.filtros import es_de_cordoba
@@ -287,3 +288,43 @@ def test_conferencias_van_a_letras():
                entidad="x", fuente="uco", url="u", categoria="Teatro y danza")
     clasificacion.reclasificar(e)
     assert e.categoria == "Letras y pensamiento"
+
+
+def test_uco_agenda_cultural_y_en_la_ciudad():
+    from datetime import date
+    from recogida.fuentes import uco_agenda
+    agenda = json.loads(leer("uco_agenda.json"))
+    eventos = {e.titulo: e for e in uco_agenda.leer(agenda, date(2026, 12, 17))}
+    # Cultural y en Córdoba, sin la fecha del principio del título.
+    cine = eventos['Cinefórum "Algo para recordar" (Aula de Cine de la UCO)']
+    assert cine.inicio == "2026-12-18T18:00" and cine.categoria == "Cine"
+    assert cine.lugar == "Facultad de Filosofía y Letras" and cine.direccion == "Plaza Cardenal Salazar"
+    assert cine.url.endswith("/agenda/eventodetalle/19879/-")
+    assert any(t.startswith("Aula de Teatro de la UCO") for t in eventos)
+    assert any(t.startswith("Encuentros Cienciaficcionados") for t in eventos)
+    # Fuera de la ciudad (Úbeda, Lucena, Madrid), sin lugar, o académico: fuera.
+    assert not any("Coro Averroes" in t or "Cátedra del Frío" in t or "Formas en Diálogo" in t for t in eventos)
+    assert not any("FUNDECOR" in t or "Antibióticos" in t or "certamen" in t or "poder de la imagen" in t
+                   for t in eventos)
+    # Exposiciones: periodo con las fechas del título («Del 25/11/26 - 24/01/27»; «Hasta 03/01/27»).
+    gerda = next(e for t, e in eventos.items() if "Gerda" in t)
+    assert gerda.es_periodo and (gerda.inicio, gerda.fin) == ("2026-11-25", "2027-01-24")
+    fotos = next(e for t, e in eventos.items() if "PBIFCPC" in t)
+    assert fotos.es_periodo and fotos.fin == "2027-01-03" and fotos.inicio <= "2026-12-17"
+    # El iCal dice 12/01 y el título 19/01/27: manda el título; «19/01/26» es errata del año.
+    danza = [e for t, e in eventos.items() if "La danza en época romana" in t]
+    assert {e.inicio for e in danza} == {"2027-01-19T19:00"}
+
+
+def test_unir_por_titulo_entre_comillas_y_sitio():
+    from recogida.principal import unir
+    a = Evento(titulo='Conferencia "Vida y muerte de las mujeres en la Hispania romana”',
+               inicio="2027-01-12T19:00", entidad="UCO", fuente="uco", url="u1",
+               lugar="Diputación Provincial de Córdoba")
+    b = Evento(titulo="Ciclo de conferencias paralelo a la muestra “Córdoba romana”: "
+                     "\"Vida y muerte de las mujeres en la Hispania romana”",
+               inicio="2027-01-12T19:00", entidad="UCO", fuente="uco_agenda", url="u2",
+               lugar="Salón de Actos de la Diputación de Córdoba")
+    c = Evento(titulo="Concierto en el Gran Teatro", inicio="2027-01-12T19:00", entidad="X",
+               fuente="imae", url="u3", lugar="Teatro Góngora")
+    assert [e.url for e in unir([a, b, c])] == ["u1", "u3"]

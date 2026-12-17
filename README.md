@@ -19,6 +19,7 @@ Cada mañana un proceso automático lee las webs de las entidades y la agenda se
 |---|---|---|
 | IMAE – teatrocordoba.es | Gran Teatro, Teatro Góngora, Axerquía (y Orquesta, Festival de la Guitarra) | Datos estructurados (JSON-LD) de la página de programación |
 | Universidad de Córdoba – eventos.uco.es | Eventos culturales, cine y exposiciones | Filtro de tipos de la web + ficha de cada evento (JSON-LD). Se descartan los que no son en el municipio de Córdoba |
+| Universidad de Córdoba – agenda del boletín diario | Cine, teatro, conciertos, exposiciones, tertulias | `data/agenda.json` del visor de boletines [befv-uco/boletin-uco](https://github.com/befv-uco/boletin-uco), que la descarga a diario de www.uco.es/servicios/actualidad/agenda. Solo lo cultural y en la ciudad; si el visor lleva más de 7 días sin actualizar, la fuente se marca como caída |
 | Ayuntamiento – cultura.cordoba.es | Agenda municipal de cultura | Lista HTML de `/agenda-cultural`. Se descartan las convocatorias (premios con plazos de años) |
 | Agenda Cultural de Andalucía (Junta) | Filmoteca, museos de la Junta, C3A, Madinat al-Zahra, Palacio de Viana… | Buscador por provincia + ficha de cada evento. Solo municipio de Córdoba; sin programas permanentes |
 | conciertos.club | Salas privadas: Impala, M100, Ambigú, Hangar, Long Rock, Jazz Café, Los Califas, El Arenal, Avanti, El Brillante | Página de cada sala (microdatos schema.org) |

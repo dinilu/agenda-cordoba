@@ -1,0 +1,107 @@
+{
+ "19879": {
+  "categoria": "Cine",
+  "fin": "20261218T200000",
+  "inicio": "20261218T180000",
+  "lugar": "Facultad de Filosofía y Letras, Plaza Cardenal Salazar, Córdoba, España",
+  "titulo": "18/12/26 - Cinefórum \"Algo para recordar\" (Aula de Cine de la UCO)"
+ },
+ "19880": {
+  "categoria": "Eventos culturales",
+  "fin": "20261218T220000",
+  "inicio": "20261218T200000",
+  "lugar": "Teatro Cómico Principal, Calle de Ambrosio de Morales, Córdoba, España",
+  "titulo": "18/12/26 - Aula de Teatro de la UCO: Representación de tres entremeses de Miguel de Cervantes"
+ },
+ "19876": {
+  "categoria": "Eventos culturales",
+  "fin": "20261219T203000",
+  "inicio": "20261219T190000",
+  "lugar": "Centro Cultural Hospital de Santiago, Avenida Cristo Rey, Úbeda, España",
+  "titulo": "19/12/26 - Coro Averroes UCO - Concierto de Navidad-Encuentro de Corales de Ciudades Patrimonio de la Humanidad"
+ },
+ "19650": {
+  "categoria": "Exposiciones",
+  "fin": "20270104",
+  "inicio": "20261224T090000",
+  "lugar": "Centro UCOCultura (Plaza de la Corredera, 40)",
+  "titulo": "Hasta 03/01/27 - UCOCultura: Exposición de la colección de fotografías ganadoras del PBIFCPC"
+ },
+ "19796": {
+  "categoria": "Exposiciones",
+  "fin": "20270125",
+  "inicio": "20261224T100000",
+  "lugar": "Teatro Cómico Principal Córdoba (C/ Ambrosio de Morales)",
+  "titulo": "Del 25/11/26 - 24/01/27 - Exposición \"¿Y si fue Gerda? CAPA en el frente de Córdoba: los dos días que cambiaron la historia del fotoperiodismo\""
+ },
+ "19882": {
+  "categoria": "Concursos y premios",
+  "fin": "20261219T140000",
+  "inicio": "20261219T110000",
+  "lugar": "Rectorado de la Universidad de Córdoba, Avenida de Medina Azahara, Córdoba, España",
+  "titulo": "19/12/26 - Final andaluza del certamen \"Las que contarán la ciencia\""
+ },
+ "19747": {
+  "categoria": "Conferencias cursos y jornadas",
+  "fin": "20270223T170000",
+  "inicio": "20261224T080000",
+  "lugar": "",
+  "titulo": "02-23/02/27 - FUNDECOR: Microcredencial online: «Impulsa tu negocio: SOFT SKILLS». Del 2 al 23 de febrero 2027 — Gratuito. En colaboración con Fundación “la Caixa”"
+ },
+ "19739": {
+  "categoria": "Exposiciones",
+  "fin": "",
+  "inicio": "20261217T090000",
+  "lugar": "Sala de Exposiciones Campus de Colmenarejo (Madrid)",
+  "titulo": "06/11 - 17/12/26 - Exposición \"Formas en Diálogo\" de María Belén Morales en el Campus de Colmenarejo (Madrid)"
+ },
+ "19706": {
+  "categoria": "Exposiciones",
+  "fin": "20270227",
+  "inicio": "20261224T110000",
+  "lugar": "",
+  "titulo": "21/11/26 - 26/02/27 - Exposición \"El poder de la imagen en el Antiguo Régimen\""
+ },
+ "19638": {
+  "categoria": "Conferencias cursos y jornadas",
+  "fin": "",
+  "inicio": "20270112T190000",
+  "lugar": "Salón de Actos de la Diputación de Córdoba",
+  "titulo": "19/01/27, 19:00 - Ciclo de conferencias paralelo a la muestra “Córdoba romana. La ciudad oculta”: “La danza en época romana. Textos, imágenes, pervivencias”"
+ },
+ "19629": {
+  "categoria": "Conferencias cursos y jornadas",
+  "fin": "",
+  "inicio": "20270119T190000",
+  "lugar": "Salón de Actos de la Diputación Provincial de Córdoba (Palacio de la Merced",
+  "titulo": "19/01/26 - Ciclo de conferencias paralelo a la muestra “Córdoba romana. La ciudad oculta”: “La danza en época romana. Textos, imágenes, pervivencias”, Zoa Alonso Fernández, profesora contratada doctora de la Universidad Autónoma de Madrid"
+ },
+ "19864": {
+  "categoria": "Seminario",
+  "fin": "20270113T210000",
+  "inicio": "20270113T190000",
+  "lugar": "El Astromono, Plaza de las Cañas, Córdoba, España",
+  "titulo": "13/01/27 - Encuentros Cienciaficcionados - Her, de Spike Jonze"
+ },
+ "19872": {
+  "categoria": "Conferencias cursos y jornadas",
+  "fin": "20261217T140000",
+  "inicio": "20261217T090000",
+  "lugar": "Casa de los Mora - Lucena, Calle San Pedro, Lucena, España",
+  "titulo": "17/12/26 - Jornada formativa · Cátedra del Frío UCO \"Soluciones térmicas avanzadas en el sector agroalimentario\""
+ },
+ "19577": {
+  "categoria": "Conferencias cursos y jornadas",
+  "fin": "",
+  "inicio": "20270209T083000",
+  "lugar": "Salón de Actos del Instituto Maimónides de Investigación Biomédica de Córdoba (IMIBIC)",
+  "titulo": "09/02/27 - ¡NUEVA FECHA! Jornada Científica: “Resistencia a los Antibióticos. Un reto global desde una perspectiva One Health”"
+ },
+ "19582": {
+  "categoria": "Exposiciones",
+  "fin": "",
+  "inicio": "20261231T090000",
+  "lugar": "Sala de Exposiciones del Centro UCOCultura de la Universidad de Córdoba (Plaza de La Corredera s/n)",
+  "titulo": "21/10 - 31/12/26 - UCOCultura: Obra invitada \"Díptico de los parques\" de la fotógrafa surcoreana AMI cedida de la colección privada de Manuel Marcos"
+ }
+}

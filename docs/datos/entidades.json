@@ -108,6 +108,18 @@
    "lector": "uco"
   },
   {
+   "nombre": "Universidad de Córdoba – Agenda del boletín de actualidad",
+   "incorporada": true,
+   "seccion": "Agenda de eventos",
+   "motivo": "Agenda de www.uco.es que se anuncia en el boletín diario (Aula de Cine, Aula de Teatro, UCOCultura, Cienciaficcionados…). Se lee de los datos que guarda a diario el visor de boletines befv-uco/boletin-uco; solo lo cultural y en la ciudad.",
+   "categoria": "Organismo público",
+   "web": "https://www.uco.es/servicios/actualidad/agenda",
+   "titularidad": "Universidad",
+   "direccion": "Facultades, Rectorado, Centro UCOCultura y otros espacios",
+   "formato": "Datos estructurados (iCal)",
+   "lector": "uco_agenda"
+  },
+  {
    "nombre": "Filmoteca de Andalucía (sede Córdoba)",
    "incorporada": true,
    "seccion": "Agenda de eventos",

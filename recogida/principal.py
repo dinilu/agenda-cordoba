@@ -7,6 +7,7 @@ Uso:  python -m recogida.principal
 from __future__ import annotations
 
 import json
+import re
 import sys
 import time
 from difflib import SequenceMatcher
@@ -14,14 +15,15 @@ import traceback
 from datetime import datetime
 from pathlib import Path
 
-from .fuentes import ayuntamiento, biblioteca, cinecercano, conciertos_club, gala, imae, junta, participa, taquilla, uco
+from .fuentes import ayuntamiento, biblioteca, cinecercano, conciertos_club, gala, imae, junta, participa, taquilla, uco, uco_agenda
 from . import calendario, clasificacion, historico
 from .modelo import ZONA, Evento, hoy, normalizar
 
 # Orden de preferencia: si dos fuentes publican el mismo evento, gana la primera.
-LECTORES = [imae, uco, ayuntamiento, junta, conciertos_club, taquilla, cinecercano, participa, gala, biblioteca]
+LECTORES = [imae, uco, uco_agenda, ayuntamiento, junta, conciertos_club, taquilla, cinecercano, participa, gala, biblioteca]
 IDENTIFICADOR = {imae: "imae", uco: "uco", ayuntamiento: "ayuntamiento", junta: "junta",
-                 conciertos_club: "conciertos_club", taquilla: "taquilla", cinecercano: "cinecercano", participa: "participa", gala: "gala", biblioteca: "biblioteca"}
+                 conciertos_club: "conciertos_club", taquilla: "taquilla", cinecercano: "cinecercano", participa: "participa", gala: "gala", biblioteca: "biblioteca",
+                 uco_agenda: "uco_agenda"}
 
 RAIZ = Path(__file__).resolve().parent.parent
 DATOS = RAIZ / "docs" / "datos"
@@ -49,7 +51,17 @@ def _anteriores() -> list[dict]:
         return []
 
 
+_ENTRECOMILLADO = re.compile(r"[“\"«]([^”\"»“«]{12,})[”\"»]")
+
+
+def _entrecomillados(titulo: str) -> set[str]:
+    return {normalizar(t) for t in _ENTRECOMILLADO.findall(titulo)}
+
+
 def _parecidos(a: str, b: str) -> bool:
+    # «Conferencia “X”» y «Ciclo de conferencias…: “X”, por Fulano»: el mismo título entre comillas.
+    if _entrecomillados(a) & _entrecomillados(b):
+        return True
     a, b = normalizar(a), normalizar(b)
     if len(a) >= 5 and len(b) >= 5 and (a in b or b in a):
         return True
@@ -67,7 +79,18 @@ def _mismo_sitio(a: Evento, b: Evento) -> bool:
     la, lb = normalizar(a.lugar or ""), normalizar(b.lugar or "")
     if not la or not lb:
         return True
-    return la in lb or lb in la or SequenceMatcher(None, la, lb).ratio() >= 0.6
+    if la in lb or lb in la or SequenceMatcher(None, la, lb).ratio() >= 0.6:
+        return True
+    # «Diputación Provincial de Córdoba» y «Salón de Actos de la Diputación de
+    # Córdoba»: comparten una palabra que no es genérica.
+    propias = lambda t: {p for p in t.split() if len(p) >= 5 and p not in _GENERICAS}  # noqa: E731
+    return bool(propias(la) & propias(lb))
+
+
+_GENERICAS = {"cordoba", "salon", "actos", "teatro", "centro", "cultural", "municipal", "provincial",
+              "palacio", "iglesia", "parroquia", "biblioteca", "publica", "facultad", "universidad",
+              "espacio", "auditorio", "plaza", "calle", "avenida", "museo", "grados", "exposiciones",
+              "edificio", "campus", "letras", "ciencias", "andalucia", "estado", "grande", "principal"}
 
 
 def _completar(queda: Evento, otro: Evento) -> None:
@@ -134,6 +157,8 @@ def _desde_muestras(lector) -> list[Evento]:
         return conciertos_club.leer(leer("conciertos_club.html"), "sala-impala")
     if lector is taquilla:
         return taquilla.leer(leer("taquilla.html"), "Teatro El Brillante", "C/ San Juan Bautista de la Salle, 7")
+    if lector is uco_agenda:
+        return uco_agenda.leer(json.loads(leer("uco_agenda.json")))
     if lector is biblioteca:
         return biblioteca.leer_texto(leer("biblioteca_pdf.txt"), "https://www.juntadeandalucia.es/ejemplo.pdf")
     if lector is gala:
