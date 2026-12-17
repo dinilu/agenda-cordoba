@@ -328,3 +328,27 @@ def test_unir_por_titulo_entre_comillas_y_sitio():
     c = Evento(titulo="Concierto en el Gran Teatro", inicio="2027-01-12T19:00", entidad="X",
                fuente="imae", url="u3", lugar="Teatro Góngora")
     assert [e.url for e in unir([a, b, c])] == ["u1", "u3"]
+
+
+def test_titulos_en_mayusculas():
+    from recogida import mayusculas
+    def ev(titulo, descripcion=None):
+        return Evento(titulo=titulo, inicio="2027-01-10", entidad="X", fuente="imae", url=titulo,
+                      descripcion=descripcion)
+    eventos = [
+        ev("JORNADAS SOBRE CARLOS VILLARÍAS", "Homenaje al pintor Carlos Villarías en su centenario."),
+        ev("EL MATRIMONIO DE MARÍA BRAUN", "Ciclo de cine de la Filmoteca con María y otros personajes."),
+        ev("A CIELO ABIERTO. ORQUESTA DE CÓRDOBA. ABONO 5"),
+        ev("III GALA DE NAVIDAD + SFDK"),
+        ev("HANNA Y LAS NAVIDADES OLVIDADAS"),
+        ev("Trinidad Montero «La Trini». Indómita"),
+    ]
+    assert mayusculas.arreglar_titulos(eventos) == 5
+    assert [e.titulo for e in eventos] == [
+        "Jornadas sobre Carlos Villarías",
+        "El matrimonio de María Braun",
+        "A cielo abierto. Orquesta de Córdoba. Abono 5",
+        "III Gala de Navidad + SFDK",
+        "Hanna y las Navidades olvidadas",
+        "Trinidad Montero «La Trini». Indómita",
+    ]

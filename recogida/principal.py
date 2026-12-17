@@ -16,7 +16,7 @@ from datetime import datetime
 from pathlib import Path
 
 from .fuentes import ayuntamiento, biblioteca, cinecercano, conciertos_club, gala, imae, junta, participa, taquilla, uco, uco_agenda
-from . import calendario, clasificacion, historico
+from . import calendario, clasificacion, historico, mayusculas
 from .modelo import ZONA, Evento, hoy, normalizar
 
 # Orden de preferencia: si dos fuentes publican el mismo evento, gana la primera.
@@ -231,7 +231,9 @@ def ejecutar(usar_muestras: bool = False) -> int:
     todos = [e for e in todos if clasificacion.es_evento(e)]
     for e in todos:
         clasificacion.reclasificar(e)
-    eventos = sorted(vigentes(unir(todos)), key=lambda e: (e.inicio, e.titulo))
+    eventos = vigentes(unir(todos))
+    print(f"Títulos en mayúsculas corregidos: {mayusculas.arreglar_titulos(eventos)}")
+    eventos.sort(key=lambda e: (e.inicio, e.titulo))
     (DATOS / "eventos.json").write_text(
         json.dumps({"generado": ahora, "eventos": [e.a_dict() for e in eventos]},
                    ensure_ascii=False, indent=1),
