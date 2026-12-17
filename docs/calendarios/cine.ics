@@ -26,10 +26,10 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:40b46a0eaad8@agenda-cordoba
-DTSTAMP:20261217T142849Z
+DTSTAMP:20261217T143630Z
 DTSTART;TZID=Europe/Madrid:20261217T180000
 DTEND;TZID=Europe/Madrid:20261217T200000
-SUMMARY:JORNADAS SOBRE CARLOS VILLARÍAS
+SUMMARY:Jornadas sobre Carlos Villarías
 LOCATION:Sede de la Filmoteca de Andalucía en Córdoba\, Calle Medina y Co
  rella\, 5\, Córdoba
 DESCRIPTION:17 DICIEMBRE JUEVES18:00 h. Carlos Villarías: un cordobés en 
@@ -44,10 +44,10 @@ URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
 END:VEVENT
 BEGIN:VEVENT
 UID:794d7dda3971@agenda-cordoba
-DTSTAMP:20261217T142849Z
+DTSTAMP:20261217T143630Z
 DTSTART;TZID=Europe/Madrid:20261217T203000
 DTEND;TZID=Europe/Madrid:20261217T223000
-SUMMARY:EL MATRIMONIO DE MARÍA BRAUN
+SUMMARY:El matrimonio de María Braun
 LOCATION:Sede de la Filmoteca de Andalucía en Córdoba\, Calle Medina y Co
  rella\, 5\, Córdoba
 DESCRIPTION:Rainer Werner Fassbinder. Alemania del Oeste. 1979. 119 min. Co
@@ -62,10 +62,10 @@ URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
 END:VEVENT
 BEGIN:VEVENT
 UID:827f8e9c1545@agenda-cordoba
-DTSTAMP:20261217T142849Z
+DTSTAMP:20261217T143630Z
 DTSTART;TZID=Europe/Madrid:20261218T173000
 DTEND;TZID=Europe/Madrid:20261218T193000
-SUMMARY:JORNADAS SOBRE CARLOS VILLARÍAS
+SUMMARY:Jornadas sobre Carlos Villarías
 LOCATION:Sede de la Filmoteca de Andalucía en Córdoba\, Calle Medina y Co
  rella\, 5\, Córdoba
 DESCRIPTION:18 DICIEMBRE VIERNES17:30 h. Carlos Villarías: un cordobés en
@@ -80,7 +80,7 @@ URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
 END:VEVENT
 BEGIN:VEVENT
 UID:181705a6d9bf@agenda-cordoba
-DTSTAMP:20261217T142849Z
+DTSTAMP:20261217T143630Z
 DTSTART;TZID=Europe/Madrid:20261218T180000
 DTEND;TZID=Europe/Madrid:20261218T200000
 SUMMARY:Cinefórum "Algo para recordar" (Aula de Cine de la UCO)
@@ -99,7 +99,7 @@ URL:https://eventos.uco.es/event_detail/164544/detail/cineforum-algo-para-r
 END:VEVENT
 BEGIN:VEVENT
 UID:75195e4c9005@agenda-cordoba
-DTSTAMP:20261217T142849Z
+DTSTAMP:20261217T143630Z
 DTSTART;TZID=Europe/Madrid:20261218T180700
 DTEND;TZID=Europe/Madrid:20261218T200700
 SUMMARY:Una Navidad de Cine en el Distrito Periurbano Este
@@ -117,10 +117,10 @@ URL:https://participa.cordoba.es/actividad/una-navidad-de-cine-en-el-distri
 END:VEVENT
 BEGIN:VEVENT
 UID:a7303bda1976@agenda-cordoba
-DTSTAMP:20261217T142849Z
+DTSTAMP:20261217T143630Z
 DTSTART;TZID=Europe/Madrid:20261218T203000
 DTEND;TZID=Europe/Madrid:20261218T223000
-SUMMARY:LA CONSPIRACIÓN DEL CUERVO
+SUMMARY:La conspiración del cuervo
 LOCATION:Sede de la Filmoteca de Andalucía en Córdoba\, Calle Medina y Co
  rella\, 5\, Córdoba
 DESCRIPTION:Kasia Adamik. Polonia. 2025. 101 min. Color. v.o.s.e.\n\nFilmot
@@ -133,10 +133,10 @@ URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
 END:VEVENT
 BEGIN:VEVENT
 UID:5bcc013e610d@agenda-cordoba
-DTSTAMP:20261217T142849Z
+DTSTAMP:20261217T143630Z
 DTSTART;TZID=Europe/Madrid:20261219T180000
 DTEND;TZID=Europe/Madrid:20261219T200000
-SUMMARY:HANNA Y LAS NAVIDADES OLVIDADAS
+SUMMARY:Hanna y las Navidades olvidadas
 LOCATION:Sede de la Filmoteca de Andalucía en Córdoba\, Calle Medina y Co
  rella\, 5\, Córdoba
 DESCRIPTION:Elena Ruiz. España. 2025. 88 min. Color. v.o.e.\n\nFilmoteca d
@@ -149,10 +149,10 @@ URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
 END:VEVENT
 BEGIN:VEVENT
 UID:8c530c8c047c@agenda-cordoba
-DTSTAMP:20261217T142849Z
+DTSTAMP:20261217T143630Z
 DTSTART;TZID=Europe/Madrid:20261219T203000
 DTEND;TZID=Europe/Madrid:20261219T223000
-SUMMARY:EL ÚLTIMO VIKINGO
+SUMMARY:El último vikingo
 LOCATION:Sede de la Filmoteca de Andalucía en Córdoba\, Calle Medina y Co
  rella\, 5\, Córdoba
 DESCRIPTION:Anders Thomas Jensen. Dinamarca. 2025. 116 min. Color. v.o.s.e.
@@ -165,7 +165,7 @@ URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
 END:VEVENT
 BEGIN:VEVENT
 UID:2566489d762a@agenda-cordoba
-DTSTAMP:20261217T142849Z
+DTSTAMP:20261217T143630Z
 DTSTART;TZID=Europe/Madrid:20261220T180000
 DTEND;TZID=Europe/Madrid:20261220T200000
 SUMMARY:Lapönia
@@ -182,7 +182,7 @@ URL:https://www.cinecercano.com/laponia-20-de-diciembre/
 END:VEVENT
 BEGIN:VEVENT
 UID:6b8d26522ad5@agenda-cordoba
-DTSTAMP:20261217T142849Z
+DTSTAMP:20261217T143630Z
 DTSTART;TZID=Europe/Madrid:20261221T180000
 DTEND;TZID=Europe/Madrid:20261221T200000
 SUMMARY:Cine Fórum: La Navidad en el Cine
@@ -199,10 +199,10 @@ URL:https://participa.cordoba.es/actividad/cine-forum-la-navidad-en-el-cine
 END:VEVENT
 BEGIN:VEVENT
 UID:36ff6accf592@agenda-cordoba
-DTSTAMP:20261217T142849Z
+DTSTAMP:20261217T143630Z
 DTSTART;TZID=Europe/Madrid:20270102T183000
 DTEND;TZID=Europe/Madrid:20270102T203000
-SUMMARY:DESCUBRIENDO A MAKI POPPING
+SUMMARY:Descubriendo a maki Popping
 LOCATION:Teatro Góngora\, C/ Jesús y María\, 10\, Córdoba
 DESCRIPTION:Un espectáculo de cine. Macarena Gómez ( Maky Popping)\, Mich
  ael (Mikel Hennet)\, Pablo Salinas ( piano)\, Alba G.Sinoga (Cornie y Casc
