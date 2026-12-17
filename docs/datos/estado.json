@@ -1,74 +1,81 @@
 {
- "generado": "2026-12-17T12:39",
+ "generado": "2026-12-17T15:23",
  "fuentes": {
   "imae": {
    "nombre": "IMAE – Teatros de Córdoba",
    "ok": true,
    "eventos": 51,
-   "actualizado": "2026-12-17T12:39",
+   "actualizado": "2026-12-17T15:23",
    "fallos_seguidos": 0
   },
   "uco": {
    "nombre": "Universidad de Córdoba",
    "ok": true,
    "eventos": 8,
-   "actualizado": "2026-12-17T12:39",
+   "actualizado": "2026-12-17T15:23",
+   "fallos_seguidos": 0
+  },
+  "uco_agenda": {
+   "nombre": "Universidad de Córdoba (agenda del boletín)",
+   "ok": true,
+   "eventos": 52,
+   "actualizado": "2026-12-17T15:23",
    "fallos_seguidos": 0
   },
   "ayuntamiento": {
    "nombre": "Ayuntamiento de Córdoba – Cultura",
    "ok": true,
    "eventos": 11,
-   "actualizado": "2026-12-17T12:39",
+   "actualizado": "2026-12-17T15:23",
    "fallos_seguidos": 0
   },
   "junta": {
    "nombre": "Agenda Cultural de Andalucía",
    "ok": true,
    "eventos": 22,
-   "actualizado": "2026-12-17T12:39",
+   "actualizado": "2026-12-17T15:23",
    "fallos_seguidos": 0
   },
   "conciertos_club": {
    "nombre": "conciertos.club",
    "ok": true,
    "eventos": 68,
-   "actualizado": "2026-12-17T12:39",
+   "actualizado": "2026-12-17T15:23",
    "fallos_seguidos": 0
   },
   "taquilla": {
    "nombre": "taquilla.com",
    "ok": true,
    "eventos": 2,
-   "actualizado": "2026-12-17T12:39",
+   "actualizado": "2026-12-17T15:23",
    "fallos_seguidos": 0
   },
   "cinecercano": {
    "nombre": "CineCercano",
    "ok": true,
    "eventos": 14,
-   "actualizado": "2026-12-17T12:39",
+   "actualizado": "2026-12-17T15:23",
    "fallos_seguidos": 0
   },
   "participa": {
    "nombre": "Participa Córdoba",
    "ok": true,
    "eventos": 9,
-   "actualizado": "2026-12-17T12:39",
+   "actualizado": "2026-12-17T15:23",
    "fallos_seguidos": 0
   },
   "gala": {
    "nombre": "Fundación Antonio Gala",
    "ok": true,
    "eventos": 0,
-   "actualizado": "2026-12-17T12:39",
+   "actualizado": "2026-12-17T15:23",
    "fallos_seguidos": 0
   },
   "biblioteca": {
    "nombre": "Biblioteca Provincial (Grupo Cántico)",
    "ok": true,
    "eventos": 2,
-   "actualizado": "2026-12-17T12:39",
+   "actualizado": "2026-12-17T15:23",
    "fallos_seguidos": 0
   }
  }

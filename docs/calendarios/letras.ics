@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:d00ad74dc5b8@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:La revista Impulso Autor en Córdoba
@@ -44,7 +44,7 @@ URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
 END:VEVENT
 BEGIN:VEVENT
 UID:d792816e9f72@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20270112T190000
 DTEND;TZID=Europe/Madrid:20270112T210000
 SUMMARY:Conferencia "Vida y muerte de las mujeres en la Hispania romana”
@@ -61,8 +61,20 @@ URL:https://eventos.uco.es/event_detail/161668/detail/conferencia-vida-y-mu
  erte-de-las-mujeres-en-la-hispania-romanar.html
 END:VEVENT
 BEGIN:VEVENT
+UID:5f7428665173@agenda-cordoba
+DTSTAMP:20261217T142849Z
+DTSTART;TZID=Europe/Madrid:20270113T190000
+DTEND;TZID=Europe/Madrid:20270113T210000
+SUMMARY:Encuentros Cienciaficcionados - Her\, de Spike Jonze
+LOCATION:El Astromono\, Plaza de las Cañas\, Córdoba
+DESCRIPTION:Universidad de Córdoba\n\nhttps://www.uco.es/servicios/actuali
+ dad/agenda/eventodetalle/19864/-
+CATEGORIES:Letras y pensamiento
+URL:https://www.uco.es/servicios/actualidad/agenda/eventodetalle/19864/-
+END:VEVENT
+BEGIN:VEVENT
 UID:2ce5c54ae370@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20270119T190000
 DTEND;TZID=Europe/Madrid:20270119T210000
 SUMMARY:Conferencia “La danza en época romana. Textos\, imágenes\, perv
@@ -81,7 +93,7 @@ URL:https://eventos.uco.es/event_detail/161669/detail/conferencia-lla-danza
 END:VEVENT
 BEGIN:VEVENT
 UID:9beaf6a67f48@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20270126T190000
 DTEND;TZID=Europe/Madrid:20270126T210000
 SUMMARY:Conferencia “Roma sigue entre nosotros… Pervivencias institucio
@@ -101,7 +113,7 @@ URL:https://eventos.uco.es/event_detail/161670/detail/conferencia-lroma-sig
 END:VEVENT
 BEGIN:VEVENT
 UID:a0cd5a157946@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20270127T190000
 DTEND;TZID=Europe/Madrid:20270127T210000
 SUMMARY:Córdoba. Encuentro con Rafael Herrera en torno al libro 'Maestra v
@@ -119,8 +131,20 @@ URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
  /cordoba-encuentro-con-rafael-herrera-en-torno-al-libro-maestra-vida
 END:VEVENT
 BEGIN:VEVENT
+UID:c7a54a05654d@agenda-cordoba
+DTSTAMP:20261217T142849Z
+DTSTART;TZID=Europe/Madrid:20270127T190000
+DTEND;TZID=Europe/Madrid:20270127T210000
+SUMMARY:Encuentros Cienciaficcionados - Ready Player One\, de Ernest Cline
+LOCATION:El Astromono\, Plaza de las Cañas\, Córdoba
+DESCRIPTION:Universidad de Córdoba\n\nhttps://www.uco.es/servicios/actuali
+ dad/agenda/eventodetalle/19865/-
+CATEGORIES:Letras y pensamiento
+URL:https://www.uco.es/servicios/actualidad/agenda/eventodetalle/19865/-
+END:VEVENT
+BEGIN:VEVENT
 UID:965b0f880e4c@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20270203T190000
 DTEND;TZID=Europe/Madrid:20270203T210000
 SUMMARY:Conferencia “Arqueología y divulgación: en busca de un imaginar
@@ -136,5 +160,30 @@ DESCRIPTION:Dentro del programa en torno a la exposición «Córdoba romana
 CATEGORIES:Letras y pensamiento
 URL:https://eventos.uco.es/event_detail/161671/detail/conferencianlarqueolo
  gia-y-divulgacion-en-busca-de-un-imaginario-comunr.html
+END:VEVENT
+BEGIN:VEVENT
+UID:292617c093dc@agenda-cordoba
+DTSTAMP:20261217T142849Z
+DTSTART;TZID=Europe/Madrid:20270210T190000
+DTEND;TZID=Europe/Madrid:20270210T210000
+SUMMARY:Encuentros Cienciaficcionados - El Colapso\, de Les Parasites
+LOCATION:El Astromono\, Plaza de las Cañas\, Córdoba
+DESCRIPTION:Universidad de Córdoba\n\nhttps://www.uco.es/servicios/actuali
+ dad/agenda/eventodetalle/19866/-
+CATEGORIES:Letras y pensamiento
+URL:https://www.uco.es/servicios/actualidad/agenda/eventodetalle/19866/-
+END:VEVENT
+BEGIN:VEVENT
+UID:170cbfe84c7d@agenda-cordoba
+DTSTAMP:20261217T142849Z
+DTSTART;TZID=Europe/Madrid:20270224T190000
+DTEND;TZID=Europe/Madrid:20270224T210000
+SUMMARY:Encuentros Cienciaficcionados - Hacia las estrellas\, de Mary Robin
+ ette Kowal
+LOCATION:El Astromono\, Plaza de las Cañas\, Córdoba
+DESCRIPTION:Universidad de Córdoba\n\nhttps://www.uco.es/servicios/actuali
+ dad/agenda/eventodetalle/19867/-
+CATEGORIES:Letras y pensamiento
+URL:https://www.uco.es/servicios/actualidad/agenda/eventodetalle/19867/-
 END:VEVENT
 END:VCALENDAR

@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-17T12:39",
+ "generado": "2026-12-17T15:23",
  "eventos": [
   {
    "titulo": "MANOLETE, SU LEGADO",
@@ -35,6 +35,20 @@
    "id": "aed12b63952d"
   },
   {
+   "titulo": "UCOCultura: Obra invitada \"Díptico de los parques\" de la fotógrafa surcoreana AMI cedida de la colección privada de Manuel Marcos",
+   "inicio": "2026-10-21",
+   "entidad": "Universidad de Córdoba",
+   "fuente": "uco_agenda",
+   "url": "https://www.uco.es/servicios/actualidad/agenda/eventodetalle/19582/-",
+   "fin": "2026-12-31",
+   "lugar": "Sala de Exposiciones del Centro UCOCultura de la Universidad de Córdoba",
+   "direccion": "Plaza de La Corredera s/n",
+   "categoria": "Exposiciones",
+   "es_periodo": true,
+   "infantil": false,
+   "id": "aef51cc2dd81"
+  },
+  {
    "titulo": "Matinales y zambombas flamencas",
    "inicio": "2026-11-08",
    "entidad": "Ayuntamiento – Delegación de Cultura y Patrimonio Histórico",
@@ -66,6 +80,20 @@
    "gratis": true,
    "infantil": false,
    "id": "a9ca225c4ee7"
+  },
+  {
+   "titulo": "Exposición \"¿Y si fue Gerda? CAPA en el frente de Córdoba: los dos días que cambiaron la historia del fotoperiodismo\"",
+   "inicio": "2026-11-25",
+   "entidad": "Universidad de Córdoba",
+   "fuente": "uco_agenda",
+   "url": "https://www.uco.es/servicios/actualidad/agenda/eventodetalle/19796/-",
+   "fin": "2027-01-24",
+   "lugar": "Teatro Cómico Principal Córdoba",
+   "direccion": "C/ Ambrosio de Morales",
+   "categoria": "Exposiciones",
+   "es_periodo": true,
+   "infantil": false,
+   "id": "b765f13097ab"
   },
   {
    "titulo": "Exposición 'Ruinas Ocultas, notas sobre el desvelo'",
@@ -226,6 +254,20 @@
    "id": "78a118282450"
   },
   {
+   "titulo": "Exposición \"Entre lanas y merinos. Una historia con Futuro\"",
+   "inicio": "2026-12-15",
+   "entidad": "Universidad de Córdoba",
+   "fuente": "uco_agenda",
+   "url": "https://www.uco.es/servicios/actualidad/agenda/eventodetalle/19861/-",
+   "fin": "2027-02-27",
+   "lugar": "Archivo Histórico Provincial de Córdoba",
+   "direccion": "C. Pompeyos Capilla de los Escribanos",
+   "categoria": "Exposiciones",
+   "es_periodo": true,
+   "infantil": false,
+   "id": "c14fbf294ed7"
+  },
+  {
    "titulo": "\"En tierra extraña\", de Juan Carlos Rubio",
    "inicio": "2026-12-17",
    "entidad": "ESAD, Escuela Superior de Arte Dramático de Córdoba",
@@ -240,6 +282,20 @@
    "id": "c6685336e5f3"
   },
   {
+   "titulo": "Exposición \"El Universo que aún podemos salvar\"",
+   "inicio": "2026-12-17",
+   "entidad": "Universidad de Córdoba",
+   "fuente": "uco_agenda",
+   "url": "https://www.uco.es/servicios/actualidad/agenda/eventodetalle/19881/-",
+   "fin": "2027-01-09",
+   "lugar": "Biblioteca Pública 'Grupo Cántico' de Córdoba",
+   "direccion": "Avenida de América",
+   "categoria": "Exposiciones",
+   "es_periodo": true,
+   "infantil": false,
+   "id": "dc1ef0811869"
+  },
+  {
    "titulo": "Navidad Flamenca",
    "inicio": "2026-12-17",
    "entidad": "Ayuntamiento – Delegación de Cultura y Patrimonio Histórico",
@@ -251,6 +307,20 @@
    "es_periodo": true,
    "infantil": false,
    "id": "3536a492bf37"
+  },
+  {
+   "titulo": "UCOCultura: Exposición de la colección de fotografías ganadoras del PBIFCPC",
+   "inicio": "2026-12-17",
+   "entidad": "Universidad de Córdoba",
+   "fuente": "uco_agenda",
+   "url": "https://www.uco.es/servicios/actualidad/agenda/eventodetalle/19650/-",
+   "fin": "2027-01-03",
+   "lugar": "Centro UCOCultura",
+   "direccion": "Plaza de la Corredera, 40",
+   "categoria": "Exposiciones",
+   "es_periodo": true,
+   "infantil": false,
+   "id": "e3bc4e37f61d"
   },
   {
    "titulo": "JORNADAS SOBRE CARLOS VILLARÍAS",
@@ -1037,6 +1107,19 @@
    "id": "d792816e9f72"
   },
   {
+   "titulo": "Encuentros Cienciaficcionados - Her, de Spike Jonze",
+   "inicio": "2027-01-13T19:00",
+   "entidad": "Universidad de Córdoba",
+   "fuente": "uco_agenda",
+   "url": "https://www.uco.es/servicios/actualidad/agenda/eventodetalle/19864/-",
+   "lugar": "El Astromono",
+   "direccion": "Plaza de las Cañas",
+   "categoria": "Letras y pensamiento",
+   "es_periodo": false,
+   "infantil": false,
+   "id": "5f7428665173"
+  },
+  {
    "titulo": "Nuevo Berlín",
    "inicio": "2027-01-14T19:00",
    "entidad": "Sala Hangar",
@@ -1273,6 +1356,19 @@
    "id": "a0cd5a157946"
   },
   {
+   "titulo": "Encuentros Cienciaficcionados - Ready Player One, de Ernest Cline",
+   "inicio": "2027-01-27T19:00",
+   "entidad": "Universidad de Córdoba",
+   "fuente": "uco_agenda",
+   "url": "https://www.uco.es/servicios/actualidad/agenda/eventodetalle/19865/-",
+   "lugar": "El Astromono",
+   "direccion": "Plaza de las Cañas",
+   "categoria": "Letras y pensamiento",
+   "es_periodo": false,
+   "infantil": false,
+   "id": "c7a54a05654d"
+  },
+  {
    "titulo": "LA REDENCIÓN",
    "inicio": "2027-01-29T20:00",
    "entidad": "Teatro Góngora (y Sala Polifemo)",
@@ -1454,6 +1550,19 @@
    "es_periodo": false,
    "infantil": true,
    "id": "5fdcaf6c0f97"
+  },
+  {
+   "titulo": "Encuentros Cienciaficcionados - El Colapso, de Les Parasites",
+   "inicio": "2027-02-10T19:00",
+   "entidad": "Universidad de Córdoba",
+   "fuente": "uco_agenda",
+   "url": "https://www.uco.es/servicios/actualidad/agenda/eventodetalle/19866/-",
+   "lugar": "El Astromono",
+   "direccion": "Plaza de las Cañas",
+   "categoria": "Letras y pensamiento",
+   "es_periodo": false,
+   "infantil": false,
+   "id": "292617c093dc"
   },
   {
    "titulo": "EL LAGO DE LOS CISNES",
@@ -1870,6 +1979,19 @@
    "gratis": false,
    "infantil": false,
    "id": "c08cbb36df8c"
+  },
+  {
+   "titulo": "Encuentros Cienciaficcionados - Hacia las estrellas, de Mary Robinette Kowal",
+   "inicio": "2027-02-24T19:00",
+   "entidad": "Universidad de Córdoba",
+   "fuente": "uco_agenda",
+   "url": "https://www.uco.es/servicios/actualidad/agenda/eventodetalle/19867/-",
+   "lugar": "El Astromono",
+   "direccion": "Plaza de las Cañas",
+   "categoria": "Letras y pensamiento",
+   "es_periodo": false,
+   "infantil": false,
+   "id": "170cbfe84c7d"
   },
   {
    "titulo": "El fuego en la nieve",

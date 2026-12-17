@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:9f347b47ccd9@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261223
 SUMMARY:Cantarillo 2026
@@ -38,7 +38,7 @@ URL:https://cultura.cordoba.es/agenda-cultural/cantarillo-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:c6685336e5f3@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:"En tierra extraña"\, de Juan Carlos Rubio
@@ -55,7 +55,7 @@ URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
 END:VEVENT
 BEGIN:VEVENT
 UID:3536a492bf37@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261224
 SUMMARY:Navidad Flamenca
@@ -67,7 +67,7 @@ URL:https://cultura.cordoba.es/agenda-cultural/navidad-flamenca-1
 END:VEVENT
 BEGIN:VEVENT
 UID:40b46a0eaad8@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20261217T180000
 DTEND;TZID=Europe/Madrid:20261217T200000
 SUMMARY:JORNADAS SOBRE CARLOS VILLARÍAS
@@ -85,7 +85,7 @@ URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
 END:VEVENT
 BEGIN:VEVENT
 UID:115b3013e3a3@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20261217T200000
 DTEND;TZID=Europe/Madrid:20261217T220000
 SUMMARY:PROMESA DE ESPERANZA. ORQUESTA DE CÓRDOBA. ABONO 4
@@ -99,7 +99,7 @@ URL:https://teatrocordoba.es/espectaculo/promesa-de-esperanza-orquesta-de-c
 END:VEVENT
 BEGIN:VEVENT
 UID:794d7dda3971@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20261217T203000
 DTEND;TZID=Europe/Madrid:20261217T223000
 SUMMARY:EL MATRIMONIO DE MARÍA BRAUN
@@ -117,7 +117,7 @@ URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
 END:VEVENT
 BEGIN:VEVENT
 UID:98b5db436cef@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20261218T090000
 DTEND;TZID=Europe/Madrid:20261218T110000
 SUMMARY:Centro de Documentación Europea de Córdoba: "Democracia viva: Ciu
@@ -137,7 +137,7 @@ URL:https://eventos.uco.es/event_detail/164650/detail/centro-de-documentaci
 END:VEVENT
 BEGIN:VEVENT
 UID:320ab08550d7@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20261218T170000
 DTEND;TZID=Europe/Madrid:20261218T190000
 SUMMARY:Narración Oral de Cuentos con Nacho Terceño
@@ -155,7 +155,7 @@ URL:https://participa.cordoba.es/actividad/narracion-oral-de-cuentos-con-na
 END:VEVENT
 BEGIN:VEVENT
 UID:827f8e9c1545@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20261218T173000
 DTEND;TZID=Europe/Madrid:20261218T193000
 SUMMARY:JORNADAS SOBRE CARLOS VILLARÍAS
@@ -173,7 +173,7 @@ URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
 END:VEVENT
 BEGIN:VEVENT
 UID:181705a6d9bf@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20261218T180000
 DTEND;TZID=Europe/Madrid:20261218T200000
 SUMMARY:Cinefórum "Algo para recordar" (Aula de Cine de la UCO)
@@ -192,7 +192,7 @@ URL:https://eventos.uco.es/event_detail/164544/detail/cineforum-algo-para-r
 END:VEVENT
 BEGIN:VEVENT
 UID:75195e4c9005@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20261218T180700
 DTEND;TZID=Europe/Madrid:20261218T200700
 SUMMARY:Una Navidad de Cine en el Distrito Periurbano Este
@@ -210,7 +210,7 @@ URL:https://participa.cordoba.es/actividad/una-navidad-de-cine-en-el-distri
 END:VEVENT
 BEGIN:VEVENT
 UID:9831b811f550@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20261218T200000
 DTEND;TZID=Europe/Madrid:20261218T220000
 SUMMARY:Aula de Teatro de la UCO: Representación de tres entremeses de Mig
@@ -229,7 +229,7 @@ URL:https://eventos.uco.es/event_detail/164545/detail/aula-de-teatro-de-la-
 END:VEVENT
 BEGIN:VEVENT
 UID:174f496cfa41@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20261218T200000
 DTEND;TZID=Europe/Madrid:20261218T220000
 SUMMARY:TRINIDAD MONTERO "LA TRINI". Indómita
@@ -246,7 +246,7 @@ URL:https://teatrocordoba.es/espectaculo/trinidad-montero-la-trini-indomita
 END:VEVENT
 BEGIN:VEVENT
 UID:a7303bda1976@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20261218T203000
 DTEND;TZID=Europe/Madrid:20261218T223000
 SUMMARY:LA CONSPIRACIÓN DEL CUERVO
@@ -262,7 +262,7 @@ URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
 END:VEVENT
 BEGIN:VEVENT
 UID:d625adfaa731@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20261218T213000
 DTEND;TZID=Europe/Madrid:20261218T233000
 SUMMARY:Gansos Rosas. Tributo a Guns and Roses
@@ -275,7 +275,7 @@ URL:https://conciertos.club/cordoba/conciertos/131599-gansos-rosas-tributo-
 END:VEVENT
 BEGIN:VEVENT
 UID:75806ca1e78d@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20261219T110000
 DTEND;TZID=Europe/Madrid:20261219T130000
 SUMMARY:19 Diciembre: visita artística al patio de los Romero de Torres en
@@ -294,7 +294,7 @@ URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
 END:VEVENT
 BEGIN:VEVENT
 UID:5bcc013e610d@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20261219T180000
 DTEND;TZID=Europe/Madrid:20261219T200000
 SUMMARY:HANNA Y LAS NAVIDADES OLVIDADAS
@@ -310,7 +310,7 @@ URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
 END:VEVENT
 BEGIN:VEVENT
 UID:2998ba9ee332@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20261219T193000
 DTEND;TZID=Europe/Madrid:20261219T213000
 SUMMARY:CORO BROUWER & DIRECCIÓN PROHIBIDA
@@ -326,7 +326,7 @@ URL:https://teatrocordoba.es/espectaculo/coro-brouwer-direccion-prohibida/
 END:VEVENT
 BEGIN:VEVENT
 UID:c7acff641303@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20261219T200000
 DTEND;TZID=Europe/Madrid:20261219T220000
 SUMMARY:GIGANTE
@@ -342,7 +342,7 @@ URL:https://teatrocordoba.es/espectaculo/gigante/
 END:VEVENT
 BEGIN:VEVENT
 UID:84c95c6b74c9@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20261219T200000
 DTEND;TZID=Europe/Madrid:20261219T220000
 SUMMARY:Rancapino Chico
@@ -355,7 +355,7 @@ URL:https://conciertos.club/cordoba/conciertos/127756-rancapino-chico
 END:VEVENT
 BEGIN:VEVENT
 UID:8c530c8c047c@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20261219T203000
 DTEND;TZID=Europe/Madrid:20261219T223000
 SUMMARY:EL ÚLTIMO VIKINGO
@@ -371,7 +371,7 @@ URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
 END:VEVENT
 BEGIN:VEVENT
 UID:64d21b64af3d@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20261219T223000
 DTEND;TZID=Europe/Madrid:20261220T003000
 SUMMARY:LAS RODES
@@ -383,7 +383,7 @@ URL:https://conciertos.club/cordoba/conciertos/127736-las-rodes
 END:VEVENT
 BEGIN:VEVENT
 UID:c488de663063@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261228
 SUMMARY:Navidea 2026 · Enclave Arqueológico de Ategua · 'Ategua\, lo que
@@ -404,7 +404,7 @@ URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
 END:VEVENT
 BEGIN:VEVENT
 UID:10dd96147d50@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20261220T123000
 DTEND;TZID=Europe/Madrid:20261220T143000
 SUMMARY:Concierto de Navidad (Orquesta Plectro de Córdoba)
@@ -423,7 +423,7 @@ URL:https://eventos.uco.es/event_detail/164539/detail/concierto-de-navidad-
 END:VEVENT
 BEGIN:VEVENT
 UID:2566489d762a@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20261220T180000
 DTEND;TZID=Europe/Madrid:20261220T200000
 SUMMARY:Lapönia
@@ -440,7 +440,7 @@ URL:https://www.cinecercano.com/laponia-20-de-diciembre/
 END:VEVENT
 BEGIN:VEVENT
 UID:31328802afdf@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20261220T190000
 DTEND;TZID=Europe/Madrid:20261220T210000
 SUMMARY:III GALA BALLET CLÁSICO MARUJA CARACUEL
@@ -457,7 +457,7 @@ URL:https://teatrocordoba.es/espectaculo/iii-gala-ballet-clasico-maruja-car
 END:VEVENT
 BEGIN:VEVENT
 UID:6b8d26522ad5@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20261221T180000
 DTEND;TZID=Europe/Madrid:20261221T200000
 SUMMARY:Cine Fórum: La Navidad en el Cine
@@ -474,7 +474,7 @@ URL:https://participa.cordoba.es/actividad/cine-forum-la-navidad-en-el-cine
 END:VEVENT
 BEGIN:VEVENT
 UID:d00ad74dc5b8@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:La revista Impulso Autor en Córdoba
@@ -492,7 +492,7 @@ URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
 END:VEVENT
 BEGIN:VEVENT
 UID:f54bb566f742@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20261222T173000
 DTEND;TZID=Europe/Madrid:20261222T193000
 SUMMARY:Cartero Real en el Parque Figueroa
@@ -509,7 +509,7 @@ URL:https://participa.cordoba.es/actividad/cartero-real-en-el-parque-figuer
 END:VEVENT
 BEGIN:VEVENT
 UID:7435718e13a4@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20261222T200000
 DTEND;TZID=Europe/Madrid:20261222T220000
 SUMMARY:LA BANDA SABINERA
@@ -525,7 +525,7 @@ URL:https://teatrocordoba.es/espectaculo/la-banda-sabinera/
 END:VEVENT
 BEGIN:VEVENT
 UID:19a509ada520@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20261222T200000
 DTEND;TZID=Europe/Madrid:20261222T220000
 SUMMARY:ORQUESTA DE CÓRDOBA. GALA LÍRICA DE NAVIDAD
@@ -539,7 +539,7 @@ URL:https://teatrocordoba.es/espectaculo/orquesta-de-cordoba-gala-lirica-de
 END:VEVENT
 BEGIN:VEVENT
 UID:32d49632de32@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20261223T120000
 DTEND;TZID=Europe/Madrid:20261223T140000
 SUMMARY:Cuentacuentos “La Navidad en el mundo”. Cuentacuentos cuentapie
@@ -558,7 +558,7 @@ URL:https://www.juntadeandalucia.es/sites/default/files/inline-files/2026/1
 END:VEVENT
 BEGIN:VEVENT
 UID:637e630db80c@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20261223T200000
 DTEND;TZID=Europe/Madrid:20261223T220000
 SUMMARY:Concierto de Gato Ventura en Córdoba
@@ -576,7 +576,7 @@ URL:https://participa.cordoba.es/actividad/concierto-de-gato-ventura-en-cor
 END:VEVENT
 BEGIN:VEVENT
 UID:313e0ae69694@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20261224T110000
 DTEND;TZID=Europe/Madrid:20261224T130000
 SUMMARY:Visita de Papá Noel a Paraíso Arenal
@@ -594,7 +594,7 @@ URL:https://participa.cordoba.es/actividad/visita-de-papa-noel-a-paraiso-ar
 END:VEVENT
 BEGIN:VEVENT
 UID:7a189606f978@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:La nueva generación K-POP\, Tributo
@@ -607,7 +607,7 @@ URL:https://www.taquilla.com/entradas/la-nueva-generacion?event=33441368
 END:VEVENT
 BEGIN:VEVENT
 UID:eb5528332a87@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20261228T113000
 DTEND;TZID=Europe/Madrid:20261228T133000
 SUMMARY:Taller navideño “Ya vienen los Reyes Magos”. Isabel Umbría-Im
@@ -626,7 +626,7 @@ URL:https://www.juntadeandalucia.es/sites/default/files/inline-files/2026/1
 END:VEVENT
 BEGIN:VEVENT
 UID:9d62a2fb1e81@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20261228T200000
 DTEND;TZID=Europe/Madrid:20261228T220000
 SUMMARY:10º aniversario de Alma del violín flamenco\, con Paco Montalvo
@@ -644,7 +644,7 @@ URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
 END:VEVENT
 BEGIN:VEVENT
 UID:6606f2c5e666@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20261228T200000
 DTEND;TZID=Europe/Madrid:20261228T220000
 SUMMARY:PACO MONTALVO. 10º Aniversario
@@ -660,7 +660,7 @@ URL:https://teatrocordoba.es/espectaculo/paco-montalvo-10-aniversario/
 END:VEVENT
 BEGIN:VEVENT
 UID:31c07f66b431@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20261229T113000
 DTEND;TZID=Europe/Madrid:20261229T133000
 SUMMARY:Magic Comic con el Mago Alúa en el Distrito Norte Sierra
@@ -678,7 +678,7 @@ URL:https://participa.cordoba.es/actividad/magic-comic-con-el-mago-alua-en-
 END:VEVENT
 BEGIN:VEVENT
 UID:797c08a7cd0e@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20261229T190000
 DTEND;TZID=Europe/Madrid:20261229T210000
 SUMMARY:Concierto de Càirdean en El Naranjo
@@ -695,7 +695,7 @@ URL:https://participa.cordoba.es/actividad/concierto-de-cairdean-en-el-nara
 END:VEVENT
 BEGIN:VEVENT
 UID:895e0a6a7441@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20261230T193000
 DTEND;TZID=Europe/Madrid:20261230T213000
 SUMMARY:CONCIERTO SINFÓNICO ORQUESTA FUNDACIÓN BARENBOIM-SAID
@@ -712,7 +712,7 @@ URL:https://teatrocordoba.es/espectaculo/concierto-sinfonico-orquesta-funda
 END:VEVENT
 BEGIN:VEVENT
 UID:439fd1ddd343@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20270101T200000
 DTEND;TZID=Europe/Madrid:20270101T220000
 SUMMARY:CONCIERTO DE AÑO NUEVO
@@ -725,7 +725,7 @@ URL:https://teatrocordoba.es/espectaculo/concierto-de-ano-nuevo-4/
 END:VEVENT
 BEGIN:VEVENT
 UID:36ff6accf592@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20270102T183000
 DTEND;TZID=Europe/Madrid:20270102T203000
 SUMMARY:DESCUBRIENDO A MAKI POPPING
@@ -742,7 +742,7 @@ URL:https://teatrocordoba.es/espectaculo/descubriendo-a-maki-popping/var/ri
 END:VEVENT
 BEGIN:VEVENT
 UID:56587bd56d9a@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20270104T200000
 DTEND;TZID=Europe/Madrid:20270104T220000
 SUMMARY:El Cascanueces
@@ -756,7 +756,7 @@ URL:https://teatrocordoba.es/espectaculo/el-cascanueces-3/
 END:VEVENT
 BEGIN:VEVENT
 UID:d10ecfafa5c0@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20270109T200000
 DTEND;TZID=Europe/Madrid:20270109T220000
 SUMMARY:YERMA
@@ -772,7 +772,7 @@ URL:https://teatrocordoba.es/espectaculo/yerma/
 END:VEVENT
 BEGIN:VEVENT
 UID:ffc21df5ae29@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20270109T210000
 DTEND;TZID=Europe/Madrid:20270109T230000
 SUMMARY:Memocracia
@@ -784,7 +784,7 @@ URL:https://conciertos.club/cordoba/conciertos/127760-memocracia
 END:VEVENT
 BEGIN:VEVENT
 UID:d69f32d18441@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:De Simba a Kiara - Tributo al Rey León
@@ -798,7 +798,7 @@ URL:https://www.taquilla.com/entradas/de-simba-a-kiara-el-tributo-a-el-rey-
 END:VEVENT
 BEGIN:VEVENT
 UID:d792816e9f72@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20270112T190000
 DTEND;TZID=Europe/Madrid:20270112T210000
 SUMMARY:Conferencia "Vida y muerte de las mujeres en la Hispania romana”
@@ -815,8 +815,20 @@ URL:https://eventos.uco.es/event_detail/161668/detail/conferencia-vida-y-mu
  erte-de-las-mujeres-en-la-hispania-romanar.html
 END:VEVENT
 BEGIN:VEVENT
+UID:5f7428665173@agenda-cordoba
+DTSTAMP:20261217T142849Z
+DTSTART;TZID=Europe/Madrid:20270113T190000
+DTEND;TZID=Europe/Madrid:20270113T210000
+SUMMARY:Encuentros Cienciaficcionados - Her\, de Spike Jonze
+LOCATION:El Astromono\, Plaza de las Cañas\, Córdoba
+DESCRIPTION:Universidad de Córdoba\n\nhttps://www.uco.es/servicios/actuali
+ dad/agenda/eventodetalle/19864/-
+CATEGORIES:Letras y pensamiento
+URL:https://www.uco.es/servicios/actualidad/agenda/eventodetalle/19864/-
+END:VEVENT
+BEGIN:VEVENT
 UID:3d3a9d4e9e42@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20270114T190000
 DTEND;TZID=Europe/Madrid:20270114T210000
 SUMMARY:Nuevo Berlín
@@ -828,7 +840,7 @@ URL:https://conciertos.club/cordoba/conciertos/131607-nuevo-berlin
 END:VEVENT
 BEGIN:VEVENT
 UID:5560ed2f2f88@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20270114T200000
 DTEND;TZID=Europe/Madrid:20270114T220000
 SUMMARY:A CIELO ABIERTO. ORQUESTA DE CÓRDOBA. ABONO 5
@@ -842,7 +854,7 @@ URL:https://teatrocordoba.es/espectaculo/a-cielo-abierto-orquesta-de-cordob
 END:VEVENT
 BEGIN:VEVENT
 UID:0b8d3e02a578@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20270115T200000
 DTEND;TZID=Europe/Madrid:20270115T220000
 SUMMARY:MEJOR NO DECIRLO
@@ -858,7 +870,7 @@ URL:https://teatrocordoba.es/espectaculo/mejor-no-decirlo/
 END:VEVENT
 BEGIN:VEVENT
 UID:5adc389e1e08@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20270115T200000
 DTEND;TZID=Europe/Madrid:20270115T220000
 SUMMARY:Repartiendo Estopa. Tributo a Estopa + Hablando en Plata. Tributo a
@@ -872,7 +884,7 @@ URL:https://conciertos.club/cordoba/conciertos/131637-repartiendo-estopa-tr
 END:VEVENT
 BEGIN:VEVENT
 UID:d85a0a5f4af5@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20270117T120000
 DTEND;TZID=Europe/Madrid:20270117T140000
 SUMMARY:IMAGINANDO EL QUIJOTE
@@ -888,7 +900,7 @@ URL:https://teatrocordoba.es/espectaculo/imaginando-el-quijote/
 END:VEVENT
 BEGIN:VEVENT
 UID:c56c3c1810be@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20270117T120000
 DTEND;TZID=Europe/Madrid:20270117T140000
 SUMMARY:La Bella y la Bestia
@@ -900,7 +912,7 @@ URL:https://conciertos.club/cordoba/conciertos/127752-la-bella-y-la-bestia
 END:VEVENT
 BEGIN:VEVENT
 UID:2ce5c54ae370@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20270119T190000
 DTEND;TZID=Europe/Madrid:20270119T210000
 SUMMARY:Conferencia “La danza en época romana. Textos\, imágenes\, perv
@@ -919,7 +931,7 @@ URL:https://eventos.uco.es/event_detail/161669/detail/conferencia-lla-danza
 END:VEVENT
 BEGIN:VEVENT
 UID:07c1cb38a92f@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20270122T210000
 DTEND;TZID=Europe/Madrid:20270122T230000
 SUMMARY:Benito Kamelas
@@ -931,7 +943,7 @@ URL:https://conciertos.club/cordoba/conciertos/127161-benito-kamelas
 END:VEVENT
 BEGIN:VEVENT
 UID:8e7184e4f5b7@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20270122T210000
 DTEND;TZID=Europe/Madrid:20270122T230000
 SUMMARY:VIEJA TORTUGA + INDÍHENA
@@ -944,7 +956,7 @@ URL:https://conciertos.club/cordoba/conciertos/127726-vieja-tortuga-indihen
 END:VEVENT
 BEGIN:VEVENT
 UID:3e129ac3c37a@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20270123T200000
 DTEND;TZID=Europe/Madrid:20270123T220000
 SUMMARY:Cora Yako
@@ -956,7 +968,7 @@ URL:https://conciertos.club/cordoba/conciertos/127747-cora-yako
 END:VEVENT
 BEGIN:VEVENT
 UID:9bb1fbbf5105@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20270123T223000
 DTEND;TZID=Europe/Madrid:20270124T003000
 SUMMARY:Los Zigarros
@@ -968,7 +980,7 @@ URL:https://conciertos.club/cordoba/conciertos/131658-los-zigarros
 END:VEVENT
 BEGIN:VEVENT
 UID:9beaf6a67f48@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20270126T190000
 DTEND;TZID=Europe/Madrid:20270126T210000
 SUMMARY:Conferencia “Roma sigue entre nosotros… Pervivencias institucio
@@ -988,7 +1000,7 @@ URL:https://eventos.uco.es/event_detail/161670/detail/conferencia-lroma-sig
 END:VEVENT
 BEGIN:VEVENT
 UID:a0cd5a157946@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20270127T190000
 DTEND;TZID=Europe/Madrid:20270127T210000
 SUMMARY:Córdoba. Encuentro con Rafael Herrera en torno al libro 'Maestra v
@@ -1006,8 +1018,20 @@ URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
  /cordoba-encuentro-con-rafael-herrera-en-torno-al-libro-maestra-vida
 END:VEVENT
 BEGIN:VEVENT
+UID:c7a54a05654d@agenda-cordoba
+DTSTAMP:20261217T142849Z
+DTSTART;TZID=Europe/Madrid:20270127T190000
+DTEND;TZID=Europe/Madrid:20270127T210000
+SUMMARY:Encuentros Cienciaficcionados - Ready Player One\, de Ernest Cline
+LOCATION:El Astromono\, Plaza de las Cañas\, Córdoba
+DESCRIPTION:Universidad de Córdoba\n\nhttps://www.uco.es/servicios/actuali
+ dad/agenda/eventodetalle/19865/-
+CATEGORIES:Letras y pensamiento
+URL:https://www.uco.es/servicios/actualidad/agenda/eventodetalle/19865/-
+END:VEVENT
+BEGIN:VEVENT
 UID:af8afae6a1b5@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20270129T200000
 DTEND;TZID=Europe/Madrid:20270129T220000
 SUMMARY:LA REDENCIÓN
@@ -1023,7 +1047,7 @@ URL:https://teatrocordoba.es/espectaculo/la-redencion/
 END:VEVENT
 BEGIN:VEVENT
 UID:7e56b2474906@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20270129T210000
 DTEND;TZID=Europe/Madrid:20270129T230000
 SUMMARY:MANOLO MORERA. ¡¡¡ESPABILA!!!
@@ -1039,7 +1063,7 @@ URL:https://teatrocordoba.es/espectaculo/manolo-morera-espabila/
 END:VEVENT
 BEGIN:VEVENT
 UID:8d55ead6a5b7@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20270129T210000
 DTEND;TZID=Europe/Madrid:20270129T230000
 SUMMARY:Íñigo Quintero
@@ -1051,7 +1075,7 @@ URL:https://conciertos.club/cordoba/conciertos/118954-inigo-quintero
 END:VEVENT
 BEGIN:VEVENT
 UID:965b0f880e4c@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20270203T190000
 DTEND;TZID=Europe/Madrid:20270203T210000
 SUMMARY:Conferencia “Arqueología y divulgación: en busca de un imaginar
@@ -1070,7 +1094,7 @@ URL:https://eventos.uco.es/event_detail/161671/detail/conferencianlarqueolo
 END:VEVENT
 BEGIN:VEVENT
 UID:c88988e421ee@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20270204T190000
 DTEND;TZID=Europe/Madrid:20270204T210000
 SUMMARY:BILBAO KUNG FU + RAMEN!
@@ -1082,7 +1106,7 @@ URL:https://conciertos.club/cordoba/conciertos/131606-bilbao-kung-fu-ramen
 END:VEVENT
 BEGIN:VEVENT
 UID:a6f2e81f0e87@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20270205T200000
 DTEND;TZID=Europe/Madrid:20270205T220000
 SUMMARY:LENGUA DE LUZ
@@ -1098,7 +1122,7 @@ URL:https://teatrocordoba.es/espectaculo/lengua-de-luz/
 END:VEVENT
 BEGIN:VEVENT
 UID:08aa5cb221a0@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20270205T210000
 DTEND;TZID=Europe/Madrid:20270205T230000
 SUMMARY:Linkoln Park. Tributo a Linkin Park
@@ -1111,7 +1135,7 @@ URL:https://conciertos.club/cordoba/conciertos/113816-linkoln-park-tributo-
 END:VEVENT
 BEGIN:VEVENT
 UID:6441ecf1c7b7@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20270206T210000
 DTEND;TZID=Europe/Madrid:20270206T230000
 SUMMARY:Blake
@@ -1123,7 +1147,7 @@ URL:https://conciertos.club/cordoba/conciertos/131758-blake
 END:VEVENT
 BEGIN:VEVENT
 UID:99015e7317ef@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20270207T120000
 DTEND;TZID=Europe/Madrid:20270207T140000
 SUMMARY:Grupo Piruleta
@@ -1135,7 +1159,7 @@ URL:https://conciertos.club/cordoba/conciertos/131605-grupo-piruleta
 END:VEVENT
 BEGIN:VEVENT
 UID:5fdcaf6c0f97@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20270207T120000
 DTEND;TZID=Europe/Madrid:20270207T140000
 SUMMARY:LA ORQUESTA ESCONDIDA
@@ -1150,8 +1174,20 @@ CATEGORIES:Familiar
 URL:https://teatrocordoba.es/espectaculo/la-orquesta-escondida/
 END:VEVENT
 BEGIN:VEVENT
+UID:292617c093dc@agenda-cordoba
+DTSTAMP:20261217T142849Z
+DTSTART;TZID=Europe/Madrid:20270210T190000
+DTEND;TZID=Europe/Madrid:20270210T210000
+SUMMARY:Encuentros Cienciaficcionados - El Colapso\, de Les Parasites
+LOCATION:El Astromono\, Plaza de las Cañas\, Córdoba
+DESCRIPTION:Universidad de Córdoba\n\nhttps://www.uco.es/servicios/actuali
+ dad/agenda/eventodetalle/19866/-
+CATEGORIES:Letras y pensamiento
+URL:https://www.uco.es/servicios/actualidad/agenda/eventodetalle/19866/-
+END:VEVENT
+BEGIN:VEVENT
 UID:082449ec80e2@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20270210T200000
 DTEND;TZID=Europe/Madrid:20270210T220000
 SUMMARY:EL LAGO DE LOS CISNES
@@ -1167,7 +1203,7 @@ URL:https://teatrocordoba.es/espectaculo/el-lago-de-los-cisnes-3/
 END:VEVENT
 BEGIN:VEVENT
 UID:ff826d020847@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20270212T190000
 DTEND;TZID=Europe/Madrid:20270212T210000
 SUMMARY:Tributo a Frank Sinatra y Louis Armstrong The Jazz Room
@@ -1180,7 +1216,7 @@ URL:https://conciertos.club/cordoba/conciertos/118733-tributo-a-frank-sinat
 END:VEVENT
 BEGIN:VEVENT
 UID:57b1d72e5f46@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20270212T200000
 DTEND;TZID=Europe/Madrid:20270212T220000
 SUMMARY:CAFÉ QUIJANO
@@ -1196,7 +1232,7 @@ URL:https://teatrocordoba.es/espectaculo/cafe-quijano-2/
 END:VEVENT
 BEGIN:VEVENT
 UID:5f7fe2538b95@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20270212T200000
 DTEND;TZID=Europe/Madrid:20270212T220000
 SUMMARY:FARRA
@@ -1212,7 +1248,7 @@ URL:https://teatrocordoba.es/espectaculo/farra/
 END:VEVENT
 BEGIN:VEVENT
 UID:17a161e734b6@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20270212T203000
 DTEND;TZID=Europe/Madrid:20270212T223000
 SUMMARY:El Altar del Holocausto
@@ -1225,7 +1261,7 @@ URL:https://conciertos.club/cordoba/conciertos/128358-el-altar-del-holocaus
 END:VEVENT
 BEGIN:VEVENT
 UID:59319269d316@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20270212T210000
 DTEND;TZID=Europe/Madrid:20270212T230000
 SUMMARY:Niña Polaca
@@ -1237,7 +1273,7 @@ URL:https://conciertos.club/cordoba/conciertos/120467-nina-polaca
 END:VEVENT
 BEGIN:VEVENT
 UID:4c30a18fc63c@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20270213T200000
 DTEND;TZID=Europe/Madrid:20270213T220000
 SUMMARY:LA COMEDIA DE LA OLLA
@@ -1253,7 +1289,7 @@ URL:https://teatrocordoba.es/espectaculo/la-comedia-de-la-olla/
 END:VEVENT
 BEGIN:VEVENT
 UID:d84d0f0b2a34@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20270213T200000
 DTEND;TZID=Europe/Madrid:20270213T220000
 SUMMARY:Tributo a Creedence Clearwater Revival
@@ -1266,7 +1302,7 @@ URL:https://conciertos.club/cordoba/conciertos/131655-tributo-a-creedence-c
 END:VEVENT
 BEGIN:VEVENT
 UID:e4c1f7914fa7@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20270213T210000
 DTEND;TZID=Europe/Madrid:20270213T230000
 SUMMARY:Drugos
@@ -1278,7 +1314,7 @@ URL:https://conciertos.club/cordoba/conciertos/129039-drugos
 END:VEVENT
 BEGIN:VEVENT
 UID:81414bb9eed0@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20270213T210000
 DTEND;TZID=Europe/Madrid:20270213T230000
 SUMMARY:Funambulista
@@ -1290,7 +1326,7 @@ URL:https://conciertos.club/cordoba/conciertos/113817-funambulista
 END:VEVENT
 BEGIN:VEVENT
 UID:f9148257b5e4@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20270213T210000
 DTEND;TZID=Europe/Madrid:20270213T230000
 SUMMARY:Los Pecadores Música de Carnaval
@@ -1304,7 +1340,7 @@ URL:https://conciertos.club/cordoba/conciertos/131650-los-pecadores-musica-
 END:VEVENT
 BEGIN:VEVENT
 UID:6e87c7b6e913@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20270213T220000
 DTEND;TZID=Europe/Madrid:20270214T000000
 SUMMARY:Los Enemigos
@@ -1316,7 +1352,7 @@ URL:https://conciertos.club/cordoba/conciertos/124489-los-enemigos
 END:VEVENT
 BEGIN:VEVENT
 UID:7c2c0743f874@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20270214T120000
 DTEND;TZID=Europe/Madrid:20270214T140000
 SUMMARY:EL BOSQUE DE COCO
@@ -1332,7 +1368,7 @@ URL:https://teatrocordoba.es/espectaculo/el-bosque-de-coco/
 END:VEVENT
 BEGIN:VEVENT
 UID:3acc8e4007db@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20270214T200000
 DTEND;TZID=Europe/Madrid:20270214T220000
 SUMMARY:Tributo a Creedence Clearwater Revival
@@ -1345,7 +1381,7 @@ URL:https://conciertos.club/cordoba/conciertos/127759-tributo-a-creedence-c
 END:VEVENT
 BEGIN:VEVENT
 UID:c69d651d482e@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20270219T200000
 DTEND;TZID=Europe/Madrid:20270219T220000
 SUMMARY:GALA DE ZARZUELA. AINHOA ARTETA Y JOSÉ BROS
@@ -1362,7 +1398,7 @@ URL:https://teatrocordoba.es/espectaculo/gala-de-zarzuela-ainhoa-arteta-y-j
 END:VEVENT
 BEGIN:VEVENT
 UID:4810dd8aea92@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20270219T200000
 DTEND;TZID=Europe/Madrid:20270219T220000
 SUMMARY:Marky Ramone
@@ -1374,7 +1410,7 @@ URL:https://conciertos.club/cordoba/conciertos/131654-marky-ramone
 END:VEVENT
 BEGIN:VEVENT
 UID:989674f92d9b@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20270219T203000
 DTEND;TZID=Europe/Madrid:20270219T223000
 SUMMARY:Attitude For Destruction. Tributo a Guns N' Roses
@@ -1387,7 +1423,7 @@ URL:https://conciertos.club/cordoba/conciertos/131604-attitude-for-destruct
 END:VEVENT
 BEGIN:VEVENT
 UID:ef1af7f6a663@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20270219T210000
 DTEND;TZID=Europe/Madrid:20270219T230000
 SUMMARY:Blanca la Almendrita
@@ -1399,7 +1435,7 @@ URL:https://conciertos.club/cordoba/conciertos/131603-blanca-la-almendrita
 END:VEVENT
 BEGIN:VEVENT
 UID:f13853a8df08@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20270219T210000
 DTEND;TZID=Europe/Madrid:20270219T230000
 SUMMARY:El Chojín
@@ -1411,7 +1447,7 @@ URL:https://conciertos.club/cordoba/conciertos/113818-el-chojin
 END:VEVENT
 BEGIN:VEVENT
 UID:dee0e52e38fc@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20270220T190000
 DTEND;TZID=Europe/Madrid:20270220T210000
 SUMMARY:II CERTAMEN YA SUENA A SEMANA SANTA
@@ -1428,7 +1464,7 @@ URL:https://teatrocordoba.es/espectaculo/ii-certamen-ya-suena-a-semana-sant
 END:VEVENT
 BEGIN:VEVENT
 UID:19081cd0c0e7@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20270220T210000
 DTEND;TZID=Europe/Madrid:20270220T230000
 SUMMARY:Naomi Santos
@@ -1440,7 +1476,7 @@ URL:https://conciertos.club/cordoba/conciertos/131636-naomi-santos
 END:VEVENT
 BEGIN:VEVENT
 UID:c08cbb36df8c@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20270221T120000
 DTEND;TZID=Europe/Madrid:20270221T140000
 SUMMARY:La Cenicienta. El Musical
@@ -1452,8 +1488,21 @@ URL:https://conciertos.club/cordoba/conciertos/131617-la-cenicienta-el-musi
  cal
 END:VEVENT
 BEGIN:VEVENT
+UID:170cbfe84c7d@agenda-cordoba
+DTSTAMP:20261217T142849Z
+DTSTART;TZID=Europe/Madrid:20270224T190000
+DTEND;TZID=Europe/Madrid:20270224T210000
+SUMMARY:Encuentros Cienciaficcionados - Hacia las estrellas\, de Mary Robin
+ ette Kowal
+LOCATION:El Astromono\, Plaza de las Cañas\, Córdoba
+DESCRIPTION:Universidad de Córdoba\n\nhttps://www.uco.es/servicios/actuali
+ dad/agenda/eventodetalle/19867/-
+CATEGORIES:Letras y pensamiento
+URL:https://www.uco.es/servicios/actualidad/agenda/eventodetalle/19867/-
+END:VEVENT
+BEGIN:VEVENT
 UID:d6d6138f71d7@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270227
 SUMMARY:El fuego en la nieve
@@ -1468,7 +1517,7 @@ URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
 END:VEVENT
 BEGIN:VEVENT
 UID:6b19983bfab4@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20270225T190000
 DTEND;TZID=Europe/Madrid:20270225T210000
 SUMMARY:BALEIA BALEIA BALEIA & MIKE SUN
@@ -1481,7 +1530,7 @@ URL:https://conciertos.club/cordoba/conciertos/131616-baleia-baleia-baleia-
 END:VEVENT
 BEGIN:VEVENT
 UID:dc8302cd29ff@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20270225T200000
 DTEND;TZID=Europe/Madrid:20270225T220000
 SUMMARY:EL FUEGO EN LA NIEVE. ORQUESTA DE CÓRDOBA. ABONO 6
@@ -1495,7 +1544,7 @@ URL:https://teatrocordoba.es/espectaculo/el-fuego-en-la-nieve-orquesta-de-c
 END:VEVENT
 BEGIN:VEVENT
 UID:00e7780a86c7@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20270225T200000
 DTEND;TZID=Europe/Madrid:20270225T220000
 SUMMARY:TRES
@@ -1511,7 +1560,7 @@ URL:https://teatrocordoba.es/espectaculo/tres/
 END:VEVENT
 BEGIN:VEVENT
 UID:98cab322430c@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20270227T190000
 DTEND;TZID=Europe/Madrid:20270227T210000
 SUMMARY:RAFAEL DE LEÓN. EL OTRO DEL 27
@@ -1527,7 +1576,7 @@ URL:https://teatrocordoba.es/espectaculo/rafael-de-leon-el-otro-del-27/
 END:VEVENT
 BEGIN:VEVENT
 UID:919664087cfb@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20270227T203000
 DTEND;TZID=Europe/Madrid:20270227T223000
 SUMMARY:De Acero. Tributo a Extremoduro
@@ -1540,7 +1589,7 @@ URL:https://conciertos.club/cordoba/conciertos/127731-de-acero-tributo-a-ex
 END:VEVENT
 BEGIN:VEVENT
 UID:0375b32a6289@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20270227T223000
 DTEND;TZID=Europe/Madrid:20270228T003000
 SUMMARY:Miguel Campello
@@ -1552,7 +1601,7 @@ URL:https://conciertos.club/cordoba/conciertos/120352-miguel-campello
 END:VEVENT
 BEGIN:VEVENT
 UID:f30b4962dc60@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20270304T190000
 DTEND;TZID=Europe/Madrid:20270304T210000
 SUMMARY:P. A. Barham & The Varlets
@@ -1565,7 +1614,7 @@ URL:https://conciertos.club/cordoba/conciertos/131615-p-a-barham-the-varlet
 END:VEVENT
 BEGIN:VEVENT
 UID:55a878d7347b@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20270304T200000
 DTEND;TZID=Europe/Madrid:20270304T220000
 SUMMARY:...Y NADA VOLVERÁ A SER IGUAL. ORQUESTA DE CÓRDOBA. ABONO 7
@@ -1579,7 +1628,7 @@ URL:https://teatrocordoba.es/espectaculo/a-cielo-abierto-orquesta-de-cordob
 END:VEVENT
 BEGIN:VEVENT
 UID:bb403532ed01@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20270305T200000
 DTEND;TZID=Europe/Madrid:20270305T220000
 SUMMARY:American Rock Punk
@@ -1591,7 +1640,7 @@ URL:https://conciertos.club/cordoba/conciertos/131635-american-rock-punk
 END:VEVENT
 BEGIN:VEVENT
 UID:2a5cd67ae313@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20270305T200000
 DTEND;TZID=Europe/Madrid:20270305T220000
 SUMMARY:EL DIARIO DE ANA FRANK
@@ -1607,7 +1656,7 @@ URL:https://teatrocordoba.es/espectaculo/el-diario-de-ana-frank/
 END:VEVENT
 BEGIN:VEVENT
 UID:0969fc495e58@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20270305T220000
 DTEND;TZID=Europe/Madrid:20270306T000000
 SUMMARY:Nito Serrano y Lapurasangre
@@ -1620,7 +1669,7 @@ URL:https://conciertos.club/cordoba/conciertos/129646-nito-serrano-y-lapura
 END:VEVENT
 BEGIN:VEVENT
 UID:341f9d791d52@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20270306T200000
 DTEND;TZID=Europe/Madrid:20270306T220000
 SUMMARY:Héroes. El Culto. Tributo a Héroes del Silencio
@@ -1633,7 +1682,7 @@ URL:https://conciertos.club/cordoba/conciertos/120193-heroes-el-culto-tribu
 END:VEVENT
 BEGIN:VEVENT
 UID:8c862a8394e9@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20270306T200000
 DTEND;TZID=Europe/Madrid:20270306T220000
 SUMMARY:LAS SOMBRAS DE CATALINA BÁRCENA
@@ -1649,7 +1698,7 @@ URL:https://teatrocordoba.es/espectaculo/las-sombras-de-catalina-barcena/
 END:VEVENT
 BEGIN:VEVENT
 UID:3553a5b7474c@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20270306T223000
 DTEND;TZID=Europe/Madrid:20270307T003000
 SUMMARY:Marwan
@@ -1661,7 +1710,7 @@ URL:https://conciertos.club/cordoba/conciertos/131332-marwan
 END:VEVENT
 BEGIN:VEVENT
 UID:cc50f030badc@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20270311T204500
 DTEND;TZID=Europe/Madrid:20270311T224500
 SUMMARY:Mercedes Cañas
@@ -1673,7 +1722,7 @@ URL:https://conciertos.club/cordoba/conciertos/130491-mercedes-canas
 END:VEVENT
 BEGIN:VEVENT
 UID:b7796f3a66bd@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20270312T203000
 DTEND;TZID=Europe/Madrid:20270312T223000
 SUMMARY:Carrascos. Tributo a Manuel Carrasco + La Oreja Van Pop. Tributo a 
@@ -1688,7 +1737,7 @@ URL:https://conciertos.club/cordoba/conciertos/131614-carrascos-tributo-a-m
 END:VEVENT
 BEGIN:VEVENT
 UID:e33aafcaa50f@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20270312T220000
 DTEND;TZID=Europe/Madrid:20270313T000000
 SUMMARY:Music. Tributo a Madonna
@@ -1701,7 +1750,7 @@ URL:https://conciertos.club/cordoba/conciertos/131613-music-tributo-a-madon
 END:VEVENT
 BEGIN:VEVENT
 UID:6ea3fff73f93@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20270313T200000
 DTEND;TZID=Europe/Madrid:20270313T220000
 SUMMARY:DULCINEA
@@ -1717,7 +1766,7 @@ URL:https://teatrocordoba.es/espectaculo/dulcinea/
 END:VEVENT
 BEGIN:VEVENT
 UID:1e0871df6dd7@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20270313T213000
 DTEND;TZID=Europe/Madrid:20270313T233000
 SUMMARY:LA ÚLTIMA FILA Tributo a El Último de la Fila y Manolo García
@@ -1730,7 +1779,7 @@ URL:https://conciertos.club/cordoba/conciertos/131645-la-ultima-fila-tribut
 END:VEVENT
 BEGIN:VEVENT
 UID:ff6a5992d023@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20270314T120000
 DTEND;TZID=Europe/Madrid:20270314T140000
 SUMMARY:BAMBI\, UNA VIDA EN EL BOSQUE
@@ -1746,7 +1795,7 @@ URL:https://teatrocordoba.es/espectaculo/bambi-una-vida-en-el-bosque/
 END:VEVENT
 BEGIN:VEVENT
 UID:faf76cfb9122@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20270314T180000
 DTEND;TZID=Europe/Madrid:20270314T200000
 SUMMARY:Aladdin. El musical
@@ -1758,7 +1807,7 @@ URL:https://conciertos.club/cordoba/conciertos/131611-aladdin-el-musical
 END:VEVENT
 BEGIN:VEVENT
 UID:5692d11e29dd@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20270318T200000
 DTEND;TZID=Europe/Madrid:20270318T220000
 SUMMARY:UN ACTO DE AMOR. ORQUESTA DE CÓRDOBA. ABONO 8
@@ -1772,7 +1821,7 @@ URL:https://teatrocordoba.es/espectaculo/un-acto-de-amor-orquesta-de-cordob
 END:VEVENT
 BEGIN:VEVENT
 UID:48fac932edaa@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20270319T210000
 DTEND;TZID=Europe/Madrid:20270319T230000
 SUMMARY:#80sEnEspañol Mescalina
@@ -1785,7 +1834,7 @@ URL:https://conciertos.club/cordoba/conciertos/124155-80senespanol-mescalin
 END:VEVENT
 BEGIN:VEVENT
 UID:b297980ad3d5@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20270320T200000
 DTEND;TZID=Europe/Madrid:20270320T220000
 SUMMARY:EL PALERMASSO 2 "PUÑALES DE PLATA"
@@ -1801,7 +1850,7 @@ URL:https://teatrocordoba.es/espectaculo/el-palermasso-2-punales-de-plata/
 END:VEVENT
 BEGIN:VEVENT
 UID:137b233d92b0@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20270325T190000
 DTEND;TZID=Europe/Madrid:20270325T210000
 SUMMARY:DOOM! NO YELBEK + THE SOLAR BABY
@@ -1814,7 +1863,7 @@ URL:https://conciertos.club/cordoba/conciertos/131610-doom-no-yelbek-the-so
 END:VEVENT
 BEGIN:VEVENT
 UID:fa60d74b8af6@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20270403T210000
 DTEND;TZID=Europe/Madrid:20270403T230000
 SUMMARY:Alejandro Astola
@@ -1826,7 +1875,7 @@ URL:https://conciertos.club/cordoba/conciertos/119420-alejandro-astola
 END:VEVENT
 BEGIN:VEVENT
 UID:200c9a002334@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20270403T210000
 DTEND;TZID=Europe/Madrid:20270403T230000
 SUMMARY:Jarfaiter
@@ -1838,7 +1887,7 @@ URL:https://conciertos.club/cordoba/conciertos/131773-jarfaiter
 END:VEVENT
 BEGIN:VEVENT
 UID:6b4e54bd4c77@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20270409T193000
 DTEND;TZID=Europe/Madrid:20270409T213000
 SUMMARY:Santero y Los Muchachos
@@ -1851,7 +1900,7 @@ URL:https://conciertos.club/cordoba/conciertos/131537-santero-y-los-muchach
 END:VEVENT
 BEGIN:VEVENT
 UID:71fedffae34a@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20270409T210000
 DTEND;TZID=Europe/Madrid:20270409T230000
 SUMMARY:Melodic Hard Rock Tribute Fest
@@ -1864,7 +1913,7 @@ URL:https://conciertos.club/cordoba/conciertos/131643-melodic-hard-rock-tri
 END:VEVENT
 BEGIN:VEVENT
 UID:764581004285@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20270410T213000
 DTEND;TZID=Europe/Madrid:20270410T233000
 SUMMARY:Tributo a Miguel Bosé
@@ -1876,7 +1925,7 @@ URL:https://conciertos.club/cordoba/conciertos/127725-tributo-a-miguel-bose
 END:VEVENT
 BEGIN:VEVENT
 UID:5ecb1891fcfb@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20270415T190000
 DTEND;TZID=Europe/Madrid:20270415T210000
 SUMMARY:TROPIKOSUR + FLYING CUMBIAS
@@ -1889,7 +1938,7 @@ URL:https://conciertos.club/cordoba/conciertos/131609-tropikosur-flying-cum
 END:VEVENT
 BEGIN:VEVENT
 UID:0bc903c4e92f@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20270417T213000
 DTEND;TZID=Europe/Madrid:20270417T233000
 SUMMARY:Tributo a Miguel Bosé
@@ -1901,7 +1950,7 @@ URL:https://conciertos.club/cordoba/conciertos/131642-tributo-a-miguel-bose
 END:VEVENT
 BEGIN:VEVENT
 UID:45412e38a53b@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20270422T200000
 DTEND;TZID=Europe/Madrid:20270422T220000
 SUMMARY:LA EDAD DE LAS MARAVILLAS. ORQUESTA DE CÓRDOBA. ABONO 9
@@ -1915,7 +1964,7 @@ URL:https://teatrocordoba.es/espectaculo/la-edad-de-las-maravillas-orquesta
 END:VEVENT
 BEGIN:VEVENT
 UID:0134d7e9112d@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20270424T200000
 DTEND;TZID=Europe/Madrid:20270424T220000
 SUMMARY:GONGORIANA
@@ -1931,7 +1980,7 @@ URL:https://teatrocordoba.es/espectaculo/gongoriana/
 END:VEVENT
 BEGIN:VEVENT
 UID:f0cec6d9323a@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20270424T200000
 DTEND;TZID=Europe/Madrid:20270424T220000
 SUMMARY:MAESTROS DEL ROCK XL
@@ -1943,7 +1992,7 @@ URL:https://conciertos.club/cordoba/conciertos/131641-maestros-del-rock-xl
 END:VEVENT
 BEGIN:VEVENT
 UID:3c83bfe2d211@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20270425T120000
 DTEND;TZID=Europe/Madrid:20270425T140000
 SUMMARY:A LA GLORIA CON GLORIA FUERTES
@@ -1959,7 +2008,7 @@ URL:https://teatrocordoba.es/espectaculo/a-la-gloria-con-gloria-fuertes/
 END:VEVENT
 BEGIN:VEVENT
 UID:772939259ec5@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20270429T213000
 DTEND;TZID=Europe/Madrid:20270429T233000
 SUMMARY:Luis Fercán
@@ -1971,7 +2020,7 @@ URL:https://conciertos.club/cordoba/conciertos/131653-luis-fercan
 END:VEVENT
 BEGIN:VEVENT
 UID:4cbeeb877955@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20270502T120000
 DTEND;TZID=Europe/Madrid:20270502T140000
 SUMMARY:LA MÚSICA TAMBIÉN SE CUENTA
@@ -1987,7 +2036,7 @@ URL:https://teatrocordoba.es/espectaculo/la-musica-tambien-se-cuenta/
 END:VEVENT
 BEGIN:VEVENT
 UID:b2f9bed531d1@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20270506T190000
 DTEND;TZID=Europe/Madrid:20270506T210000
 SUMMARY:PARFAVAR + WAYNE
@@ -1999,7 +2048,7 @@ URL:https://conciertos.club/cordoba/conciertos/131608-parfavar-wayne
 END:VEVENT
 BEGIN:VEVENT
 UID:6d4719f275f0@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20270508T213000
 DTEND;TZID=Europe/Madrid:20270508T233000
 SUMMARY:#RaízLatina Mescalina
@@ -2011,7 +2060,7 @@ URL:https://conciertos.club/cordoba/conciertos/124252-raizlatina-mescalina
 END:VEVENT
 BEGIN:VEVENT
 UID:49782ef638cd@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20270513T200000
 DTEND;TZID=Europe/Madrid:20270513T220000
 SUMMARY:GEOMETRÍA SALVAJE. ORQUESTA DE CÓRDOBA. ABONO 10
@@ -2025,7 +2074,7 @@ URL:https://teatrocordoba.es/espectaculo/geometria-salvaje-orquesta-de-cord
 END:VEVENT
 BEGIN:VEVENT
 UID:be0b29171ce7@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20270514T200000
 DTEND;TZID=Europe/Madrid:20270514T220000
 SUMMARY:PEDRO RUIZ - TO PA NÁ
@@ -2041,7 +2090,7 @@ URL:https://teatrocordoba.es/espectaculo/pedro-ruiz-to-pa-na/
 END:VEVENT
 BEGIN:VEVENT
 UID:0672fe4410cb@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20270515T200000
 DTEND;TZID=Europe/Madrid:20270515T220000
 SUMMARY:LARGO VIAJE HACIA LA NOCHE
@@ -2057,7 +2106,7 @@ URL:https://teatrocordoba.es/espectaculo/largo-viaje-hacia-la-noche/
 END:VEVENT
 BEGIN:VEVENT
 UID:cebf14006f10@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20270516T120000
 DTEND;TZID=Europe/Madrid:20270516T140000
 SUMMARY:MISTERIO EN LA ORQUESTA
@@ -2073,7 +2122,7 @@ URL:https://teatrocordoba.es/espectaculo/misterio-en-la-orquesta/
 END:VEVENT
 BEGIN:VEVENT
 UID:887265c6faf5@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20270520T200000
 DTEND;TZID=Europe/Madrid:20270520T220000
 SUMMARY:LA CUBANA - LA CUISINE DE MA COUSINE
@@ -2090,7 +2139,7 @@ URL:https://teatrocordoba.es/espectaculo/la-cubana-la-cuisine-de-ma-cousine
 END:VEVENT
 BEGIN:VEVENT
 UID:aede8f26612c@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20270603T200000
 DTEND;TZID=Europe/Madrid:20270603T220000
 SUMMARY:CONTRASTE DE RESISTENCIA. ORQUESTA DE CÓRDOBA. ABONO 11
@@ -2104,7 +2153,7 @@ URL:https://teatrocordoba.es/espectaculo/contraste-de-resistencia-orquesta-
 END:VEVENT
 BEGIN:VEVENT
 UID:8a2bc56c6c76@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20270604T210000
 DTEND;TZID=Europe/Madrid:20270604T230000
 SUMMARY:SFDK
@@ -2116,7 +2165,7 @@ URL:https://conciertos.club/cordoba/conciertos/129241-sfdk
 END:VEVENT
 BEGIN:VEVENT
 UID:1cf3f6a837e0@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20270611T220000
 DTEND;TZID=Europe/Madrid:20270612T000000
 SUMMARY:FILM SYMPHONY ORCHESTRA
@@ -2132,7 +2181,7 @@ URL:https://teatrocordoba.es/espectaculo/film-symphony-orchestra/
 END:VEVENT
 BEGIN:VEVENT
 UID:42da6c7eff41@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20270612T210000
 DTEND;TZID=Europe/Madrid:20270612T230000
 SUMMARY:Siloé
@@ -2144,7 +2193,7 @@ URL:https://conciertos.club/cordoba/conciertos/128246-siloe
 END:VEVENT
 BEGIN:VEVENT
 UID:eea4fc35d5b6@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20270617T200000
 DTEND;TZID=Europe/Madrid:20270617T220000
 SUMMARY:MÚSICA PARA RENACER. ORQUESTA DE CÓRDOBA. ABONO 12
@@ -2158,7 +2207,7 @@ URL:https://teatrocordoba.es/espectaculo/musica-para-renacer-orquesta-de-co
 END:VEVENT
 BEGIN:VEVENT
 UID:daf975d327eb@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20270617T220000
 DTEND;TZID=Europe/Madrid:20270618T000000
 SUMMARY:AGUILERA Y MENI
@@ -2174,7 +2223,7 @@ URL:https://teatrocordoba.es/espectaculo/aguilera-y-meni/
 END:VEVENT
 BEGIN:VEVENT
 UID:a133bceb2e6d@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20270618T220000
 DTEND;TZID=Europe/Madrid:20270619T000000
 SUMMARY:Córdoba Live Lucho RK
@@ -2186,7 +2235,7 @@ URL:https://conciertos.club/cordoba/conciertos/133188-cordoba-live-lucho-rk
 END:VEVENT
 BEGIN:VEVENT
 UID:69c954ba85f7@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20270619T210000
 DTEND;TZID=Europe/Madrid:20270619T230000
 SUMMARY:Córdoba Live Pecos
@@ -2198,7 +2247,7 @@ URL:https://conciertos.club/cordoba/conciertos/131003-cordoba-live-pecos
 END:VEVENT
 BEGIN:VEVENT
 UID:508f9cdc738b@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20270626T190000
 DTEND;TZID=Europe/Madrid:20270626T210000
 SUMMARY:MEDINA AZAHARA. EL MUSICAL
@@ -2214,7 +2263,7 @@ URL:https://teatrocordoba.es/espectaculo/medina-azahara-el-musical/
 END:VEVENT
 BEGIN:VEVENT
 UID:67bc93e1fb37@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20270626T220000
 DTEND;TZID=Europe/Madrid:20270627T000000
 SUMMARY:Luis Fonsi
@@ -2226,7 +2275,7 @@ URL:https://conciertos.club/cordoba/conciertos/131056-luis-fonsi
 END:VEVENT
 BEGIN:VEVENT
 UID:00ba90233427@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20270710T210000
 DTEND;TZID=Europe/Madrid:20270710T230000
 SUMMARY:Córdoba Live Melendi
@@ -2238,7 +2287,7 @@ URL:https://conciertos.club/cordoba/conciertos/130157-cordoba-live-melendi
 END:VEVENT
 BEGIN:VEVENT
 UID:c8165a8a1ed3@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20270715T220000
 DTEND;TZID=Europe/Madrid:20270716T000000
 SUMMARY:Córdoba Live Alejandro Sanz
@@ -2251,7 +2300,7 @@ URL:https://conciertos.club/cordoba/conciertos/131088-cordoba-live-alejandr
 END:VEVENT
 BEGIN:VEVENT
 UID:724387608b1a@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20271009T210000
 DTEND;TZID=Europe/Madrid:20271009T230000
 SUMMARY:El Barrio
@@ -2263,7 +2312,7 @@ URL:https://conciertos.club/cordoba/conciertos/120238-el-barrio
 END:VEVENT
 BEGIN:VEVENT
 UID:7624f57b5787@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20271030T210000
 DTEND;TZID=Europe/Madrid:20271030T230000
 SUMMARY:Tierra Santa
@@ -2275,7 +2324,7 @@ URL:https://conciertos.club/cordoba/conciertos/131640-tierra-santa
 END:VEVENT
 BEGIN:VEVENT
 UID:2951e9cef265@agenda-cordoba
-DTSTAMP:20261217T114446Z
+DTSTAMP:20261217T142849Z
 DTSTART;TZID=Europe/Madrid:20271126T210000
 DTEND;TZID=Europe/Madrid:20271126T230000
 SUMMARY:Walls
