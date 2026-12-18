@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-17T15:33",
+ "generado": "2026-12-18T12:15",
  "eventos": [
   {
    "titulo": "Manolete, su legado",
@@ -176,19 +176,6 @@
    "id": "73ea1c870965"
   },
   {
-   "titulo": "XXXIV Muestra de Corales Cordobesas",
-   "inicio": "2026-12-01",
-   "entidad": "Ayuntamiento – Delegación de Cultura y Patrimonio Histórico",
-   "fuente": "ayuntamiento",
-   "url": "https://cultura.cordoba.es/agenda-cultural/xxxiv-muestra-de-corales-cordobesas",
-   "fin": "2026-12-17",
-   "categoria": "Música",
-   "imagen": "https://cultura.cordoba.es/agenda-cultural/xxxiv-muestra-de-corales-cordobesas/@@images/image/preview",
-   "es_periodo": true,
-   "infantil": false,
-   "id": "f9bc5327a8a8"
-  },
-  {
    "titulo": "Cultura en red diciembre 2026",
    "inicio": "2026-12-05",
    "entidad": "Ayuntamiento – Delegación de Cultura y Patrimonio Histórico",
@@ -268,20 +255,6 @@
    "id": "c14fbf294ed7"
   },
   {
-   "titulo": "\"En tierra extraña\", de Juan Carlos Rubio",
-   "inicio": "2026-12-17",
-   "entidad": "ESAD, Escuela Superior de Arte Dramático de Córdoba",
-   "fuente": "junta",
-   "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/en-tierra-extrana-de-juan-carlos-rubio",
-   "lugar": "ESAD, Escuela Superior de Arte Dramático de Córdoba",
-   "categoria": "Teatro y danza",
-   "imagen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/sites/default/files/styles/large/public/external_images/En%2520tierra%2520CL%2520C%25C3%25B3rdobarrss.jpg.webp?itok=liKMeEgB",
-   "descripcion": "#clublecturatextosdramaticos en colaboración con la Escuela Superior de Arte Dramático (ESAD) de Córdoba, coordinado por la especialista en literatura dramática Chelo Ansino. En esta sesión se comenta la obra En tierra extraña, de Juan Carlos Rubio.",
-   "es_periodo": false,
-   "infantil": false,
-   "id": "c6685336e5f3"
-  },
-  {
    "titulo": "Exposición \"El Universo que aún podemos salvar\"",
    "inicio": "2026-12-17",
    "entidad": "Universidad de Córdoba",
@@ -310,7 +283,7 @@
   },
   {
    "titulo": "UCOCultura: Exposición de la colección de fotografías ganadoras del PBIFCPC",
-   "inicio": "2026-12-17",
+   "inicio": "2026-12-18",
    "entidad": "Universidad de Córdoba",
    "fuente": "uco_agenda",
    "url": "https://www.uco.es/servicios/actualidad/agenda/eventodetalle/19650/-",
@@ -320,75 +293,16 @@
    "categoria": "Exposiciones",
    "es_periodo": true,
    "infantil": false,
-   "id": "e3bc4e37f61d"
-  },
-  {
-   "titulo": "Jornadas sobre Carlos Villarías",
-   "inicio": "2026-12-17T18:00",
-   "entidad": "Filmoteca de Andalucía (sede Córdoba)",
-   "fuente": "junta",
-   "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/jornadas-sobre-carlos-villarias-0",
-   "lugar": "Sede de la Filmoteca de Andalucía en Córdoba",
-   "direccion": "Calle Medina y Corella, 5",
-   "categoria": "Cine",
-   "etiquetas": [
-    "Gratis"
-   ],
-   "imagen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/sites/default/files/styles/large/public/2026-09/Carlos%20Villar%C3%ADas%20-%2007.jpg.webp?itok=GSm9Vbkk",
-   "descripcion": "17 DICIEMBRE JUEVES18:00 h. Carlos Villarías: un cordobés en Hollywood / DRACULA. Tod Browning. EEUU. 1931. 74 min. ByN. v.o.s..e.Charla coloquio sobre Carlos Villarías. Conferencia por Javier Garcia PadillaPosteriormente se proyectará la película 'Drácula' de Tod Browning.",
-   "es_periodo": false,
-   "gratis": true,
-   "infantil": false,
-   "id": "40b46a0eaad8"
-  },
-  {
-   "titulo": "Promesa de esperanza. Orquesta de Córdoba. Abono 4",
-   "inicio": "2026-12-17T20:00",
-   "entidad": "Gran Teatro de Córdoba",
-   "fuente": "imae",
-   "url": "https://teatrocordoba.es/espectaculo/promesa-de-esperanza-orquesta-de-cordoba-abono-4-2/",
-   "lugar": "Gran Teatro",
-   "direccion": "Av. del Gran Capitán, 3",
-   "categoria": "Música",
-   "etiquetas": [
-    "Navidad",
-    "Orquesta"
-   ],
-   "imagen": "https://teatrocordoba.es/wp-content/uploads/2026/07/concierto17dic.jpeg",
-   "descripcion": "Temporada 2026/2027. 'PROMESA DE ESPERANZA. ORQUESTA DE CÓRDOBA. ABONO 4'",
-   "es_periodo": false,
-   "infantil": false,
-   "id": "115b3013e3a3"
-  },
-  {
-   "titulo": "El matrimonio de María Braun",
-   "inicio": "2026-12-17T20:30",
-   "entidad": "Filmoteca de Andalucía (sede Córdoba)",
-   "fuente": "junta",
-   "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/el-matrimonio-de-maria-braun-rainer-werner-fassbinder-alemania-del-oeste-1979-119-min-color",
-   "lugar": "Sede de la Filmoteca de Andalucía en Córdoba",
-   "direccion": "Calle Medina y Corella, 5",
-   "categoria": "Cine",
-   "etiquetas": [
-    "Precio 0,90€"
-   ],
-   "imagen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/sites/default/files/styles/large/public/2026-11/images-original_0.webp?itok=hs-rNTek",
-   "descripcion": "Rainer Werner Fassbinder. Alemania del Oeste. 1979. 119 min. Color. v.o.s.e.",
-   "es_periodo": false,
-   "gratis": false,
-   "infantil": false,
-   "id": "794d7dda3971"
+   "id": "347436ee1ff3"
   },
   {
    "titulo": "Centro de Documentación Europea de Córdoba: \"Democracia viva: Ciudadanía activa ante los retos del futuro\"",
    "inicio": "2026-12-18T09:00",
-   "entidad": "Universidad de Córdoba – UCOCultura",
-   "fuente": "uco",
-   "url": "https://eventos.uco.es/event_detail/164650/detail/centro-de-documentacion-europea-de-cordoba-democracia-viva-ciudadania-activa-ante-los-retos-del-fut.html",
+   "entidad": "Universidad de Córdoba",
+   "fuente": "uco_agenda",
+   "url": "https://www.uco.es/servicios/actualidad/agenda/eventodetalle/19887/-",
    "lugar": "Córdoba",
    "categoria": "Otros",
-   "imagen": "https://eventos.uco.es/_files/_event/_164650/_header_img/_249941.jpe",
-   "descripcion": "Más información en https://www.diariocordoba.com/sociedad/2026/12/04/democracia-viva-fortalecerla-137128521.html(https://www.diariocordoba.com/sociedad/2026/12/04/democracia-viva-fortalecerla-137128521.html) La democracia no se defiende solo en las urnas. Se construye cada día…",
    "es_periodo": false,
    "infantil": false,
    "id": "98b5db436cef"
@@ -1092,6 +1006,25 @@
    "id": "d69f32d18441"
   },
   {
+   "titulo": "La ceremonia",
+   "inicio": "2027-01-12T18:00",
+   "entidad": "Filmoteca de Andalucía (sede Córdoba)",
+   "fuente": "junta",
+   "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/la-ceremonia-claude-chabrol-francia-1995-126-min-color-vose",
+   "lugar": "Sede de la Filmoteca de Andalucía en Córdoba",
+   "direccion": "Calle Medina y Corella, 5",
+   "categoria": "Cine",
+   "etiquetas": [
+    "Precio 0,90€"
+   ],
+   "imagen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/sites/default/files/styles/large/public/2026-12/images-original.webp?itok=O7RN-OBc",
+   "descripcion": "Claude Chabrol. Francia. 1995. 126 min. Color. v.o.s.e.",
+   "es_periodo": false,
+   "gratis": false,
+   "infantil": false,
+   "id": "6940183b5224"
+  },
+  {
    "titulo": "Conferencia \"Vida y muerte de las mujeres en la Hispania romana”",
    "inicio": "2027-01-12T19:00",
    "entidad": "Universidad de Córdoba – UCOCultura",
@@ -1107,6 +1040,25 @@
    "id": "d792816e9f72"
   },
   {
+   "titulo": "Anguita",
+   "inicio": "2027-01-13T19:00",
+   "entidad": "Filmoteca de Andalucía (sede Córdoba)",
+   "fuente": "junta",
+   "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/anguita-el-hombre-de-los-tres-siglos-hugo-cabezas-espana-2026-86-min-color-voe",
+   "lugar": "Sede de la Filmoteca de Andalucía en Córdoba",
+   "direccion": "Calle Medina y Corella, 5",
+   "categoria": "Cine",
+   "etiquetas": [
+    "Precio 0,90€"
+   ],
+   "imagen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/sites/default/files/styles/large/public/2026-12/anguita.png.webp?itok=sCKEGko-",
+   "descripcion": "EL HOMBRE DE LOS TRES SIGLOS. Hugo Cabezas. España. 2026. 86 min. Color. v.o.e.",
+   "es_periodo": false,
+   "gratis": false,
+   "infantil": false,
+   "id": "14ea8cb0f1ba"
+  },
+  {
    "titulo": "Encuentros Cienciaficcionados - Her, de Spike Jonze",
    "inicio": "2027-01-13T19:00",
    "entidad": "Universidad de Córdoba",
@@ -1118,6 +1070,25 @@
    "es_periodo": false,
    "infantil": false,
    "id": "5f7428665173"
+  },
+  {
+   "titulo": "Lito VS lit: Solo puede quedar uno",
+   "inicio": "2027-01-14T18:00",
+   "entidad": "Filmoteca de Andalucía (sede Córdoba)",
+   "fuente": "junta",
+   "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/lito-vs-lit-solo-puede-quedar-uno-jose-arjona-espana-2026-voe",
+   "lugar": "Sede de la Filmoteca de Andalucía en Córdoba",
+   "direccion": "Calle Medina y Corella, 5",
+   "categoria": "Cine",
+   "etiquetas": [
+    "Gratis"
+   ],
+   "imagen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/sites/default/files/styles/large/public/2026-12/lito.jpg.webp?itok=M_JcUwhj",
+   "descripcion": "José Arjona. España. 2026. v.o.e.",
+   "es_periodo": false,
+   "gratis": true,
+   "infantil": false,
+   "id": "e9f69b238b77"
   },
   {
    "titulo": "Nuevo Berlín",
@@ -1154,6 +1125,44 @@
    "es_periodo": false,
    "infantil": false,
    "id": "5560ed2f2f88"
+  },
+  {
+   "titulo": "Juha",
+   "inicio": "2027-01-14T20:00",
+   "entidad": "Filmoteca de Andalucía (sede Córdoba)",
+   "fuente": "junta",
+   "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/juha-aki-kaurismaki-finlandia-1999-78-min-byn-muda",
+   "lugar": "Sede de la Filmoteca de Andalucía en Córdoba",
+   "direccion": "Calle Medina y Corella, 5",
+   "categoria": "Cine",
+   "etiquetas": [
+    "Precio 0,90€"
+   ],
+   "imagen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/sites/default/files/styles/large/public/2026-12/JUHA%20Foto%2034.jpg.webp?itok=l62Bow95",
+   "descripcion": "Aki Kaurismäki. Finlandia. 1999. 78 min. ByN. Muda",
+   "es_periodo": false,
+   "gratis": false,
+   "infantil": false,
+   "id": "dce5c3b5b4db"
+  },
+  {
+   "titulo": "Góngora, brillante oscuridad",
+   "inicio": "2027-01-15T18:00",
+   "entidad": "Filmoteca de Andalucía (sede Córdoba)",
+   "fuente": "junta",
+   "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/gongora-brillante-oscuridad-miguel-angel-entrenas-espana-2012-50-min-color-voe",
+   "lugar": "Sede de la Filmoteca de Andalucía en Córdoba",
+   "direccion": "Calle Medina y Corella, 5",
+   "categoria": "Cine",
+   "etiquetas": [
+    "Gratis"
+   ],
+   "imagen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/sites/default/files/styles/large/public/2026-12/e8d7f690-8991-4072-bada-e7da4624527c_source-aspect-ratio_1600w_0.jpg.webp?itok=2Kt05ELS",
+   "descripcion": "Miguel Ángel Entrenas. España. 2012. 50 min. Color. v.o.e.",
+   "es_periodo": false,
+   "gratis": true,
+   "infantil": false,
+   "id": "80a2d5256cfc"
   },
   {
    "titulo": "Mejor no decirlo",
@@ -1193,6 +1202,78 @@
    "id": "5adc389e1e08"
   },
   {
+   "titulo": "Kakeru",
+   "inicio": "2027-01-15T20:30",
+   "entidad": "Filmoteca de Andalucía (sede Córdoba)",
+   "fuente": "junta",
+   "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/kakeru-hirokazu-koreeda-japon-2026-126-min-color-vose-0",
+   "lugar": "Sede de la Filmoteca de Andalucía en Córdoba",
+   "direccion": "Calle Medina y Corella, 5",
+   "categoria": "Cine",
+   "etiquetas": [
+    "Precio 0,90€"
+   ],
+   "imagen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/sites/default/files/styles/large/public/2026-12/500_333_0.jpeg.webp?itok=Kqt3rZHy",
+   "descripcion": "Hirokazu Koreeda. Japón. 2026. 126 min. Color. v.o.s.e.",
+   "es_periodo": false,
+   "gratis": false,
+   "infantil": false,
+   "id": "db125fb98b4b"
+  },
+  {
+   "titulo": "Rutas Literarias \"Córdoba capital del medievo\" (enero - octubre 2027)",
+   "inicio": "2027-01-16",
+   "entidad": "Universidad de Córdoba – UCOCultura",
+   "fuente": "uco",
+   "url": "https://eventos.uco.es/event_detail/164684/detail/rutas-literarias-cordoba-capital-del-medievo-enero-octubre-2027.html",
+   "fin": "2027-04-10",
+   "lugar": "Córdoba",
+   "categoria": "Visitas y patrimonio",
+   "imagen": "https://eventos.uco.es/_files/_event/_164684/_header_img/_249991.jpe",
+   "descripcion": "RUTAS LITERARIAS 2027 – UNIVERSIDAD DE CÓRDOBA Sábado, 16 de enero de 2027 Mar Rodríguez Vacas “El Olivo de los Claudio” Sábado, 30 de enero de 2027 Francisco Jurado Sábado, 6 de febrero de 2027 Matilde Cabello “La princesa Wallada” Sábado, 13 de febrero de 2027 José María…",
+   "es_periodo": true,
+   "infantil": false,
+   "id": "08c2bdaa6a9c"
+  },
+  {
+   "titulo": "El misterio de lucy lost",
+   "inicio": "2027-01-16T18:00",
+   "entidad": "Filmoteca de Andalucía (sede Córdoba)",
+   "fuente": "junta",
+   "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/el-misterio-de-lucy-lost-olivier-clert-francia-2026-85-min-color-version-doblada",
+   "lugar": "Sede de la Filmoteca de Andalucía en Córdoba",
+   "direccion": "Calle Medina y Corella, 5",
+   "categoria": "Cine",
+   "etiquetas": [
+    "Precio 0,90€"
+   ],
+   "imagen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/sites/default/files/styles/large/public/2026-12/images%20%281%29.jpg.webp?itok=ufZ-M-4_",
+   "descripcion": "Olivier Clert. Francia. 2026. 85 min. Color. Versión doblada",
+   "es_periodo": false,
+   "gratis": false,
+   "infantil": false,
+   "id": "ba1709db9df0"
+  },
+  {
+   "titulo": "Sacamantecas",
+   "inicio": "2027-01-16T20:30",
+   "entidad": "Filmoteca de Andalucía (sede Córdoba)",
+   "fuente": "junta",
+   "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/sacamantecas-david-p-sanudo-espana-2026-109-min-color-voe-1",
+   "lugar": "Sede de la Filmoteca de Andalucía en Córdoba",
+   "direccion": "Calle Medina y Corella, 5",
+   "categoria": "Cine",
+   "etiquetas": [
+    "Precio 0,90€"
+   ],
+   "imagen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/sites/default/files/styles/large/public/2026-12/captura_de_pantalla_2026-10-15_155257_061abe7b_1.jpg.webp?itok=e9MVqzSR",
+   "descripcion": "David P. Sañudo. España. 2026. 109 min. Color. v.o.e.",
+   "es_periodo": false,
+   "gratis": false,
+   "infantil": false,
+   "id": "138b8713dc25"
+  },
+  {
    "titulo": "Imaginando el Quijote",
    "inicio": "2027-01-17T12:00",
    "entidad": "Teatro Góngora (y Sala Polifemo)",
@@ -1212,23 +1293,43 @@
    "id": "d85a0a5f4af5"
   },
   {
-   "titulo": "La Bella y la Bestia",
+   "titulo": "La Bella y La Bestia, Tributo Musical en Córdoba",
    "inicio": "2027-01-17T12:00",
    "entidad": "Teatro Avanti",
-   "fuente": "conciertos_club",
-   "url": "https://conciertos.club/cordoba/conciertos/127752-la-bella-y-la-bestia",
+   "fuente": "junta",
+   "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/la-bella-y-la-bestia-tributo-musical-en-cordoba",
    "lugar": "Teatro Avanti",
-   "direccion": "C/ María Auxiliadora, 17",
+   "direccion": "Calle María Auxiliadora",
    "categoria": "Teatro y danza",
    "etiquetas": [
     "Musicales/Teatro musical",
     "Desde 15€"
    ],
-   "imagen": "https://doc.conciertos.club/doc/c/2027/labellayla_20270117.jpg",
+   "imagen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/sites/default/files/styles/large/public/2026-12/bella.jpg.webp?itok=I64gUrh4",
+   "descripcion": "La Bella y La Bestia, Tributo Musical que se celebra en el Teatro Avanti de Córdoba.",
    "es_periodo": false,
    "gratis": false,
    "infantil": false,
-   "id": "c56c3c1810be"
+   "id": "98380a943f05"
+  },
+  {
+   "titulo": "VI Premios Carmen. Cortometrajes nominados. Documentales y animación. 77 min.",
+   "inicio": "2027-01-19T18:00",
+   "entidad": "Filmoteca de Andalucía (sede Córdoba)",
+   "fuente": "junta",
+   "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/vi-premios-carmen-cortometrajes-nominados-documentales-y-animacion-77-min",
+   "lugar": "Sede de la Filmoteca de Andalucía en Córdoba",
+   "direccion": "Calle Medina y Corella, 5",
+   "categoria": "Cine",
+   "etiquetas": [
+    "Precio 0,90€"
+   ],
+   "imagen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/sites/default/files/styles/large/public/2026-12/PremiosCarmen2026.webp?itok=P4SmF71Q",
+   "descripcion": "VI Premios Carmen. Nominados. Sevilla acogerá la entrega de los VI Premios Carmen del Cine Andaluz, organizados por la Academia de Cine de Andalucía. Será el 30 de enero de 2027 y con anterioridad la presencia de los Premios Carmen se extenderá a lo largo del mes de enero de…",
+   "es_periodo": false,
+   "gratis": false,
+   "infantil": false,
+   "id": "0e28b1b3bd65"
   },
   {
    "titulo": "Conferencia “La danza en época romana. Textos, imágenes, pervivencias”",
@@ -1244,6 +1345,139 @@
    "es_periodo": false,
    "infantil": false,
    "id": "2ce5c54ae370"
+  },
+  {
+   "titulo": "La voz quebrada",
+   "inicio": "2027-01-19T20:00",
+   "entidad": "Filmoteca de Andalucía (sede Córdoba)",
+   "fuente": "junta",
+   "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/la-voz-quebrada-hugo-cabezas-espana-2026-86-min-color-voe",
+   "lugar": "Sede de la Filmoteca de Andalucía en Córdoba",
+   "direccion": "Calle Medina y Corella, 5",
+   "categoria": "Cine",
+   "etiquetas": [
+    "Precio 0,90€"
+   ],
+   "imagen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/sites/default/files/styles/large/public/2026-12/AAAABVY5qgf8geWZflT3JX4ls1zw7noE36jX-XGepzRjzhu9xevyYZILuNJkN-2p3EEhFKrYB8FIXg_Gkaht0qWX1VTuvKauIAiynyuv.jpg.webp?itok=RfaGnSTZ",
+   "descripcion": "Hugo Cabezas. España. 2026. 86 min. Color. v.o.e.",
+   "es_periodo": false,
+   "gratis": false,
+   "infantil": false,
+   "id": "86e67565c07a"
+  },
+  {
+   "titulo": "Acuérdate de mí",
+   "inicio": "2027-01-20T18:00",
+   "entidad": "Filmoteca de Andalucía (sede Córdoba)",
+   "fuente": "junta",
+   "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/acuerdate-de-mi-remedios-malvarez-espana-2026-76-min-color-voe",
+   "lugar": "Sede de la Filmoteca de Andalucía en Córdoba",
+   "direccion": "Calle Medina y Corella, 5",
+   "categoria": "Cine",
+   "etiquetas": [
+    "Precio 0,90€"
+   ],
+   "imagen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/sites/default/files/styles/large/public/2026-12/Acuerdate-de-mi-Adelfa-soto-nina-de-la-puebla.webp?itok=PlZxrmCB",
+   "descripcion": "Remedios Malvárez. España. 2026. 76 min. Color. v.o.e.",
+   "es_periodo": false,
+   "gratis": false,
+   "infantil": false,
+   "id": "ec01b1f22278"
+  },
+  {
+   "titulo": "El pezón de elena",
+   "inicio": "2027-01-20T20:00",
+   "entidad": "Filmoteca de Andalucía (sede Córdoba)",
+   "fuente": "junta",
+   "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/el-pezon-de-elena-esteban-magaz-espana-2026-80-min-color-voe-1",
+   "lugar": "Sede de la Filmoteca de Andalucía en Córdoba",
+   "direccion": "Calle Medina y Corella, 5",
+   "categoria": "Cine",
+   "etiquetas": [
+    "Precio 0,90€"
+   ],
+   "imagen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/sites/default/files/styles/large/public/2026-12/ghna7e0997q0gvn48ios_1794917326640_1.webp?itok=7U10q464",
+   "descripcion": "Esteban Magaz. España. 2026. 80 min. Color. v.o.e.",
+   "es_periodo": false,
+   "gratis": false,
+   "infantil": false,
+   "id": "689d447773be"
+  },
+  {
+   "titulo": "VI Premios Carmen. Cortometrajes nominados. Ficción y animación. 60 min.",
+   "inicio": "2027-01-21T18:00",
+   "entidad": "Filmoteca de Andalucía (sede Córdoba)",
+   "fuente": "junta",
+   "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/vi-premios-carmen-cortometrajes-nominados-ficcion-y-animacion-60-min",
+   "lugar": "Sede de la Filmoteca de Andalucía en Córdoba",
+   "direccion": "Calle Medina y Corella, 5",
+   "categoria": "Cine",
+   "etiquetas": [
+    "Precio 0,90€"
+   ],
+   "imagen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/sites/default/files/styles/large/public/2026-12/PremiosCarmen2026.webp?itok=P4SmF71Q",
+   "descripcion": "VI Premios Carmen. Nominados. Sevilla acogerá la entrega de los VI Premios Carmen del Cine Andaluz, organizados por la Academia de Cine de Andalucía. Será el 30 de enero de 2027 y con anterioridad la presencia de los Premios Carmen se extenderá a lo largo del mes de enero de…",
+   "es_periodo": false,
+   "gratis": false,
+   "infantil": false,
+   "id": "bbdbeda955ee"
+  },
+  {
+   "titulo": "En busca del fuego",
+   "inicio": "2027-01-21T20:00",
+   "entidad": "Filmoteca de Andalucía (sede Córdoba)",
+   "fuente": "junta",
+   "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/en-busca-del-fuego-jean-jacques-annaud-canada-1981-105-min-color-muda",
+   "lugar": "Sede de la Filmoteca de Andalucía en Córdoba",
+   "direccion": "Calle Medina y Corella, 5",
+   "categoria": "Cine",
+   "etiquetas": [
+    "Precio 0,90€"
+   ],
+   "imagen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/sites/default/files/styles/large/public/2026-12/en-busca-del-fuego_7ddde0d5_251114181945_1280x983.webp?itok=XE8JZ8pb",
+   "descripcion": "Jean-Jacques Annaud. Canadá. 1981. 105 min. Color. Muda",
+   "es_periodo": false,
+   "gratis": false,
+   "infantil": false,
+   "id": "3b7fc75f83ec"
+  },
+  {
+   "titulo": "Iván & Hadoum",
+   "inicio": "2027-01-22T18:00",
+   "entidad": "Filmoteca de Andalucía (sede Córdoba)",
+   "fuente": "junta",
+   "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/ivan-hadoum-ian-de-la-rosa-espana-2026-101-min-color-voe-2",
+   "lugar": "Sede de la Filmoteca de Andalucía en Córdoba",
+   "direccion": "Calle Medina y Corella, 5",
+   "categoria": "Cine",
+   "etiquetas": [
+    "Precio 0,90€"
+   ],
+   "imagen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/sites/default/files/styles/large/public/2026-12/935810da-bec7-4039-95ab-433a64188c8f_facebook-aspect-ratio_default_0_1.jpg.webp?itok=bLjaqv4V",
+   "descripcion": "Ian de la Rosa. España. 2026. 101 min. Color. v.o.e.",
+   "es_periodo": false,
+   "gratis": false,
+   "infantil": false,
+   "id": "ea9c38b9b12d"
+  },
+  {
+   "titulo": "Moscas",
+   "inicio": "2027-01-22T20:30",
+   "entidad": "Filmoteca de Andalucía (sede Córdoba)",
+   "fuente": "junta",
+   "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/moscas-fernando-eimbcke-mexico-2026-102-min-color-voe",
+   "lugar": "Sede de la Filmoteca de Andalucía en Córdoba",
+   "direccion": "Calle Medina y Corella, 5",
+   "categoria": "Cine",
+   "etiquetas": [
+    "Precio 0,90€"
+   ],
+   "imagen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/sites/default/files/styles/large/public/2026-12/maxresdefault.jpg.webp?itok=yFnu2_GQ",
+   "descripcion": "Fernando Eimbcke. México. 2026. 102 min. Color. v.o.e.",
+   "es_periodo": false,
+   "gratis": false,
+   "infantil": false,
+   "id": "9a21f058135f"
   },
   {
    "titulo": "Benito Kamelas",
@@ -1282,6 +1516,25 @@
    "gratis": false,
    "infantil": false,
    "id": "8e7184e4f5b7"
+  },
+  {
+   "titulo": "Richard la cigüeña y la joya perdida",
+   "inicio": "2027-01-23T18:00",
+   "entidad": "Filmoteca de Andalucía (sede Córdoba)",
+   "fuente": "junta",
+   "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/richard-la-ciguena-y-la-joya-perdida-benjamin-quabeck-mette-rank-tange-alemania-2023-84-min",
+   "lugar": "Sede de la Filmoteca de Andalucía en Córdoba",
+   "direccion": "Calle Medina y Corella, 5",
+   "categoria": "Cine",
+   "etiquetas": [
+    "Precio 0,90€"
+   ],
+   "imagen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/sites/default/files/styles/large/public/2026-12/p06.jpg.webp?itok=4fEcTg49",
+   "descripcion": "Benjamin Quabeck, Mette Rank Tange. Alemania. 2023. 84 min. Color. Versión doblada",
+   "es_periodo": false,
+   "gratis": false,
+   "infantil": false,
+   "id": "3e6d0de70240"
   },
   {
    "titulo": "Cora Yako",
@@ -1423,6 +1676,21 @@
    "gratis": false,
    "infantil": false,
    "id": "8d55ead6a5b7"
+  },
+  {
+   "titulo": "Música de películas: John Williams & Hans Zimmer",
+   "inicio": "2027-01-30",
+   "entidad": "Palacio de Congresos de Córdoba",
+   "fuente": "junta",
+   "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/musica-de-peliculas-john-williams-hans-zimmer",
+   "lugar": "Palacio de Congresos de Córdoba",
+   "direccion": "Calle Torrijos, 10",
+   "categoria": "Cine",
+   "imagen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/sites/default/files/styles/large/public/2026-12/musica_peliculas.jpg.webp?itok=ScEkdrX0",
+   "descripcion": "Concierto sinfónico «La mejor música de películas: Williams & Zimmer», interpretado por la Cine Philharmonic Orchestra.",
+   "es_periodo": false,
+   "infantil": false,
+   "id": "ed8dbee3ede3"
   },
   {
    "titulo": "Conferencia “Arqueología y divulgación: en busca de un imaginario común”",
@@ -1927,6 +2195,21 @@
    "id": "f13853a8df08"
   },
   {
+   "titulo": "Credo - Cantores de Híspalis en Córdoba",
+   "inicio": "2027-02-20",
+   "entidad": "Plaza de Toros de los Califas",
+   "fuente": "junta",
+   "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/credo-cantores-de-hispalis-en-cordoba",
+   "lugar": "Plaza de Toros de los Califas",
+   "direccion": "Av. Gran Vía Parque, s/n",
+   "categoria": "Otros",
+   "imagen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/sites/default/files/styles/large/public/2026-12/credo.jpg.webp?itok=NaZ8IH9c",
+   "descripcion": "El espectáculo está interpretado por los inconfundibles Cantores de Híspalis, referentes de la música cofrade contemporánea y pioneros en llevar las raíces andaluzas a los grandes escenarios. Su repertorio, profundamente vinculado a la religiosidad popular, se enriquece en esta…",
+   "es_periodo": false,
+   "infantil": false,
+   "id": "f101585fd090"
+  },
+  {
    "titulo": "II Certamen ya suena a Semana Santa",
    "inicio": "2027-02-20T19:00",
    "entidad": "Gran Teatro de Córdoba",
@@ -2427,6 +2710,21 @@
    "id": "5692d11e29dd"
   },
   {
+   "titulo": "Tributo a Radio Futura, Último de la Fila y Héroes del Silencio en Córdoba",
+   "inicio": "2027-03-19",
+   "entidad": "Sala M100",
+   "fuente": "junta",
+   "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/tributo-radio-futura-ultimo-de-la-fila-y-heroes-del-silencio-en-cordoba",
+   "lugar": "Sala M100",
+   "direccion": "Avd. Chinales, 18",
+   "categoria": "Otros",
+   "imagen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/sites/default/files/styles/large/public/2026-12/Tributo%20en%20C%C3%B3rdoba.jpg.webp?itok=4nRQqhRT",
+   "descripcion": "Concierto homenaje a tres grupos de los 80 en español: Radio Futura, El Último de la Fila y Héroes del Silencio. Lo interpreta la banda tributo Mescalina.Fecha y hora: 19 de marzo de 2027 a las 21:00. Las puertas abren a las 20:00.Lugar: Sala M100, en la Avenida de Chinales, 18…",
+   "es_periodo": false,
+   "infantil": false,
+   "id": "5b294d51ca96"
+  },
+  {
    "titulo": "#80sEnEspañol Mescalina",
    "inicio": "2027-03-19T21:00",
    "entidad": "Sala M100",
@@ -2652,7 +2950,7 @@
    "id": "0134d7e9112d"
   },
   {
-   "titulo": "Maestros del Rock XL",
+   "titulo": "Maestros del rock XL",
    "inicio": "2027-04-24T20:00",
    "entidad": "Sala M100",
    "fuente": "conciertos_club",
@@ -2743,6 +3041,21 @@
    "gratis": false,
    "infantil": false,
    "id": "b2f9bed531d1"
+  },
+  {
+   "titulo": "Tributo a Los Rodríguez, Jarabe de Palo y Maná en Córdoba",
+   "inicio": "2027-05-08",
+   "entidad": "Sala M100",
+   "fuente": "junta",
+   "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/tributo-los-rodriguez-jarabe-de-palo-y-mana-en-cordoba",
+   "lugar": "Sala M100",
+   "direccion": "Avd. Chinales, 18",
+   "categoria": "Otros",
+   "imagen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/sites/default/files/styles/large/public/2026-12/mana.jpg.webp?itok=WG3Srxa_",
+   "descripcion": "Un marcado homenaje al refrescante sonido latino del rock de mediados de los 90 y primeros 00s en la música en castellano. En tres pases, Mescalina interpretará los temas más exitosos de LOS RODRIGUEZ, JARABE DE PALO y MANÁ.",
+   "es_periodo": false,
+   "infantil": false,
+   "id": "6f000da281e6"
   },
   {
    "titulo": "#RaízLatina Mescalina",
@@ -2878,6 +3191,21 @@
    "id": "aede8f26612c"
   },
   {
+   "titulo": "SFDK en Córdoba",
+   "inicio": "2027-06-04",
+   "entidad": "Plaza de Toros de los Califas",
+   "fuente": "junta",
+   "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/sfdk-en-cordoba",
+   "lugar": "Plaza de Toros de los Califas",
+   "direccion": "Av. Gran Vía Parque, s/n",
+   "categoria": "Otros",
+   "imagen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/sites/default/files/styles/large/public/2026-12/SFDK%20en%20C%C3%B3rdoba.jpg.webp?itok=v_1tg3AV",
+   "descripcion": "Concierto de SFDK (Gira 2027) en Córdoba, previsto para el viernes 4 de junio de 2027.• Artistas: SFDK (Zatu y Acción Sánchez), dúo sevillano de rap y hip-hop.• Fecha y hora: 4 de junio de 2027, a las 22:00 h (apertura de puertas a las 20:00 h).• Recinto: Plaza de Toros Los…",
+   "es_periodo": false,
+   "infantil": false,
+   "id": "3d2df8bd27ce"
+  },
+  {
    "titulo": "SFDK",
    "inicio": "2027-06-04T21:00",
    "entidad": "Plaza de Toros de Los Califas",
@@ -2983,6 +3311,21 @@
    "id": "a133bceb2e6d"
   },
   {
+   "titulo": "Concierto de los Pecos en Córdoba",
+   "inicio": "2027-06-19",
+   "entidad": "Recinto Ferial \"El Arenal\" de Córdoba",
+   "fuente": "junta",
+   "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/concierto-de-los-pecos-en-cordoba",
+   "lugar": "Recinto Ferial \"El Arenal\" de Córdoba",
+   "direccion": "Portada feria de Córdoba",
+   "categoria": "Música",
+   "imagen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/sites/default/files/styles/large/public/2026-12/pecos.jpg.webp?itok=L_9oIqyZ",
+   "descripcion": "Conciertos Pecos en Córdoba«Concierto para una despedida», la gira con la que el dúo español Pecos (Pedro y Javier Herrero) anuncia su adiós definitivo de los grandes escenarios tras su gira de reencuentro19/06/2027 · A las 22:00h.",
+   "es_periodo": false,
+   "infantil": false,
+   "id": "5d758e278333"
+  },
+  {
    "titulo": "Córdoba Live Pecos",
    "inicio": "2027-06-19T21:00",
    "entidad": "Plaza de Toros de Los Califas",
@@ -3025,23 +3368,24 @@
    "id": "508f9cdc738b"
   },
   {
-   "titulo": "Luis Fonsi",
+   "titulo": "Luis Fonsi - Mar Infinito World Tour en Córdoba",
    "inicio": "2027-06-26T22:00",
-   "entidad": "Plaza de Toros de Los Califas",
-   "fuente": "conciertos_club",
-   "url": "https://conciertos.club/cordoba/conciertos/131056-luis-fonsi",
-   "lugar": "Plaza de Toros de Córdoba",
-   "direccion": "Gran Vía Parque",
-   "categoria": "Música",
+   "entidad": "Plaza de Toros de los Califas",
+   "fuente": "junta",
+   "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/luis-fonsi-mar-infinito-world-tour-en-cordoba",
+   "lugar": "Plaza de Toros de los Califas",
+   "direccion": "Av. Gran Vía Parque, s/n",
+   "categoria": "Otros",
    "etiquetas": [
     "Urbana/Reggaeton/Trap",
     "Desde 49,50€"
    ],
-   "imagen": "https://conciertos.club/doc/a/2020/a_luisfonsi.jpg",
+   "imagen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/sites/default/files/styles/large/public/2026-12/LUIS_FONSI.JPG.webp?itok=vyYUb0gs",
+   "descripcion": "Luis Fonsi actuará en Córdoba el sábado 26 de junio de 2027 en la Plaza de Toros Los Califas dentro de su gira Mar Infinito World Tour",
    "es_periodo": false,
    "gratis": false,
    "infantil": false,
-   "id": "67bc93e1fb37"
+   "id": "51c6030fdb2e"
   },
   {
    "titulo": "Córdoba Live Melendi",
@@ -3061,6 +3405,21 @@
    "id": "00ba90233427"
   },
   {
+   "titulo": "Alejandro Sanz en Córdoba",
+   "inicio": "2027-07-15",
+   "entidad": "Recinto Ferial \"El Arenal\" de Córdoba",
+   "fuente": "junta",
+   "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/alejandro-sanz-en-cordoba",
+   "lugar": "Recinto Ferial \"El Arenal\" de Córdoba",
+   "direccion": "Portada feria de Córdoba",
+   "categoria": "Otros",
+   "imagen": "cultura//aaiicc/agendaculturaldeandalucia/media/27160/edit",
+   "descripcion": "Conciertos Alejandro SanzAlejandro Sanz - ¿Y Ahora Qué +? en Córdoba15/07/2027 · A las 22:30h",
+   "es_periodo": false,
+   "infantil": false,
+   "id": "fb8c1386a98d"
+  },
+  {
    "titulo": "Córdoba Live Alejandro Sanz",
    "inicio": "2027-07-15T22:00",
    "entidad": "Plaza de Toros de Los Califas",
@@ -3078,6 +3437,51 @@
    "gratis": false,
    "infantil": false,
    "id": "c8165a8a1ed3"
+  },
+  {
+   "titulo": "Cordobita Fest 2027 en Córdoba",
+   "inicio": "2027-09-11T18:30",
+   "entidad": "Plaza de Toros de los Califas",
+   "fuente": "junta",
+   "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/cordobita-fest-2027-en-cordoba",
+   "lugar": "Plaza de Toros de los Califas",
+   "direccion": "Av. Gran Vía Parque, s/n",
+   "categoria": "Otros",
+   "imagen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/sites/default/files/styles/large/public/2026-12/Artistas.jpg.webp?itok=AhTD6B0v",
+   "descripcion": "Cordobita Fest 2027, una jornada de música en directo en Córdoba programada para el sábado 11 de septiembre de 2027 en la Plaza de Toros Los CalifasArtistasVetusta Morla · Elefantes · Sarria",
+   "es_periodo": false,
+   "infantil": false,
+   "id": "38a148b66f47"
+  },
+  {
+   "titulo": "Alejandro Astola en Córdoba",
+   "inicio": "2027-09-18",
+   "entidad": "Plaza de Toros de los Califas",
+   "fuente": "junta",
+   "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/alejandro-astola-en-cordoba",
+   "lugar": "Plaza de Toros de los Califas",
+   "direccion": "Av. Gran Vía Parque, s/n",
+   "categoria": "Otros",
+   "imagen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/sites/default/files/styles/large/public/2026-12/Alejandro%20Astola%20en%20C%C3%B3rdoba.jpg.webp?itok=KGWskc8y",
+   "descripcion": "Alejandro Astola — Mi guitarra y yo 2.0 (Los Califas Fest 2027)Sábado, 18 de septiembre de 2027, a las 22:00 h (apertura de puertas habitualmente a las 20:00 h)Formato en solitario centrado en la guitarra, la voz y composiciones personales del artista sevillano (conocido por su…",
+   "es_periodo": false,
+   "infantil": false,
+   "id": "c0fc3f043d41"
+  },
+  {
+   "titulo": "Vanesa Martín - Tour 2027 en Córdoba",
+   "inicio": "2027-09-24T21:30",
+   "entidad": "Plaza de Toros de los Califas",
+   "fuente": "junta",
+   "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/vanesa-martin-tour-2027-en-cordoba",
+   "lugar": "Plaza de Toros de los Califas",
+   "direccion": "Av. Gran Vía Parque, s/n",
+   "categoria": "Otros",
+   "imagen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/sites/default/files/styles/large/public/2026-12/Vanesa%20Mart%C3%ADn%20-%20Tour%202027%20en%20C%C3%B3rdoba.png.webp?itok=QytZWOTh",
+   "descripcion": "Concierto de Vanesa Martín en Córdoba (Tour 2027), que se celebrará el viernes 24 de septiembre de 2027 en la Plaza de Toros Los Califas.",
+   "es_periodo": false,
+   "infantil": false,
+   "id": "c39ea001469a"
   },
   {
    "titulo": "El Barrio",

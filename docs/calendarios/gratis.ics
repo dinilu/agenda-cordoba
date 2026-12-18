@@ -25,26 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:40b46a0eaad8@agenda-cordoba
-DTSTAMP:20261217T143630Z
-DTSTART;TZID=Europe/Madrid:20261217T180000
-DTEND;TZID=Europe/Madrid:20261217T200000
-SUMMARY:Jornadas sobre Carlos Villarías
-LOCATION:Sede de la Filmoteca de Andalucía en Córdoba\, Calle Medina y Co
- rella\, 5\, Córdoba
-DESCRIPTION:17 DICIEMBRE JUEVES18:00 h. Carlos Villarías: un cordobés en 
- Hollywood / DRACULA. Tod Browning. EEUU. 1931. 74 min. ByN. v.o.s..e.Charl
- a coloquio sobre Carlos Villarías. Conferencia por Javier Garcia PadillaP
- osteriormente se proyectará la película 'Drácula' de Tod Browning.\n\nF
- ilmoteca de Andalucía (sede Córdoba)\n\nhttps://www.juntadeandalucia.es/
- aaiicc/agendaculturaldeandalucia/evento/jornadas-sobre-carlos-villarias-0
-CATEGORIES:Cine
-URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
- /jornadas-sobre-carlos-villarias-0
-END:VEVENT
-BEGIN:VEVENT
 UID:827f8e9c1545@agenda-cordoba
-DTSTAMP:20261217T143630Z
+DTSTAMP:20261218T112701Z
 DTSTART;TZID=Europe/Madrid:20261218T173000
 DTEND;TZID=Europe/Madrid:20261218T193000
 SUMMARY:Jornadas sobre Carlos Villarías
@@ -62,7 +44,7 @@ URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
 END:VEVENT
 BEGIN:VEVENT
 UID:75806ca1e78d@agenda-cordoba
-DTSTAMP:20261217T143630Z
+DTSTAMP:20261218T112701Z
 DTSTART;TZID=Europe/Madrid:20261219T110000
 DTEND;TZID=Europe/Madrid:20261219T130000
 SUMMARY:19 Diciembre: visita artística al patio de los Romero de Torres en
@@ -81,7 +63,7 @@ URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
 END:VEVENT
 BEGIN:VEVENT
 UID:c488de663063@agenda-cordoba
-DTSTAMP:20261217T143630Z
+DTSTAMP:20261218T112701Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261228
 SUMMARY:Navidea 2026 · Enclave Arqueológico de Ategua · 'Ategua\, lo que
@@ -102,7 +84,7 @@ URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
 END:VEVENT
 BEGIN:VEVENT
 UID:10dd96147d50@agenda-cordoba
-DTSTAMP:20261217T143630Z
+DTSTAMP:20261218T112701Z
 DTSTART;TZID=Europe/Madrid:20261220T123000
 DTEND;TZID=Europe/Madrid:20261220T143000
 SUMMARY:Concierto de Navidad (Orquesta Plectro de Córdoba)
@@ -121,7 +103,7 @@ URL:https://eventos.uco.es/event_detail/164539/detail/concierto-de-navidad-
 END:VEVENT
 BEGIN:VEVENT
 UID:d00ad74dc5b8@agenda-cordoba
-DTSTAMP:20261217T143630Z
+DTSTAMP:20261218T112701Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:La revista Impulso Autor en Córdoba
@@ -139,7 +121,7 @@ URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
 END:VEVENT
 BEGIN:VEVENT
 UID:32d49632de32@agenda-cordoba
-DTSTAMP:20261217T143630Z
+DTSTAMP:20261218T112701Z
 DTSTART;TZID=Europe/Madrid:20261223T120000
 DTEND;TZID=Europe/Madrid:20261223T140000
 SUMMARY:Cuentacuentos “La Navidad en el mundo”. Cuentacuentos cuentapie
@@ -158,7 +140,7 @@ URL:https://www.juntadeandalucia.es/sites/default/files/inline-files/2026/1
 END:VEVENT
 BEGIN:VEVENT
 UID:eb5528332a87@agenda-cordoba
-DTSTAMP:20261217T143630Z
+DTSTAMP:20261218T112701Z
 DTSTART;TZID=Europe/Madrid:20261228T113000
 DTEND;TZID=Europe/Madrid:20261228T133000
 SUMMARY:Taller navideño “Ya vienen los Reyes Magos”. Isabel Umbría-Im
@@ -176,8 +158,41 @@ URL:https://www.juntadeandalucia.es/sites/default/files/inline-files/2026/1
  1/C%C3%B3rdoba.pdf
 END:VEVENT
 BEGIN:VEVENT
+UID:e9f69b238b77@agenda-cordoba
+DTSTAMP:20261218T112701Z
+DTSTART;TZID=Europe/Madrid:20270114T180000
+DTEND;TZID=Europe/Madrid:20270114T200000
+SUMMARY:Lito VS lit: Solo puede quedar uno
+LOCATION:Sede de la Filmoteca de Andalucía en Córdoba\, Calle Medina y Co
+ rella\, 5\, Córdoba
+DESCRIPTION:José Arjona. España. 2026. v.o.e.\n\nFilmoteca de Andalucía 
+ (sede Córdoba)\n\nhttps://www.juntadeandalucia.es/aaiicc/agendaculturalde
+ andalucia/evento/lito-vs-lit-solo-puede-quedar-uno-jose-arjona-espana-2026
+ -voe
+CATEGORIES:Cine
+URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
+ /lito-vs-lit-solo-puede-quedar-uno-jose-arjona-espana-2026-voe
+END:VEVENT
+BEGIN:VEVENT
+UID:80a2d5256cfc@agenda-cordoba
+DTSTAMP:20261218T112701Z
+DTSTART;TZID=Europe/Madrid:20270115T180000
+DTEND;TZID=Europe/Madrid:20270115T200000
+SUMMARY:Góngora\, brillante oscuridad
+LOCATION:Sede de la Filmoteca de Andalucía en Córdoba\, Calle Medina y Co
+ rella\, 5\, Córdoba
+DESCRIPTION:Miguel Ángel Entrenas. España. 2012. 50 min. Color. v.o.e.\n\
+ nFilmoteca de Andalucía (sede Córdoba)\n\nhttps://www.juntadeandalucia.e
+ s/aaiicc/agendaculturaldeandalucia/evento/gongora-brillante-oscuridad-migu
+ el-angel-entrenas-espana-2012-50-min-color-voe
+CATEGORIES:Cine
+URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
+ /gongora-brillante-oscuridad-miguel-angel-entrenas-espana-2012-50-min-colo
+ r-voe
+END:VEVENT
+BEGIN:VEVENT
 UID:a0cd5a157946@agenda-cordoba
-DTSTAMP:20261217T143630Z
+DTSTAMP:20261218T112701Z
 DTSTART;TZID=Europe/Madrid:20270127T190000
 DTEND;TZID=Europe/Madrid:20270127T210000
 SUMMARY:Córdoba. Encuentro con Rafael Herrera en torno al libro 'Maestra v
