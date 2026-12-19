@@ -25,79 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:827f8e9c1545@agenda-cordoba
-DTSTAMP:20261218T112701Z
-DTSTART;TZID=Europe/Madrid:20261218T173000
-DTEND;TZID=Europe/Madrid:20261218T193000
-SUMMARY:Jornadas sobre Carlos Villarías
-LOCATION:Sede de la Filmoteca de Andalucía en Córdoba\, Calle Medina y Co
- rella\, 5\, Córdoba
-DESCRIPTION:18 DICIEMBRE VIERNES17:30 h. Carlos Villarías: un cordobés en
-  Hollywood / DRACULA. George Melford. EEUU. 1931. 104 min. ByN. v.o.e.Char
- la coloquio sobre Carlos Villarías. Conferencia por Leslie González Pala
- ciosPosteriormente se proyectará la película 'Drácula'\, de George…\n
- \nFilmoteca de Andalucía (sede Córdoba)\n\nhttps://www.juntadeandalucia.
- es/aaiicc/agendaculturaldeandalucia/evento/jornadas-sobre-carlos-villarias
-CATEGORIES:Cine
-URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
- /jornadas-sobre-carlos-villarias
-END:VEVENT
-BEGIN:VEVENT
-UID:181705a6d9bf@agenda-cordoba
-DTSTAMP:20261218T112701Z
-DTSTART;TZID=Europe/Madrid:20261218T180000
-DTEND;TZID=Europe/Madrid:20261218T200000
-SUMMARY:Cinefórum "Algo para recordar" (Aula de Cine de la UCO)
-LOCATION:Facultad de Filosofía y Letras (Aula Magna de la Facultad)\, Plaz
- a Cardenal Salazar\, Córdoba
-DESCRIPTION:La Facultad de Filosofía y Letras despedirá el año con una s
- esión especial de cine navideño el viernes 18 de diciembre\, a las 18:00
-  horas\, en el Aula Magna. La película será "Algo para recordar" \, diri
- gida por Nora Ephron. Actividad presentada por Victoria Aranda Arribas y
- …\n\nUniversidad de Córdoba – UCOCultura\n\nhttps://eventos.uco.es/ev
- ent_detail/164544/detail/cineforum-algo-para-recordar-aula-de-cine-de-la-u
- co.html
-CATEGORIES:Cine
-URL:https://eventos.uco.es/event_detail/164544/detail/cineforum-algo-para-r
- ecordar-aula-de-cine-de-la-uco.html
-END:VEVENT
-BEGIN:VEVENT
-UID:75195e4c9005@agenda-cordoba
-DTSTAMP:20261218T112701Z
-DTSTART;TZID=Europe/Madrid:20261218T180700
-DTEND;TZID=Europe/Madrid:20261218T200700
-SUMMARY:Una Navidad de Cine en el Distrito Periurbano Este
-LOCATION:Distrito Periurbano Este\, Córdoba
-DESCRIPTION:🎬 Esta Navidad\, el Distrito Periurbano Este de Córdoba pro
- pone cuatro tardes de cine en familia. Del 18 al 23 de diciembre de 2026 \
- , cada película se proyectará en una sede distinta y todas las sesiones 
- comenzarán a las 17:00 h . Programa de proyecciones Fecha Película Lugar
- …\n\nCentros cívicos y distritos (Participa Córdoba)\n\nhttps://partic
- ipa.cordoba.es/actividad/una-navidad-de-cine-en-el-distrito-periurbano-est
- e/
-CATEGORIES:Cine
-URL:https://participa.cordoba.es/actividad/una-navidad-de-cine-en-el-distri
- to-periurbano-este/
-END:VEVENT
-BEGIN:VEVENT
-UID:a7303bda1976@agenda-cordoba
-DTSTAMP:20261218T112701Z
-DTSTART;TZID=Europe/Madrid:20261218T203000
-DTEND;TZID=Europe/Madrid:20261218T223000
-SUMMARY:La conspiración del cuervo
-LOCATION:Sede de la Filmoteca de Andalucía en Córdoba\, Calle Medina y Co
- rella\, 5\, Córdoba
-DESCRIPTION:Kasia Adamik. Polonia. 2025. 101 min. Color. v.o.s.e.\n\nFilmot
- eca de Andalucía (sede Córdoba)\n\nhttps://www.juntadeandalucia.es/aaiic
- c/agendaculturaldeandalucia/evento/la-conspiracion-del-cuervo-kasia-adamik
- -polonia-2025-101-min-color-vose-0
-CATEGORIES:Cine
-URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
- /la-conspiracion-del-cuervo-kasia-adamik-polonia-2025-101-min-color-vose-0
-END:VEVENT
-BEGIN:VEVENT
 UID:5bcc013e610d@agenda-cordoba
-DTSTAMP:20261218T112701Z
+DTSTAMP:20261219T104651Z
 DTSTART;TZID=Europe/Madrid:20261219T180000
 DTEND;TZID=Europe/Madrid:20261219T200000
 SUMMARY:Hanna y las Navidades olvidadas
@@ -113,7 +42,7 @@ URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
 END:VEVENT
 BEGIN:VEVENT
 UID:8c530c8c047c@agenda-cordoba
-DTSTAMP:20261218T112701Z
+DTSTAMP:20261219T104651Z
 DTSTART;TZID=Europe/Madrid:20261219T203000
 DTEND;TZID=Europe/Madrid:20261219T223000
 SUMMARY:El último vikingo
@@ -129,7 +58,7 @@ URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
 END:VEVENT
 BEGIN:VEVENT
 UID:2566489d762a@agenda-cordoba
-DTSTAMP:20261218T112701Z
+DTSTAMP:20261219T104651Z
 DTSTART;TZID=Europe/Madrid:20261220T180000
 DTEND;TZID=Europe/Madrid:20261220T200000
 SUMMARY:Lapönia
@@ -146,7 +75,7 @@ URL:https://www.cinecercano.com/laponia-20-de-diciembre/
 END:VEVENT
 BEGIN:VEVENT
 UID:6b8d26522ad5@agenda-cordoba
-DTSTAMP:20261218T112701Z
+DTSTAMP:20261219T104651Z
 DTSTART;TZID=Europe/Madrid:20261221T180000
 DTEND;TZID=Europe/Madrid:20261221T200000
 SUMMARY:Cine Fórum: La Navidad en el Cine
@@ -163,7 +92,7 @@ URL:https://participa.cordoba.es/actividad/cine-forum-la-navidad-en-el-cine
 END:VEVENT
 BEGIN:VEVENT
 UID:36ff6accf592@agenda-cordoba
-DTSTAMP:20261218T112701Z
+DTSTAMP:20261219T104651Z
 DTSTART;TZID=Europe/Madrid:20270102T183000
 DTEND;TZID=Europe/Madrid:20270102T203000
 SUMMARY:Descubriendo a maki Popping
@@ -180,7 +109,7 @@ URL:https://teatrocordoba.es/espectaculo/descubriendo-a-maki-popping/var/ri
 END:VEVENT
 BEGIN:VEVENT
 UID:6940183b5224@agenda-cordoba
-DTSTAMP:20261218T112701Z
+DTSTAMP:20261219T104651Z
 DTSTART;TZID=Europe/Madrid:20270112T180000
 DTEND;TZID=Europe/Madrid:20270112T200000
 SUMMARY:La ceremonia
@@ -196,7 +125,7 @@ URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
 END:VEVENT
 BEGIN:VEVENT
 UID:14ea8cb0f1ba@agenda-cordoba
-DTSTAMP:20261218T112701Z
+DTSTAMP:20261219T104651Z
 DTSTART;TZID=Europe/Madrid:20270113T190000
 DTEND;TZID=Europe/Madrid:20270113T210000
 SUMMARY:Anguita
@@ -213,7 +142,7 @@ URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
 END:VEVENT
 BEGIN:VEVENT
 UID:e9f69b238b77@agenda-cordoba
-DTSTAMP:20261218T112701Z
+DTSTAMP:20261219T104651Z
 DTSTART;TZID=Europe/Madrid:20270114T180000
 DTEND;TZID=Europe/Madrid:20270114T200000
 SUMMARY:Lito VS lit: Solo puede quedar uno
@@ -229,7 +158,7 @@ URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
 END:VEVENT
 BEGIN:VEVENT
 UID:dce5c3b5b4db@agenda-cordoba
-DTSTAMP:20261218T112701Z
+DTSTAMP:20261219T104651Z
 DTSTART;TZID=Europe/Madrid:20270114T200000
 DTEND;TZID=Europe/Madrid:20270114T220000
 SUMMARY:Juha
@@ -245,7 +174,7 @@ URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
 END:VEVENT
 BEGIN:VEVENT
 UID:80a2d5256cfc@agenda-cordoba
-DTSTAMP:20261218T112701Z
+DTSTAMP:20261219T104651Z
 DTSTART;TZID=Europe/Madrid:20270115T180000
 DTEND;TZID=Europe/Madrid:20270115T200000
 SUMMARY:Góngora\, brillante oscuridad
@@ -262,7 +191,7 @@ URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
 END:VEVENT
 BEGIN:VEVENT
 UID:db125fb98b4b@agenda-cordoba
-DTSTAMP:20261218T112701Z
+DTSTAMP:20261219T104651Z
 DTSTART;TZID=Europe/Madrid:20270115T203000
 DTEND;TZID=Europe/Madrid:20270115T223000
 SUMMARY:Kakeru
@@ -278,7 +207,7 @@ URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
 END:VEVENT
 BEGIN:VEVENT
 UID:ba1709db9df0@agenda-cordoba
-DTSTAMP:20261218T112701Z
+DTSTAMP:20261219T104651Z
 DTSTART;TZID=Europe/Madrid:20270116T180000
 DTEND;TZID=Europe/Madrid:20270116T200000
 SUMMARY:El misterio de lucy lost
@@ -295,7 +224,7 @@ URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
 END:VEVENT
 BEGIN:VEVENT
 UID:138b8713dc25@agenda-cordoba
-DTSTAMP:20261218T112701Z
+DTSTAMP:20261219T104651Z
 DTSTART;TZID=Europe/Madrid:20270116T203000
 DTEND;TZID=Europe/Madrid:20270116T223000
 SUMMARY:Sacamantecas
@@ -311,7 +240,7 @@ URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
 END:VEVENT
 BEGIN:VEVENT
 UID:0e28b1b3bd65@agenda-cordoba
-DTSTAMP:20261218T112701Z
+DTSTAMP:20261219T104651Z
 DTSTART;TZID=Europe/Madrid:20270119T180000
 DTEND;TZID=Europe/Madrid:20270119T200000
 SUMMARY:VI Premios Carmen. Cortometrajes nominados. Documentales y animaci
@@ -331,7 +260,7 @@ URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
 END:VEVENT
 BEGIN:VEVENT
 UID:86e67565c07a@agenda-cordoba
-DTSTAMP:20261218T112701Z
+DTSTAMP:20261219T104651Z
 DTSTART;TZID=Europe/Madrid:20270119T200000
 DTEND;TZID=Europe/Madrid:20270119T220000
 SUMMARY:La voz quebrada
@@ -347,7 +276,7 @@ URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
 END:VEVENT
 BEGIN:VEVENT
 UID:ec01b1f22278@agenda-cordoba
-DTSTAMP:20261218T112701Z
+DTSTAMP:20261219T104651Z
 DTSTART;TZID=Europe/Madrid:20270120T180000
 DTEND;TZID=Europe/Madrid:20270120T200000
 SUMMARY:Acuérdate de mí
@@ -363,7 +292,7 @@ URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
 END:VEVENT
 BEGIN:VEVENT
 UID:689d447773be@agenda-cordoba
-DTSTAMP:20261218T112701Z
+DTSTAMP:20261219T104651Z
 DTSTART;TZID=Europe/Madrid:20270120T200000
 DTEND;TZID=Europe/Madrid:20270120T220000
 SUMMARY:El pezón de elena
@@ -379,7 +308,7 @@ URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
 END:VEVENT
 BEGIN:VEVENT
 UID:bbdbeda955ee@agenda-cordoba
-DTSTAMP:20261218T112701Z
+DTSTAMP:20261219T104651Z
 DTSTART;TZID=Europe/Madrid:20270121T180000
 DTEND;TZID=Europe/Madrid:20270121T200000
 SUMMARY:VI Premios Carmen. Cortometrajes nominados. Ficción y animación. 
@@ -399,7 +328,7 @@ URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
 END:VEVENT
 BEGIN:VEVENT
 UID:3b7fc75f83ec@agenda-cordoba
-DTSTAMP:20261218T112701Z
+DTSTAMP:20261219T104651Z
 DTSTART;TZID=Europe/Madrid:20270121T200000
 DTEND;TZID=Europe/Madrid:20270121T220000
 SUMMARY:En busca del fuego
@@ -415,7 +344,7 @@ URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
 END:VEVENT
 BEGIN:VEVENT
 UID:ea9c38b9b12d@agenda-cordoba
-DTSTAMP:20261218T112701Z
+DTSTAMP:20261219T104651Z
 DTSTART;TZID=Europe/Madrid:20270122T180000
 DTEND;TZID=Europe/Madrid:20270122T200000
 SUMMARY:Iván & Hadoum
@@ -431,7 +360,7 @@ URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
 END:VEVENT
 BEGIN:VEVENT
 UID:9a21f058135f@agenda-cordoba
-DTSTAMP:20261218T112701Z
+DTSTAMP:20261219T104651Z
 DTSTART;TZID=Europe/Madrid:20270122T203000
 DTEND;TZID=Europe/Madrid:20270122T223000
 SUMMARY:Moscas
@@ -447,7 +376,7 @@ URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
 END:VEVENT
 BEGIN:VEVENT
 UID:3e6d0de70240@agenda-cordoba
-DTSTAMP:20261218T112701Z
+DTSTAMP:20261219T104651Z
 DTSTART;TZID=Europe/Madrid:20270123T180000
 DTEND;TZID=Europe/Madrid:20270123T200000
 SUMMARY:Richard la cigüeña y la joya perdida
@@ -464,8 +393,122 @@ URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
  emania-2023-84-min
 END:VEVENT
 BEGIN:VEVENT
+UID:3f931485177f@agenda-cordoba
+DTSTAMP:20261219T104651Z
+DTSTART;TZID=Europe/Madrid:20270123T203000
+DTEND;TZID=Europe/Madrid:20270123T223000
+SUMMARY:La luz
+LOCATION:Sede de la Filmoteca de Andalucía en Córdoba\, Calle Medina y Co
+ rella\, 5\, Córdoba
+DESCRIPTION:Fernando Franco. España. 2026. 118 min. Color. v.o.e.\n\nFilmo
+ teca de Andalucía (sede Córdoba)\n\nhttps://www.juntadeandalucia.es/aaii
+ cc/agendaculturaldeandalucia/evento/la-luz-fernando-franco-espana-2026-118
+ -min-color-voe-0
+CATEGORIES:Cine
+URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
+ /la-luz-fernando-franco-espana-2026-118-min-color-voe-0
+END:VEVENT
+BEGIN:VEVENT
+UID:959b67add3a2@agenda-cordoba
+DTSTAMP:20261219T104651Z
+DTSTART;TZID=Europe/Madrid:20270126T180000
+DTEND;TZID=Europe/Madrid:20270126T200000
+SUMMARY:Sombras en el Paraíso
+LOCATION:Sede de la Filmoteca de Andalucía en Córdoba\, Calle Medina y Co
+ rella\, 5\, Córdoba
+DESCRIPTION:Aki Kaurismäki. Finlandia. 1986. 76 min. Color. v.o.s.e.\n\nFi
+ lmoteca de Andalucía (sede Córdoba)\n\nhttps://www.juntadeandalucia.es/a
+ aiicc/agendaculturaldeandalucia/evento/sombras-en-el-paraiso-aki-kaurismak
+ i-finlandia-1986-76-min-color-vose
+CATEGORIES:Cine
+URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
+ /sombras-en-el-paraiso-aki-kaurismaki-finlandia-1986-76-min-color-vose
+END:VEVENT
+BEGIN:VEVENT
+UID:e3d22d66326b@agenda-cordoba
+DTSTAMP:20261219T104651Z
+DTSTART;TZID=Europe/Madrid:20270127T200000
+DTEND;TZID=Europe/Madrid:20270127T220000
+SUMMARY:Fedra
+LOCATION:Sede de la Filmoteca de Andalucía en Córdoba\, Calle Medina y Co
+ rella\, 5\, Córdoba
+DESCRIPTION:Manuel Mur Oti. España. 1956. 100 min. ByN. v.o.e.\n\nFilmotec
+ a de Andalucía (sede Córdoba)\n\nhttps://www.juntadeandalucia.es/aaiicc/
+ agendaculturaldeandalucia/evento/fedra-manuel-mur-oti-espana-1956-100-min-
+ byn-voe
+CATEGORIES:Cine
+URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
+ /fedra-manuel-mur-oti-espana-1956-100-min-byn-voe
+END:VEVENT
+BEGIN:VEVENT
+UID:855d4cdb4935@agenda-cordoba
+DTSTAMP:20261219T104651Z
+DTSTART;TZID=Europe/Madrid:20270128T180000
+DTEND;TZID=Europe/Madrid:20270128T200000
+SUMMARY:Podría ser yo
+LOCATION:Sede de la Filmoteca de Andalucía en Córdoba\, Calle Medina y Co
+ rella\, 5\, Córdoba
+DESCRIPTION:Lydia Díaz. España. 2026. 12 min. SOLO NATALIE. Ramón Ramír
+ ez. España. 2026. 12 min. SE ALQUILA. Margarita Cisneros Alcántara. Espa
+ ña. 2026.\n\nFilmoteca de Andalucía (sede Córdoba)\n\nhttps://www.junta
+ deandalucia.es/aaiicc/agendaculturaldeandalucia/evento/podria-ser-yo-lydia
+ -diaz-espana-2026-12-min-solo-natalie-ramon-ramirez-espana-2026-12-min-se
+CATEGORIES:Cine
+URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
+ /podria-ser-yo-lydia-diaz-espana-2026-12-min-solo-natalie-ramon-ramirez-es
+ pana-2026-12-min-se
+END:VEVENT
+BEGIN:VEVENT
+UID:0a7976a48b93@agenda-cordoba
+DTSTAMP:20261219T104651Z
+DTSTART;TZID=Europe/Madrid:20270128T200000
+DTEND;TZID=Europe/Madrid:20270128T220000
+SUMMARY:Tiro en la cabeza
+LOCATION:Sede de la Filmoteca de Andalucía en Córdoba\, Calle Medina y Co
+ rella\, 5\, Córdoba
+DESCRIPTION:Jaime Rosales. España. 2008. 85 min. Color. Muda\n\nFilmoteca 
+ de Andalucía (sede Córdoba)\n\nhttps://www.juntadeandalucia.es/aaiicc/ag
+ endaculturaldeandalucia/evento/tiro-en-la-cabeza-jaime-rosales-espana-2008
+ -85-min-color-muda
+CATEGORIES:Cine
+URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
+ /tiro-en-la-cabeza-jaime-rosales-espana-2008-85-min-color-muda
+END:VEVENT
+BEGIN:VEVENT
+UID:c607ecd5978d@agenda-cordoba
+DTSTAMP:20261219T104651Z
+DTSTART;TZID=Europe/Madrid:20270129T180000
+DTEND;TZID=Europe/Madrid:20270129T200000
+SUMMARY:Taranta
+LOCATION:Sede de la Filmoteca de Andalucía en Córdoba\, Calle Medina y Co
+ rella\, 5\, Córdoba
+DESCRIPTION:Samuel Nacar. España. 2026. 74 min. Color. v.o.e.\n\nFilmoteca
+  de Andalucía (sede Córdoba)\n\nhttps://www.juntadeandalucia.es/aaiicc/a
+ gendaculturaldeandalucia/evento/taranta-samuel-nacar-espana-2026-74-min-co
+ lor-voe
+CATEGORIES:Cine
+URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
+ /taranta-samuel-nacar-espana-2026-74-min-color-voe
+END:VEVENT
+BEGIN:VEVENT
+UID:c64dd81ccb1d@agenda-cordoba
+DTSTAMP:20261219T104651Z
+DTSTART;TZID=Europe/Madrid:20270129T203000
+DTEND;TZID=Europe/Madrid:20270129T223000
+SUMMARY:Los rivales de amziah king
+LOCATION:Sede de la Filmoteca de Andalucía en Córdoba\, Calle Medina y Co
+ rella\, 5\, Córdoba
+DESCRIPTION:Andrew Patterson. EE.UU. 2025. 130 min. Color. v.o.s.e.\n\nFilm
+ oteca de Andalucía (sede Córdoba)\n\nhttps://www.juntadeandalucia.es/aai
+ icc/agendaculturaldeandalucia/evento/los-rivales-de-amziah-king-andrew-pat
+ terson-eeuu-2025-130-min-color-vose
+CATEGORIES:Cine
+URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
+ /los-rivales-de-amziah-king-andrew-patterson-eeuu-2025-130-min-color-vose
+END:VEVENT
+BEGIN:VEVENT
 UID:ed8dbee3ede3@agenda-cordoba
-DTSTAMP:20261218T112701Z
+DTSTAMP:20261219T104651Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Música de películas: John Williams & Hans Zimmer
@@ -477,5 +520,38 @@ DESCRIPTION:Concierto sinfónico «La mejor música de películas: Williams
 CATEGORIES:Cine
 URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
  /musica-de-peliculas-john-williams-hans-zimmer
+END:VEVENT
+BEGIN:VEVENT
+UID:ba99b79f4a0e@agenda-cordoba
+DTSTAMP:20261219T104651Z
+DTSTART;TZID=Europe/Madrid:20270130T180000
+DTEND;TZID=Europe/Madrid:20270130T200000
+SUMMARY:Zootropolis 2
+LOCATION:Sede de la Filmoteca de Andalucía en Córdoba\, Calle Medina y Co
+ rella\, 5\, Córdoba
+DESCRIPTION:Jared Bush\, Byron Howard. EE.UU. 2025. 107 min. Color. Versió
+ n doblada\n\nFilmoteca de Andalucía (sede Córdoba)\n\nhttps://www.juntad
+ eandalucia.es/aaiicc/agendaculturaldeandalucia/evento/zootropolis-2-jared-
+ bush-byron-howard-eeuu-2025-107-min-color-version-doblada
+CATEGORIES:Cine
+URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
+ /zootropolis-2-jared-bush-byron-howard-eeuu-2025-107-min-color-version-dob
+ lada
+END:VEVENT
+BEGIN:VEVENT
+UID:c484a76f735d@agenda-cordoba
+DTSTAMP:20261219T104651Z
+DTSTART;TZID=Europe/Madrid:20270130T203000
+DTEND;TZID=Europe/Madrid:20270130T223000
+SUMMARY:Rose
+LOCATION:Sede de la Filmoteca de Andalucía en Córdoba\, Calle Medina y Co
+ rella\, 5\, Córdoba
+DESCRIPTION:Markus Schleinzer. Austria. 2026. 93 min. ByN. v.o.s.e.\n\nFilm
+ oteca de Andalucía (sede Córdoba)\n\nhttps://www.juntadeandalucia.es/aai
+ icc/agendaculturaldeandalucia/evento/rose-markus-schleinzer-austria-2026-9
+ 3-min-byn-vose
+CATEGORIES:Cine
+URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
+ /rose-markus-schleinzer-austria-2026-93-min-byn-vose
 END:VEVENT
 END:VCALENDAR

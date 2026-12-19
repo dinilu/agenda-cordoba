@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-18T12:15",
+ "generado": "2026-12-19T11:44",
  "eventos": [
   {
    "titulo": "Manolete, su legado",
@@ -283,7 +283,7 @@
   },
   {
    "titulo": "UCOCultura: Exposición de la colección de fotografías ganadoras del PBIFCPC",
-   "inicio": "2026-12-18",
+   "inicio": "2026-12-19",
    "entidad": "Universidad de Córdoba",
    "fuente": "uco_agenda",
    "url": "https://www.uco.es/servicios/actualidad/agenda/eventodetalle/19650/-",
@@ -293,153 +293,7 @@
    "categoria": "Exposiciones",
    "es_periodo": true,
    "infantil": false,
-   "id": "347436ee1ff3"
-  },
-  {
-   "titulo": "Centro de Documentación Europea de Córdoba: \"Democracia viva: Ciudadanía activa ante los retos del futuro\"",
-   "inicio": "2026-12-18T09:00",
-   "entidad": "Universidad de Córdoba",
-   "fuente": "uco_agenda",
-   "url": "https://www.uco.es/servicios/actualidad/agenda/eventodetalle/19887/-",
-   "lugar": "Córdoba",
-   "categoria": "Otros",
-   "es_periodo": false,
-   "infantil": false,
-   "id": "98b5db436cef"
-  },
-  {
-   "titulo": "Narración Oral de Cuentos con Nacho Terceño",
-   "inicio": "2026-12-18T17:00",
-   "entidad": "Centros cívicos y distritos (Participa Córdoba)",
-   "fuente": "participa",
-   "url": "https://participa.cordoba.es/actividad/narracion-oral-de-cuentos-con-nacho-terceno/",
-   "lugar": "Casa de la Convivencia",
-   "categoria": "Familiar",
-   "imagen": "https://participa.cordoba.es/wp-content/uploads/2026/12/narracion-oral-cuentos-nacho-terceno-el-naranjo-cordoba.webp",
-   "descripcion": "📖 ¡Una tarde llena de imaginación, historias y magia navideña! El narrador oral Nacho Terceño (@nachetecuenta) nos invita a disfrutar de una divertida sesión de cuentacuentos en El Naranjo, una actividad para compartir en familia y acercar a los más pequeños al maravilloso mundo…",
-   "es_periodo": false,
-   "infantil": true,
-   "id": "320ab08550d7"
-  },
-  {
-   "titulo": "Jornadas sobre Carlos Villarías",
-   "inicio": "2026-12-18T17:30",
-   "entidad": "Filmoteca de Andalucía (sede Córdoba)",
-   "fuente": "junta",
-   "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/jornadas-sobre-carlos-villarias",
-   "lugar": "Sede de la Filmoteca de Andalucía en Córdoba",
-   "direccion": "Calle Medina y Corella, 5",
-   "categoria": "Cine",
-   "etiquetas": [
-    "Gratis"
-   ],
-   "imagen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/sites/default/files/styles/large/public/2026-09/Carlos%20Villar%C3%ADas%20-%2007.jpg.webp?itok=GSm9Vbkk",
-   "descripcion": "18 DICIEMBRE VIERNES17:30 h. Carlos Villarías: un cordobés en Hollywood / DRACULA. George Melford. EEUU. 1931. 104 min. ByN. v.o.e.Charla coloquio sobre Carlos Villarías. Conferencia por Leslie González PalaciosPosteriormente se proyectará la película 'Drácula', de George…",
-   "es_periodo": false,
-   "gratis": true,
-   "infantil": false,
-   "id": "827f8e9c1545"
-  },
-  {
-   "titulo": "Cinefórum \"Algo para recordar\" (Aula de Cine de la UCO)",
-   "inicio": "2026-12-18T18:00",
-   "entidad": "Universidad de Córdoba – UCOCultura",
-   "fuente": "uco",
-   "url": "https://eventos.uco.es/event_detail/164544/detail/cineforum-algo-para-recordar-aula-de-cine-de-la-uco.html",
-   "lugar": "Facultad de Filosofía y Letras (Aula Magna de la Facultad)",
-   "direccion": "Plaza Cardenal Salazar",
-   "categoria": "Cine",
-   "imagen": "https://eventos.uco.es/_files/_event/_164544/_header_img/_249712.jpe",
-   "descripcion": "La Facultad de Filosofía y Letras despedirá el año con una sesión especial de cine navideño el viernes 18 de diciembre, a las 18:00 horas, en el Aula Magna. La película será \"Algo para recordar\" , dirigida por Nora Ephron. Actividad presentada por Victoria Aranda Arribas y…",
-   "es_periodo": false,
-   "infantil": false,
-   "id": "181705a6d9bf"
-  },
-  {
-   "titulo": "Una Navidad de Cine en el Distrito Periurbano Este",
-   "inicio": "2026-12-18T18:07",
-   "entidad": "Centros cívicos y distritos (Participa Córdoba)",
-   "fuente": "participa",
-   "url": "https://participa.cordoba.es/actividad/una-navidad-de-cine-en-el-distrito-periurbano-este/",
-   "lugar": "Distrito Periurbano Este",
-   "categoria": "Cine",
-   "imagen": "https://participa.cordoba.es/wp-content/uploads/2026/12/una-navidad-de-cine-distrito-periurbano-este-cordoba-2026.webp",
-   "descripcion": "🎬 Esta Navidad, el Distrito Periurbano Este de Córdoba propone cuatro tardes de cine en familia. Del 18 al 23 de diciembre de 2026 , cada película se proyectará en una sede distinta y todas las sesiones comenzarán a las 17:00 h . Programa de proyecciones Fecha Película Lugar…",
-   "es_periodo": false,
-   "infantil": false,
-   "id": "75195e4c9005"
-  },
-  {
-   "titulo": "Aula de Teatro de la UCO: Representación de tres entremeses de Miguel de Cervantes",
-   "inicio": "2026-12-18T20:00",
-   "entidad": "Universidad de Córdoba – UCOCultura",
-   "fuente": "uco",
-   "url": "https://eventos.uco.es/event_detail/164545/detail/aula-de-teatro-de-la-uco-representacion-de-tres-entremeses-de-miguel-de-cervantes.html",
-   "lugar": "Teatro Cómico Principal",
-   "direccion": "Calle de Ambrosio de Morales",
-   "categoria": "Teatro y danza",
-   "imagen": "https://eventos.uco.es/_files/_event/_164545/_header_img/_249713.jpe",
-   "descripcion": "El Aula de Teatro «Rafael Álvarez El Brujo» de la Universidad de Córdoba representará este viernes 18 de diciembre, en el Teatro Cómico Principal, tres entremeses del escritor Miguel de Cervantes: El juez de los divorcios, La guarda cuidadosa y El retablo de las maravillas. Tres…",
-   "es_periodo": false,
-   "infantil": false,
-   "id": "9831b811f550"
-  },
-  {
-   "titulo": "Trinidad Montero \"La Trini\". Indómita",
-   "inicio": "2026-12-18T20:00",
-   "entidad": "Teatro Góngora (y Sala Polifemo)",
-   "fuente": "imae",
-   "url": "https://teatrocordoba.es/espectaculo/trinidad-montero-la-trini-indomita/",
-   "lugar": "Teatro Góngora",
-   "direccion": "C/ Jesús y María, 10",
-   "categoria": "Música",
-   "etiquetas": [
-    "Música",
-    "Navidad"
-   ],
-   "imagen": "https://teatrocordoba.es/wp-content/uploads/2022/01/cartel-la-trini-vertical-web.jpg",
-   "descripcion": "La voz que no pide permiso. 30 años de carrera. INDÓMITA es un proyecto artístico y escénico que celebra los 30 años de trayectoria de Trinidad Montero, La Trini, desde una mirada femenina, contemporánea y libre, tomando como punto de partida la música tradicional andaluza…",
-   "es_periodo": false,
-   "infantil": false,
-   "id": "174f496cfa41"
-  },
-  {
-   "titulo": "La conspiración del cuervo",
-   "inicio": "2026-12-18T20:30",
-   "entidad": "Filmoteca de Andalucía (sede Córdoba)",
-   "fuente": "junta",
-   "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/la-conspiracion-del-cuervo-kasia-adamik-polonia-2025-101-min-color-vose-0",
-   "lugar": "Sede de la Filmoteca de Andalucía en Córdoba",
-   "direccion": "Calle Medina y Corella, 5",
-   "categoria": "Cine",
-   "etiquetas": [
-    "Precio 0,90€"
-   ],
-   "imagen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/sites/default/files/styles/large/public/2026-11/images%20%281%29.jpg.webp?itok=u15dnv_i",
-   "descripcion": "Kasia Adamik. Polonia. 2025. 101 min. Color. v.o.s.e.",
-   "es_periodo": false,
-   "gratis": false,
-   "infantil": false,
-   "id": "a7303bda1976"
-  },
-  {
-   "titulo": "Gansos Rosas. Tributo a Guns and Roses",
-   "inicio": "2026-12-18T21:30",
-   "entidad": "Ambigú Axerquía",
-   "fuente": "conciertos_club",
-   "url": "https://conciertos.club/cordoba/conciertos/131599-gansos-rosas-tributo-a-guns-and-roses",
-   "lugar": "Ambigú Axerquía",
-   "direccion": "Av. Menéndez Pidal",
-   "categoria": "Música",
-   "etiquetas": [
-    "Versiones/Tributos",
-    "Desde 17,53€"
-   ],
-   "imagen": "https://doc.conciertos.club/doc/c/2026/gansosrosase_20261218.jpg",
-   "es_periodo": false,
-   "gratis": false,
-   "infantil": false,
-   "id": "d625adfaa731"
+   "id": "7fb328ad5c6c"
   },
   {
    "titulo": "19 Diciembre: visita artística al patio de los Romero de Torres en Córdoba",
@@ -641,6 +495,22 @@
    "es_periodo": false,
    "infantil": false,
    "id": "31328802afdf"
+  },
+  {
+   "titulo": "XXII Gala Flamenca de Navidad UCO",
+   "inicio": "2026-12-21",
+   "entidad": "Universidad de Córdoba – UCOCultura",
+   "fuente": "uco",
+   "url": "https://eventos.uco.es/event_detail/164708/detail/xxii-gala-flamenca-de-navidad-uco.html",
+   "fin": "2027-04-21",
+   "lugar": "Gran Teatro de Córdoba",
+   "direccion": "Avenida del Gran Capitán",
+   "categoria": "Flamenco",
+   "imagen": "https://eventos.uco.es/_files/_event/_164708/_header_img/_250026.jpe",
+   "descripcion": "Entrada por invitación",
+   "es_periodo": true,
+   "infantil": false,
+   "id": "eec6fc15b6e1"
   },
   {
    "titulo": "Cine Fórum: La Navidad en el Cine",
@@ -903,7 +773,7 @@
    "etiquetas": [
     "Navidad",
     "Orquesta",
-    "Últimas localidades"
+    "Localidades Agotadas"
    ],
    "imagen": "https://teatrocordoba.es/wp-content/uploads/2026/07/Ano-Nuevo-Natalia-Labourdette-scaled.jpg",
    "descripcion": "Temporada 2026/2027. 'CONCIERTO DE AÑO NUEVO'",
@@ -940,7 +810,7 @@
    "categoria": "Teatro y danza",
    "etiquetas": [
     "Navidad",
-    "Últimas localidades"
+    "Localidades Agotadas"
    ],
    "imagen": "https://teatrocordoba.es/wp-content/uploads/2026/11/Cascanueces_Cordoba_post_1080x1080_con-texto.jpg",
    "descripcion": "Ballet Clásico Internacional. Música: P. Tchaikovsky Coreografía: M. Petipá (versión A. Sharáev) Director General: Andrey Sharaev",
@@ -1556,6 +1426,25 @@
    "id": "3e129ac3c37a"
   },
   {
+   "titulo": "La luz",
+   "inicio": "2027-01-23T20:30",
+   "entidad": "Filmoteca de Andalucía (sede Córdoba)",
+   "fuente": "junta",
+   "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/la-luz-fernando-franco-espana-2026-118-min-color-voe-0",
+   "lugar": "Sede de la Filmoteca de Andalucía en Córdoba",
+   "direccion": "Calle Medina y Corella, 5",
+   "categoria": "Cine",
+   "etiquetas": [
+    "Precio 0,90€"
+   ],
+   "imagen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/sites/default/files/styles/large/public/2026-12/images_0.jpg.webp?itok=whnQ8fpy",
+   "descripcion": "Fernando Franco. España. 2026. 118 min. Color. v.o.e.",
+   "es_periodo": false,
+   "gratis": false,
+   "infantil": false,
+   "id": "3f931485177f"
+  },
+  {
    "titulo": "Los Zigarros",
    "inicio": "2027-01-23T22:30",
    "entidad": "Sala Impala (y Sala 2 Impala)",
@@ -1573,6 +1462,25 @@
    "gratis": false,
    "infantil": false,
    "id": "9bb1fbbf5105"
+  },
+  {
+   "titulo": "Sombras en el Paraíso",
+   "inicio": "2027-01-26T18:00",
+   "entidad": "Filmoteca de Andalucía (sede Córdoba)",
+   "fuente": "junta",
+   "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/sombras-en-el-paraiso-aki-kaurismaki-finlandia-1986-76-min-color-vose",
+   "lugar": "Sede de la Filmoteca de Andalucía en Córdoba",
+   "direccion": "Calle Medina y Corella, 5",
+   "categoria": "Cine",
+   "etiquetas": [
+    "Precio 0,90€"
+   ],
+   "imagen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/sites/default/files/styles/large/public/2026-12/sombras_en_el_paraiso.jpeg.webp?itok=CqAu6XEa",
+   "descripcion": "Aki Kaurismäki. Finlandia. 1986. 76 min. Color. v.o.s.e.",
+   "es_periodo": false,
+   "gratis": false,
+   "infantil": false,
+   "id": "959b67add3a2"
   },
   {
    "titulo": "Conferencia “Roma sigue entre nosotros… Pervivencias institucionales, jurídicas y culturales de la antigua Roma en nuestros días”",
@@ -1622,6 +1530,82 @@
    "id": "c7a54a05654d"
   },
   {
+   "titulo": "Fedra",
+   "inicio": "2027-01-27T20:00",
+   "entidad": "Filmoteca de Andalucía (sede Córdoba)",
+   "fuente": "junta",
+   "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/fedra-manuel-mur-oti-espana-1956-100-min-byn-voe",
+   "lugar": "Sede de la Filmoteca de Andalucía en Córdoba",
+   "direccion": "Calle Medina y Corella, 5",
+   "categoria": "Cine",
+   "etiquetas": [
+    "Gratis"
+   ],
+   "imagen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/sites/default/files/styles/large/public/2026-12/article.jpg.webp?itok=HvZ166i-",
+   "descripcion": "Manuel Mur Oti. España. 1956. 100 min. ByN. v.o.e.",
+   "es_periodo": false,
+   "gratis": true,
+   "infantil": false,
+   "id": "e3d22d66326b"
+  },
+  {
+   "titulo": "Podría ser yo",
+   "inicio": "2027-01-28T18:00",
+   "entidad": "Filmoteca de Andalucía (sede Córdoba)",
+   "fuente": "junta",
+   "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/podria-ser-yo-lydia-diaz-espana-2026-12-min-solo-natalie-ramon-ramirez-espana-2026-12-min-se",
+   "lugar": "Sede de la Filmoteca de Andalucía en Córdoba",
+   "direccion": "Calle Medina y Corella, 5",
+   "categoria": "Cine",
+   "etiquetas": [
+    "Precio 0,90€"
+   ],
+   "imagen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/sites/default/files/styles/large/public/2026-12/article%20%281%29.jpg.webp?itok=uNX2Ubzu",
+   "descripcion": "Lydia Díaz. España. 2026. 12 min. SOLO NATALIE. Ramón Ramírez. España. 2026. 12 min. SE ALQUILA. Margarita Cisneros Alcántara. España. 2026.",
+   "es_periodo": false,
+   "gratis": false,
+   "infantil": false,
+   "id": "855d4cdb4935"
+  },
+  {
+   "titulo": "Tiro en la cabeza",
+   "inicio": "2027-01-28T20:00",
+   "entidad": "Filmoteca de Andalucía (sede Córdoba)",
+   "fuente": "junta",
+   "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/tiro-en-la-cabeza-jaime-rosales-espana-2008-85-min-color-muda",
+   "lugar": "Sede de la Filmoteca de Andalucía en Córdoba",
+   "direccion": "Calle Medina y Corella, 5",
+   "categoria": "Cine",
+   "etiquetas": [
+    "Precio 0,90€"
+   ],
+   "imagen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/sites/default/files/styles/large/public/2026-12/Jaime-Rosales-fresdevalfilms-Tiro-en-la-cabeza-dialogo1.jpg.webp?itok=N9CFZNfm",
+   "descripcion": "Jaime Rosales. España. 2008. 85 min. Color. Muda",
+   "es_periodo": false,
+   "gratis": false,
+   "infantil": false,
+   "id": "0a7976a48b93"
+  },
+  {
+   "titulo": "Taranta",
+   "inicio": "2027-01-29T18:00",
+   "entidad": "Filmoteca de Andalucía (sede Córdoba)",
+   "fuente": "junta",
+   "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/taranta-samuel-nacar-espana-2026-74-min-color-voe",
+   "lugar": "Sede de la Filmoteca de Andalucía en Córdoba",
+   "direccion": "Calle Medina y Corella, 5",
+   "categoria": "Cine",
+   "etiquetas": [
+    "Precio 0,90€"
+   ],
+   "imagen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/sites/default/files/styles/large/public/2026-12/maxresdefault_0.jpg.webp?itok=WVDKu0h3",
+   "descripcion": "Samuel Nacar. España. 2026. 74 min. Color. v.o.e.",
+   "es_periodo": false,
+   "gratis": false,
+   "infantil": false,
+   "id": "c607ecd5978d"
+  },
+  {
    "titulo": "La redención",
    "inicio": "2027-01-29T20:00",
    "entidad": "Teatro Góngora (y Sala Polifemo)",
@@ -1639,6 +1623,25 @@
    "es_periodo": false,
    "infantil": false,
    "id": "af8afae6a1b5"
+  },
+  {
+   "titulo": "Los rivales de amziah king",
+   "inicio": "2027-01-29T20:30",
+   "entidad": "Filmoteca de Andalucía (sede Córdoba)",
+   "fuente": "junta",
+   "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/los-rivales-de-amziah-king-andrew-patterson-eeuu-2025-130-min-color-vose",
+   "lugar": "Sede de la Filmoteca de Andalucía en Córdoba",
+   "direccion": "Calle Medina y Corella, 5",
+   "categoria": "Cine",
+   "etiquetas": [
+    "Precio 0,90€"
+   ],
+   "imagen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/sites/default/files/styles/large/public/2026-12/amziah-RDSxRGxDQ1I2jJw4bZcterK-1200x840%40diario_abc.webp?itok=idPgakjE",
+   "descripcion": "Andrew Patterson. EE.UU. 2025. 130 min. Color. v.o.s.e.",
+   "es_periodo": false,
+   "gratis": false,
+   "infantil": false,
+   "id": "c64dd81ccb1d"
   },
   {
    "titulo": "Manolo Morera. ¡¡¡Espabila!!!",
@@ -1691,6 +1694,44 @@
    "es_periodo": false,
    "infantil": false,
    "id": "ed8dbee3ede3"
+  },
+  {
+   "titulo": "Zootropolis 2",
+   "inicio": "2027-01-30T18:00",
+   "entidad": "Filmoteca de Andalucía (sede Córdoba)",
+   "fuente": "junta",
+   "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/zootropolis-2-jared-bush-byron-howard-eeuu-2025-107-min-color-version-doblada",
+   "lugar": "Sede de la Filmoteca de Andalucía en Córdoba",
+   "direccion": "Calle Medina y Corella, 5",
+   "categoria": "Cine",
+   "etiquetas": [
+    "Precio 0,90€"
+   ],
+   "imagen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/sites/default/files/styles/large/public/2026-12/images%20%281%29_0.jpg.webp?itok=S95zFzu4",
+   "descripcion": "Jared Bush, Byron Howard. EE.UU. 2025. 107 min. Color. Versión doblada",
+   "es_periodo": false,
+   "gratis": false,
+   "infantil": false,
+   "id": "ba99b79f4a0e"
+  },
+  {
+   "titulo": "Rose",
+   "inicio": "2027-01-30T20:30",
+   "entidad": "Filmoteca de Andalucía (sede Córdoba)",
+   "fuente": "junta",
+   "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/rose-markus-schleinzer-austria-2026-93-min-byn-vose",
+   "lugar": "Sede de la Filmoteca de Andalucía en Córdoba",
+   "direccion": "Calle Medina y Corella, 5",
+   "categoria": "Cine",
+   "etiquetas": [
+    "Precio 0,90€"
+   ],
+   "imagen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/sites/default/files/styles/large/public/2026-12/Rose.2.jpg.webp?itok=kiyHrnY0",
+   "descripcion": "Markus Schleinzer. Austria. 2026. 93 min. ByN. v.o.s.e.",
+   "es_periodo": false,
+   "gratis": false,
+   "infantil": false,
+   "id": "c484a76f735d"
   },
   {
    "titulo": "Conferencia “Arqueología y divulgación: en busca de un imaginario común”",
