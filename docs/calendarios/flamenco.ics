@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:3536a492bf37@agenda-cordoba
-DTSTAMP:20261219T104651Z
+DTSTAMP:20261220T105000Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261224
 SUMMARY:Navidad Flamenca
@@ -37,21 +37,8 @@ CATEGORIES:Flamenco
 URL:https://cultura.cordoba.es/agenda-cultural/navidad-flamenca-1
 END:VEVENT
 BEGIN:VEVENT
-UID:84c95c6b74c9@agenda-cordoba
-DTSTAMP:20261219T104651Z
-DTSTART;TZID=Europe/Madrid:20261219T200000
-DTEND;TZID=Europe/Madrid:20261219T220000
-SUMMARY:Rancapino Chico
-LOCATION:Teatro el Brillante\, C/ San Juan Bautista de la Salle\, 7\, Córd
- oba
-DESCRIPTION:Teatro El Brillante\n\nhttps://conciertos.club/cordoba/conciert
- os/127756-rancapino-chico
-CATEGORIES:Flamenco
-URL:https://conciertos.club/cordoba/conciertos/127756-rancapino-chico
-END:VEVENT
-BEGIN:VEVENT
 UID:9d62a2fb1e81@agenda-cordoba
-DTSTAMP:20261219T104651Z
+DTSTAMP:20261220T105000Z
 DTSTART;TZID=Europe/Madrid:20261228T200000
 DTEND;TZID=Europe/Madrid:20261228T220000
 SUMMARY:10º aniversario de Alma del violín flamenco\, con Paco Montalvo
@@ -69,7 +56,7 @@ URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
 END:VEVENT
 BEGIN:VEVENT
 UID:19081cd0c0e7@agenda-cordoba
-DTSTAMP:20261219T104651Z
+DTSTAMP:20261220T105000Z
 DTSTART;TZID=Europe/Madrid:20270220T210000
 DTEND;TZID=Europe/Madrid:20270220T230000
 SUMMARY:Naomi Santos

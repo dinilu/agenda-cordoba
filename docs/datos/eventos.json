@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-19T11:44",
+ "generado": "2026-12-20T11:47",
  "eventos": [
   {
    "titulo": "Manolete, su legado",
@@ -282,153 +282,6 @@
    "id": "3536a492bf37"
   },
   {
-   "titulo": "UCOCultura: Exposición de la colección de fotografías ganadoras del PBIFCPC",
-   "inicio": "2026-12-19",
-   "entidad": "Universidad de Córdoba",
-   "fuente": "uco_agenda",
-   "url": "https://www.uco.es/servicios/actualidad/agenda/eventodetalle/19650/-",
-   "fin": "2027-01-03",
-   "lugar": "Centro UCOCultura",
-   "direccion": "Plaza de la Corredera, 40",
-   "categoria": "Exposiciones",
-   "es_periodo": true,
-   "infantil": false,
-   "id": "7fb328ad5c6c"
-  },
-  {
-   "titulo": "19 Diciembre: visita artística al patio de los Romero de Torres en Córdoba",
-   "inicio": "2026-12-19T11:00",
-   "entidad": "Patio de Romero de Torres",
-   "fuente": "junta",
-   "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/19-diciembre-visita-artistica-al-patio-de-los-romero-de-torres-en-cordoba",
-   "lugar": "Patio de Romero de Torres",
-   "direccion": "Plaza del Potro, 1",
-   "categoria": "Visitas y patrimonio",
-   "etiquetas": [
-    "Gratis"
-   ],
-   "imagen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/sites/default/files/styles/large/public/2026-12/Screenshot%202026-12-13%20at%2023-46-05%20UNIVERSIDAD%20DE%20C%C3%93RDOBA%20-%20Cartel.%20Visita%20art%C3%ADstica%20al%20patio%20de%20los%20Romero%20de%20Torres.pdf_.png.webp?itok=t4kbPGYZ",
-   "descripcion": "Visita artística de la Asociación Cordobesa Arte, Arqueología e Historia con motivo de la apertura extraordinaria del patio casa familiar Romero de Torres en Córdoba y la presencia del socio Juanjo Garlo desarrollando su labor de gestión cultural y pintura en directo en el patio.",
-   "es_periodo": false,
-   "gratis": true,
-   "infantil": true,
-   "id": "75806ca1e78d"
-  },
-  {
-   "titulo": "Hanna y las Navidades olvidadas",
-   "inicio": "2026-12-19T18:00",
-   "entidad": "Filmoteca de Andalucía (sede Córdoba)",
-   "fuente": "junta",
-   "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/hanna-y-las-navidades-olvidadas-elena-ruiz-espana-2025-88-min-color-voe",
-   "lugar": "Sede de la Filmoteca de Andalucía en Córdoba",
-   "direccion": "Calle Medina y Corella, 5",
-   "categoria": "Cine",
-   "etiquetas": [
-    "Precio 0,90€"
-   ],
-   "imagen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/sites/default/files/styles/large/public/2026-11/hanna-y-las-navidades-olvidadas-imagen-1-1000x600.jpg.webp?itok=3ysUEzvn",
-   "descripcion": "Elena Ruiz. España. 2025. 88 min. Color. v.o.e.",
-   "es_periodo": false,
-   "gratis": false,
-   "infantil": false,
-   "id": "5bcc013e610d"
-  },
-  {
-   "titulo": "Coro Brouwer & Dirección Prohibida",
-   "inicio": "2026-12-19T19:30",
-   "entidad": "Teatro Góngora (y Sala Polifemo)",
-   "fuente": "imae",
-   "url": "https://teatrocordoba.es/espectaculo/coro-brouwer-direccion-prohibida/",
-   "lugar": "Teatro Góngora",
-   "direccion": "C/ Jesús y María, 10",
-   "categoria": "Música",
-   "etiquetas": [
-    "Música",
-    "Navidad"
-   ],
-   "imagen": "https://teatrocordoba.es/wp-content/uploads/2026/10/Cartel-Choral-Rock.png",
-   "descripcion": "“Choral Rock” es un espectáculo que aúna dos agrupaciones musicales cordobesas, el Coro Brouwer y el grupo Dirección Prohibida. Se trata de una propuesta que busca unir dos planos totalmente diferentes y alejados en el mundo de la música: por un lado, la música coral, de la mano…",
-   "es_periodo": false,
-   "infantil": false,
-   "id": "2998ba9ee332"
-  },
-  {
-   "titulo": "Gigante",
-   "inicio": "2026-12-19T20:00",
-   "entidad": "Gran Teatro de Córdoba",
-   "fuente": "imae",
-   "url": "https://teatrocordoba.es/espectaculo/gigante/",
-   "lugar": "Gran Teatro",
-   "direccion": "Av. del Gran Capitán, 3",
-   "categoria": "Teatro y danza",
-   "etiquetas": [
-    "Navidad",
-    "Teatro"
-   ],
-   "imagen": "https://teatrocordoba.es/wp-content/uploads/2026/07/GEGANT_MI-ELECCIO╠uN-4_Pou-12-de-13-copia.jpg",
-   "descripcion": "Directamente desde el West End de Londres. Ganadora de 3 premios Olivier 2025, incluido el de Mejor Espectáculo. La obra teatral que está generando más debate en todas partes. Sinopsis Verano de 1983. El famoso escritor inglés Roald Dahl revisa las pruebas de su último libro…",
-   "es_periodo": false,
-   "infantil": false,
-   "id": "c7acff641303"
-  },
-  {
-   "titulo": "Rancapino Chico",
-   "inicio": "2026-12-19T20:00",
-   "entidad": "Teatro El Brillante",
-   "fuente": "conciertos_club",
-   "url": "https://conciertos.club/cordoba/conciertos/127756-rancapino-chico",
-   "lugar": "Teatro el Brillante",
-   "direccion": "C/ San Juan Bautista de la Salle, 7",
-   "categoria": "Flamenco",
-   "etiquetas": [
-    "Flamenco/Copla",
-    "Desde 28€"
-   ],
-   "imagen": "https://doc.conciertos.club/doc/c/2026/elcantepor_20261219.jpg",
-   "es_periodo": false,
-   "gratis": false,
-   "infantil": false,
-   "id": "84c95c6b74c9"
-  },
-  {
-   "titulo": "El último vikingo",
-   "inicio": "2026-12-19T20:30",
-   "entidad": "Filmoteca de Andalucía (sede Córdoba)",
-   "fuente": "junta",
-   "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/el-ultimo-vikingo-anders-thomas-jensen-dinamarca-2025-116-min-color-vose",
-   "lugar": "Sede de la Filmoteca de Andalucía en Córdoba",
-   "direccion": "Calle Medina y Corella, 5",
-   "categoria": "Cine",
-   "etiquetas": [
-    "Precio 0,90€"
-   ],
-   "imagen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/sites/default/files/styles/large/public/2026-11/card_0_3_550x310.webp?itok=l4Dp_SS7",
-   "descripcion": "Anders Thomas Jensen. Dinamarca. 2025. 116 min. Color. v.o.s.e.",
-   "es_periodo": false,
-   "gratis": false,
-   "infantil": false,
-   "id": "8c530c8c047c"
-  },
-  {
-   "titulo": "Las rodes",
-   "inicio": "2026-12-19T22:30",
-   "entidad": "Sala Impala (y Sala 2 Impala)",
-   "fuente": "conciertos_club",
-   "url": "https://conciertos.club/cordoba/conciertos/127736-las-rodes",
-   "lugar": "Sala Impala",
-   "direccion": "Av. de Chinales, 64",
-   "categoria": "Música",
-   "etiquetas": [
-    "Mestizaje/Fusión",
-    "Desde 22€"
-   ],
-   "imagen": "https://doc.conciertos.club/doc/c/2026/conciertol_20261219.jpg",
-   "es_periodo": false,
-   "gratis": false,
-   "infantil": false,
-   "id": "64d21b64af3d"
-  },
-  {
    "titulo": "Navidea 2026 · Enclave Arqueológico de Ategua · 'Ategua, lo que la tierra esconde'",
    "inicio": "2026-12-20",
    "entidad": "Enclave Arqueológico de Ategua",
@@ -447,6 +300,20 @@
    "gratis": true,
    "infantil": true,
    "id": "c488de663063"
+  },
+  {
+   "titulo": "UCOCultura: Exposición de la colección de fotografías ganadoras del PBIFCPC",
+   "inicio": "2026-12-20",
+   "entidad": "Universidad de Córdoba",
+   "fuente": "uco_agenda",
+   "url": "https://www.uco.es/servicios/actualidad/agenda/eventodetalle/19650/-",
+   "fin": "2027-01-03",
+   "lugar": "Centro UCOCultura",
+   "direccion": "Plaza de la Corredera, 40",
+   "categoria": "Exposiciones",
+   "es_periodo": true,
+   "infantil": false,
+   "id": "2202f09fff0b"
   },
   {
    "titulo": "Concierto de Navidad (Orquesta Plectro de Córdoba)",
@@ -2877,6 +2744,23 @@
    "gratis": false,
    "infantil": false,
    "id": "6b4e54bd4c77"
+  },
+  {
+   "titulo": "Embusteros",
+   "inicio": "2027-04-09T21:00",
+   "entidad": "Sala Impala (y Sala 2 Impala)",
+   "fuente": "conciertos_club",
+   "url": "https://conciertos.club/cordoba/conciertos/133971-embusteros",
+   "lugar": "Sala Impala",
+   "direccion": "Av. de Chinales, 64",
+   "categoria": "Música",
+   "etiquetas": [
+    "Pop-rock/Indie"
+   ],
+   "imagen": "https://doc.conciertos.club/doc/c/2026/poster-1797715900.jpg",
+   "es_periodo": false,
+   "infantil": false,
+   "id": "84ddb0d2bc65"
   },
   {
    "titulo": "Melodic Hard Rock Tribute Fest",

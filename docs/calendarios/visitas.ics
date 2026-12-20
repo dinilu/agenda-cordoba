@@ -25,27 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:75806ca1e78d@agenda-cordoba
-DTSTAMP:20261219T104651Z
-DTSTART;TZID=Europe/Madrid:20261219T110000
-DTEND;TZID=Europe/Madrid:20261219T130000
-SUMMARY:19 Diciembre: visita artística al patio de los Romero de Torres en
-  Córdoba
-LOCATION:Patio de Romero de Torres\, Plaza del Potro\, 1\, Córdoba
-DESCRIPTION:Visita artística de la Asociación Cordobesa Arte\, Arqueolog
- ía e Historia con motivo de la apertura extraordinaria del patio casa fam
- iliar Romero de Torres en Córdoba y la presencia del socio Juanjo Garlo d
- esarrollando su labor de gestión cultural y pintura en directo en el pati
- o.\n\nPatio de Romero de Torres\n\nhttps://www.juntadeandalucia.es/aaiicc/
- agendaculturaldeandalucia/evento/19-diciembre-visita-artistica-al-patio-de
- -los-romero-de-torres-en-cordoba
-CATEGORIES:Visitas y patrimonio
-URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
- /19-diciembre-visita-artistica-al-patio-de-los-romero-de-torres-en-cordoba
-END:VEVENT
-BEGIN:VEVENT
 UID:c488de663063@agenda-cordoba
-DTSTAMP:20261219T104651Z
+DTSTAMP:20261220T105000Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261228
 SUMMARY:Navidea 2026 · Enclave Arqueológico de Ategua · 'Ategua\, lo que
