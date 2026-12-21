@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:c488de663063@agenda-cordoba
-DTSTAMP:20261220T105000Z
+DTSTAMP:20261221T130244Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261228
 SUMMARY:Navidea 2026 · Enclave Arqueológico de Ategua · 'Ategua\, lo que
@@ -46,25 +46,8 @@ URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
  de
 END:VEVENT
 BEGIN:VEVENT
-UID:2566489d762a@agenda-cordoba
-DTSTAMP:20261220T105000Z
-DTSTART;TZID=Europe/Madrid:20261220T180000
-DTEND;TZID=Europe/Madrid:20261220T200000
-SUMMARY:Lapönia
-LOCATION:Salón de Actos de la Facultad de Filosofía y Letras de la Univer
- sidad de Córdoba\, Córdoba
-DESCRIPTION:Continuamos nuestras proyecciones con una comedia que\, a trav
- és del humor y las situaciones familiares más inesperadas\, nos invita a
-  reflexionar sobre los prejuicios culturales\, la educación y las distint
- as maneras de entender las relaciones familiares. El próximo domingo 20 d
- e…\n\nAsociación Cultural CineCercano\n\nhttps://www.cinecercano.com/la
- ponia-20-de-diciembre/
-CATEGORIES:Cine
-URL:https://www.cinecercano.com/laponia-20-de-diciembre/
-END:VEVENT
-BEGIN:VEVENT
 UID:f54bb566f742@agenda-cordoba
-DTSTAMP:20261220T105000Z
+DTSTAMP:20261221T130244Z
 DTSTART;TZID=Europe/Madrid:20261222T173000
 DTEND;TZID=Europe/Madrid:20261222T193000
 SUMMARY:Cartero Real en el Parque Figueroa
@@ -81,7 +64,7 @@ URL:https://participa.cordoba.es/actividad/cartero-real-en-el-parque-figuer
 END:VEVENT
 BEGIN:VEVENT
 UID:32d49632de32@agenda-cordoba
-DTSTAMP:20261220T105000Z
+DTSTAMP:20261221T130244Z
 DTSTART;TZID=Europe/Madrid:20261223T120000
 DTEND;TZID=Europe/Madrid:20261223T140000
 SUMMARY:Cuentacuentos “La Navidad en el mundo”. Cuentacuentos cuentapie
@@ -100,7 +83,7 @@ URL:https://www.juntadeandalucia.es/sites/default/files/inline-files/2026/1
 END:VEVENT
 BEGIN:VEVENT
 UID:313e0ae69694@agenda-cordoba
-DTSTAMP:20261220T105000Z
+DTSTAMP:20261221T130244Z
 DTSTART;TZID=Europe/Madrid:20261224T110000
 DTEND;TZID=Europe/Madrid:20261224T130000
 SUMMARY:Visita de Papá Noel a Paraíso Arenal
@@ -118,7 +101,7 @@ URL:https://participa.cordoba.es/actividad/visita-de-papa-noel-a-paraiso-ar
 END:VEVENT
 BEGIN:VEVENT
 UID:eb5528332a87@agenda-cordoba
-DTSTAMP:20261220T105000Z
+DTSTAMP:20261221T130244Z
 DTSTART;TZID=Europe/Madrid:20261228T113000
 DTEND;TZID=Europe/Madrid:20261228T133000
 SUMMARY:Taller navideño “Ya vienen los Reyes Magos”. Isabel Umbría-Im
@@ -137,7 +120,7 @@ URL:https://www.juntadeandalucia.es/sites/default/files/inline-files/2026/1
 END:VEVENT
 BEGIN:VEVENT
 UID:31c07f66b431@agenda-cordoba
-DTSTAMP:20261220T105000Z
+DTSTAMP:20261221T130244Z
 DTSTART;TZID=Europe/Madrid:20261229T113000
 DTEND;TZID=Europe/Madrid:20261229T133000
 SUMMARY:Magic Comic con el Mago Alúa en el Distrito Norte Sierra
@@ -155,7 +138,7 @@ URL:https://participa.cordoba.es/actividad/magic-comic-con-el-mago-alua-en-
 END:VEVENT
 BEGIN:VEVENT
 UID:d85a0a5f4af5@agenda-cordoba
-DTSTAMP:20261220T105000Z
+DTSTAMP:20261221T130244Z
 DTSTART;TZID=Europe/Madrid:20270117T120000
 DTEND;TZID=Europe/Madrid:20270117T140000
 SUMMARY:Imaginando el Quijote
@@ -171,7 +154,7 @@ URL:https://teatrocordoba.es/espectaculo/imaginando-el-quijote/
 END:VEVENT
 BEGIN:VEVENT
 UID:5fdcaf6c0f97@agenda-cordoba
-DTSTAMP:20261220T105000Z
+DTSTAMP:20261221T130244Z
 DTSTART;TZID=Europe/Madrid:20270207T120000
 DTEND;TZID=Europe/Madrid:20270207T140000
 SUMMARY:La orquesta escondida
@@ -187,7 +170,7 @@ URL:https://teatrocordoba.es/espectaculo/la-orquesta-escondida/
 END:VEVENT
 BEGIN:VEVENT
 UID:59319269d316@agenda-cordoba
-DTSTAMP:20261220T105000Z
+DTSTAMP:20261221T130244Z
 DTSTART;TZID=Europe/Madrid:20270212T210000
 DTEND;TZID=Europe/Madrid:20270212T230000
 SUMMARY:Niña Polaca
@@ -199,7 +182,7 @@ URL:https://conciertos.club/cordoba/conciertos/120467-nina-polaca
 END:VEVENT
 BEGIN:VEVENT
 UID:7c2c0743f874@agenda-cordoba
-DTSTAMP:20261220T105000Z
+DTSTAMP:20261221T130244Z
 DTSTART;TZID=Europe/Madrid:20270214T120000
 DTEND;TZID=Europe/Madrid:20270214T140000
 SUMMARY:El bosque de Coco
@@ -215,7 +198,7 @@ URL:https://teatrocordoba.es/espectaculo/el-bosque-de-coco/
 END:VEVENT
 BEGIN:VEVENT
 UID:ff6a5992d023@agenda-cordoba
-DTSTAMP:20261220T105000Z
+DTSTAMP:20261221T130244Z
 DTSTART;TZID=Europe/Madrid:20270314T120000
 DTEND;TZID=Europe/Madrid:20270314T140000
 SUMMARY:Bambi\, una vida en el bosque
@@ -231,7 +214,7 @@ URL:https://teatrocordoba.es/espectaculo/bambi-una-vida-en-el-bosque/
 END:VEVENT
 BEGIN:VEVENT
 UID:3c83bfe2d211@agenda-cordoba
-DTSTAMP:20261220T105000Z
+DTSTAMP:20261221T130244Z
 DTSTART;TZID=Europe/Madrid:20270425T120000
 DTEND;TZID=Europe/Madrid:20270425T140000
 SUMMARY:A la Gloria con Gloria Fuertes
@@ -247,7 +230,7 @@ URL:https://teatrocordoba.es/espectaculo/a-la-gloria-con-gloria-fuertes/
 END:VEVENT
 BEGIN:VEVENT
 UID:4cbeeb877955@agenda-cordoba
-DTSTAMP:20261220T105000Z
+DTSTAMP:20261221T130244Z
 DTSTART;TZID=Europe/Madrid:20270502T120000
 DTEND;TZID=Europe/Madrid:20270502T140000
 SUMMARY:La música también se cuenta
@@ -263,7 +246,7 @@ URL:https://teatrocordoba.es/espectaculo/la-musica-tambien-se-cuenta/
 END:VEVENT
 BEGIN:VEVENT
 UID:cebf14006f10@agenda-cordoba
-DTSTAMP:20261220T105000Z
+DTSTAMP:20261221T130244Z
 DTSTART;TZID=Europe/Madrid:20270516T120000
 DTEND;TZID=Europe/Madrid:20270516T140000
 SUMMARY:Misterio en la orquesta

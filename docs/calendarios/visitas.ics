@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:c488de663063@agenda-cordoba
-DTSTAMP:20261220T105000Z
+DTSTAMP:20261221T130244Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261228
 SUMMARY:Navidea 2026 · Enclave Arqueológico de Ategua · 'Ategua\, lo que
@@ -44,5 +44,23 @@ CATEGORIES:Visitas y patrimonio
 URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
  /navidea-2026-enclave-arqueologico-de-ategua-ategua-lo-que-la-tierra-escon
  de
+END:VEVENT
+BEGIN:VEVENT
+UID:53a551de6bbd@agenda-cordoba
+DTSTAMP:20261221T130244Z
+DTSTART;TZID=Europe/Madrid:20270106T120000
+DTEND;TZID=Europe/Madrid:20270106T140000
+SUMMARY:Visita de sus Majestades los Reyes Magos a San Rafael de la Albaida
+LOCATION:Calle de la Conferencia\, Córdoba
+DESCRIPTION:👑✨ ¡La magia de la Navidad llega a San Rafael de la Albai
+ da! Sus Majestades los Reyes Magos de Oriente visitarán este barrio del D
+ istrito Noroeste \, realizando un recorrido por algunas de sus calles para
+  anunciar su llegada y llenar de ilusión a pequeños y mayores. Una ocasi
+ ón…\n\nCentros cívicos y distritos (Participa Córdoba)\n\nhttps://par
+ ticipa.cordoba.es/actividad/visita-de-sus-majestades-los-reyes-magos-a-san
+ -rafael-de-la-albaida/
+CATEGORIES:Visitas y patrimonio
+URL:https://participa.cordoba.es/actividad/visita-de-sus-majestades-los-rey
+ es-magos-a-san-rafael-de-la-albaida/
 END:VEVENT
 END:VCALENDAR

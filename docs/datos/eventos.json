@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-20T11:47",
+ "generado": "2026-12-21T13:55",
  "eventos": [
   {
    "titulo": "Manolete, su legado",
@@ -303,7 +303,7 @@
   },
   {
    "titulo": "UCOCultura: Exposición de la colección de fotografías ganadoras del PBIFCPC",
-   "inicio": "2026-12-20",
+   "inicio": "2026-12-21",
    "entidad": "Universidad de Córdoba",
    "fuente": "uco_agenda",
    "url": "https://www.uco.es/servicios/actualidad/agenda/eventodetalle/19650/-",
@@ -313,55 +313,7 @@
    "categoria": "Exposiciones",
    "es_periodo": true,
    "infantil": false,
-   "id": "2202f09fff0b"
-  },
-  {
-   "titulo": "Concierto de Navidad (Orquesta Plectro de Córdoba)",
-   "inicio": "2026-12-20T12:30",
-   "entidad": "Universidad de Córdoba – UCOCultura",
-   "fuente": "uco",
-   "url": "https://eventos.uco.es/event_detail/164539/detail/concierto-de-navidad-orquesta-plectro-de-cordoba.html",
-   "lugar": "Parroquia de San Francisco y San Eulogio",
-   "direccion": "Calle Compás de San Francisco",
-   "categoria": "Música",
-   "imagen": "https://eventos.uco.es/_files/_event/_164539/_header_img/_249707.jpe",
-   "descripcion": "La Orquesta de Plectro de Córdoba celebrará su 60.º aniversario con un concierto especial de Navidad que tendrá lugar el próximo 20 de diciembre de 2026, en la Iglesia de San Francisco de Córdoba. El concierto contará con entrada libre hasta completar aforo. Una oportunidad para…",
-   "es_periodo": false,
-   "gratis": true,
-   "infantil": false,
-   "id": "10dd96147d50"
-  },
-  {
-   "titulo": "Lapönia",
-   "inicio": "2026-12-20T18:00",
-   "entidad": "Asociación Cultural CineCercano",
-   "fuente": "cinecercano",
-   "url": "https://www.cinecercano.com/laponia-20-de-diciembre/",
-   "lugar": "Salón de Actos de la Facultad de Filosofía y Letras de la Universidad de Córdoba",
-   "categoria": "Cine",
-   "imagen": "https://www.cinecercano.com/wp-content/uploads/2026/11/01774351762303-scaled-e1796030911554.jpg",
-   "descripcion": "Continuamos nuestras proyecciones con una comedia que, a través del humor y las situaciones familiares más inesperadas, nos invita a reflexionar sobre los prejuicios culturales, la educación y las distintas maneras de entender las relaciones familiares. El próximo domingo 20 de…",
-   "es_periodo": false,
-   "infantil": true,
-   "id": "2566489d762a"
-  },
-  {
-   "titulo": "III Gala Ballet Clásico Maruja Caracuel",
-   "inicio": "2026-12-20T19:00",
-   "entidad": "Teatro Góngora (y Sala Polifemo)",
-   "fuente": "imae",
-   "url": "https://teatrocordoba.es/espectaculo/iii-gala-ballet-clasico-maruja-caracuel/",
-   "lugar": "Teatro Góngora",
-   "direccion": "C/ Jesús y María, 10",
-   "categoria": "Teatro y danza",
-   "etiquetas": [
-    "Danza"
-   ],
-   "imagen": "https://teatrocordoba.es/wp-content/uploads/2026/10/GT2.jpg",
-   "descripcion": "El Ballet Clásico de Maruja Caracuel actuará en el Teatro Góngora a beneficio de Manos Unidas, la Asociación de la Iglesia católica en España para la ayuda, promoción y desarrollo de los países en vías de desarrollo. Es, a su vez, una Organización No Gubernamental para el…",
-   "es_periodo": false,
-   "infantil": false,
-   "id": "31328802afdf"
+   "id": "2a06fcc2f214"
   },
   {
    "titulo": "XXII Gala Flamenca de Navidad UCO",
@@ -684,6 +636,20 @@
    "es_periodo": false,
    "infantil": false,
    "id": "56587bd56d9a"
+  },
+  {
+   "titulo": "Visita de sus Majestades los Reyes Magos a San Rafael de la Albaida",
+   "inicio": "2027-01-06T12:00",
+   "entidad": "Centros cívicos y distritos (Participa Córdoba)",
+   "fuente": "participa",
+   "url": "https://participa.cordoba.es/actividad/visita-de-sus-majestades-los-reyes-magos-a-san-rafael-de-la-albaida/",
+   "lugar": "Calle de la Conferencia",
+   "categoria": "Visitas y patrimonio",
+   "imagen": "https://participa.cordoba.es/wp-content/uploads/2026/12/reyes-magos-san-rafael-de-la-albaida-2027.webp",
+   "descripcion": "👑✨ ¡La magia de la Navidad llega a San Rafael de la Albaida! Sus Majestades los Reyes Magos de Oriente visitarán este barrio del Distrito Noroeste , realizando un recorrido por algunas de sus calles para anunciar su llegada y llenar de ilusión a pequeños y mayores. Una ocasión…",
+   "es_periodo": false,
+   "infantil": false,
+   "id": "53a551de6bbd"
   },
   {
    "titulo": "Yerma",

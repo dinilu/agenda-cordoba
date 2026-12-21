@@ -25,25 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2566489d762a@agenda-cordoba
-DTSTAMP:20261220T105000Z
-DTSTART;TZID=Europe/Madrid:20261220T180000
-DTEND;TZID=Europe/Madrid:20261220T200000
-SUMMARY:Lapönia
-LOCATION:Salón de Actos de la Facultad de Filosofía y Letras de la Univer
- sidad de Córdoba\, Córdoba
-DESCRIPTION:Continuamos nuestras proyecciones con una comedia que\, a trav
- és del humor y las situaciones familiares más inesperadas\, nos invita a
-  reflexionar sobre los prejuicios culturales\, la educación y las distint
- as maneras de entender las relaciones familiares. El próximo domingo 20 d
- e…\n\nAsociación Cultural CineCercano\n\nhttps://www.cinecercano.com/la
- ponia-20-de-diciembre/
-CATEGORIES:Cine
-URL:https://www.cinecercano.com/laponia-20-de-diciembre/
-END:VEVENT
-BEGIN:VEVENT
 UID:6b8d26522ad5@agenda-cordoba
-DTSTAMP:20261220T105000Z
+DTSTAMP:20261221T130244Z
 DTSTART;TZID=Europe/Madrid:20261221T180000
 DTEND;TZID=Europe/Madrid:20261221T200000
 SUMMARY:Cine Fórum: La Navidad en el Cine
@@ -60,7 +43,7 @@ URL:https://participa.cordoba.es/actividad/cine-forum-la-navidad-en-el-cine
 END:VEVENT
 BEGIN:VEVENT
 UID:36ff6accf592@agenda-cordoba
-DTSTAMP:20261220T105000Z
+DTSTAMP:20261221T130244Z
 DTSTART;TZID=Europe/Madrid:20270102T183000
 DTEND;TZID=Europe/Madrid:20270102T203000
 SUMMARY:Descubriendo a maki Popping
@@ -77,7 +60,7 @@ URL:https://teatrocordoba.es/espectaculo/descubriendo-a-maki-popping/var/ri
 END:VEVENT
 BEGIN:VEVENT
 UID:6940183b5224@agenda-cordoba
-DTSTAMP:20261220T105000Z
+DTSTAMP:20261221T130244Z
 DTSTART;TZID=Europe/Madrid:20270112T180000
 DTEND;TZID=Europe/Madrid:20270112T200000
 SUMMARY:La ceremonia
@@ -93,7 +76,7 @@ URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
 END:VEVENT
 BEGIN:VEVENT
 UID:14ea8cb0f1ba@agenda-cordoba
-DTSTAMP:20261220T105000Z
+DTSTAMP:20261221T130244Z
 DTSTART;TZID=Europe/Madrid:20270113T190000
 DTEND;TZID=Europe/Madrid:20270113T210000
 SUMMARY:Anguita
@@ -110,7 +93,7 @@ URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
 END:VEVENT
 BEGIN:VEVENT
 UID:e9f69b238b77@agenda-cordoba
-DTSTAMP:20261220T105000Z
+DTSTAMP:20261221T130244Z
 DTSTART;TZID=Europe/Madrid:20270114T180000
 DTEND;TZID=Europe/Madrid:20270114T200000
 SUMMARY:Lito VS lit: Solo puede quedar uno
@@ -126,7 +109,7 @@ URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
 END:VEVENT
 BEGIN:VEVENT
 UID:dce5c3b5b4db@agenda-cordoba
-DTSTAMP:20261220T105000Z
+DTSTAMP:20261221T130244Z
 DTSTART;TZID=Europe/Madrid:20270114T200000
 DTEND;TZID=Europe/Madrid:20270114T220000
 SUMMARY:Juha
@@ -142,7 +125,7 @@ URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
 END:VEVENT
 BEGIN:VEVENT
 UID:80a2d5256cfc@agenda-cordoba
-DTSTAMP:20261220T105000Z
+DTSTAMP:20261221T130244Z
 DTSTART;TZID=Europe/Madrid:20270115T180000
 DTEND;TZID=Europe/Madrid:20270115T200000
 SUMMARY:Góngora\, brillante oscuridad
@@ -159,7 +142,7 @@ URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
 END:VEVENT
 BEGIN:VEVENT
 UID:db125fb98b4b@agenda-cordoba
-DTSTAMP:20261220T105000Z
+DTSTAMP:20261221T130244Z
 DTSTART;TZID=Europe/Madrid:20270115T203000
 DTEND;TZID=Europe/Madrid:20270115T223000
 SUMMARY:Kakeru
@@ -175,7 +158,7 @@ URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
 END:VEVENT
 BEGIN:VEVENT
 UID:ba1709db9df0@agenda-cordoba
-DTSTAMP:20261220T105000Z
+DTSTAMP:20261221T130244Z
 DTSTART;TZID=Europe/Madrid:20270116T180000
 DTEND;TZID=Europe/Madrid:20270116T200000
 SUMMARY:El misterio de lucy lost
@@ -192,7 +175,7 @@ URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
 END:VEVENT
 BEGIN:VEVENT
 UID:138b8713dc25@agenda-cordoba
-DTSTAMP:20261220T105000Z
+DTSTAMP:20261221T130244Z
 DTSTART;TZID=Europe/Madrid:20270116T203000
 DTEND;TZID=Europe/Madrid:20270116T223000
 SUMMARY:Sacamantecas
@@ -208,7 +191,7 @@ URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
 END:VEVENT
 BEGIN:VEVENT
 UID:0e28b1b3bd65@agenda-cordoba
-DTSTAMP:20261220T105000Z
+DTSTAMP:20261221T130244Z
 DTSTART;TZID=Europe/Madrid:20270119T180000
 DTEND;TZID=Europe/Madrid:20270119T200000
 SUMMARY:VI Premios Carmen. Cortometrajes nominados. Documentales y animaci
@@ -228,7 +211,7 @@ URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
 END:VEVENT
 BEGIN:VEVENT
 UID:86e67565c07a@agenda-cordoba
-DTSTAMP:20261220T105000Z
+DTSTAMP:20261221T130244Z
 DTSTART;TZID=Europe/Madrid:20270119T200000
 DTEND;TZID=Europe/Madrid:20270119T220000
 SUMMARY:La voz quebrada
@@ -244,7 +227,7 @@ URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
 END:VEVENT
 BEGIN:VEVENT
 UID:ec01b1f22278@agenda-cordoba
-DTSTAMP:20261220T105000Z
+DTSTAMP:20261221T130244Z
 DTSTART;TZID=Europe/Madrid:20270120T180000
 DTEND;TZID=Europe/Madrid:20270120T200000
 SUMMARY:Acuérdate de mí
@@ -260,7 +243,7 @@ URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
 END:VEVENT
 BEGIN:VEVENT
 UID:689d447773be@agenda-cordoba
-DTSTAMP:20261220T105000Z
+DTSTAMP:20261221T130244Z
 DTSTART;TZID=Europe/Madrid:20270120T200000
 DTEND;TZID=Europe/Madrid:20270120T220000
 SUMMARY:El pezón de elena
@@ -276,7 +259,7 @@ URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
 END:VEVENT
 BEGIN:VEVENT
 UID:bbdbeda955ee@agenda-cordoba
-DTSTAMP:20261220T105000Z
+DTSTAMP:20261221T130244Z
 DTSTART;TZID=Europe/Madrid:20270121T180000
 DTEND;TZID=Europe/Madrid:20270121T200000
 SUMMARY:VI Premios Carmen. Cortometrajes nominados. Ficción y animación. 
@@ -296,7 +279,7 @@ URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
 END:VEVENT
 BEGIN:VEVENT
 UID:3b7fc75f83ec@agenda-cordoba
-DTSTAMP:20261220T105000Z
+DTSTAMP:20261221T130244Z
 DTSTART;TZID=Europe/Madrid:20270121T200000
 DTEND;TZID=Europe/Madrid:20270121T220000
 SUMMARY:En busca del fuego
@@ -312,7 +295,7 @@ URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
 END:VEVENT
 BEGIN:VEVENT
 UID:ea9c38b9b12d@agenda-cordoba
-DTSTAMP:20261220T105000Z
+DTSTAMP:20261221T130244Z
 DTSTART;TZID=Europe/Madrid:20270122T180000
 DTEND;TZID=Europe/Madrid:20270122T200000
 SUMMARY:Iván & Hadoum
@@ -328,7 +311,7 @@ URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
 END:VEVENT
 BEGIN:VEVENT
 UID:9a21f058135f@agenda-cordoba
-DTSTAMP:20261220T105000Z
+DTSTAMP:20261221T130244Z
 DTSTART;TZID=Europe/Madrid:20270122T203000
 DTEND;TZID=Europe/Madrid:20270122T223000
 SUMMARY:Moscas
@@ -344,7 +327,7 @@ URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
 END:VEVENT
 BEGIN:VEVENT
 UID:3e6d0de70240@agenda-cordoba
-DTSTAMP:20261220T105000Z
+DTSTAMP:20261221T130244Z
 DTSTART;TZID=Europe/Madrid:20270123T180000
 DTEND;TZID=Europe/Madrid:20270123T200000
 SUMMARY:Richard la cigüeña y la joya perdida
@@ -362,7 +345,7 @@ URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
 END:VEVENT
 BEGIN:VEVENT
 UID:3f931485177f@agenda-cordoba
-DTSTAMP:20261220T105000Z
+DTSTAMP:20261221T130244Z
 DTSTART;TZID=Europe/Madrid:20270123T203000
 DTEND;TZID=Europe/Madrid:20270123T223000
 SUMMARY:La luz
@@ -378,7 +361,7 @@ URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
 END:VEVENT
 BEGIN:VEVENT
 UID:959b67add3a2@agenda-cordoba
-DTSTAMP:20261220T105000Z
+DTSTAMP:20261221T130244Z
 DTSTART;TZID=Europe/Madrid:20270126T180000
 DTEND;TZID=Europe/Madrid:20270126T200000
 SUMMARY:Sombras en el Paraíso
@@ -394,7 +377,7 @@ URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
 END:VEVENT
 BEGIN:VEVENT
 UID:e3d22d66326b@agenda-cordoba
-DTSTAMP:20261220T105000Z
+DTSTAMP:20261221T130244Z
 DTSTART;TZID=Europe/Madrid:20270127T200000
 DTEND;TZID=Europe/Madrid:20270127T220000
 SUMMARY:Fedra
@@ -410,7 +393,7 @@ URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
 END:VEVENT
 BEGIN:VEVENT
 UID:855d4cdb4935@agenda-cordoba
-DTSTAMP:20261220T105000Z
+DTSTAMP:20261221T130244Z
 DTSTART;TZID=Europe/Madrid:20270128T180000
 DTEND;TZID=Europe/Madrid:20270128T200000
 SUMMARY:Podría ser yo
@@ -428,7 +411,7 @@ URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
 END:VEVENT
 BEGIN:VEVENT
 UID:0a7976a48b93@agenda-cordoba
-DTSTAMP:20261220T105000Z
+DTSTAMP:20261221T130244Z
 DTSTART;TZID=Europe/Madrid:20270128T200000
 DTEND;TZID=Europe/Madrid:20270128T220000
 SUMMARY:Tiro en la cabeza
@@ -444,7 +427,7 @@ URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
 END:VEVENT
 BEGIN:VEVENT
 UID:c607ecd5978d@agenda-cordoba
-DTSTAMP:20261220T105000Z
+DTSTAMP:20261221T130244Z
 DTSTART;TZID=Europe/Madrid:20270129T180000
 DTEND;TZID=Europe/Madrid:20270129T200000
 SUMMARY:Taranta
@@ -460,7 +443,7 @@ URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
 END:VEVENT
 BEGIN:VEVENT
 UID:c64dd81ccb1d@agenda-cordoba
-DTSTAMP:20261220T105000Z
+DTSTAMP:20261221T130244Z
 DTSTART;TZID=Europe/Madrid:20270129T203000
 DTEND;TZID=Europe/Madrid:20270129T223000
 SUMMARY:Los rivales de amziah king
@@ -476,7 +459,7 @@ URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
 END:VEVENT
 BEGIN:VEVENT
 UID:ed8dbee3ede3@agenda-cordoba
-DTSTAMP:20261220T105000Z
+DTSTAMP:20261221T130244Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Música de películas: John Williams & Hans Zimmer
@@ -491,7 +474,7 @@ URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
 END:VEVENT
 BEGIN:VEVENT
 UID:ba99b79f4a0e@agenda-cordoba
-DTSTAMP:20261220T105000Z
+DTSTAMP:20261221T130244Z
 DTSTART;TZID=Europe/Madrid:20270130T180000
 DTEND;TZID=Europe/Madrid:20270130T200000
 SUMMARY:Zootropolis 2
@@ -508,7 +491,7 @@ URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
 END:VEVENT
 BEGIN:VEVENT
 UID:c484a76f735d@agenda-cordoba
-DTSTAMP:20261220T105000Z
+DTSTAMP:20261221T130244Z
 DTSTART;TZID=Europe/Madrid:20270130T203000
 DTEND;TZID=Europe/Madrid:20270130T223000
 SUMMARY:Rose
