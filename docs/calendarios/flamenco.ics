@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:3536a492bf37@agenda-cordoba
-DTSTAMP:20261221T130244Z
+DTSTAMP:20261222T124551Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261224
 SUMMARY:Navidad Flamenca
@@ -38,7 +38,7 @@ URL:https://cultura.cordoba.es/agenda-cultural/navidad-flamenca-1
 END:VEVENT
 BEGIN:VEVENT
 UID:9d62a2fb1e81@agenda-cordoba
-DTSTAMP:20261221T130244Z
+DTSTAMP:20261222T124551Z
 DTSTART;TZID=Europe/Madrid:20261228T200000
 DTEND;TZID=Europe/Madrid:20261228T220000
 SUMMARY:10º aniversario de Alma del violín flamenco\, con Paco Montalvo
@@ -56,7 +56,7 @@ URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
 END:VEVENT
 BEGIN:VEVENT
 UID:19081cd0c0e7@agenda-cordoba
-DTSTAMP:20261221T130244Z
+DTSTAMP:20261222T124551Z
 DTSTART;TZID=Europe/Madrid:20270220T210000
 DTEND;TZID=Europe/Madrid:20270220T230000
 SUMMARY:Naomi Santos
@@ -65,5 +65,38 @@ DESCRIPTION:Sala M100\n\nhttps://conciertos.club/cordoba/conciertos/131636-
  naomi-santos
 CATEGORIES:Flamenco
 URL:https://conciertos.club/cordoba/conciertos/131636-naomi-santos
+END:VEVENT
+BEGIN:VEVENT
+UID:57b77edce594@agenda-cordoba
+DTSTAMP:20261222T124551Z
+DTSTART;TZID=Europe/Madrid:20270706T203000
+DTEND;TZID=Europe/Madrid:20270706T223000
+SUMMARY:ROCÍO MOLINA — Calentamiento
+LOCATION:Gran Teatro\, Av. del Gran Capitán\, 3\, Córdoba
+DESCRIPTION:46 Festival de la Guitarra de Córdoba. Rocío Molina\, coreóg
+ rafa y bailaora iconoclasta\, ha acuñado un lenguaje propio cimentado en 
+ la tradición reinventada de un flamenco que respeta sus esencias y abraza
+  las vanguardias. Es una de las artistas españolas con más proyección
+ …\n\nGran Teatro de Córdoba\n\nhttps://teatrocordoba.es/espectaculo/roc
+ io-molina-calentamiento-46fgc/
+CATEGORIES:Flamenco
+URL:https://teatrocordoba.es/espectaculo/rocio-molina-calentamiento-46fgc/
+END:VEVENT
+BEGIN:VEVENT
+UID:e4e5c4ebfc91@agenda-cordoba
+DTSTAMP:20261222T124551Z
+DTSTART;TZID=Europe/Madrid:20270709T203000
+DTEND;TZID=Europe/Madrid:20270709T223000
+SUMMARY:TOMATITO — Medio siglo al compás del tiempo
+LOCATION:Gran Teatro\, Av. del Gran Capitán\, 3\, Córdoba
+DESCRIPTION:Gira 2027 50 Aniversario · 46 Festival de la Guitarra de Córd
+ oba. Gira 2027 50 Aniversario Con el concierto Medio siglo al compás del 
+ tiempo \, José Fernández Torres\, Tomatito\, celebra 50 años de trayect
+ oria desde su debut como guitarrista sobre los escenarios\, una carrera qu
+ e lo…\n\nGran Teatro de Córdoba\n\nhttps://teatrocordoba.es/espectaculo
+ /tomatito-medio-siglo-al-compas-del-tiempo-46fgc/
+CATEGORIES:Flamenco
+URL:https://teatrocordoba.es/espectaculo/tomatito-medio-siglo-al-compas-del
+ -tiempo-46fgc/
 END:VEVENT
 END:VCALENDAR

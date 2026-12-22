@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-21T13:55",
+ "generado": "2026-12-22T13:38",
  "eventos": [
   {
    "titulo": "Manolete, su legado",
@@ -302,50 +302,6 @@
    "id": "c488de663063"
   },
   {
-   "titulo": "UCOCultura: Exposición de la colección de fotografías ganadoras del PBIFCPC",
-   "inicio": "2026-12-21",
-   "entidad": "Universidad de Córdoba",
-   "fuente": "uco_agenda",
-   "url": "https://www.uco.es/servicios/actualidad/agenda/eventodetalle/19650/-",
-   "fin": "2027-01-03",
-   "lugar": "Centro UCOCultura",
-   "direccion": "Plaza de la Corredera, 40",
-   "categoria": "Exposiciones",
-   "es_periodo": true,
-   "infantil": false,
-   "id": "2a06fcc2f214"
-  },
-  {
-   "titulo": "XXII Gala Flamenca de Navidad UCO",
-   "inicio": "2026-12-21",
-   "entidad": "Universidad de Córdoba – UCOCultura",
-   "fuente": "uco",
-   "url": "https://eventos.uco.es/event_detail/164708/detail/xxii-gala-flamenca-de-navidad-uco.html",
-   "fin": "2027-04-21",
-   "lugar": "Gran Teatro de Córdoba",
-   "direccion": "Avenida del Gran Capitán",
-   "categoria": "Flamenco",
-   "imagen": "https://eventos.uco.es/_files/_event/_164708/_header_img/_250026.jpe",
-   "descripcion": "Entrada por invitación",
-   "es_periodo": true,
-   "infantil": false,
-   "id": "eec6fc15b6e1"
-  },
-  {
-   "titulo": "Cine Fórum: La Navidad en el Cine",
-   "inicio": "2026-12-21T18:00",
-   "entidad": "Centros cívicos y distritos (Participa Córdoba)",
-   "fuente": "participa",
-   "url": "https://participa.cordoba.es/actividad/cine-forum-la-navidad-en-el-cine/",
-   "lugar": "CCM Norte",
-   "categoria": "Cine",
-   "imagen": "https://participa.cordoba.es/wp-content/uploads/2026/12/cine-forum-la-navidad-en-el-cine-distrito-norte-sierra.webp",
-   "descripcion": "El Distrito Norte Sierra te invita a disfrutar de una tarde de cine dedicada a la Navidad, en la que las películas se convierten en protagonistas de un encuentro cultural abierto a todos los públicos. 🎬 Durante la actividad se proyectarán cortometrajes y fragmentos de películas…",
-   "es_periodo": false,
-   "infantil": false,
-   "id": "6b8d26522ad5"
-  },
-  {
    "titulo": "La revista Impulso Autor en Córdoba",
    "inicio": "2026-12-22",
    "entidad": "Palacio de Viana (Fundación Cajasur)",
@@ -363,6 +319,20 @@
    "gratis": true,
    "infantil": false,
    "id": "d00ad74dc5b8"
+  },
+  {
+   "titulo": "UCOCultura: Exposición de la colección de fotografías ganadoras del PBIFCPC",
+   "inicio": "2026-12-22",
+   "entidad": "Universidad de Córdoba",
+   "fuente": "uco_agenda",
+   "url": "https://www.uco.es/servicios/actualidad/agenda/eventodetalle/19650/-",
+   "fin": "2027-01-03",
+   "lugar": "Centro UCOCultura",
+   "direccion": "Plaza de la Corredera, 40",
+   "categoria": "Exposiciones",
+   "es_periodo": true,
+   "infantil": false,
+   "id": "00bb93c8eb67"
   },
   {
    "titulo": "Cartero Real en el Parque Figueroa",
@@ -599,6 +569,20 @@
    "es_periodo": true,
    "infantil": false,
    "id": "439fd1ddd343"
+  },
+  {
+   "titulo": "¡Los Reyes Magos vuelven a Nuevo Poniente!",
+   "inicio": "2027-01-02T10:00",
+   "entidad": "Centros cívicos y distritos (Participa Córdoba)",
+   "fuente": "participa",
+   "url": "https://participa.cordoba.es/actividad/los-reyes-magos-vuelven-a-nuevo-poniente/",
+   "lugar": "Bulevar Escritora M.ª Teresa de León",
+   "categoria": "Familiar",
+   "imagen": "https://participa.cordoba.es/wp-content/uploads/2026/12/reyes-magos-nuevo-poniente-2027.webp",
+   "descripcion": "👑✨ ¡Sus Majestades los Reyes Magos de Oriente visitan el Distrito Poniente Sur ! Os invitamos a compartir una mañana muy especial, en memoria de J.G.M., llena de ilusión, magia y diversión para los más pequeños de la casa. 📅 Fecha: Sábado, 2 de enero de 2027. 🕙 Hora: A partir de…",
+   "es_periodo": false,
+   "infantil": true,
+   "id": "2b9d73f27cab"
   },
   {
    "titulo": "Descubriendo a maki Popping",
@@ -1107,6 +1091,24 @@
    "id": "689d447773be"
   },
   {
+   "titulo": "\"San Juan\", de Max Aub",
+   "inicio": "2027-01-21",
+   "entidad": "ESAD, Escuela Superior de Arte Dramático de Córdoba",
+   "fuente": "junta",
+   "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/san-juan-de-max-aub-0",
+   "lugar": "ESAD, Escuela Superior de Arte Dramático de Córdoba",
+   "categoria": "Teatro y danza",
+   "etiquetas": [
+    "Gratis"
+   ],
+   "imagen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/sites/default/files/styles/large/public/external_images/SAN%2520JUAN%2520CL%2520C%25C3%25B3rdoba.jpg.webp?itok=FKnbd7LH",
+   "descripcion": "#clublecturatextosdramaticos en colaboración con la Escuela Superior de Arte Dramático (ESAD) de Córdoba, coordinado por la especialista en literatura dramática Chelo Ansino. En esta sesión se comenta la obra San Juan, de Max Aub.",
+   "es_periodo": false,
+   "gratis": true,
+   "infantil": false,
+   "id": "1d49eae52077"
+  },
+  {
    "titulo": "VI Premios Carmen. Cortometrajes nominados. Ficción y animación. 60 min.",
    "inicio": "2027-01-21T18:00",
    "entidad": "Filmoteca de Andalucía (sede Córdoba)",
@@ -1601,7 +1603,7 @@
    "id": "c88988e421ee"
   },
   {
-   "titulo": "Lengua de luz",
+   "titulo": "LENGUA DE LUZ Estreno Absoluto",
    "inicio": "2027-02-05T20:00",
    "entidad": "Gran Teatro de Córdoba",
    "fuente": "imae",
@@ -1611,15 +1613,13 @@
    "categoria": "Música",
    "etiquetas": [
     "Clásica",
-    "Música",
-    "Próximamente",
-    "Próximamente a la venta"
+    "Música"
    ],
    "imagen": "https://teatrocordoba.es/wp-content/uploads/2026/11/img46-scaled.jpg",
    "descripcion": "Góngora y el 27: un diálogo escénico entre siglos. Cuatro siglos después, la palabra de Luis de Góngora conserva intacta su capacidad de sorprender y deslumbrar. Lengua de luz nace de esa vigencia y del diálogo que su poesía estableció, tres siglos más tarde, con la Generación…",
    "es_periodo": false,
    "infantil": false,
-   "id": "a6f2e81f0e87"
+   "id": "7b111e934cd5"
   },
   {
    "titulo": "Linkoln Park. Tributo a Linkin Park",
@@ -2784,6 +2784,26 @@
    "id": "5ecb1891fcfb"
   },
   {
+   "titulo": "El barberillo de lavapiés",
+   "inicio": "2027-04-16T20:00",
+   "entidad": "Gran Teatro de Córdoba",
+   "fuente": "imae",
+   "url": "https://teatrocordoba.es/espectaculo/el-barberillo-de-lavapies-2027/",
+   "lugar": "Gran Teatro",
+   "direccion": "Av. del Gran Capitán, 3",
+   "categoria": "Música",
+   "etiquetas": [
+    "Lírica",
+    "Música",
+    "Zarzuela"
+   ],
+   "imagen": "https://teatrocordoba.es/wp-content/uploads/2026/12/barberillo_lavapies_5055.jpg",
+   "descripcion": "Zarzuela en tres actos · Música de Francisco Asenjo Barbieri. Zarzuela en tres actos. Música de Francisco Asenjo Barbieri y libreto de Luis Mariano de Larra , en una adaptación de Alfredo Sanzol . Estrenada en el Teatro de la Zarzuela (Madrid) el 19 de diciembre de 1874…",
+   "es_periodo": false,
+   "infantil": false,
+   "id": "9f284732c41b"
+  },
+  {
    "titulo": "Tributo a Miguel Bosé",
    "inicio": "2027-04-17T21:30",
    "entidad": "Sala M100",
@@ -2894,6 +2914,25 @@
    "gratis": false,
    "infantil": false,
    "id": "772939259ec5"
+  },
+  {
+   "titulo": "Centro Dramático Nacional: Diálogos",
+   "inicio": "2027-04-30T20:00",
+   "entidad": "Gran Teatro de Córdoba",
+   "fuente": "imae",
+   "url": "https://teatrocordoba.es/espectaculo/cdn-dialogos-2027/",
+   "lugar": "Gran Teatro",
+   "direccion": "Av. del Gran Capitán, 3",
+   "categoria": "Teatro y danza",
+   "etiquetas": [
+    "Clásico",
+    "Teatro"
+   ],
+   "imagen": "https://teatrocordoba.es/wp-content/uploads/2026/12/cdn_dialogos_5052.jpg",
+   "descripcion": "De Federico García Lorca · Versión y dirección: Alfredo Sanzol. Nota del adaptador y director Lorca escribió El paseo de Buster Keaton después de volver de Cadaqués. El deseo irrealizado de su unión con Dalí pesa en la forma del personaje vagabundo y fracasado que busca un lugar…",
+   "es_periodo": false,
+   "infantil": false,
+   "id": "a51219e81c23"
   },
   {
    "titulo": "La música también se cuenta",
@@ -3097,6 +3136,25 @@
    "id": "3d2df8bd27ce"
   },
   {
+   "titulo": "7 minutos",
+   "inicio": "2027-06-04T20:00",
+   "entidad": "Gran Teatro de Córdoba",
+   "fuente": "imae",
+   "url": "https://teatrocordoba.es/espectaculo/7-minutos/",
+   "lugar": "Gran Teatro",
+   "direccion": "Av. del Gran Capitán, 3",
+   "categoria": "Teatro y danza",
+   "etiquetas": [
+    "Drama",
+    "Teatro"
+   ],
+   "imagen": "https://teatrocordoba.es/wp-content/uploads/2026/12/7_minutos_destacada.jpg",
+   "descripcion": "De Stefano Massini · Dirección: Sergio Peris-Mencheta. Con esta función protagonizada por una de las actrices más reconocidas del panorama teatral español, Premio Nacional de Teatro y referente de la interpretación contemporánea, Blanca Portillo , junto a un elenco de 10…",
+   "es_periodo": false,
+   "infantil": false,
+   "id": "7f25f4e08cf0"
+  },
+  {
    "titulo": "SFDK",
    "inicio": "2027-06-04T21:00",
    "entidad": "Plaza de Toros de Los Califas",
@@ -3245,12 +3303,11 @@
    "direccion": "Av. del Gran Capitán, 3",
    "categoria": "Teatro y danza",
    "etiquetas": [
+    "46 FGC",
     "Música",
     "Musical",
-    "Próximamente",
     "Rock",
-    "Teatro",
-    "Próximamente a la venta"
+    "Teatro"
    ],
    "imagen": "https://teatrocordoba.es/wp-content/uploads/2026/11/CUADRADO-1080x1080-1-scaled.png",
    "descripcion": "Guión y dirección: Miguel de Miguel. Idea original: José Gutiérrez. ‘Medina Azahara: El Musical’ es una obra original que convierte los himnos legendarios de la mítica banda cordobesa en columna vertebral de una historia poética, distópica y profundamente humana. Año 2195: la…",
@@ -3277,6 +3334,106 @@
    "gratis": false,
    "infantil": false,
    "id": "51c6030fdb2e"
+  },
+  {
+   "titulo": "ROCÍO MOLINA — Calentamiento",
+   "inicio": "2027-07-06T20:30",
+   "entidad": "Gran Teatro de Córdoba",
+   "fuente": "imae",
+   "url": "https://teatrocordoba.es/espectaculo/rocio-molina-calentamiento-46fgc/",
+   "lugar": "Gran Teatro",
+   "direccion": "Av. del Gran Capitán, 3",
+   "categoria": "Flamenco",
+   "etiquetas": [
+    "46 FGC",
+    "Danza",
+    "Flamenco"
+   ],
+   "imagen": "https://teatrocordoba.es/wp-content/uploads/2026/12/46fgc-rocio-molina-2027.jpg",
+   "descripcion": "46 Festival de la Guitarra de Córdoba. Rocío Molina, coreógrafa y bailaora iconoclasta, ha acuñado un lenguaje propio cimentado en la tradición reinventada de un flamenco que respeta sus esencias y abraza las vanguardias. Es una de las artistas españolas con más proyección…",
+   "es_periodo": false,
+   "infantil": false,
+   "id": "57b77edce594"
+  },
+  {
+   "titulo": "Tom Morello",
+   "inicio": "2027-07-06T22:30",
+   "entidad": "Teatro de la Axerquía",
+   "fuente": "imae",
+   "url": "https://teatrocordoba.es/espectaculo/tom-morello-46fgc/",
+   "lugar": "Teatro de la Axerquía",
+   "direccion": "Av. Menéndez Pidal",
+   "categoria": "Música",
+   "etiquetas": [
+    "46 FGC",
+    "Música",
+    "Rock"
+   ],
+   "imagen": "https://teatrocordoba.es/wp-content/uploads/2026/12/46fgc-tom-morello-2027.jpg",
+   "descripcion": "46 Festival de la Guitarra de Córdoba · SOLO VENTA ONLINE. SOLO VENTA ONLINE: Las entradas para el concierto de Tom Morello son exclusivamente de venta online (no están disponibles en taquilla física). Tom Morello es la prueba viviente del poder transformador del rock’n’roll…",
+   "es_periodo": false,
+   "infantil": false,
+   "id": "79b333e6168e"
+  },
+  {
+   "titulo": "SatchVai Band featuring Joe Satriani and Steve Vai",
+   "inicio": "2027-07-08T22:30",
+   "entidad": "Teatro de la Axerquía",
+   "fuente": "imae",
+   "url": "https://teatrocordoba.es/espectaculo/satchvai-band-joe-satriani-steve-vai-46fgc/",
+   "lugar": "Teatro de la Axerquía",
+   "direccion": "Av. Menéndez Pidal",
+   "categoria": "Música",
+   "etiquetas": [
+    "46 FGC",
+    "Música",
+    "Rock"
+   ],
+   "imagen": "https://teatrocordoba.es/wp-content/uploads/2026/12/46fgc-satchvai-band-2027.jpg",
+   "descripcion": "The Sea of Emotion Tour 2027 · 46 Festival de la Guitarra de Córdoba. The Sea of Emotion Tour 2027 Precios: 65 € pista; 55 € gradas. Después de más de 50 años de amistad, intercambio musical y exitosas carreras en solitario, Joe Satriani y Steve Vai publican finalmente su primer…",
+   "es_periodo": false,
+   "infantil": false,
+   "id": "b9f8aa8e24fc"
+  },
+  {
+   "titulo": "TOMATITO — Medio siglo al compás del tiempo",
+   "inicio": "2027-07-09T20:30",
+   "entidad": "Gran Teatro de Córdoba",
+   "fuente": "imae",
+   "url": "https://teatrocordoba.es/espectaculo/tomatito-medio-siglo-al-compas-del-tiempo-46fgc/",
+   "lugar": "Gran Teatro",
+   "direccion": "Av. del Gran Capitán, 3",
+   "categoria": "Flamenco",
+   "etiquetas": [
+    "46 FGC",
+    "Flamenco",
+    "Música"
+   ],
+   "imagen": "https://teatrocordoba.es/wp-content/uploads/2026/12/46fgc-tomatito-2027.jpg",
+   "descripcion": "Gira 2027 50 Aniversario · 46 Festival de la Guitarra de Córdoba. Gira 2027 50 Aniversario Con el concierto Medio siglo al compás del tiempo , José Fernández Torres, Tomatito, celebra 50 años de trayectoria desde su debut como guitarrista sobre los escenarios, una carrera que lo…",
+   "es_periodo": false,
+   "infantil": false,
+   "id": "e4e5c4ebfc91"
+  },
+  {
+   "titulo": "Alice Cooper",
+   "inicio": "2027-07-09T22:30",
+   "entidad": "Teatro de la Axerquía",
+   "fuente": "imae",
+   "url": "https://teatrocordoba.es/espectaculo/alice-cooper-46fgc/",
+   "lugar": "Teatro de la Axerquía",
+   "direccion": "Av. Menéndez Pidal",
+   "categoria": "Música",
+   "etiquetas": [
+    "46 FGC",
+    "Música",
+    "Rock"
+   ],
+   "imagen": "https://teatrocordoba.es/wp-content/uploads/2026/12/46fgc-alice-cooper-2027.jpg",
+   "descripcion": "46 Festival de la Guitarra de Córdoba · SOLO VENTA ONLINE. SOLO VENTA ONLINE: Las entradas para el concierto de Alice Cooper son exclusivamente de venta online (no están disponibles en taquilla física). El Festival de la Guitarra de Córdoba recibe por primera vez a Alice Cooper…",
+   "es_periodo": false,
+   "infantil": false,
+   "id": "79dd917910c1"
   },
   {
    "titulo": "Córdoba Live Melendi",
