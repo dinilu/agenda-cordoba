@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:3536a492bf37@agenda-cordoba
-DTSTAMP:20261222T124551Z
+DTSTAMP:20261223T122117Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261224
 SUMMARY:Navidad Flamenca
@@ -38,7 +38,7 @@ URL:https://cultura.cordoba.es/agenda-cultural/navidad-flamenca-1
 END:VEVENT
 BEGIN:VEVENT
 UID:9d62a2fb1e81@agenda-cordoba
-DTSTAMP:20261222T124551Z
+DTSTAMP:20261223T122117Z
 DTSTART;TZID=Europe/Madrid:20261228T200000
 DTEND;TZID=Europe/Madrid:20261228T220000
 SUMMARY:10º aniversario de Alma del violín flamenco\, con Paco Montalvo
@@ -56,7 +56,7 @@ URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
 END:VEVENT
 BEGIN:VEVENT
 UID:19081cd0c0e7@agenda-cordoba
-DTSTAMP:20261222T124551Z
+DTSTAMP:20261223T122117Z
 DTSTART;TZID=Europe/Madrid:20270220T210000
 DTEND;TZID=Europe/Madrid:20270220T230000
 SUMMARY:Naomi Santos
@@ -68,7 +68,7 @@ URL:https://conciertos.club/cordoba/conciertos/131636-naomi-santos
 END:VEVENT
 BEGIN:VEVENT
 UID:57b77edce594@agenda-cordoba
-DTSTAMP:20261222T124551Z
+DTSTAMP:20261223T122117Z
 DTSTART;TZID=Europe/Madrid:20270706T203000
 DTEND;TZID=Europe/Madrid:20270706T223000
 SUMMARY:ROCÍO MOLINA — Calentamiento
@@ -84,7 +84,7 @@ URL:https://teatrocordoba.es/espectaculo/rocio-molina-calentamiento-46fgc/
 END:VEVENT
 BEGIN:VEVENT
 UID:e4e5c4ebfc91@agenda-cordoba
-DTSTAMP:20261222T124551Z
+DTSTAMP:20261223T122117Z
 DTSTART;TZID=Europe/Madrid:20270709T203000
 DTEND;TZID=Europe/Madrid:20270709T223000
 SUMMARY:TOMATITO — Medio siglo al compás del tiempo

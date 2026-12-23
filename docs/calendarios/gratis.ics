@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:c488de663063@agenda-cordoba
-DTSTAMP:20261222T124551Z
+DTSTAMP:20261223T122117Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261228
 SUMMARY:Navidea 2026 · Enclave Arqueológico de Ategua · 'Ategua\, lo que
@@ -46,26 +46,8 @@ URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
  de
 END:VEVENT
 BEGIN:VEVENT
-UID:d00ad74dc5b8@agenda-cordoba
-DTSTAMP:20261222T124551Z
-DTSTART;VALUE=DATE:20261222
-DTEND;VALUE=DATE:20261223
-SUMMARY:La revista Impulso Autor en Córdoba
-LOCATION:Palacio de Viana\, Plaza de Don Gome\, 2\, Córdoba
-DESCRIPTION:LA REVISTA IMPULSO AUTOR EN CÓRDOBA22 de diciembre de 2026 · 
- CórdobaLa Revista Cultural Impulso Autor llega a la ciudad de Córdoba co
- n un encuentro literario y cultural de carácter especial\, de la mano de 
- su mentor literario y ponente\, Aaron Henriques\, quien será el encargado
-  de…\n\nPalacio de Viana (Fundación Cajasur)\n\nhttps://www.juntadeanda
- lucia.es/aaiicc/agendaculturaldeandalucia/evento/la-revista-impulso-autor-
- en-cordoba
-CATEGORIES:Letras y pensamiento
-URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
- /la-revista-impulso-autor-en-cordoba
-END:VEVENT
-BEGIN:VEVENT
 UID:32d49632de32@agenda-cordoba
-DTSTAMP:20261222T124551Z
+DTSTAMP:20261223T122117Z
 DTSTART;TZID=Europe/Madrid:20261223T120000
 DTEND;TZID=Europe/Madrid:20261223T140000
 SUMMARY:Cuentacuentos “La Navidad en el mundo”. Cuentacuentos cuentapie
@@ -84,7 +66,7 @@ URL:https://www.juntadeandalucia.es/sites/default/files/inline-files/2026/1
 END:VEVENT
 BEGIN:VEVENT
 UID:eb5528332a87@agenda-cordoba
-DTSTAMP:20261222T124551Z
+DTSTAMP:20261223T122117Z
 DTSTART;TZID=Europe/Madrid:20261228T113000
 DTEND;TZID=Europe/Madrid:20261228T133000
 SUMMARY:Taller navideño “Ya vienen los Reyes Magos”. Isabel Umbría-Im
@@ -103,7 +85,7 @@ URL:https://www.juntadeandalucia.es/sites/default/files/inline-files/2026/1
 END:VEVENT
 BEGIN:VEVENT
 UID:e9f69b238b77@agenda-cordoba
-DTSTAMP:20261222T124551Z
+DTSTAMP:20261223T122117Z
 DTSTART;TZID=Europe/Madrid:20270114T180000
 DTEND;TZID=Europe/Madrid:20270114T200000
 SUMMARY:Lito VS lit: Solo puede quedar uno
@@ -119,7 +101,7 @@ URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
 END:VEVENT
 BEGIN:VEVENT
 UID:80a2d5256cfc@agenda-cordoba
-DTSTAMP:20261222T124551Z
+DTSTAMP:20261223T122117Z
 DTSTART;TZID=Europe/Madrid:20270115T180000
 DTEND;TZID=Europe/Madrid:20270115T200000
 SUMMARY:Góngora\, brillante oscuridad
@@ -136,7 +118,7 @@ URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
 END:VEVENT
 BEGIN:VEVENT
 UID:1d49eae52077@agenda-cordoba
-DTSTAMP:20261222T124551Z
+DTSTAMP:20261223T122117Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:"San Juan"\, de Max Aub
@@ -153,7 +135,7 @@ URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
 END:VEVENT
 BEGIN:VEVENT
 UID:a0cd5a157946@agenda-cordoba
-DTSTAMP:20261222T124551Z
+DTSTAMP:20261223T122117Z
 DTSTART;TZID=Europe/Madrid:20270127T190000
 DTEND;TZID=Europe/Madrid:20270127T210000
 SUMMARY:Córdoba. Encuentro con Rafael Herrera en torno al libro 'Maestra v
@@ -172,7 +154,7 @@ URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
 END:VEVENT
 BEGIN:VEVENT
 UID:e3d22d66326b@agenda-cordoba
-DTSTAMP:20261222T124551Z
+DTSTAMP:20261223T122117Z
 DTSTART;TZID=Europe/Madrid:20270127T200000
 DTEND;TZID=Europe/Madrid:20270127T220000
 SUMMARY:Fedra
