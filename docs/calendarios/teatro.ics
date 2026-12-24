@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:31c07f66b431@agenda-cordoba
-DTSTAMP:20261223T122117Z
+DTSTAMP:20261224T122808Z
 DTSTART;TZID=Europe/Madrid:20261229T113000
 DTEND;TZID=Europe/Madrid:20261229T133000
 SUMMARY:Magic Comic con el Mago Alúa en el Distrito Norte Sierra
@@ -44,7 +44,7 @@ URL:https://participa.cordoba.es/actividad/magic-comic-con-el-mago-alua-en-
 END:VEVENT
 BEGIN:VEVENT
 UID:56587bd56d9a@agenda-cordoba
-DTSTAMP:20261223T122117Z
+DTSTAMP:20261224T122808Z
 DTSTART;TZID=Europe/Madrid:20270104T200000
 DTEND;TZID=Europe/Madrid:20270104T220000
 SUMMARY:El Cascanueces
@@ -58,7 +58,7 @@ URL:https://teatrocordoba.es/espectaculo/el-cascanueces-3/
 END:VEVENT
 BEGIN:VEVENT
 UID:d10ecfafa5c0@agenda-cordoba
-DTSTAMP:20261223T122117Z
+DTSTAMP:20261224T122808Z
 DTSTART;TZID=Europe/Madrid:20270109T200000
 DTEND;TZID=Europe/Madrid:20270109T220000
 SUMMARY:Yerma
@@ -74,7 +74,7 @@ URL:https://teatrocordoba.es/espectaculo/yerma/
 END:VEVENT
 BEGIN:VEVENT
 UID:d69f32d18441@agenda-cordoba
-DTSTAMP:20261223T122117Z
+DTSTAMP:20261224T122808Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:De Simba a Kiara - Tributo al Rey León
@@ -88,7 +88,7 @@ URL:https://www.taquilla.com/entradas/de-simba-a-kiara-el-tributo-a-el-rey-
 END:VEVENT
 BEGIN:VEVENT
 UID:0b8d3e02a578@agenda-cordoba
-DTSTAMP:20261223T122117Z
+DTSTAMP:20261224T122808Z
 DTSTART;TZID=Europe/Madrid:20270115T200000
 DTEND;TZID=Europe/Madrid:20270115T220000
 SUMMARY:Mejor no decirlo
@@ -104,7 +104,7 @@ URL:https://teatrocordoba.es/espectaculo/mejor-no-decirlo/
 END:VEVENT
 BEGIN:VEVENT
 UID:98380a943f05@agenda-cordoba
-DTSTAMP:20261223T122117Z
+DTSTAMP:20261224T122808Z
 DTSTART;TZID=Europe/Madrid:20270117T120000
 DTEND;TZID=Europe/Madrid:20270117T140000
 SUMMARY:La Bella y La Bestia\, Tributo Musical en Córdoba
@@ -119,7 +119,7 @@ URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
 END:VEVENT
 BEGIN:VEVENT
 UID:1d49eae52077@agenda-cordoba
-DTSTAMP:20261223T122117Z
+DTSTAMP:20261224T122808Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:"San Juan"\, de Max Aub
@@ -136,7 +136,7 @@ URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
 END:VEVENT
 BEGIN:VEVENT
 UID:af8afae6a1b5@agenda-cordoba
-DTSTAMP:20261223T122117Z
+DTSTAMP:20261224T122808Z
 DTSTART;TZID=Europe/Madrid:20270129T200000
 DTEND;TZID=Europe/Madrid:20270129T220000
 SUMMARY:La redención
@@ -152,7 +152,7 @@ URL:https://teatrocordoba.es/espectaculo/la-redencion/
 END:VEVENT
 BEGIN:VEVENT
 UID:99015e7317ef@agenda-cordoba
-DTSTAMP:20261223T122117Z
+DTSTAMP:20261224T122808Z
 DTSTART;TZID=Europe/Madrid:20270207T120000
 DTEND;TZID=Europe/Madrid:20270207T140000
 SUMMARY:Grupo Piruleta
@@ -164,7 +164,7 @@ URL:https://conciertos.club/cordoba/conciertos/131605-grupo-piruleta
 END:VEVENT
 BEGIN:VEVENT
 UID:082449ec80e2@agenda-cordoba
-DTSTAMP:20261223T122117Z
+DTSTAMP:20261224T122808Z
 DTSTART;TZID=Europe/Madrid:20270210T200000
 DTEND;TZID=Europe/Madrid:20270210T220000
 SUMMARY:El lago de los cisnes
@@ -180,7 +180,7 @@ URL:https://teatrocordoba.es/espectaculo/el-lago-de-los-cisnes-3/
 END:VEVENT
 BEGIN:VEVENT
 UID:5f7fe2538b95@agenda-cordoba
-DTSTAMP:20261223T122117Z
+DTSTAMP:20261224T122808Z
 DTSTART;TZID=Europe/Madrid:20270212T200000
 DTEND;TZID=Europe/Madrid:20270212T220000
 SUMMARY:Farra
@@ -196,7 +196,7 @@ URL:https://teatrocordoba.es/espectaculo/farra/
 END:VEVENT
 BEGIN:VEVENT
 UID:4c30a18fc63c@agenda-cordoba
-DTSTAMP:20261223T122117Z
+DTSTAMP:20261224T122808Z
 DTSTART;TZID=Europe/Madrid:20270213T200000
 DTEND;TZID=Europe/Madrid:20270213T220000
 SUMMARY:La comedia de la Olla
@@ -212,7 +212,7 @@ URL:https://teatrocordoba.es/espectaculo/la-comedia-de-la-olla/
 END:VEVENT
 BEGIN:VEVENT
 UID:02fe1024da3f@agenda-cordoba
-DTSTAMP:20261223T122117Z
+DTSTAMP:20261224T122808Z
 DTSTART;TZID=Europe/Madrid:20270220T100000
 DTEND;TZID=Europe/Madrid:20270220T120000
 SUMMARY:Las que cuentan la ciencia 2027
@@ -228,7 +228,7 @@ URL:https://teatrocordoba.es/espectaculo/las-que-cuentan-la-ciencia-2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:c08cbb36df8c@agenda-cordoba
-DTSTAMP:20261223T122117Z
+DTSTAMP:20261224T122808Z
 DTSTART;TZID=Europe/Madrid:20270221T120000
 DTEND;TZID=Europe/Madrid:20270221T140000
 SUMMARY:La Cenicienta. El Musical
@@ -241,7 +241,7 @@ URL:https://conciertos.club/cordoba/conciertos/131617-la-cenicienta-el-musi
 END:VEVENT
 BEGIN:VEVENT
 UID:d6d6138f71d7@agenda-cordoba
-DTSTAMP:20261223T122117Z
+DTSTAMP:20261224T122808Z
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270227
 SUMMARY:El fuego en la nieve
@@ -256,7 +256,7 @@ URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
 END:VEVENT
 BEGIN:VEVENT
 UID:00e7780a86c7@agenda-cordoba
-DTSTAMP:20261223T122117Z
+DTSTAMP:20261224T122808Z
 DTSTART;TZID=Europe/Madrid:20270225T200000
 DTEND;TZID=Europe/Madrid:20270225T220000
 SUMMARY:Tres
@@ -272,7 +272,7 @@ URL:https://teatrocordoba.es/espectaculo/tres/
 END:VEVENT
 BEGIN:VEVENT
 UID:98cab322430c@agenda-cordoba
-DTSTAMP:20261223T122117Z
+DTSTAMP:20261224T122808Z
 DTSTART;TZID=Europe/Madrid:20270227T190000
 DTEND;TZID=Europe/Madrid:20270227T210000
 SUMMARY:Rafael de León. El otro del 27
@@ -288,7 +288,7 @@ URL:https://teatrocordoba.es/espectaculo/rafael-de-leon-el-otro-del-27/
 END:VEVENT
 BEGIN:VEVENT
 UID:8c862a8394e9@agenda-cordoba
-DTSTAMP:20261223T122117Z
+DTSTAMP:20261224T122808Z
 DTSTART;TZID=Europe/Madrid:20270306T200000
 DTEND;TZID=Europe/Madrid:20270306T220000
 SUMMARY:Las sombras de Catalina Bárcena
@@ -304,7 +304,7 @@ URL:https://teatrocordoba.es/espectaculo/las-sombras-de-catalina-barcena/
 END:VEVENT
 BEGIN:VEVENT
 UID:6ea3fff73f93@agenda-cordoba
-DTSTAMP:20261223T122117Z
+DTSTAMP:20261224T122808Z
 DTSTART;TZID=Europe/Madrid:20270313T200000
 DTEND;TZID=Europe/Madrid:20270313T220000
 SUMMARY:Dulcinea
@@ -320,7 +320,7 @@ URL:https://teatrocordoba.es/espectaculo/dulcinea/
 END:VEVENT
 BEGIN:VEVENT
 UID:faf76cfb9122@agenda-cordoba
-DTSTAMP:20261223T122117Z
+DTSTAMP:20261224T122808Z
 DTSTART;TZID=Europe/Madrid:20270314T180000
 DTEND;TZID=Europe/Madrid:20270314T200000
 SUMMARY:Aladdin. El musical
@@ -332,7 +332,7 @@ URL:https://conciertos.club/cordoba/conciertos/131611-aladdin-el-musical
 END:VEVENT
 BEGIN:VEVENT
 UID:b297980ad3d5@agenda-cordoba
-DTSTAMP:20261223T122117Z
+DTSTAMP:20261224T122808Z
 DTSTART;TZID=Europe/Madrid:20270320T200000
 DTEND;TZID=Europe/Madrid:20270320T220000
 SUMMARY:El Palermasso 2 "Puñales de Plata"
@@ -348,7 +348,7 @@ URL:https://teatrocordoba.es/espectaculo/el-palermasso-2-punales-de-plata/
 END:VEVENT
 BEGIN:VEVENT
 UID:a51219e81c23@agenda-cordoba
-DTSTAMP:20261223T122117Z
+DTSTAMP:20261224T122808Z
 DTSTART;TZID=Europe/Madrid:20270430T200000
 DTEND;TZID=Europe/Madrid:20270430T220000
 SUMMARY:Centro Dramático Nacional: Diálogos
@@ -364,7 +364,7 @@ URL:https://teatrocordoba.es/espectaculo/cdn-dialogos-2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:be0b29171ce7@agenda-cordoba
-DTSTAMP:20261223T122117Z
+DTSTAMP:20261224T122808Z
 DTSTART;TZID=Europe/Madrid:20270514T200000
 DTEND;TZID=Europe/Madrid:20270514T220000
 SUMMARY:Pedro Ruiz - To pa ná
@@ -380,7 +380,7 @@ URL:https://teatrocordoba.es/espectaculo/pedro-ruiz-to-pa-na/
 END:VEVENT
 BEGIN:VEVENT
 UID:0672fe4410cb@agenda-cordoba
-DTSTAMP:20261223T122117Z
+DTSTAMP:20261224T122808Z
 DTSTART;TZID=Europe/Madrid:20270515T200000
 DTEND;TZID=Europe/Madrid:20270515T220000
 SUMMARY:Largo viaje hacia la noche
@@ -396,7 +396,7 @@ URL:https://teatrocordoba.es/espectaculo/largo-viaje-hacia-la-noche/
 END:VEVENT
 BEGIN:VEVENT
 UID:887265c6faf5@agenda-cordoba
-DTSTAMP:20261223T122117Z
+DTSTAMP:20261224T122808Z
 DTSTART;TZID=Europe/Madrid:20270520T200000
 DTEND;TZID=Europe/Madrid:20270520T220000
 SUMMARY:La Cubana - La cuisine de ma cousine
@@ -413,7 +413,7 @@ URL:https://teatrocordoba.es/espectaculo/la-cubana-la-cuisine-de-ma-cousine
 END:VEVENT
 BEGIN:VEVENT
 UID:7f25f4e08cf0@agenda-cordoba
-DTSTAMP:20261223T122117Z
+DTSTAMP:20261224T122808Z
 DTSTART;TZID=Europe/Madrid:20270604T200000
 DTEND;TZID=Europe/Madrid:20270604T220000
 SUMMARY:7 minutos
@@ -429,7 +429,7 @@ URL:https://teatrocordoba.es/espectaculo/7-minutos/
 END:VEVENT
 BEGIN:VEVENT
 UID:508f9cdc738b@agenda-cordoba
-DTSTAMP:20261223T122117Z
+DTSTAMP:20261224T122808Z
 DTSTART;TZID=Europe/Madrid:20270626T190000
 DTEND;TZID=Europe/Madrid:20270626T210000
 SUMMARY:Medina Azahara. El musical

@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:c488de663063@agenda-cordoba
-DTSTAMP:20261223T122117Z
+DTSTAMP:20261224T122808Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261228
 SUMMARY:Navidea 2026 · Enclave Arqueológico de Ategua · 'Ategua\, lo que
@@ -47,7 +47,7 @@ URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
 END:VEVENT
 BEGIN:VEVENT
 UID:53a551de6bbd@agenda-cordoba
-DTSTAMP:20261223T122117Z
+DTSTAMP:20261224T122808Z
 DTSTART;TZID=Europe/Madrid:20270106T120000
 DTEND;TZID=Europe/Madrid:20270106T140000
 SUMMARY:Visita de sus Majestades los Reyes Magos a San Rafael de la Albaida

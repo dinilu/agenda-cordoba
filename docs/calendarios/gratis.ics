@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:c488de663063@agenda-cordoba
-DTSTAMP:20261223T122117Z
+DTSTAMP:20261224T122808Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261228
 SUMMARY:Navidea 2026 · Enclave Arqueológico de Ategua · 'Ategua\, lo que
@@ -46,27 +46,8 @@ URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
  de
 END:VEVENT
 BEGIN:VEVENT
-UID:32d49632de32@agenda-cordoba
-DTSTAMP:20261223T122117Z
-DTSTART;TZID=Europe/Madrid:20261223T120000
-DTEND;TZID=Europe/Madrid:20261223T140000
-SUMMARY:Cuentacuentos “La Navidad en el mundo”. Cuentacuentos cuentapie
- s
-LOCATION:Biblioteca Grupo Cántico (Biblioteca infantil)\, Avda. de Améric
- a\, s/n\, Córdoba
-DESCRIPTION:Cuentacuentos. “La Navidad en el mundo”\, con Cuentacuentos
-  cuentapies. ¡Se acerca la Navidad! Y con ella unos días realmente mági
- cos\, días de encuentros y convivencia\, de risas compartidas entre grand
- es y pequeños. Días de escuchar historias de los que vienen de lejos y r
- eunirse…\n\nBiblioteca Provincial (Grupo Cántico)\n\nhttps://www.juntad
- eandalucia.es/sites/default/files/inline-files/2026/11/C%C3%B3rdoba.pdf
-CATEGORIES:Familiar
-URL:https://www.juntadeandalucia.es/sites/default/files/inline-files/2026/1
- 1/C%C3%B3rdoba.pdf
-END:VEVENT
-BEGIN:VEVENT
 UID:eb5528332a87@agenda-cordoba
-DTSTAMP:20261223T122117Z
+DTSTAMP:20261224T122808Z
 DTSTART;TZID=Europe/Madrid:20261228T113000
 DTEND;TZID=Europe/Madrid:20261228T133000
 SUMMARY:Taller navideño “Ya vienen los Reyes Magos”. Isabel Umbría-Im
@@ -85,7 +66,7 @@ URL:https://www.juntadeandalucia.es/sites/default/files/inline-files/2026/1
 END:VEVENT
 BEGIN:VEVENT
 UID:e9f69b238b77@agenda-cordoba
-DTSTAMP:20261223T122117Z
+DTSTAMP:20261224T122808Z
 DTSTART;TZID=Europe/Madrid:20270114T180000
 DTEND;TZID=Europe/Madrid:20270114T200000
 SUMMARY:Lito VS lit: Solo puede quedar uno
@@ -101,7 +82,7 @@ URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
 END:VEVENT
 BEGIN:VEVENT
 UID:80a2d5256cfc@agenda-cordoba
-DTSTAMP:20261223T122117Z
+DTSTAMP:20261224T122808Z
 DTSTART;TZID=Europe/Madrid:20270115T180000
 DTEND;TZID=Europe/Madrid:20270115T200000
 SUMMARY:Góngora\, brillante oscuridad
@@ -118,7 +99,7 @@ URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
 END:VEVENT
 BEGIN:VEVENT
 UID:1d49eae52077@agenda-cordoba
-DTSTAMP:20261223T122117Z
+DTSTAMP:20261224T122808Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:"San Juan"\, de Max Aub
@@ -135,7 +116,7 @@ URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
 END:VEVENT
 BEGIN:VEVENT
 UID:a0cd5a157946@agenda-cordoba
-DTSTAMP:20261223T122117Z
+DTSTAMP:20261224T122808Z
 DTSTART;TZID=Europe/Madrid:20270127T190000
 DTEND;TZID=Europe/Madrid:20270127T210000
 SUMMARY:Córdoba. Encuentro con Rafael Herrera en torno al libro 'Maestra v
@@ -154,7 +135,7 @@ URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
 END:VEVENT
 BEGIN:VEVENT
 UID:e3d22d66326b@agenda-cordoba
-DTSTAMP:20261223T122117Z
+DTSTAMP:20261224T122808Z
 DTSTART;TZID=Europe/Madrid:20270127T200000
 DTEND;TZID=Europe/Madrid:20270127T220000
 SUMMARY:Fedra

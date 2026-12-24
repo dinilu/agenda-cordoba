@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-23T13:16",
+ "generado": "2026-12-24T13:24",
  "eventos": [
   {
    "titulo": "Manolete, su legado",
@@ -256,19 +256,6 @@
    "id": "dc1ef0811869"
   },
   {
-   "titulo": "Navidad Flamenca",
-   "inicio": "2026-12-17",
-   "entidad": "Ayuntamiento – Delegación de Cultura y Patrimonio Histórico",
-   "fuente": "ayuntamiento",
-   "url": "https://cultura.cordoba.es/agenda-cultural/navidad-flamenca-1",
-   "fin": "2026-12-23",
-   "categoria": "Flamenco",
-   "imagen": "https://cultura.cordoba.es/agenda-cultural/navidad-flamenca-1/@@images/image/preview",
-   "es_periodo": true,
-   "infantil": false,
-   "id": "3536a492bf37"
-  },
-  {
    "titulo": "Navidea 2026 · Enclave Arqueológico de Ategua · 'Ategua, lo que la tierra esconde'",
    "inicio": "2026-12-20",
    "entidad": "Enclave Arqueológico de Ategua",
@@ -290,7 +277,7 @@
   },
   {
    "titulo": "UCOCultura: Exposición de la colección de fotografías ganadoras del PBIFCPC",
-   "inicio": "2026-12-23",
+   "inicio": "2026-12-24",
    "entidad": "Universidad de Córdoba",
    "fuente": "uco_agenda",
    "url": "https://www.uco.es/servicios/actualidad/agenda/eventodetalle/19650/-",
@@ -300,39 +287,7 @@
    "categoria": "Exposiciones",
    "es_periodo": true,
    "infantil": false,
-   "id": "9f2db9ca1a95"
-  },
-  {
-   "titulo": "Cuentacuentos “La Navidad en el mundo”. Cuentacuentos cuentapies",
-   "inicio": "2026-12-23T12:00",
-   "entidad": "Biblioteca Provincial (Grupo Cántico)",
-   "fuente": "biblioteca",
-   "url": "https://www.juntadeandalucia.es/sites/default/files/inline-files/2026/11/C%C3%B3rdoba.pdf",
-   "lugar": "Biblioteca Grupo Cántico (Biblioteca infantil)",
-   "direccion": "Avda. de América, s/n",
-   "categoria": "Familiar",
-   "etiquetas": [
-    "Gratis"
-   ],
-   "descripcion": "Cuentacuentos. “La Navidad en el mundo”, con Cuentacuentos cuentapies. ¡Se acerca la Navidad! Y con ella unos días realmente mágicos, días de encuentros y convivencia, de risas compartidas entre grandes y pequeños. Días de escuchar historias de los que vienen de lejos y reunirse…",
-   "es_periodo": false,
-   "gratis": true,
-   "infantil": true,
-   "id": "32d49632de32"
-  },
-  {
-   "titulo": "Concierto de Gato Ventura en Córdoba",
-   "inicio": "2026-12-23T20:00",
-   "entidad": "Centros cívicos y distritos (Participa Córdoba)",
-   "fuente": "participa",
-   "url": "https://participa.cordoba.es/actividad/concierto-de-gato-ventura-en-cordoba/",
-   "lugar": "Plaza José de la Torre y el Cerro",
-   "categoria": "Música",
-   "imagen": "https://participa.cordoba.es/wp-content/uploads/2026/12/concierto-gato-ventura-cordoba-diciembre-2026.webp",
-   "descripcion": "🎸 Gato Ventura actuará en la plaza José de la Torre y el Cerro. Acércate a la plaza y disfruta de una noche de música en directo. 📅 Fecha y hora · Miércoles 23 de diciembre de 2026 , a las 20:00 h . 📍 Lugar · Plaza José de la Torre y el Cerro , Córdoba. Organizan · Delegación de…",
-   "es_periodo": false,
-   "infantil": false,
-   "id": "637e630db80c"
+   "id": "014df292a580"
   },
   {
    "titulo": "Visita de Papá Noel a Paraíso Arenal",
@@ -2389,6 +2344,23 @@
    "id": "b7796f3a66bd"
   },
   {
+   "titulo": "Los Planetas",
+   "inicio": "2027-03-12T21:00",
+   "entidad": "Sala Impala (y Sala 2 Impala)",
+   "fuente": "conciertos_club",
+   "url": "https://conciertos.club/cordoba/conciertos/134218-los-planetas",
+   "lugar": "Sala Impala",
+   "direccion": "Av. de Chinales, 64",
+   "categoria": "Música",
+   "etiquetas": [
+    "Pop-rock/Indie"
+   ],
+   "imagen": "https://conciertos.club/doc/a/2026/a_losplanetas.jpg",
+   "es_periodo": false,
+   "infantil": false,
+   "id": "b196ea65c6ae"
+  },
+  {
    "titulo": "Music. Tributo a Madonna",
    "inicio": "2027-03-12T22:00",
    "entidad": "Long Rock",
@@ -2571,7 +2543,7 @@
    "id": "b297980ad3d5"
   },
   {
-   "titulo": "Doom! No yelbek + The Solar Baby",
+   "titulo": "Doom! No yelbek + The solar baby",
    "inicio": "2027-03-25T19:00",
    "entidad": "Sala Hangar",
    "fuente": "conciertos_club",
@@ -3124,11 +3096,11 @@
    "id": "1cf3f6a837e0"
   },
   {
-   "titulo": "Siloé",
+   "titulo": "Córdoba Live Siloé",
    "inicio": "2027-06-12T21:00",
    "entidad": "Plaza de Toros de Los Califas",
    "fuente": "conciertos_club",
-   "url": "https://conciertos.club/cordoba/conciertos/128246-siloe",
+   "url": "https://conciertos.club/cordoba/conciertos/128246-cordoba-live-siloe",
    "lugar": "Plaza de Toros de Córdoba",
    "direccion": "Gran Vía Parque",
    "categoria": "Música",
@@ -3138,7 +3110,24 @@
    "imagen": "https://doc.conciertos.club/doc/c/2026/poster-1790844676.jpg",
    "es_periodo": false,
    "infantil": false,
-   "id": "42da6c7eff41"
+   "id": "0b37c066f88a"
+  },
+  {
+   "titulo": "Córdoba Live God save the Queen",
+   "inicio": "2027-06-13T22:00",
+   "entidad": "Recinto Ferial El Arenal",
+   "fuente": "conciertos_club",
+   "url": "https://conciertos.club/cordoba/conciertos/134228-cordoba-live-god-save-the-queen",
+   "lugar": "Recinto Ferial El Arenal",
+   "direccion": "El Arenal",
+   "categoria": "Música",
+   "etiquetas": [
+    "Versiones/Tributos"
+   ],
+   "imagen": "https://doc.conciertos.club/doc/c/2026/poster-1798105669.jpg",
+   "es_periodo": false,
+   "infantil": false,
+   "id": "0aa13ede517c"
   },
   {
    "titulo": "Música para renacer. Orquesta de Córdoba. Abono 12",
@@ -3210,12 +3199,12 @@
   },
   {
    "titulo": "Córdoba Live Pecos",
-   "inicio": "2027-06-19T21:00",
-   "entidad": "Plaza de Toros de Los Califas",
+   "inicio": "2027-06-19T22:00",
+   "entidad": "Recinto Ferial El Arenal",
    "fuente": "conciertos_club",
    "url": "https://conciertos.club/cordoba/conciertos/131003-cordoba-live-pecos",
-   "lugar": "Plaza de Toros de Córdoba",
-   "direccion": "Gran Vía Parque",
+   "lugar": "Recinto Ferial El Arenal",
+   "direccion": "El Arenal",
    "categoria": "Música",
    "etiquetas": [
     "Música ligera",
@@ -3250,6 +3239,23 @@
    "id": "508f9cdc738b"
   },
   {
+   "titulo": "Córdoba Live Antoñito Molina",
+   "inicio": "2027-06-26T22:00",
+   "entidad": "Recinto Ferial El Arenal",
+   "fuente": "conciertos_club",
+   "url": "https://conciertos.club/cordoba/conciertos/134227-cordoba-live-antonito-molina",
+   "lugar": "Recinto Ferial El Arenal",
+   "direccion": "El Arenal",
+   "categoria": "Música",
+   "etiquetas": [
+    "Mestizaje/Fusión"
+   ],
+   "imagen": "https://doc.conciertos.club/doc/c/2026/poster-1798105669.jpg",
+   "es_periodo": false,
+   "infantil": false,
+   "id": "7cc1541550c1"
+  },
+  {
    "titulo": "Luis Fonsi - Mar Infinito World Tour en Córdoba",
    "inicio": "2027-06-26T22:00",
    "entidad": "Plaza de Toros de los Califas",
@@ -3268,6 +3274,23 @@
    "gratis": false,
    "infantil": false,
    "id": "51c6030fdb2e"
+  },
+  {
+   "titulo": "Córdoba Live David Bisbal",
+   "inicio": "2027-07-03T22:00",
+   "entidad": "Recinto Ferial El Arenal",
+   "fuente": "conciertos_club",
+   "url": "https://conciertos.club/cordoba/conciertos/134226-cordoba-live-david-bisbal",
+   "lugar": "Recinto Ferial El Arenal",
+   "direccion": "El Arenal",
+   "categoria": "Música",
+   "etiquetas": [
+    "Música ligera"
+   ],
+   "imagen": "https://doc.conciertos.club/doc/c/2026/poster-1798105669.jpg",
+   "es_periodo": false,
+   "infantil": false,
+   "id": "8ae65cae999e"
   },
   {
    "titulo": "ROCÍO MOLINA — Calentamiento",
@@ -3350,6 +3373,23 @@
    "id": "e4e5c4ebfc91"
   },
   {
+   "titulo": "Córdoba Live Morat",
+   "inicio": "2027-07-09T22:00",
+   "entidad": "Recinto Ferial El Arenal",
+   "fuente": "conciertos_club",
+   "url": "https://conciertos.club/cordoba/conciertos/134225-cordoba-live-morat",
+   "lugar": "Recinto Ferial El Arenal",
+   "direccion": "El Arenal",
+   "categoria": "Música",
+   "etiquetas": [
+    "Pop-rock/Indie"
+   ],
+   "imagen": "https://doc.conciertos.club/doc/c/2026/poster-1798105669.jpg",
+   "es_periodo": false,
+   "infantil": false,
+   "id": "b27dd4ad207d"
+  },
+  {
    "titulo": "Alice Cooper",
    "inicio": "2027-07-09T22:30",
    "entidad": "Teatro de la Axerquía",
@@ -3372,11 +3412,11 @@
   {
    "titulo": "Córdoba Live Melendi",
    "inicio": "2027-07-10T21:00",
-   "entidad": "Plaza de Toros de Los Califas",
+   "entidad": "Recinto Ferial El Arenal",
    "fuente": "conciertos_club",
    "url": "https://conciertos.club/cordoba/conciertos/130157-cordoba-live-melendi",
-   "lugar": "Plaza de Toros de Córdoba",
-   "direccion": "Gran Vía Parque",
+   "lugar": "Recinto Ferial El Arenal",
+   "direccion": "El Arenal",
    "categoria": "Música",
    "etiquetas": [
     "Música ligera"
@@ -3403,12 +3443,12 @@
   },
   {
    "titulo": "Córdoba Live Alejandro Sanz",
-   "inicio": "2027-07-15T22:00",
-   "entidad": "Plaza de Toros de Los Califas",
+   "inicio": "2027-07-15T22:30",
+   "entidad": "Recinto Ferial El Arenal",
    "fuente": "conciertos_club",
    "url": "https://conciertos.club/cordoba/conciertos/131088-cordoba-live-alejandro-sanz",
-   "lugar": "Plaza de Toros de Córdoba",
-   "direccion": "Gran Vía Parque",
+   "lugar": "Recinto Ferial El Arenal",
+   "direccion": "El Arenal",
    "categoria": "Música",
    "etiquetas": [
     "Pop Latino",
