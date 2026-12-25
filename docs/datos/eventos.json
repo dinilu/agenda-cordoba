@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-24T13:24",
+ "generado": "2026-12-25T13:09",
  "eventos": [
   {
    "titulo": "Manolete, su legado",
@@ -277,7 +277,7 @@
   },
   {
    "titulo": "UCOCultura: Exposición de la colección de fotografías ganadoras del PBIFCPC",
-   "inicio": "2026-12-24",
+   "inicio": "2026-12-25",
    "entidad": "Universidad de Córdoba",
    "fuente": "uco_agenda",
    "url": "https://www.uco.es/servicios/actualidad/agenda/eventodetalle/19650/-",
@@ -287,21 +287,7 @@
    "categoria": "Exposiciones",
    "es_periodo": true,
    "infantil": false,
-   "id": "014df292a580"
-  },
-  {
-   "titulo": "Visita de Papá Noel a Paraíso Arenal",
-   "inicio": "2026-12-24T11:00",
-   "entidad": "Centros cívicos y distritos (Participa Córdoba)",
-   "fuente": "participa",
-   "url": "https://participa.cordoba.es/actividad/visita-de-papa-noel-a-paraiso-arenal/",
-   "lugar": "Zona Comercial de Paraíso Arenal",
-   "categoria": "Familiar",
-   "imagen": "https://participa.cordoba.es/wp-content/uploads/2026/12/visita-papa-noel-paraiso-arenal-cordoba.webp",
-   "descripcion": "¡La magia de la Navidad llega a Paraíso Arenal ! 🎅🎄 El próximo 24 de diciembre , Papá Noel hará una parada muy especial en la barriada de Paraíso Arenal para compartir una mañana llena de ilusión, diversión y espíritu navideño con las familias del barrio. 🎁 Los más pequeños…",
-   "es_periodo": false,
-   "infantil": true,
-   "id": "313e0ae69694"
+   "id": "a8baffbda4db"
   },
   {
    "titulo": "La nueva generación K-POP, Tributo",
@@ -1152,7 +1138,7 @@
    "id": "9bb1fbbf5105"
   },
   {
-   "titulo": "Sombras en el Paraíso",
+   "titulo": "Sombras en el paraíso",
    "inicio": "2027-01-26T18:00",
    "entidad": "Filmoteca de Andalucía (sede Córdoba)",
    "fuente": "junta",

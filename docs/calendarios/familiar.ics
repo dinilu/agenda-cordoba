@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:c488de663063@agenda-cordoba
-DTSTAMP:20261224T122808Z
+DTSTAMP:20261225T121939Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261228
 SUMMARY:Navidea 2026 · Enclave Arqueológico de Ategua · 'Ategua\, lo que
@@ -46,26 +46,8 @@ URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
  de
 END:VEVENT
 BEGIN:VEVENT
-UID:313e0ae69694@agenda-cordoba
-DTSTAMP:20261224T122808Z
-DTSTART;TZID=Europe/Madrid:20261224T110000
-DTEND;TZID=Europe/Madrid:20261224T130000
-SUMMARY:Visita de Papá Noel a Paraíso Arenal
-LOCATION:Zona Comercial de Paraíso Arenal\, Córdoba
-DESCRIPTION:¡La magia de la Navidad llega a Paraíso Arenal ! 🎅🎄 El 
- próximo 24 de diciembre \, Papá Noel hará una parada muy especial en la
-  barriada de Paraíso Arenal para compartir una mañana llena de ilusión\
- , diversión y espíritu navideño con las familias del barrio. 🎁 Los m
- ás pequeños…\n\nCentros cívicos y distritos (Participa Córdoba)\n\nh
- ttps://participa.cordoba.es/actividad/visita-de-papa-noel-a-paraiso-arenal
- /
-CATEGORIES:Familiar
-URL:https://participa.cordoba.es/actividad/visita-de-papa-noel-a-paraiso-ar
- enal/
-END:VEVENT
-BEGIN:VEVENT
 UID:eb5528332a87@agenda-cordoba
-DTSTAMP:20261224T122808Z
+DTSTAMP:20261225T121939Z
 DTSTART;TZID=Europe/Madrid:20261228T113000
 DTEND;TZID=Europe/Madrid:20261228T133000
 SUMMARY:Taller navideño “Ya vienen los Reyes Magos”. Isabel Umbría-Im
@@ -84,7 +66,7 @@ URL:https://www.juntadeandalucia.es/sites/default/files/inline-files/2026/1
 END:VEVENT
 BEGIN:VEVENT
 UID:31c07f66b431@agenda-cordoba
-DTSTAMP:20261224T122808Z
+DTSTAMP:20261225T121939Z
 DTSTART;TZID=Europe/Madrid:20261229T113000
 DTEND;TZID=Europe/Madrid:20261229T133000
 SUMMARY:Magic Comic con el Mago Alúa en el Distrito Norte Sierra
@@ -102,7 +84,7 @@ URL:https://participa.cordoba.es/actividad/magic-comic-con-el-mago-alua-en-
 END:VEVENT
 BEGIN:VEVENT
 UID:2b9d73f27cab@agenda-cordoba
-DTSTAMP:20261224T122808Z
+DTSTAMP:20261225T121939Z
 DTSTART;TZID=Europe/Madrid:20270102T100000
 DTEND;TZID=Europe/Madrid:20270102T120000
 SUMMARY:¡Los Reyes Magos vuelven a Nuevo Poniente!
@@ -120,7 +102,7 @@ URL:https://participa.cordoba.es/actividad/los-reyes-magos-vuelven-a-nuevo-
 END:VEVENT
 BEGIN:VEVENT
 UID:d85a0a5f4af5@agenda-cordoba
-DTSTAMP:20261224T122808Z
+DTSTAMP:20261225T121939Z
 DTSTART;TZID=Europe/Madrid:20270117T120000
 DTEND;TZID=Europe/Madrid:20270117T140000
 SUMMARY:Imaginando el Quijote
@@ -136,7 +118,7 @@ URL:https://teatrocordoba.es/espectaculo/imaginando-el-quijote/
 END:VEVENT
 BEGIN:VEVENT
 UID:5fdcaf6c0f97@agenda-cordoba
-DTSTAMP:20261224T122808Z
+DTSTAMP:20261225T121939Z
 DTSTART;TZID=Europe/Madrid:20270207T120000
 DTEND;TZID=Europe/Madrid:20270207T140000
 SUMMARY:La orquesta escondida
@@ -152,7 +134,7 @@ URL:https://teatrocordoba.es/espectaculo/la-orquesta-escondida/
 END:VEVENT
 BEGIN:VEVENT
 UID:59319269d316@agenda-cordoba
-DTSTAMP:20261224T122808Z
+DTSTAMP:20261225T121939Z
 DTSTART;TZID=Europe/Madrid:20270212T210000
 DTEND;TZID=Europe/Madrid:20270212T230000
 SUMMARY:Niña Polaca
@@ -164,7 +146,7 @@ URL:https://conciertos.club/cordoba/conciertos/120467-nina-polaca
 END:VEVENT
 BEGIN:VEVENT
 UID:7c2c0743f874@agenda-cordoba
-DTSTAMP:20261224T122808Z
+DTSTAMP:20261225T121939Z
 DTSTART;TZID=Europe/Madrid:20270214T120000
 DTEND;TZID=Europe/Madrid:20270214T140000
 SUMMARY:El bosque de Coco
@@ -180,7 +162,7 @@ URL:https://teatrocordoba.es/espectaculo/el-bosque-de-coco/
 END:VEVENT
 BEGIN:VEVENT
 UID:ff6a5992d023@agenda-cordoba
-DTSTAMP:20261224T122808Z
+DTSTAMP:20261225T121939Z
 DTSTART;TZID=Europe/Madrid:20270314T120000
 DTEND;TZID=Europe/Madrid:20270314T140000
 SUMMARY:Bambi\, una vida en el bosque
@@ -196,7 +178,7 @@ URL:https://teatrocordoba.es/espectaculo/bambi-una-vida-en-el-bosque/
 END:VEVENT
 BEGIN:VEVENT
 UID:3c83bfe2d211@agenda-cordoba
-DTSTAMP:20261224T122808Z
+DTSTAMP:20261225T121939Z
 DTSTART;TZID=Europe/Madrid:20270425T120000
 DTEND;TZID=Europe/Madrid:20270425T140000
 SUMMARY:A la Gloria con Gloria Fuertes
@@ -212,7 +194,7 @@ URL:https://teatrocordoba.es/espectaculo/a-la-gloria-con-gloria-fuertes/
 END:VEVENT
 BEGIN:VEVENT
 UID:4cbeeb877955@agenda-cordoba
-DTSTAMP:20261224T122808Z
+DTSTAMP:20261225T121939Z
 DTSTART;TZID=Europe/Madrid:20270502T120000
 DTEND;TZID=Europe/Madrid:20270502T140000
 SUMMARY:La música también se cuenta
@@ -228,7 +210,7 @@ URL:https://teatrocordoba.es/espectaculo/la-musica-tambien-se-cuenta/
 END:VEVENT
 BEGIN:VEVENT
 UID:cebf14006f10@agenda-cordoba
-DTSTAMP:20261224T122808Z
+DTSTAMP:20261225T121939Z
 DTSTART;TZID=Europe/Madrid:20270516T120000
 DTEND;TZID=Europe/Madrid:20270516T140000
 SUMMARY:Misterio en la orquesta
