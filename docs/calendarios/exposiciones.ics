@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:65fa0dbd6e34@agenda-cordoba
-DTSTAMP:20261225T121939Z
+DTSTAMP:20261226T114526Z
 DTSTART;VALUE=DATE:20261008
 DTEND;VALUE=DATE:20270301
 SUMMARY:Manolete\, su legado
@@ -38,7 +38,7 @@ URL:https://cultura.cordoba.es/agenda-cultural/manolete-su-legado
 END:VEVENT
 BEGIN:VEVENT
 UID:aed12b63952d@agenda-cordoba
-DTSTAMP:20261225T121939Z
+DTSTAMP:20261226T114526Z
 DTSTART;VALUE=DATE:20261016
 DTEND;VALUE=DATE:20270329
 SUMMARY:La picadura de la tarántula: sur y folclore
@@ -57,7 +57,7 @@ URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
 END:VEVENT
 BEGIN:VEVENT
 UID:aef51cc2dd81@agenda-cordoba
-DTSTAMP:20261225T121939Z
+DTSTAMP:20261226T114526Z
 DTSTART;VALUE=DATE:20261021
 DTEND;VALUE=DATE:20270101
 SUMMARY:UCOCultura: Obra invitada "Díptico de los parques" de la fotógraf
@@ -71,7 +71,7 @@ URL:https://www.uco.es/servicios/actualidad/agenda/eventodetalle/19582/-
 END:VEVENT
 BEGIN:VEVENT
 UID:a9ca225c4ee7@agenda-cordoba
-DTSTAMP:20261225T121939Z
+DTSTAMP:20261226T114526Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20270208
 SUMMARY:Córdoba romana. La ciudad oculta.
@@ -88,7 +88,7 @@ URL:https://cultura.cordoba.es/agenda-cultural/cordoba-romana-la-ciudad-ocu
 END:VEVENT
 BEGIN:VEVENT
 UID:b765f13097ab@agenda-cordoba
-DTSTAMP:20261225T121939Z
+DTSTAMP:20261226T114526Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20270125
 SUMMARY:Exposición "¿Y si fue Gerda? CAPA en el frente de Córdoba: los d
@@ -102,7 +102,7 @@ URL:https://www.uco.es/servicios/actualidad/agenda/eventodetalle/19796/-
 END:VEVENT
 BEGIN:VEVENT
 UID:8a1747b5ddc7@agenda-cordoba
-DTSTAMP:20261225T121939Z
+DTSTAMP:20261226T114526Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20270123
 SUMMARY:Exposición 'Ruinas Ocultas\, notas sobre el desvelo'
@@ -118,7 +118,7 @@ URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
 END:VEVENT
 BEGIN:VEVENT
 UID:ce6b669b0ac9@agenda-cordoba
-DTSTAMP:20261225T121939Z
+DTSTAMP:20261226T114526Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20270109
 SUMMARY:Exposición de belenes tradicionales
@@ -135,7 +135,7 @@ URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
 END:VEVENT
 BEGIN:VEVENT
 UID:94c16851311f@agenda-cordoba
-DTSTAMP:20261225T121939Z
+DTSTAMP:20261226T114526Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20270101
 SUMMARY:Programación de actividades en el Conjunto Arqueológico Madinat A
@@ -155,7 +155,7 @@ URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
 END:VEVENT
 BEGIN:VEVENT
 UID:73ea1c870965@agenda-cordoba
-DTSTAMP:20261225T121939Z
+DTSTAMP:20261226T114526Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20270101
 SUMMARY:Programación de actividades en el Museo Arqueológico y etnológic
@@ -174,7 +174,7 @@ URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
 END:VEVENT
 BEGIN:VEVENT
 UID:78a118282450@agenda-cordoba
-DTSTAMP:20261225T121939Z
+DTSTAMP:20261226T114526Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20270111
 SUMMARY:Exposición PHOTO ART
@@ -186,7 +186,7 @@ URL:https://cultura.cordoba.es/agenda-cultural/exposicion-photo-art
 END:VEVENT
 BEGIN:VEVENT
 UID:c14fbf294ed7@agenda-cordoba
-DTSTAMP:20261225T121939Z
+DTSTAMP:20261226T114526Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20270228
 SUMMARY:Exposición "Entre lanas y merinos. Una historia con Futuro"
@@ -199,7 +199,7 @@ URL:https://www.uco.es/servicios/actualidad/agenda/eventodetalle/19861/-
 END:VEVENT
 BEGIN:VEVENT
 UID:dc1ef0811869@agenda-cordoba
-DTSTAMP:20261225T121939Z
+DTSTAMP:20261226T114526Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20270110
 SUMMARY:Exposición "El Universo que aún podemos salvar"
@@ -211,9 +211,9 @@ CATEGORIES:Exposiciones
 URL:https://www.uco.es/servicios/actualidad/agenda/eventodetalle/19881/-
 END:VEVENT
 BEGIN:VEVENT
-UID:a8baffbda4db@agenda-cordoba
-DTSTAMP:20261225T121939Z
-DTSTART;VALUE=DATE:20261225
+UID:b98a4030554d@agenda-cordoba
+DTSTAMP:20261226T114526Z
+DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20270104
 SUMMARY:UCOCultura: Exposición de la colección de fotografías ganadoras 
  del PBIFCPC

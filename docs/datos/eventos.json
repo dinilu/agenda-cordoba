@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-25T13:09",
+ "generado": "2026-12-26T12:39",
  "eventos": [
   {
    "titulo": "Manolete, su legado",
@@ -277,7 +277,7 @@
   },
   {
    "titulo": "UCOCultura: Exposición de la colección de fotografías ganadoras del PBIFCPC",
-   "inicio": "2026-12-25",
+   "inicio": "2026-12-26",
    "entidad": "Universidad de Córdoba",
    "fuente": "uco_agenda",
    "url": "https://www.uco.es/servicios/actualidad/agenda/eventodetalle/19650/-",
@@ -287,7 +287,7 @@
    "categoria": "Exposiciones",
    "es_periodo": true,
    "infantil": false,
-   "id": "a8baffbda4db"
+   "id": "b98a4030554d"
   },
   {
    "titulo": "La nueva generación K-POP, Tributo",
@@ -2548,6 +2548,25 @@
    "id": "137b233d92b0"
   },
   {
+   "titulo": "Chiquita Movida",
+   "inicio": "2027-04-02T21:00",
+   "entidad": "Sala Impala (y Sala 2 Impala)",
+   "fuente": "conciertos_club",
+   "url": "https://conciertos.club/cordoba/conciertos/134411-chiquita-movida",
+   "lugar": "Sala Impala",
+   "direccion": "Av. de Chinales, 64",
+   "categoria": "Música",
+   "etiquetas": [
+    "Mestizaje/Fusión",
+    "Desde 20€"
+   ],
+   "imagen": "https://conciertos.club/doc/a/2025/a_chiquitamovida.jpg",
+   "es_periodo": false,
+   "gratis": false,
+   "infantil": false,
+   "id": "243e7db8d640"
+  },
+  {
    "titulo": "Alejandro Astola",
    "inicio": "2027-04-03T21:00",
    "entidad": "Sala Impala (y Sala 2 Impala)",
@@ -3475,6 +3494,25 @@
    "es_periodo": false,
    "infantil": false,
    "id": "c0fc3f043d41"
+  },
+  {
+   "titulo": "Vanesa Martín",
+   "inicio": "2027-09-24T20:00",
+   "entidad": "Plaza de Toros de Los Califas",
+   "fuente": "conciertos_club",
+   "url": "https://conciertos.club/cordoba/conciertos/134360-vanesa-martin",
+   "lugar": "Plaza de Toros de Córdoba",
+   "direccion": "Gran Vía Parque",
+   "categoria": "Música",
+   "etiquetas": [
+    "Pop",
+    "Desde 38,50€"
+   ],
+   "imagen": "https://doc.conciertos.club/doc/c/2026/00-00089wC20270924.jpg",
+   "es_periodo": false,
+   "gratis": false,
+   "infantil": false,
+   "id": "68e018582e57"
   },
   {
    "titulo": "Vanesa Martín - Tour 2027 en Córdoba",
