@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-27T12:45",
+ "generado": "2026-12-28T15:11",
  "eventos": [
   {
    "titulo": "Manolete, su legado",
@@ -47,19 +47,6 @@
    "es_periodo": true,
    "infantil": false,
    "id": "aef51cc2dd81"
-  },
-  {
-   "titulo": "Matinales y zambombas flamencas",
-   "inicio": "2026-11-08",
-   "entidad": "Ayuntamiento – Delegación de Cultura y Patrimonio Histórico",
-   "fuente": "ayuntamiento",
-   "url": "https://cultura.cordoba.es/agenda-cultural/matinales-y-zambombas-flamencas",
-   "fin": "2026-12-27",
-   "categoria": "Flamenco",
-   "imagen": "https://cultura.cordoba.es/agenda-cultural/matinales-y-zambombas-flamencas/@@images/image/preview",
-   "es_periodo": true,
-   "infantil": false,
-   "id": "9ddcd39f0d03"
   },
   {
    "titulo": "Córdoba romana. La ciudad oculta.",
@@ -176,19 +163,6 @@
    "id": "73ea1c870965"
   },
   {
-   "titulo": "Érase una vez... 2026",
-   "inicio": "2026-12-06",
-   "entidad": "Ayuntamiento – Delegación de Cultura y Patrimonio Histórico",
-   "fuente": "ayuntamiento",
-   "url": "https://cultura.cordoba.es/agenda-cultural/erase-una-vez-2026",
-   "fin": "2026-12-27",
-   "categoria": "Familiar",
-   "imagen": "https://cultura.cordoba.es/agenda-cultural/erase-una-vez-2026/@@images/image/preview",
-   "es_periodo": true,
-   "infantil": true,
-   "id": "c31854a35cd1"
-  },
-  {
    "titulo": "Navidad en el Taurino 2026",
    "inicio": "2026-12-10",
    "entidad": "Ayuntamiento – Delegación de Cultura y Patrimonio Histórico",
@@ -243,46 +217,8 @@
    "id": "dc1ef0811869"
   },
   {
-   "titulo": "Navidea 2026 · Enclave Arqueológico de Ategua · 'Ategua, lo que la tierra esconde'",
-   "inicio": "2026-12-20",
-   "entidad": "Enclave Arqueológico de Ategua",
-   "fuente": "junta",
-   "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/navidea-2026-enclave-arqueologico-de-ategua-ategua-lo-que-la-tierra-esconde",
-   "fin": "2026-12-27",
-   "lugar": "Enclave Arqueológico de Ategua",
-   "direccion": "Carretera provincial 271 de Teba, P.K. 6.300",
-   "categoria": "Visitas y patrimonio",
-   "etiquetas": [
-    "Gratis"
-   ],
-   "imagen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/sites/default/files/styles/large/public/2026-12/navidea_2026_20_%2027_ategua.jpeg.webp?itok=iBZJioR3",
-   "descripcion": "El Enclave Arqueológico de Ategua participa en la programación de Navidea 2026 con la actividad \"Ategua, lo que la tierra esconde\", una propuesta dirigida al público familiar que combina una visita guiada por el yacimiento con una actividad didáctica para los más pequeños (4 a…",
-   "es_periodo": true,
-   "gratis": true,
-   "infantil": true,
-   "id": "c488de663063"
-  },
-  {
-   "titulo": "La nueva generación K-POP, Tributo",
-   "inicio": "2026-12-27",
-   "entidad": "Teatro El Brillante",
-   "fuente": "taquilla",
-   "url": "https://www.taquilla.com/entradas/la-nueva-generacion?event=33441368",
-   "lugar": "Teatro El Brillante",
-   "direccion": "C/ San Juan Bautista de la Salle, 7",
-   "categoria": "Música",
-   "etiquetas": [
-    "Desde 19,85€"
-   ],
-   "imagen": "https://www.taquilla.com/data/images/t/70/la-nueva-generacion.jpg",
-   "es_periodo": false,
-   "gratis": false,
-   "infantil": false,
-   "id": "7a189606f978"
-  },
-  {
    "titulo": "UCOCultura: Exposición de la colección de fotografías ganadoras del PBIFCPC",
-   "inicio": "2026-12-27",
+   "inicio": "2026-12-28",
    "entidad": "Universidad de Córdoba",
    "fuente": "uco_agenda",
    "url": "https://www.uco.es/servicios/actualidad/agenda/eventodetalle/19650/-",
@@ -292,7 +228,7 @@
    "categoria": "Exposiciones",
    "es_periodo": true,
    "infantil": false,
-   "id": "6ca5fb73f2eb"
+   "id": "d305a5402492"
   },
   {
    "titulo": "Taller navideño “Ya vienen los Reyes Magos”. Isabel Umbría-Imualandia",
@@ -360,6 +296,20 @@
    "es_periodo": false,
    "infantil": true,
    "id": "31c07f66b431"
+  },
+  {
+   "titulo": "Actividades de Navidad en Villarrubia",
+   "inicio": "2026-12-29T17:00",
+   "entidad": "Centros cívicos y distritos (Participa Córdoba)",
+   "fuente": "participa",
+   "url": "https://participa.cordoba.es/actividad/actividades-de-navidad-en-villarrubia/",
+   "lugar": "Asociación Vecinal Promisión",
+   "categoria": "Familiar",
+   "imagen": "https://participa.cordoba.es/wp-content/uploads/2026/12/actividades-navidad-infantiles-villarrubia-2026.webp",
+   "descripcion": "La Asociación Vecinal Promisión de Villarrubia celebra una jornada de actividades navideñas especialmente dirigida a los más pequeños, en la que no faltarán la diversión, la ilusión y la solidaridad. 🎄 📅 Fecha: Martes, 29 de diciembre de 2026. 📍 Lugar: Sede de la Asociación…",
+   "es_periodo": false,
+   "infantil": true,
+   "id": "15cfa284cafe"
   },
   {
    "titulo": "Concierto de Càirdean en El Naranjo",

@@ -25,29 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:c488de663063@agenda-cordoba
-DTSTAMP:20261227T114854Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261228
-SUMMARY:Navidea 2026 · Enclave Arqueológico de Ategua · 'Ategua\, lo que
-  la tierra esconde'
-LOCATION:Enclave Arqueológico de Ategua\, Carretera provincial 271 de Teba
- \, P.K. 6.300\, Córdoba
-DESCRIPTION:El Enclave Arqueológico de Ategua participa en la programació
- n de Navidea 2026 con la actividad "Ategua\, lo que la tierra esconde"\, u
- na propuesta dirigida al público familiar que combina una visita guiada p
- or el yacimiento con una actividad didáctica para los más pequeños (4 a
- …\n\nEnclave Arqueológico de Ategua\n\nhttps://www.juntadeandalucia.es/
- aaiicc/agendaculturaldeandalucia/evento/navidea-2026-enclave-arqueologico-
- de-ategua-ategua-lo-que-la-tierra-esconde
-CATEGORIES:Visitas y patrimonio
-URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
- /navidea-2026-enclave-arqueologico-de-ategua-ategua-lo-que-la-tierra-escon
- de
-END:VEVENT
-BEGIN:VEVENT
 UID:eb5528332a87@agenda-cordoba
-DTSTAMP:20261227T114854Z
+DTSTAMP:20261228T141402Z
 DTSTART;TZID=Europe/Madrid:20261228T113000
 DTEND;TZID=Europe/Madrid:20261228T133000
 SUMMARY:Taller navideño “Ya vienen los Reyes Magos”. Isabel Umbría-Im
@@ -66,7 +45,7 @@ URL:https://www.juntadeandalucia.es/sites/default/files/inline-files/2026/1
 END:VEVENT
 BEGIN:VEVENT
 UID:e9f69b238b77@agenda-cordoba
-DTSTAMP:20261227T114854Z
+DTSTAMP:20261228T141402Z
 DTSTART;TZID=Europe/Madrid:20270114T180000
 DTEND;TZID=Europe/Madrid:20270114T200000
 SUMMARY:Lito VS lit: Solo puede quedar uno
@@ -82,7 +61,7 @@ URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
 END:VEVENT
 BEGIN:VEVENT
 UID:80a2d5256cfc@agenda-cordoba
-DTSTAMP:20261227T114854Z
+DTSTAMP:20261228T141402Z
 DTSTART;TZID=Europe/Madrid:20270115T180000
 DTEND;TZID=Europe/Madrid:20270115T200000
 SUMMARY:Góngora\, brillante oscuridad
@@ -99,7 +78,7 @@ URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
 END:VEVENT
 BEGIN:VEVENT
 UID:1d49eae52077@agenda-cordoba
-DTSTAMP:20261227T114854Z
+DTSTAMP:20261228T141402Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:"San Juan"\, de Max Aub
@@ -116,7 +95,7 @@ URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
 END:VEVENT
 BEGIN:VEVENT
 UID:a0cd5a157946@agenda-cordoba
-DTSTAMP:20261227T114854Z
+DTSTAMP:20261228T141402Z
 DTSTART;TZID=Europe/Madrid:20270127T190000
 DTEND;TZID=Europe/Madrid:20270127T210000
 SUMMARY:Córdoba. Encuentro con Rafael Herrera en torno al libro 'Maestra v
@@ -135,7 +114,7 @@ URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
 END:VEVENT
 BEGIN:VEVENT
 UID:e3d22d66326b@agenda-cordoba
-DTSTAMP:20261227T114854Z
+DTSTAMP:20261228T141402Z
 DTSTART;TZID=Europe/Madrid:20270127T200000
 DTEND;TZID=Europe/Madrid:20270127T220000
 SUMMARY:Fedra
