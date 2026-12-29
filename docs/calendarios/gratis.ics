@@ -25,27 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:eb5528332a87@agenda-cordoba
-DTSTAMP:20261228T141402Z
-DTSTART;TZID=Europe/Madrid:20261228T113000
-DTEND;TZID=Europe/Madrid:20261228T133000
-SUMMARY:Taller navideño “Ya vienen los Reyes Magos”. Isabel Umbría-Im
- ualandia
-LOCATION:Biblioteca Grupo Cántico (Taller infantil)\, Avda. de América\, 
- s/n\, Córdoba
-DESCRIPTION:Taller navideño “Ya vienen los Reyes Magos”. Isabel Umbrí
- a-Imualandia. En esta actividad se contarán historias de los Reyes Magos 
- y la Navidad para que las niñas y niños descubran los secretos de Sus Ma
- jestades y Las personas que los ayudaron en su gran viaje. Luego se prepar
- ará\n\nBiblioteca Provincial (Grupo Cántico)\n\nhttps://www.juntadeandal
- ucia.es/sites/default/files/inline-files/2026/11/C%C3%B3rdoba.pdf
-CATEGORIES:Otros
-URL:https://www.juntadeandalucia.es/sites/default/files/inline-files/2026/1
- 1/C%C3%B3rdoba.pdf
-END:VEVENT
-BEGIN:VEVENT
 UID:e9f69b238b77@agenda-cordoba
-DTSTAMP:20261228T141402Z
+DTSTAMP:20261229T133208Z
 DTSTART;TZID=Europe/Madrid:20270114T180000
 DTEND;TZID=Europe/Madrid:20270114T200000
 SUMMARY:Lito VS lit: Solo puede quedar uno
@@ -61,7 +42,7 @@ URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
 END:VEVENT
 BEGIN:VEVENT
 UID:80a2d5256cfc@agenda-cordoba
-DTSTAMP:20261228T141402Z
+DTSTAMP:20261229T133208Z
 DTSTART;TZID=Europe/Madrid:20270115T180000
 DTEND;TZID=Europe/Madrid:20270115T200000
 SUMMARY:Góngora\, brillante oscuridad
@@ -78,7 +59,7 @@ URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
 END:VEVENT
 BEGIN:VEVENT
 UID:1d49eae52077@agenda-cordoba
-DTSTAMP:20261228T141402Z
+DTSTAMP:20261229T133208Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:"San Juan"\, de Max Aub
@@ -95,7 +76,7 @@ URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
 END:VEVENT
 BEGIN:VEVENT
 UID:a0cd5a157946@agenda-cordoba
-DTSTAMP:20261228T141402Z
+DTSTAMP:20261229T133208Z
 DTSTART;TZID=Europe/Madrid:20270127T190000
 DTEND;TZID=Europe/Madrid:20270127T210000
 SUMMARY:Córdoba. Encuentro con Rafael Herrera en torno al libro 'Maestra v
@@ -114,7 +95,7 @@ URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
 END:VEVENT
 BEGIN:VEVENT
 UID:e3d22d66326b@agenda-cordoba
-DTSTAMP:20261228T141402Z
+DTSTAMP:20261229T133208Z
 DTSTART;TZID=Europe/Madrid:20270127T200000
 DTEND;TZID=Europe/Madrid:20270127T220000
 SUMMARY:Fedra

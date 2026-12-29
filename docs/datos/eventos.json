@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-28T15:11",
+ "generado": "2026-12-29T14:29",
  "eventos": [
   {
    "titulo": "Manolete, su legado",
@@ -218,7 +218,7 @@
   },
   {
    "titulo": "UCOCultura: Exposición de la colección de fotografías ganadoras del PBIFCPC",
-   "inicio": "2026-12-28",
+   "inicio": "2026-12-29",
    "entidad": "Universidad de Córdoba",
    "fuente": "uco_agenda",
    "url": "https://www.uco.es/servicios/actualidad/agenda/eventodetalle/19650/-",
@@ -228,60 +228,7 @@
    "categoria": "Exposiciones",
    "es_periodo": true,
    "infantil": false,
-   "id": "d305a5402492"
-  },
-  {
-   "titulo": "Taller navideño “Ya vienen los Reyes Magos”. Isabel Umbría-Imualandia",
-   "inicio": "2026-12-28T11:30",
-   "entidad": "Biblioteca Provincial (Grupo Cántico)",
-   "fuente": "biblioteca",
-   "url": "https://www.juntadeandalucia.es/sites/default/files/inline-files/2026/11/C%C3%B3rdoba.pdf",
-   "lugar": "Biblioteca Grupo Cántico (Taller infantil)",
-   "direccion": "Avda. de América, s/n",
-   "categoria": "Otros",
-   "etiquetas": [
-    "Gratis"
-   ],
-   "descripcion": "Taller navideño “Ya vienen los Reyes Magos”. Isabel Umbría-Imualandia. En esta actividad se contarán historias de los Reyes Magos y la Navidad para que las niñas y niños descubran los secretos de Sus Majestades y Las personas que los ayudaron en su gran viaje. Luego se preparará",
-   "es_periodo": false,
-   "gratis": true,
-   "infantil": true,
-   "id": "eb5528332a87"
-  },
-  {
-   "titulo": "10º aniversario de Alma del violín flamenco, con Paco Montalvo",
-   "inicio": "2026-12-28T20:00",
-   "entidad": "Gran Teatro de Córdoba",
-   "fuente": "junta",
-   "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/10o-aniversario-de-alma-del-violin-flamenco-con-paco-montalvo",
-   "lugar": "Gran Teatro de Córdoba",
-   "direccion": "Avenida del Gran Capitán, 3",
-   "categoria": "Flamenco",
-   "imagen": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/sites/default/files/styles/large/public/2026-08/20260714102730_1784017650.0831paco.jpeg.webp?itok=9qKmEjBb",
-   "descripcion": "l próximo 28 de diciembre de 2026, Paco Montalvo regresará al Gran Teatro de Córdoba para poner el broche final a una etapa muy especial de su trayectoria. La celebración del 10º aniversario de Alma del violín flamenco.Una década después de estrenar aquella obra en el mismo…",
-   "es_periodo": false,
-   "infantil": false,
-   "id": "9d62a2fb1e81"
-  },
-  {
-   "titulo": "PACO MONTALVO. 10º Aniversario",
-   "inicio": "2026-12-28T20:00",
-   "entidad": "Gran Teatro de Córdoba",
-   "fuente": "imae",
-   "url": "https://teatrocordoba.es/espectaculo/paco-montalvo-10-aniversario/",
-   "lugar": "Gran Teatro",
-   "direccion": "Av. del Gran Capitán, 3",
-   "categoria": "Música",
-   "etiquetas": [
-    "Música",
-    "Navidad",
-    "Últimas localidades"
-   ],
-   "imagen": "https://teatrocordoba.es/wp-content/uploads/2026/07/Storie-1080-x-1920-MONTALVO-DIC2026.jpg",
-   "descripcion": "Alma del violín flamenco. El próximo 28 de diciembre de 2026, Paco Montalvo regresará al Gran Teatro de Córdoba para poner el broche final a una etapa muy especial de su trayectoria. La celebración del 10º aniversario de Alma del violín flamenco . Una década después de estrenar…",
-   "es_periodo": false,
-   "infantil": false,
-   "id": "6606f2c5e666"
+   "id": "6440443f85a4"
   },
   {
    "titulo": "Magic Comic con el Mago Alúa en el Distrito Norte Sierra",
@@ -486,6 +433,20 @@
    "gratis": false,
    "infantil": false,
    "id": "d69f32d18441"
+  },
+  {
+   "titulo": "Iván & Hadoum",
+   "inicio": "2027-01-10T18:00",
+   "entidad": "Asociación Cultural CineCercano",
+   "fuente": "cinecercano",
+   "url": "https://www.cinecercano.com/ivan-hadoum-10-de-enero/",
+   "lugar": "Salón de Actos de la Facultad de Filosofía y Letras de la Universidad de Córdoba",
+   "categoria": "Cine",
+   "imagen": "https://www.cinecercano.com/wp-content/uploads/2026/12/Banner-web-27-15-x-3.5-cm-1.jpg",
+   "descripcion": "Comenzamos el año con una nueva cita en CineCercano. El próximo domingo 10 de enero a las 18:00h proyectamos Iván & Hadoum (Ian de la Rosa, 2026), en el Salón de Actos de la Facultad de Filosofía y Letras de la Universidad de Córdoba.",
+   "es_periodo": false,
+   "infantil": false,
+   "id": "d8e4311377ba"
   },
   {
    "titulo": "La ceremonia",
@@ -2592,6 +2553,25 @@
    "es_periodo": false,
    "infantil": false,
    "id": "71fedffae34a"
+  },
+  {
+   "titulo": "Los Invaders",
+   "inicio": "2027-04-10T21:00",
+   "entidad": "Sala Impala (y Sala 2 Impala)",
+   "fuente": "conciertos_club",
+   "url": "https://conciertos.club/cordoba/conciertos/134539-los-invaders",
+   "lugar": "Sala Impala",
+   "direccion": "Av. de Chinales, 64",
+   "categoria": "Música",
+   "etiquetas": [
+    "Pop-rock/Indie",
+    "Desde 16,50€"
+   ],
+   "imagen": "https://conciertos.club/doc/a/2023/a_losinvaders.jpg",
+   "es_periodo": false,
+   "gratis": false,
+   "infantil": false,
+   "id": "86fd817680a3"
   },
   {
    "titulo": "Tributo a Miguel Bosé",
