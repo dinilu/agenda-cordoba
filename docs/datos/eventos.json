@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-29T14:29",
+ "generado": "2026-12-30T13:47",
  "eventos": [
   {
    "titulo": "Manolete, su legado",
@@ -218,7 +218,7 @@
   },
   {
    "titulo": "UCOCultura: Exposición de la colección de fotografías ganadoras del PBIFCPC",
-   "inicio": "2026-12-29",
+   "inicio": "2026-12-30",
    "entidad": "Universidad de Córdoba",
    "fuente": "uco_agenda",
    "url": "https://www.uco.es/servicios/actualidad/agenda/eventodetalle/19650/-",
@@ -228,49 +228,7 @@
    "categoria": "Exposiciones",
    "es_periodo": true,
    "infantil": false,
-   "id": "6440443f85a4"
-  },
-  {
-   "titulo": "Magic Comic con el Mago Alúa en el Distrito Norte Sierra",
-   "inicio": "2026-12-29T11:30",
-   "entidad": "Centros cívicos y distritos (Participa Córdoba)",
-   "fuente": "participa",
-   "url": "https://participa.cordoba.es/actividad/magic-comic-con-el-mago-alua-en-el-distrito-norte-sierra/",
-   "lugar": "Centro Cívico Norte",
-   "categoria": "Teatro y danza",
-   "imagen": "https://participa.cordoba.es/wp-content/uploads/2026/12/magic-comic-mago-alua-distrito-norte-sierra-cordoba-2026.webp",
-   "descripcion": "El Mago Alúa trae al Distrito Norte Sierra Magic Comic , un espectáculo familiar que combina trucos de magia, humor y sorpresas. 🪄 El público también tendrá su papel en una mañana pensada para reírse y dejarse sorprender en familia. 📅 Fecha y hora · Martes 29 de diciembre de…",
-   "es_periodo": false,
-   "infantil": true,
-   "id": "31c07f66b431"
-  },
-  {
-   "titulo": "Actividades de Navidad en Villarrubia",
-   "inicio": "2026-12-29T17:00",
-   "entidad": "Centros cívicos y distritos (Participa Córdoba)",
-   "fuente": "participa",
-   "url": "https://participa.cordoba.es/actividad/actividades-de-navidad-en-villarrubia/",
-   "lugar": "Asociación Vecinal Promisión",
-   "categoria": "Familiar",
-   "imagen": "https://participa.cordoba.es/wp-content/uploads/2026/12/actividades-navidad-infantiles-villarrubia-2026.webp",
-   "descripcion": "La Asociación Vecinal Promisión de Villarrubia celebra una jornada de actividades navideñas especialmente dirigida a los más pequeños, en la que no faltarán la diversión, la ilusión y la solidaridad. 🎄 📅 Fecha: Martes, 29 de diciembre de 2026. 📍 Lugar: Sede de la Asociación…",
-   "es_periodo": false,
-   "infantil": true,
-   "id": "15cfa284cafe"
-  },
-  {
-   "titulo": "Concierto de Càirdean en El Naranjo",
-   "inicio": "2026-12-29T19:00",
-   "entidad": "Centros cívicos y distritos (Participa Córdoba)",
-   "fuente": "participa",
-   "url": "https://participa.cordoba.es/actividad/concierto-de-cairdean-en-el-naranjo/",
-   "lugar": "Casa de la Convivencia del CCM El Naranjo",
-   "categoria": "Música",
-   "imagen": "https://participa.cordoba.es/wp-content/uploads/2026/12/concierto-cairdean-el-naranjo-cordoba-2026.webp",
-   "descripcion": "🎶 El grupo Càirdean actuará en la Casa de la Convivencia . Acércate al Centro Cívico de El Naranjo para disfrutar de una tarde de música en directo en el barrio. 📅 Fecha y hora · Martes 29 de diciembre de 2026 , a las 19:00 h . 📍 Lugar · Casa de la Convivencia del CCM El Naranjo…",
-   "es_periodo": false,
-   "infantil": false,
-   "id": "797c08a7cd0e"
+   "id": "f2f91d328a15"
   },
   {
    "titulo": "Concierto sinfónico orquesta Fundación Barenboim-Said",
@@ -3255,7 +3213,7 @@
    "id": "79b333e6168e"
   },
   {
-   "titulo": "SatchVai Band featuring Joe Satriani and Steve Vai",
+   "titulo": "Satchvai band featuring Joe Satriani And Steve Vai",
    "inicio": "2027-07-08T22:30",
    "entidad": "Teatro de la Axerquía",
    "fuente": "imae",
