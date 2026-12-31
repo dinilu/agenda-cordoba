@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2b9d73f27cab@agenda-cordoba
-DTSTAMP:20261230T125122Z
+DTSTAMP:20261231T130551Z
 DTSTART;TZID=Europe/Madrid:20270102T100000
 DTEND;TZID=Europe/Madrid:20270102T120000
 SUMMARY:¡Los Reyes Magos vuelven a Nuevo Poniente!
@@ -44,7 +44,7 @@ URL:https://participa.cordoba.es/actividad/los-reyes-magos-vuelven-a-nuevo-
 END:VEVENT
 BEGIN:VEVENT
 UID:d85a0a5f4af5@agenda-cordoba
-DTSTAMP:20261230T125122Z
+DTSTAMP:20261231T130551Z
 DTSTART;TZID=Europe/Madrid:20270117T120000
 DTEND;TZID=Europe/Madrid:20270117T140000
 SUMMARY:Imaginando el Quijote
@@ -60,7 +60,7 @@ URL:https://teatrocordoba.es/espectaculo/imaginando-el-quijote/
 END:VEVENT
 BEGIN:VEVENT
 UID:5fdcaf6c0f97@agenda-cordoba
-DTSTAMP:20261230T125122Z
+DTSTAMP:20261231T130551Z
 DTSTART;TZID=Europe/Madrid:20270207T120000
 DTEND;TZID=Europe/Madrid:20270207T140000
 SUMMARY:La orquesta escondida
@@ -76,7 +76,7 @@ URL:https://teatrocordoba.es/espectaculo/la-orquesta-escondida/
 END:VEVENT
 BEGIN:VEVENT
 UID:59319269d316@agenda-cordoba
-DTSTAMP:20261230T125122Z
+DTSTAMP:20261231T130551Z
 DTSTART;TZID=Europe/Madrid:20270212T210000
 DTEND;TZID=Europe/Madrid:20270212T230000
 SUMMARY:Niña Polaca
@@ -88,7 +88,7 @@ URL:https://conciertos.club/cordoba/conciertos/120467-nina-polaca
 END:VEVENT
 BEGIN:VEVENT
 UID:7c2c0743f874@agenda-cordoba
-DTSTAMP:20261230T125122Z
+DTSTAMP:20261231T130551Z
 DTSTART;TZID=Europe/Madrid:20270214T120000
 DTEND;TZID=Europe/Madrid:20270214T140000
 SUMMARY:El bosque de Coco
@@ -104,7 +104,7 @@ URL:https://teatrocordoba.es/espectaculo/el-bosque-de-coco/
 END:VEVENT
 BEGIN:VEVENT
 UID:ff6a5992d023@agenda-cordoba
-DTSTAMP:20261230T125122Z
+DTSTAMP:20261231T130551Z
 DTSTART;TZID=Europe/Madrid:20270314T120000
 DTEND;TZID=Europe/Madrid:20270314T140000
 SUMMARY:Bambi\, una vida en el bosque
@@ -120,7 +120,7 @@ URL:https://teatrocordoba.es/espectaculo/bambi-una-vida-en-el-bosque/
 END:VEVENT
 BEGIN:VEVENT
 UID:3c83bfe2d211@agenda-cordoba
-DTSTAMP:20261230T125122Z
+DTSTAMP:20261231T130551Z
 DTSTART;TZID=Europe/Madrid:20270425T120000
 DTEND;TZID=Europe/Madrid:20270425T140000
 SUMMARY:A la Gloria con Gloria Fuertes
@@ -136,7 +136,7 @@ URL:https://teatrocordoba.es/espectaculo/a-la-gloria-con-gloria-fuertes/
 END:VEVENT
 BEGIN:VEVENT
 UID:4cbeeb877955@agenda-cordoba
-DTSTAMP:20261230T125122Z
+DTSTAMP:20261231T130551Z
 DTSTART;TZID=Europe/Madrid:20270502T120000
 DTEND;TZID=Europe/Madrid:20270502T140000
 SUMMARY:La música también se cuenta
@@ -152,7 +152,7 @@ URL:https://teatrocordoba.es/espectaculo/la-musica-tambien-se-cuenta/
 END:VEVENT
 BEGIN:VEVENT
 UID:cebf14006f10@agenda-cordoba
-DTSTAMP:20261230T125122Z
+DTSTAMP:20261231T130551Z
 DTSTART;TZID=Europe/Madrid:20270516T120000
 DTEND;TZID=Europe/Madrid:20270516T140000
 SUMMARY:Misterio en la orquesta
