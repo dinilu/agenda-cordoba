@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nexudus//Events//EN
+BEGIN:VEVENT
+UID:1415657821
+DTSTART;TZID=Europe/Paris:20270115T203000
+DTEND;TZID=Europe/Paris:20270115T213000
+SUMMARY:DIVORCIARSE A LOS 40 CON DIEGO ARJONA - Viernes 15 Enero (20:30 h) P
+ úblico Adulto
+LOCATION:Teatro Avanti
+DESCRIPTION:DIVORCIARSE A LOS 40 es una comedia teatral de Diego Arjona sobr
+ e el divorcio en la madurez\, con monólogo e improvisación.\nBasada en
+  hechos reales.
+URL:https://teatroavanti.spaces.nexudus.com/en/events
+END:VEVENT
+END:VCALENDAR

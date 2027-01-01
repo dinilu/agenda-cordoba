@@ -352,3 +352,21 @@ def test_titulos_en_mayusculas():
         "Hanna y las Navidades olvidadas",
         "Trinidad Montero «La Trini». Indómita",
     ]
+
+
+def test_avanti_listado_e_ical():
+    from recogida.fuentes import avanti
+    fichas = avanti.ids_del_listado(leer("avanti_listado.html"))
+    assert list(fichas) == ["1415657821", "1415697314"]
+    assert fichas["1415697314"].startswith("https://www.teatroavanti.com/en/events/view/1415697314/")
+    e = avanti.leer_ical(leer("avanti.ics"), "1415657821", fichas["1415657821"])
+    assert e.titulo == "DIVORCIARSE A LOS 40 CON DIEGO ARJONA"
+    assert e.inicio == "2027-01-15T20:30" and e.lugar == "Teatro Avanti"
+    assert e.categoria == "Teatro y danza" and not e.infantil and "Público adulto" in e.etiquetas
+    assert "divorcio en la madurez, con monólogo" in e.descripcion and "hechos reales" in e.descripcion
+    assert e.imagen.endswith("getsmallimage?id=1415657821&h=400&w=400")
+    familiar = avanti.leer_ical(
+        "BEGIN:VEVENT\nSUMMARY:LOS TRES CERDITOS - JABETÍN TEATRO - Domingo 24 Enero (12:00 h) Público Familiar\n"
+        "DTSTART:20270124T110000Z\nEND:VEVENT\n", "1415697314", fichas["1415697314"])
+    assert familiar.titulo == "LOS TRES CERDITOS - JABETÍN TEATRO"
+    assert familiar.inicio == "2027-01-24T12:00" and familiar.infantil

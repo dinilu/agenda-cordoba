@@ -15,14 +15,14 @@ import traceback
 from datetime import datetime
 from pathlib import Path
 
-from .fuentes import ayuntamiento, biblioteca, cinecercano, conciertos_club, gala, imae, junta, participa, taquilla, uco, uco_agenda
+from .fuentes import avanti, ayuntamiento, biblioteca, cinecercano, conciertos_club, gala, imae, junta, participa, taquilla, uco, uco_agenda
 from . import calendario, clasificacion, historico, mayusculas
 from .modelo import ZONA, Evento, hoy, normalizar
 
 # Orden de preferencia: si dos fuentes publican el mismo evento, gana la primera.
-LECTORES = [imae, uco, uco_agenda, ayuntamiento, junta, conciertos_club, taquilla, cinecercano, participa, gala, biblioteca]
+LECTORES = [imae, uco, uco_agenda, ayuntamiento, junta, avanti, conciertos_club, taquilla, cinecercano, participa, gala, biblioteca]
 IDENTIFICADOR = {imae: "imae", uco: "uco", ayuntamiento: "ayuntamiento", junta: "junta",
-                 conciertos_club: "conciertos_club", taquilla: "taquilla", cinecercano: "cinecercano", participa: "participa", gala: "gala", biblioteca: "biblioteca",
+                 conciertos_club: "conciertos_club", taquilla: "taquilla", cinecercano: "cinecercano", participa: "participa", gala: "gala", biblioteca: "biblioteca", avanti: "avanti",
                  uco_agenda: "uco_agenda"}
 
 RAIZ = Path(__file__).resolve().parent.parent
@@ -153,6 +153,10 @@ def _desde_muestras(lector) -> list[Evento]:
     if lector is junta:
         return [junta.leer_ficha(leer("junta_ficha.html"), t)
                 for t in junta.leer_listado(leer("junta_listado.html"))]
+    if lector is avanti:
+        fichas = avanti.ids_del_listado(leer("avanti_listado.html"))
+        ident, ficha = next(iter(fichas.items()))
+        return [avanti.leer_ical(leer("avanti.ics"), ident, ficha)]
     if lector is conciertos_club:
         return conciertos_club.leer(leer("conciertos_club.html"), "sala-impala")
     if lector is taquilla:
