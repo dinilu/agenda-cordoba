@@ -72,7 +72,16 @@ _COMUNES: set[str] = set()
 
 def a_minusculas(titulo: str, propios: dict[str, str]) -> str:
     if not es_mayusculas(titulo):
+        # «ANIMAL DE COMPAÑÍA - Jorge Bolaños»: solo un trozo en mayúsculas.
+        trozos = re.split(r"(\s[-–]\s|\.\s|:\s)", titulo)
+        if len(trozos) > 1 and any(es_mayusculas(t) for t in trozos[::2]):
+            return "".join(_convertir(t, propios) if i % 2 == 0 and es_mayusculas(t) else t
+                           for i, t in enumerate(trozos))
         return titulo
+    return _convertir(titulo, propios)
+
+
+def _convertir(titulo: str, propios: dict[str, str]) -> str:
     trozos = []
     pos = 0
     tras_propio = False

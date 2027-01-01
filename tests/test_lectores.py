@@ -370,3 +370,19 @@ def test_avanti_listado_e_ical():
         "DTSTART:20270124T110000Z\nEND:VEVENT\n", "1415697314", fichas["1415697314"])
     assert familiar.titulo == "LOS TRES CERDITOS - JABETÍN TEATRO"
     assert familiar.inicio == "2027-01-24T12:00" and familiar.infantil
+
+
+def test_mayusculas_en_un_trozo_y_misma_obra():
+    from recogida import mayusculas
+    from recogida.principal import unir
+    e = Evento(titulo="ANIMAL DE COMPAÑÍA - Jorge Bolaños", inicio="2027-01-17T18:00", entidad="X",
+               fuente="avanti", url="a", lugar="Teatro Avanti")
+    mayusculas.arreglar_titulos([e])
+    assert e.titulo == "Animal de compañía - Jorge Bolaños"
+    a = Evento(titulo="ALADDÍN: UN VIAJE MÁGICO - Compañía Amateur Danza Avanti", inicio="2027-03-14T18:00",
+               entidad="X", fuente="avanti", url="a", lugar="Teatro Avanti")
+    b = Evento(titulo="Aladdin. El musical", inicio="2027-03-14T18:00", entidad="Y",
+               fuente="conciertos_club", url="b", lugar="Teatro Avanti")
+    c = Evento(titulo="Aladdin para peques", inicio="2027-03-14T12:00", entidad="Y",
+               fuente="conciertos_club", url="c", lugar="Teatro Avanti")
+    assert [x.url for x in unir([a, b, c])] == ["a", "c"]

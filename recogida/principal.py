@@ -103,6 +103,17 @@ def _completar(queda: Evento, otro: Evento) -> None:
             queda.etiquetas.append(etiqueta)
 
 
+def _misma_obra(a: Evento, b: Evento) -> bool:
+    """Misma hora exacta, mismo sitio y la misma palabra principal al
+    principio del título: «ALADDÍN: UN VIAJE MÁGICO - Compañía…» y «Aladdin. El musical»."""
+    if len(a.inicio) <= 10 or len(b.inicio) <= 10:
+        return False
+    def principal(titulo: str) -> str | None:
+        return next((p for p in normalizar(titulo).split() if len(p) >= 5), None)
+    pa = principal(a.titulo)
+    return pa is not None and pa == principal(b.titulo)
+
+
 def unir(eventos: list[Evento]) -> list[Evento]:
     """Quita duplicados y completa los datos que le falten al evento que se
     queda (el de la fuente más directa, que va antes en LECTORES).
@@ -122,8 +133,8 @@ def unir(eventos: list[Evento]) -> list[Evento]:
     for evento in por_clave.values():
         clave = (evento.inicio[:10], evento.fin if evento.es_periodo else None)
         candidatos = por_dia.setdefault(clave, [])
-        igual = next((c for c in candidatos if _misma_hora(c, evento)
-                      and _parecidos(c.titulo, evento.titulo) and _mismo_sitio(c, evento)), None)
+        igual = next((c for c in candidatos if _misma_hora(c, evento) and _mismo_sitio(c, evento)
+                      and (_parecidos(c.titulo, evento.titulo) or _misma_obra(c, evento))), None)
         if igual:
             if len(igual.inicio) == 10 and len(evento.inicio) > 10:
                 igual.inicio = evento.inicio  # se gana la hora si el otro la sabía
