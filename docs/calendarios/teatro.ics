@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:56587bd56d9a@agenda-cordoba
-DTSTAMP:20270101T105126Z
+DTSTAMP:20270101T105523Z
 DTSTART;TZID=Europe/Madrid:20270104T200000
 DTEND;TZID=Europe/Madrid:20270104T220000
 SUMMARY:El Cascanueces
@@ -40,7 +40,7 @@ URL:https://teatrocordoba.es/espectaculo/el-cascanueces-3/
 END:VEVENT
 BEGIN:VEVENT
 UID:d10ecfafa5c0@agenda-cordoba
-DTSTAMP:20270101T105126Z
+DTSTAMP:20270101T105523Z
 DTSTART;TZID=Europe/Madrid:20270109T200000
 DTEND;TZID=Europe/Madrid:20270109T220000
 SUMMARY:Yerma
@@ -56,7 +56,7 @@ URL:https://teatrocordoba.es/espectaculo/yerma/
 END:VEVENT
 BEGIN:VEVENT
 UID:d69f32d18441@agenda-cordoba
-DTSTAMP:20270101T105126Z
+DTSTAMP:20270101T105523Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:De Simba a Kiara - Tributo al Rey León
@@ -70,7 +70,7 @@ URL:https://www.taquilla.com/entradas/de-simba-a-kiara-el-tributo-a-el-rey-
 END:VEVENT
 BEGIN:VEVENT
 UID:0b8d3e02a578@agenda-cordoba
-DTSTAMP:20270101T105126Z
+DTSTAMP:20270101T105523Z
 DTSTART;TZID=Europe/Madrid:20270115T200000
 DTEND;TZID=Europe/Madrid:20270115T220000
 SUMMARY:Mejor no decirlo
@@ -86,7 +86,7 @@ URL:https://teatrocordoba.es/espectaculo/mejor-no-decirlo/
 END:VEVENT
 BEGIN:VEVENT
 UID:5f7de6224b4c@agenda-cordoba
-DTSTAMP:20270101T105126Z
+DTSTAMP:20270101T105523Z
 DTSTART;TZID=Europe/Madrid:20270115T203000
 DTEND;TZID=Europe/Madrid:20270115T223000
 SUMMARY:Divorciarse a los 40 con Diego Arjona
@@ -104,7 +104,7 @@ URL:https://www.teatroavanti.com/en/events/view/1415657821/divorciarse-a-lo
 END:VEVENT
 BEGIN:VEVENT
 UID:3ebe14dc2da7@agenda-cordoba
-DTSTAMP:20270101T105126Z
+DTSTAMP:20270101T105523Z
 DTSTART;TZID=Europe/Madrid:20270116T203000
 DTEND;TZID=Europe/Madrid:20270116T223000
 SUMMARY:Estamos cucú de la cabeza - Daniel Fez
@@ -123,7 +123,7 @@ URL:https://www.teatroavanti.com/en/events/view/1415774676/estamos-cuc%c3%b
 END:VEVENT
 BEGIN:VEVENT
 UID:98380a943f05@agenda-cordoba
-DTSTAMP:20270101T105126Z
+DTSTAMP:20270101T105523Z
 DTSTART;TZID=Europe/Madrid:20270117T120000
 DTEND;TZID=Europe/Madrid:20270117T140000
 SUMMARY:La Bella y La Bestia\, Tributo Musical en Córdoba
@@ -138,10 +138,10 @@ URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
 END:VEVENT
 BEGIN:VEVENT
 UID:64ba6ad345c6@agenda-cordoba
-DTSTAMP:20270101T105126Z
+DTSTAMP:20270101T105523Z
 DTSTART;TZID=Europe/Madrid:20270117T180000
 DTEND;TZID=Europe/Madrid:20270117T200000
-SUMMARY:ANIMAL DE COMPAÑÍA - Jorge Bolaños
+SUMMARY:Animal de compañía - Jorge Bolaños
 LOCATION:Teatro Avanti\, C/ María Auxiliadora\, 17\, Córdoba
 DESCRIPTION:Jorge Bolaños llega a Córdoba para presentar su nuevo show\, 
  Animal de Compañía. Después visitar media España y países como Argent
@@ -157,7 +157,7 @@ URL:https://www.teatroavanti.com/en/events/view/1415675266/animal-de-compa%
 END:VEVENT
 BEGIN:VEVENT
 UID:1d49eae52077@agenda-cordoba
-DTSTAMP:20270101T105126Z
+DTSTAMP:20270101T105523Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:"San Juan"\, de Max Aub
@@ -174,10 +174,10 @@ URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
 END:VEVENT
 BEGIN:VEVENT
 UID:9a6da26a3e8e@agenda-cordoba
-DTSTAMP:20270101T105126Z
+DTSTAMP:20270101T105523Z
 DTSTART;TZID=Europe/Madrid:20270122T203000
 DTEND;TZID=Europe/Madrid:20270122T223000
-SUMMARY:COMEDY PADEL TOUR - Abraham Martín
+SUMMARY:Comedy Padel Tour - Abraham Martín
 LOCATION:Teatro Avanti\, C/ María Auxiliadora\, 17\, Córdoba
 DESCRIPTION:Abraham Martín\, como número uno en el World Comedy Tour\, pr
  esenta Comedy Padel Tour: un espectáculo de comedia donde\, a través del
@@ -192,7 +192,7 @@ URL:https://www.teatroavanti.com/en/events/view/1415709128/comedy-padel-tou
 END:VEVENT
 BEGIN:VEVENT
 UID:7fcea932d516@agenda-cordoba
-DTSTAMP:20270101T105126Z
+DTSTAMP:20270101T105523Z
 DTSTART;TZID=Europe/Madrid:20270123T203000
 DTEND;TZID=Europe/Madrid:20270123T223000
 SUMMARY:Tributo a Pepe Céspedes y Paco Calavera
@@ -211,10 +211,10 @@ URL:https://www.teatroavanti.com/en/events/view/1415697406/tributo-a-pepe-c
 END:VEVENT
 BEGIN:VEVENT
 UID:51d2c3f52d94@agenda-cordoba
-DTSTAMP:20270101T105126Z
+DTSTAMP:20270101T105523Z
 DTSTART;TZID=Europe/Madrid:20270124T120000
 DTEND;TZID=Europe/Madrid:20270124T140000
-SUMMARY:LOS TRES CERDITOS - Jabetín Teatro
+SUMMARY:Los tres Cerditos - Jabetín Teatro
 LOCATION:Teatro Avanti\, C/ María Auxiliadora\, 17\, Córdoba
 DESCRIPTION:Adaptación del clásico “Los Tres Cerditos”\, dentro de la
   serie “Los cuentos del Conejo Blanco” producidos por esta Compañía.
@@ -227,7 +227,7 @@ URL:https://www.teatroavanti.com/en/events/view/1415697314/los-tres-cerdito
 END:VEVENT
 BEGIN:VEVENT
 UID:9e343c4c5c46@agenda-cordoba
-DTSTAMP:20270101T105126Z
+DTSTAMP:20270101T105523Z
 DTSTART;TZID=Europe/Madrid:20270124T180000
 DTEND;TZID=Europe/Madrid:20270124T200000
 SUMMARY:Diario de un crossfiestero - José Campoy
@@ -246,7 +246,7 @@ URL:https://www.teatroavanti.com/en/events/view/1415697312/diario-de-un-cro
 END:VEVENT
 BEGIN:VEVENT
 UID:af8afae6a1b5@agenda-cordoba
-DTSTAMP:20270101T105126Z
+DTSTAMP:20270101T105523Z
 DTSTART;TZID=Europe/Madrid:20270129T200000
 DTEND;TZID=Europe/Madrid:20270129T220000
 SUMMARY:La redención
@@ -262,10 +262,10 @@ URL:https://teatrocordoba.es/espectaculo/la-redencion/
 END:VEVENT
 BEGIN:VEVENT
 UID:8d269a792490@agenda-cordoba
-DTSTAMP:20270101T105126Z
+DTSTAMP:20270101T105523Z
 DTSTART;TZID=Europe/Madrid:20270129T203000
 DTEND;TZID=Europe/Madrid:20270129T223000
-SUMMARY:COMEDY POP - Chely Capitán
+SUMMARY:Comedy pop - Chely Capitán
 LOCATION:Teatro Avanti\, C/ María Auxiliadora\, 17\, Córdoba
 DESCRIPTION:Chely Capitán es una artista 360. Actriz\, cantante y Cómica 
  del Club de la Comedia en la actualidad en plena Gran Vía de Madrid. Su h
@@ -280,7 +280,7 @@ URL:https://www.teatroavanti.com/en/events/view/1415697729/comedy-pop---che
 END:VEVENT
 BEGIN:VEVENT
 UID:45160f98460e@agenda-cordoba
-DTSTAMP:20270101T105126Z
+DTSTAMP:20270101T105523Z
 DTSTART;TZID=Europe/Madrid:20270130T203000
 DTEND;TZID=Europe/Madrid:20270130T223000
 SUMMARY:Dos hombres solos sin punto com ni na - Teatro sí
@@ -299,7 +299,7 @@ URL:https://www.teatroavanti.com/en/events/view/1415697828/dos-hombres-solo
 END:VEVENT
 BEGIN:VEVENT
 UID:a179bf44a4aa@agenda-cordoba
-DTSTAMP:20270101T105126Z
+DTSTAMP:20270101T105523Z
 DTSTART;TZID=Europe/Madrid:20270131T180000
 DTEND;TZID=Europe/Madrid:20270131T200000
 SUMMARY:Suerte de Manicomio - Guelmi
@@ -317,10 +317,10 @@ URL:https://www.teatroavanti.com/en/events/view/1415722486/suerte-de-manico
 END:VEVENT
 BEGIN:VEVENT
 UID:20fa225d18d5@agenda-cordoba
-DTSTAMP:20270101T105126Z
+DTSTAMP:20270101T105523Z
 DTSTART;TZID=Europe/Madrid:20270207T120000
 DTEND;TZID=Europe/Madrid:20270207T140000
-SUMMARY:CANTAJUEGOS BURBUJEANDO - Grupo Piruleta
+SUMMARY:Cantajuegos burbujeando - Grupo Piruleta
 LOCATION:Teatro Avanti\, C/ María Auxiliadora\, 17\, Córdoba
 DESCRIPTION:Espectáculo musical familiar de pura diversión y entretenimie
  nto. Event link: https://teatroavanti.spaces.nexudus.com/en/events/view/14
@@ -334,7 +334,7 @@ URL:https://www.teatroavanti.com/en/events/view/1415787804/cantajuegos-burb
 END:VEVENT
 BEGIN:VEVENT
 UID:082449ec80e2@agenda-cordoba
-DTSTAMP:20270101T105126Z
+DTSTAMP:20270101T105523Z
 DTSTART;TZID=Europe/Madrid:20270210T200000
 DTEND;TZID=Europe/Madrid:20270210T220000
 SUMMARY:El lago de los cisnes
@@ -350,7 +350,7 @@ URL:https://teatrocordoba.es/espectaculo/el-lago-de-los-cisnes-3/
 END:VEVENT
 BEGIN:VEVENT
 UID:5f7fe2538b95@agenda-cordoba
-DTSTAMP:20270101T105126Z
+DTSTAMP:20270101T105523Z
 DTSTART;TZID=Europe/Madrid:20270212T200000
 DTEND;TZID=Europe/Madrid:20270212T220000
 SUMMARY:Farra
@@ -366,7 +366,7 @@ URL:https://teatrocordoba.es/espectaculo/farra/
 END:VEVENT
 BEGIN:VEVENT
 UID:4c30a18fc63c@agenda-cordoba
-DTSTAMP:20270101T105126Z
+DTSTAMP:20270101T105523Z
 DTSTART;TZID=Europe/Madrid:20270213T200000
 DTEND;TZID=Europe/Madrid:20270213T220000
 SUMMARY:La comedia de la Olla
@@ -382,7 +382,7 @@ URL:https://teatrocordoba.es/espectaculo/la-comedia-de-la-olla/
 END:VEVENT
 BEGIN:VEVENT
 UID:02fe1024da3f@agenda-cordoba
-DTSTAMP:20270101T105126Z
+DTSTAMP:20270101T105523Z
 DTSTART;TZID=Europe/Madrid:20270220T100000
 DTEND;TZID=Europe/Madrid:20270220T120000
 SUMMARY:Las que cuentan la ciencia 2027
@@ -398,7 +398,7 @@ URL:https://teatrocordoba.es/espectaculo/las-que-cuentan-la-ciencia-2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:dc387620f313@agenda-cordoba
-DTSTAMP:20270101T105126Z
+DTSTAMP:20270101T105523Z
 DTSTART;TZID=Europe/Madrid:20270221T120000
 DTEND;TZID=Europe/Madrid:20270221T140000
 SUMMARY:La Cenicienta el musical - La tomasa
@@ -415,7 +415,7 @@ URL:https://www.teatroavanti.com/en/events/view/1415697831/la-cenicienta-el
 END:VEVENT
 BEGIN:VEVENT
 UID:d6d6138f71d7@agenda-cordoba
-DTSTAMP:20270101T105126Z
+DTSTAMP:20270101T105523Z
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270227
 SUMMARY:El fuego en la nieve
@@ -430,7 +430,7 @@ URL:https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento
 END:VEVENT
 BEGIN:VEVENT
 UID:00e7780a86c7@agenda-cordoba
-DTSTAMP:20270101T105126Z
+DTSTAMP:20270101T105523Z
 DTSTART;TZID=Europe/Madrid:20270225T200000
 DTEND;TZID=Europe/Madrid:20270225T220000
 SUMMARY:Tres
@@ -446,7 +446,7 @@ URL:https://teatrocordoba.es/espectaculo/tres/
 END:VEVENT
 BEGIN:VEVENT
 UID:98cab322430c@agenda-cordoba
-DTSTAMP:20270101T105126Z
+DTSTAMP:20270101T105523Z
 DTSTART;TZID=Europe/Madrid:20270227T190000
 DTEND;TZID=Europe/Madrid:20270227T210000
 SUMMARY:Rafael de León. El otro del 27
@@ -462,7 +462,7 @@ URL:https://teatrocordoba.es/espectaculo/rafael-de-leon-el-otro-del-27/
 END:VEVENT
 BEGIN:VEVENT
 UID:8c862a8394e9@agenda-cordoba
-DTSTAMP:20270101T105126Z
+DTSTAMP:20270101T105523Z
 DTSTART;TZID=Europe/Madrid:20270306T200000
 DTEND;TZID=Europe/Madrid:20270306T220000
 SUMMARY:Las sombras de Catalina Bárcena
@@ -478,10 +478,10 @@ URL:https://teatrocordoba.es/espectaculo/las-sombras-de-catalina-barcena/
 END:VEVENT
 BEGIN:VEVENT
 UID:d4d669ec1aa4@agenda-cordoba
-DTSTAMP:20270101T105126Z
+DTSTAMP:20270101T105523Z
 DTSTART;TZID=Europe/Madrid:20270307T120000
 DTEND;TZID=Europe/Madrid:20270307T140000
-SUMMARY:CANTAJUEGOS BURBUJEANDO - Grupo Piruleta
+SUMMARY:Cantajuegos burbujeando - Grupo Piruleta
 LOCATION:Teatro Avanti\, C/ María Auxiliadora\, 17\, Córdoba
 DESCRIPTION:Espectáculo musical familiar de pura diversión y entretenimie
  nto. Event link: https://teatroavanti.spaces.nexudus.com/en/events/view/14
@@ -495,10 +495,10 @@ URL:https://www.teatroavanti.com/en/events/view/1415787805/cantajuegos-burb
 END:VEVENT
 BEGIN:VEVENT
 UID:0ad25c6a7df8@agenda-cordoba
-DTSTAMP:20270101T105126Z
+DTSTAMP:20270101T105523Z
 DTSTART;TZID=Europe/Madrid:20270307T180000
 DTEND;TZID=Europe/Madrid:20270307T200000
-SUMMARY:SHOW PATÉTICO - Abián Díaz
+SUMMARY:Show patético - Abián Díaz
 LOCATION:Teatro Avanti\, C/ María Auxiliadora\, 17\, Córdoba
 DESCRIPTION:Hola\, soy Abián Díaz y en en este show haré todo lo posible
   para que te rías de tal manera que tengas que verte con la necesidad de 
@@ -513,7 +513,7 @@ URL:https://www.teatroavanti.com/en/events/view/1415657918/show-pat%c3%a9ti
 END:VEVENT
 BEGIN:VEVENT
 UID:6ea3fff73f93@agenda-cordoba
-DTSTAMP:20270101T105126Z
+DTSTAMP:20270101T105523Z
 DTSTART;TZID=Europe/Madrid:20270313T200000
 DTEND;TZID=Europe/Madrid:20270313T220000
 SUMMARY:Dulcinea
@@ -529,10 +529,10 @@ URL:https://teatrocordoba.es/espectaculo/dulcinea/
 END:VEVENT
 BEGIN:VEVENT
 UID:04573ab25d80@agenda-cordoba
-DTSTAMP:20270101T105126Z
+DTSTAMP:20270101T105523Z
 DTSTART;TZID=Europe/Madrid:20270314T180000
 DTEND;TZID=Europe/Madrid:20270314T200000
-SUMMARY:ALADDÍN: UN VIAJE MÁGICO - Compañía Amateur Danza Avanti
+SUMMARY:Aladdín: Un viaje mágico - Compañía Amateur Danza Avanti
 LOCATION:Teatro Avanti\, C/ María Auxiliadora\, 17\, Córdoba
 DESCRIPTION:A través de la danza\, revive la historia de Aladdín\, un jov
  en soñador que descubrirá el poder de creer en sí mismo\, la fuerza del
@@ -547,20 +547,8 @@ URL:https://www.teatroavanti.com/en/events/view/1415787906/aladd%c3%adn--un
  marzo--18-00-h--todos-los-p%c3%bablicos
 END:VEVENT
 BEGIN:VEVENT
-UID:faf76cfb9122@agenda-cordoba
-DTSTAMP:20270101T105126Z
-DTSTART;TZID=Europe/Madrid:20270314T180000
-DTEND;TZID=Europe/Madrid:20270314T200000
-SUMMARY:Aladdin. El musical
-LOCATION:Teatro Avanti\, C/ María Auxiliadora\, 17\, Córdoba
-DESCRIPTION:Teatro Avanti\n\nhttps://conciertos.club/cordoba/conciertos/131
- 611-aladdin-el-musical
-CATEGORIES:Teatro y danza
-URL:https://conciertos.club/cordoba/conciertos/131611-aladdin-el-musical
-END:VEVENT
-BEGIN:VEVENT
 UID:b297980ad3d5@agenda-cordoba
-DTSTAMP:20270101T105126Z
+DTSTAMP:20270101T105523Z
 DTSTART;TZID=Europe/Madrid:20270320T200000
 DTEND;TZID=Europe/Madrid:20270320T220000
 SUMMARY:El Palermasso 2 "Puñales de Plata"
@@ -576,10 +564,10 @@ URL:https://teatrocordoba.es/espectaculo/el-palermasso-2-punales-de-plata/
 END:VEVENT
 BEGIN:VEVENT
 UID:34f379dfddda@agenda-cordoba
-DTSTAMP:20270101T105126Z
+DTSTAMP:20270101T105523Z
 DTSTART;TZID=Europe/Madrid:20270402T203000
 DTEND;TZID=Europe/Madrid:20270402T223000
-SUMMARY:PALABRAS MAYORES - Alex O\, Dogherty
+SUMMARY:Palabras mayores - Alex O\, Dogherty
 LOCATION:Teatro Avanti\, C/ María Auxiliadora\, 17\, Córdoba
 DESCRIPTION:Alex O’Dogherty ya no mide las palabras. Ya no tiene medida\,
   y lo mismo te habla de farmacias\, de su propio entierro o de chistes en 
@@ -594,10 +582,10 @@ URL:https://www.teatroavanti.com/en/events/view/1415667524/palabras-mayores
 END:VEVENT
 BEGIN:VEVENT
 UID:13ec4c5373bd@agenda-cordoba
-DTSTAMP:20270101T105126Z
+DTSTAMP:20270101T105523Z
 DTSTART;TZID=Europe/Madrid:20270403T203000
 DTEND;TZID=Europe/Madrid:20270403T223000
-SUMMARY:EL ENFERMO IMAGINARIO - Teatro Eärendil
+SUMMARY:El enfermo imaginario - Teatro Eärendil
 LOCATION:Teatro Avanti\, C/ María Auxiliadora\, 17\, Córdoba
 DESCRIPTION:En esta divertida adaptación moderna\, un hombre obsesionado c
  on las enfermedades vive rodeado de médicos oportunistas\, tratamientos a
@@ -613,7 +601,7 @@ URL:https://www.teatroavanti.com/en/events/view/1415788618/el-enfermo-imagi
 END:VEVENT
 BEGIN:VEVENT
 UID:1343722b34e9@agenda-cordoba
-DTSTAMP:20270101T105126Z
+DTSTAMP:20270101T105523Z
 DTSTART;TZID=Europe/Madrid:20270404T180000
 DTEND;TZID=Europe/Madrid:20270404T200000
 SUMMARY:Piensa en Wilbur
@@ -631,10 +619,10 @@ URL:https://www.teatroavanti.com/en/events/view/1415652462/piensa-en-wilbur
 END:VEVENT
 BEGIN:VEVENT
 UID:4c6e3088d4b1@agenda-cordoba
-DTSTAMP:20270101T105126Z
+DTSTAMP:20270101T105523Z
 DTSTART;TZID=Europe/Madrid:20270409T203000
 DTEND;TZID=Europe/Madrid:20270409T223000
-SUMMARY:LOS HIJOS ADOLESCENTES - Andrés Torres
+SUMMARY:Los hijos adolescentes - Andrés Torres
 LOCATION:Teatro Avanti\, C/ María Auxiliadora\, 17\, Córdoba
 DESCRIPTION:Andrés\, un padre con cuatro hijos que ha visto como nacen\, c
  recen\, se desarrollan y se encierran en su habitación en plan... ”no m
@@ -650,7 +638,7 @@ URL:https://www.teatroavanti.com/en/events/view/1415788622/los-hijos-adoles
 END:VEVENT
 BEGIN:VEVENT
 UID:a51219e81c23@agenda-cordoba
-DTSTAMP:20270101T105126Z
+DTSTAMP:20270101T105523Z
 DTSTART;TZID=Europe/Madrid:20270430T200000
 DTEND;TZID=Europe/Madrid:20270430T220000
 SUMMARY:Centro Dramático Nacional: Diálogos
@@ -666,7 +654,7 @@ URL:https://teatrocordoba.es/espectaculo/cdn-dialogos-2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:be0b29171ce7@agenda-cordoba
-DTSTAMP:20270101T105126Z
+DTSTAMP:20270101T105523Z
 DTSTART;TZID=Europe/Madrid:20270514T200000
 DTEND;TZID=Europe/Madrid:20270514T220000
 SUMMARY:Pedro Ruiz - To pa ná
@@ -682,7 +670,7 @@ URL:https://teatrocordoba.es/espectaculo/pedro-ruiz-to-pa-na/
 END:VEVENT
 BEGIN:VEVENT
 UID:0672fe4410cb@agenda-cordoba
-DTSTAMP:20270101T105126Z
+DTSTAMP:20270101T105523Z
 DTSTART;TZID=Europe/Madrid:20270515T200000
 DTEND;TZID=Europe/Madrid:20270515T220000
 SUMMARY:Largo viaje hacia la noche
@@ -698,7 +686,7 @@ URL:https://teatrocordoba.es/espectaculo/largo-viaje-hacia-la-noche/
 END:VEVENT
 BEGIN:VEVENT
 UID:887265c6faf5@agenda-cordoba
-DTSTAMP:20270101T105126Z
+DTSTAMP:20270101T105523Z
 DTSTART;TZID=Europe/Madrid:20270520T200000
 DTEND;TZID=Europe/Madrid:20270520T220000
 SUMMARY:La Cubana - La cuisine de ma cousine
@@ -715,7 +703,7 @@ URL:https://teatrocordoba.es/espectaculo/la-cubana-la-cuisine-de-ma-cousine
 END:VEVENT
 BEGIN:VEVENT
 UID:7f25f4e08cf0@agenda-cordoba
-DTSTAMP:20270101T105126Z
+DTSTAMP:20270101T105523Z
 DTSTART;TZID=Europe/Madrid:20270604T200000
 DTEND;TZID=Europe/Madrid:20270604T220000
 SUMMARY:7 minutos
@@ -731,7 +719,7 @@ URL:https://teatrocordoba.es/espectaculo/7-minutos/
 END:VEVENT
 BEGIN:VEVENT
 UID:508f9cdc738b@agenda-cordoba
-DTSTAMP:20270101T105126Z
+DTSTAMP:20270101T105523Z
 DTSTART;TZID=Europe/Madrid:20270626T190000
 DTEND;TZID=Europe/Madrid:20270626T210000
 SUMMARY:Medina Azahara. El musical

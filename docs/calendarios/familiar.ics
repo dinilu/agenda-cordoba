@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2b9d73f27cab@agenda-cordoba
-DTSTAMP:20270101T105126Z
+DTSTAMP:20270101T105523Z
 DTSTART;TZID=Europe/Madrid:20270102T100000
 DTEND;TZID=Europe/Madrid:20270102T120000
 SUMMARY:¡Los Reyes Magos vuelven a Nuevo Poniente!
@@ -44,7 +44,7 @@ URL:https://participa.cordoba.es/actividad/los-reyes-magos-vuelven-a-nuevo-
 END:VEVENT
 BEGIN:VEVENT
 UID:d85a0a5f4af5@agenda-cordoba
-DTSTAMP:20270101T105126Z
+DTSTAMP:20270101T105523Z
 DTSTART;TZID=Europe/Madrid:20270117T120000
 DTEND;TZID=Europe/Madrid:20270117T140000
 SUMMARY:Imaginando el Quijote
@@ -60,10 +60,10 @@ URL:https://teatrocordoba.es/espectaculo/imaginando-el-quijote/
 END:VEVENT
 BEGIN:VEVENT
 UID:51d2c3f52d94@agenda-cordoba
-DTSTAMP:20270101T105126Z
+DTSTAMP:20270101T105523Z
 DTSTART;TZID=Europe/Madrid:20270124T120000
 DTEND;TZID=Europe/Madrid:20270124T140000
-SUMMARY:LOS TRES CERDITOS - Jabetín Teatro
+SUMMARY:Los tres Cerditos - Jabetín Teatro
 LOCATION:Teatro Avanti\, C/ María Auxiliadora\, 17\, Córdoba
 DESCRIPTION:Adaptación del clásico “Los Tres Cerditos”\, dentro de la
   serie “Los cuentos del Conejo Blanco” producidos por esta Compañía.
@@ -76,10 +76,10 @@ URL:https://www.teatroavanti.com/en/events/view/1415697314/los-tres-cerdito
 END:VEVENT
 BEGIN:VEVENT
 UID:20fa225d18d5@agenda-cordoba
-DTSTAMP:20270101T105126Z
+DTSTAMP:20270101T105523Z
 DTSTART;TZID=Europe/Madrid:20270207T120000
 DTEND;TZID=Europe/Madrid:20270207T140000
-SUMMARY:CANTAJUEGOS BURBUJEANDO - Grupo Piruleta
+SUMMARY:Cantajuegos burbujeando - Grupo Piruleta
 LOCATION:Teatro Avanti\, C/ María Auxiliadora\, 17\, Córdoba
 DESCRIPTION:Espectáculo musical familiar de pura diversión y entretenimie
  nto. Event link: https://teatroavanti.spaces.nexudus.com/en/events/view/14
@@ -93,7 +93,7 @@ URL:https://www.teatroavanti.com/en/events/view/1415787804/cantajuegos-burb
 END:VEVENT
 BEGIN:VEVENT
 UID:5fdcaf6c0f97@agenda-cordoba
-DTSTAMP:20270101T105126Z
+DTSTAMP:20270101T105523Z
 DTSTART;TZID=Europe/Madrid:20270207T120000
 DTEND;TZID=Europe/Madrid:20270207T140000
 SUMMARY:La orquesta escondida
@@ -109,7 +109,7 @@ URL:https://teatrocordoba.es/espectaculo/la-orquesta-escondida/
 END:VEVENT
 BEGIN:VEVENT
 UID:59319269d316@agenda-cordoba
-DTSTAMP:20270101T105126Z
+DTSTAMP:20270101T105523Z
 DTSTART;TZID=Europe/Madrid:20270212T210000
 DTEND;TZID=Europe/Madrid:20270212T230000
 SUMMARY:Niña Polaca
@@ -121,7 +121,7 @@ URL:https://conciertos.club/cordoba/conciertos/120467-nina-polaca
 END:VEVENT
 BEGIN:VEVENT
 UID:7c2c0743f874@agenda-cordoba
-DTSTAMP:20270101T105126Z
+DTSTAMP:20270101T105523Z
 DTSTART;TZID=Europe/Madrid:20270214T120000
 DTEND;TZID=Europe/Madrid:20270214T140000
 SUMMARY:El bosque de Coco
@@ -137,7 +137,7 @@ URL:https://teatrocordoba.es/espectaculo/el-bosque-de-coco/
 END:VEVENT
 BEGIN:VEVENT
 UID:dc387620f313@agenda-cordoba
-DTSTAMP:20270101T105126Z
+DTSTAMP:20270101T105523Z
 DTSTART;TZID=Europe/Madrid:20270221T120000
 DTEND;TZID=Europe/Madrid:20270221T140000
 SUMMARY:La Cenicienta el musical - La tomasa
@@ -154,10 +154,10 @@ URL:https://www.teatroavanti.com/en/events/view/1415697831/la-cenicienta-el
 END:VEVENT
 BEGIN:VEVENT
 UID:d4d669ec1aa4@agenda-cordoba
-DTSTAMP:20270101T105126Z
+DTSTAMP:20270101T105523Z
 DTSTART;TZID=Europe/Madrid:20270307T120000
 DTEND;TZID=Europe/Madrid:20270307T140000
-SUMMARY:CANTAJUEGOS BURBUJEANDO - Grupo Piruleta
+SUMMARY:Cantajuegos burbujeando - Grupo Piruleta
 LOCATION:Teatro Avanti\, C/ María Auxiliadora\, 17\, Córdoba
 DESCRIPTION:Espectáculo musical familiar de pura diversión y entretenimie
  nto. Event link: https://teatroavanti.spaces.nexudus.com/en/events/view/14
@@ -171,7 +171,7 @@ URL:https://www.teatroavanti.com/en/events/view/1415787805/cantajuegos-burb
 END:VEVENT
 BEGIN:VEVENT
 UID:ff6a5992d023@agenda-cordoba
-DTSTAMP:20270101T105126Z
+DTSTAMP:20270101T105523Z
 DTSTART;TZID=Europe/Madrid:20270314T120000
 DTEND;TZID=Europe/Madrid:20270314T140000
 SUMMARY:Bambi\, una vida en el bosque
@@ -187,10 +187,10 @@ URL:https://teatrocordoba.es/espectaculo/bambi-una-vida-en-el-bosque/
 END:VEVENT
 BEGIN:VEVENT
 UID:04573ab25d80@agenda-cordoba
-DTSTAMP:20270101T105126Z
+DTSTAMP:20270101T105523Z
 DTSTART;TZID=Europe/Madrid:20270314T180000
 DTEND;TZID=Europe/Madrid:20270314T200000
-SUMMARY:ALADDÍN: UN VIAJE MÁGICO - Compañía Amateur Danza Avanti
+SUMMARY:Aladdín: Un viaje mágico - Compañía Amateur Danza Avanti
 LOCATION:Teatro Avanti\, C/ María Auxiliadora\, 17\, Córdoba
 DESCRIPTION:A través de la danza\, revive la historia de Aladdín\, un jov
  en soñador que descubrirá el poder de creer en sí mismo\, la fuerza del
@@ -206,10 +206,10 @@ URL:https://www.teatroavanti.com/en/events/view/1415787906/aladd%c3%adn--un
 END:VEVENT
 BEGIN:VEVENT
 UID:13ec4c5373bd@agenda-cordoba
-DTSTAMP:20270101T105126Z
+DTSTAMP:20270101T105523Z
 DTSTART;TZID=Europe/Madrid:20270403T203000
 DTEND;TZID=Europe/Madrid:20270403T223000
-SUMMARY:EL ENFERMO IMAGINARIO - Teatro Eärendil
+SUMMARY:El enfermo imaginario - Teatro Eärendil
 LOCATION:Teatro Avanti\, C/ María Auxiliadora\, 17\, Córdoba
 DESCRIPTION:En esta divertida adaptación moderna\, un hombre obsesionado c
  on las enfermedades vive rodeado de médicos oportunistas\, tratamientos a
@@ -225,7 +225,7 @@ URL:https://www.teatroavanti.com/en/events/view/1415788618/el-enfermo-imagi
 END:VEVENT
 BEGIN:VEVENT
 UID:1343722b34e9@agenda-cordoba
-DTSTAMP:20270101T105126Z
+DTSTAMP:20270101T105523Z
 DTSTART;TZID=Europe/Madrid:20270404T180000
 DTEND;TZID=Europe/Madrid:20270404T200000
 SUMMARY:Piensa en Wilbur
@@ -243,7 +243,7 @@ URL:https://www.teatroavanti.com/en/events/view/1415652462/piensa-en-wilbur
 END:VEVENT
 BEGIN:VEVENT
 UID:3c83bfe2d211@agenda-cordoba
-DTSTAMP:20270101T105126Z
+DTSTAMP:20270101T105523Z
 DTSTART;TZID=Europe/Madrid:20270425T120000
 DTEND;TZID=Europe/Madrid:20270425T140000
 SUMMARY:A la Gloria con Gloria Fuertes
@@ -259,7 +259,7 @@ URL:https://teatrocordoba.es/espectaculo/a-la-gloria-con-gloria-fuertes/
 END:VEVENT
 BEGIN:VEVENT
 UID:4cbeeb877955@agenda-cordoba
-DTSTAMP:20270101T105126Z
+DTSTAMP:20270101T105523Z
 DTSTART;TZID=Europe/Madrid:20270502T120000
 DTEND;TZID=Europe/Madrid:20270502T140000
 SUMMARY:La música también se cuenta
@@ -275,7 +275,7 @@ URL:https://teatrocordoba.es/espectaculo/la-musica-tambien-se-cuenta/
 END:VEVENT
 BEGIN:VEVENT
 UID:cebf14006f10@agenda-cordoba
-DTSTAMP:20270101T105126Z
+DTSTAMP:20270101T105523Z
 DTSTART;TZID=Europe/Madrid:20270516T120000
 DTEND;TZID=Europe/Madrid:20270516T140000
 SUMMARY:Misterio en la orquesta

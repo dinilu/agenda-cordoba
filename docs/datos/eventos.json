@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-01T11:47",
+ "generado": "2027-01-01T11:52",
  "eventos": [
   {
    "titulo": "Manolete, su legado",
@@ -664,7 +664,7 @@
    "id": "98380a943f05"
   },
   {
-   "titulo": "ANIMAL DE COMPAÑÍA - Jorge Bolaños",
+   "titulo": "Animal de compañía - Jorge Bolaños",
    "inicio": "2027-01-17T18:00",
    "entidad": "Teatro Avanti",
    "fuente": "avanti",
@@ -829,7 +829,7 @@
    "id": "ea9c38b9b12d"
   },
   {
-   "titulo": "COMEDY PADEL TOUR - Abraham Martín",
+   "titulo": "Comedy Padel Tour - Abraham Martín",
    "inicio": "2027-01-22T20:30",
    "entidad": "Teatro Avanti",
    "fuente": "avanti",
@@ -998,7 +998,7 @@
    "id": "9bb1fbbf5105"
   },
   {
-   "titulo": "LOS TRES CERDITOS - Jabetín Teatro",
+   "titulo": "Los tres Cerditos - Jabetín Teatro",
    "inicio": "2027-01-24T12:00",
    "entidad": "Teatro Avanti",
    "fuente": "avanti",
@@ -1195,7 +1195,7 @@
    "id": "af8afae6a1b5"
   },
   {
-   "titulo": "COMEDY POP - Chely Capitán",
+   "titulo": "Comedy pop - Chely Capitán",
    "inicio": "2027-01-29T20:30",
    "entidad": "Teatro Avanti",
    "fuente": "avanti",
@@ -1445,7 +1445,7 @@
    "id": "6441ecf1c7b7"
   },
   {
-   "titulo": "CANTAJUEGOS BURBUJEANDO - Grupo Piruleta",
+   "titulo": "Cantajuegos burbujeando - Grupo Piruleta",
    "inicio": "2027-02-07T12:00",
    "entidad": "Teatro Avanti",
    "fuente": "avanti",
@@ -2246,7 +2246,7 @@
    "id": "3553a5b7474c"
   },
   {
-   "titulo": "CANTAJUEGOS BURBUJEANDO - Grupo Piruleta",
+   "titulo": "Cantajuegos burbujeando - Grupo Piruleta",
    "inicio": "2027-03-07T12:00",
    "entidad": "Teatro Avanti",
    "fuente": "avanti",
@@ -2264,7 +2264,7 @@
    "id": "d4d669ec1aa4"
   },
   {
-   "titulo": "SHOW PATÉTICO - Abián Díaz",
+   "titulo": "Show patético - Abián Díaz",
    "inicio": "2027-03-07T18:00",
    "entidad": "Teatro Avanti",
    "fuente": "avanti",
@@ -2428,7 +2428,7 @@
    "id": "ff6a5992d023"
   },
   {
-   "titulo": "ALADDÍN: UN VIAJE MÁGICO - Compañía Amateur Danza Avanti",
+   "titulo": "Aladdín: Un viaje mágico - Compañía Amateur Danza Avanti",
    "inicio": "2027-03-14T18:00",
    "entidad": "Teatro Avanti",
    "fuente": "avanti",
@@ -2437,32 +2437,16 @@
    "direccion": "C/ María Auxiliadora, 17",
    "categoria": "Teatro y danza",
    "etiquetas": [
-    "Todos los públicos"
+    "Todos los públicos",
+    "Musicales/Teatro musical",
+    "Desde 7€"
    ],
    "imagen": "https://www.teatroavanti.com/en/events/getsmallimage?id=1415787906&h=400&w=400",
    "descripcion": "A través de la danza, revive la historia de Aladdín, un joven soñador que descubrirá el poder de creer en sí mismo, la fuerza del amor y el valor de perseguir sus sueños. Entre coreografías, escenarios coloridos y una lámpara encantada, el público viajará a un mundo donde todo…",
    "es_periodo": false,
+   "gratis": false,
    "infantil": true,
    "id": "04573ab25d80"
-  },
-  {
-   "titulo": "Aladdin. El musical",
-   "inicio": "2027-03-14T18:00",
-   "entidad": "Teatro Avanti",
-   "fuente": "conciertos_club",
-   "url": "https://conciertos.club/cordoba/conciertos/131611-aladdin-el-musical",
-   "lugar": "Teatro Avanti",
-   "direccion": "C/ María Auxiliadora, 17",
-   "categoria": "Teatro y danza",
-   "etiquetas": [
-    "Musicales/Teatro musical",
-    "Desde 7€"
-   ],
-   "imagen": "https://doc.conciertos.club/doc/c/2027/aladdinunvia_20270314.jpg",
-   "es_periodo": false,
-   "gratis": false,
-   "infantil": false,
-   "id": "faf76cfb9122"
   },
   {
    "titulo": "Un acto de amor. Orquesta de Córdoba. Abono 8",
@@ -2556,7 +2540,7 @@
    "id": "137b233d92b0"
   },
   {
-   "titulo": "PALABRAS MAYORES - Alex O, Dogherty",
+   "titulo": "Palabras mayores - Alex O, Dogherty",
    "inicio": "2027-04-02T20:30",
    "entidad": "Teatro Avanti",
    "fuente": "avanti",
@@ -2593,7 +2577,7 @@
    "id": "243e7db8d640"
   },
   {
-   "titulo": "EL ENFERMO IMAGINARIO - Teatro Eärendil",
+   "titulo": "El enfermo imaginario - Teatro Eärendil",
    "inicio": "2027-04-03T20:30",
    "entidad": "Teatro Avanti",
    "fuente": "avanti",
@@ -2685,7 +2669,7 @@
    "id": "6b4e54bd4c77"
   },
   {
-   "titulo": "LOS HIJOS ADOLESCENTES - Andrés Torres",
+   "titulo": "Los hijos adolescentes - Andrés Torres",
    "inicio": "2027-04-09T20:30",
    "entidad": "Teatro Avanti",
    "fuente": "avanti",
