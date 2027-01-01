@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-31T14:02",
+ "generado": "2027-01-01T11:47",
  "eventos": [
   {
    "titulo": "Manolete, su legado",
@@ -33,20 +33,6 @@
    "gratis": true,
    "infantil": false,
    "id": "aed12b63952d"
-  },
-  {
-   "titulo": "UCOCultura: Obra invitada \"Díptico de los parques\" de la fotógrafa surcoreana AMI cedida de la colección privada de Manuel Marcos",
-   "inicio": "2026-10-21",
-   "entidad": "Universidad de Córdoba",
-   "fuente": "uco_agenda",
-   "url": "https://www.uco.es/servicios/actualidad/agenda/eventodetalle/19582/-",
-   "fin": "2026-12-31",
-   "lugar": "Sala de Exposiciones del Centro UCOCultura de la Universidad de Córdoba",
-   "direccion": "Plaza de La Corredera s/n",
-   "categoria": "Exposiciones",
-   "es_periodo": true,
-   "infantil": false,
-   "id": "aef51cc2dd81"
   },
   {
    "titulo": "Córdoba romana. La ciudad oculta.",
@@ -123,46 +109,6 @@
    "id": "ce6b669b0ac9"
   },
   {
-   "titulo": "Programación de actividades en el Conjunto Arqueológico Madinat Al-Zahra",
-   "inicio": "2026-12-01",
-   "entidad": "Conjunto Arqueológico Madinat al-Zahra",
-   "fuente": "junta",
-   "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/programacion-de-actividades-en-el-conjunto-arqueologico-madinat-al-zahra",
-   "fin": "2026-12-31",
-   "lugar": "Conjunto Arqueológico de Madinat al-Zahra",
-   "direccion": "Carretera Palma del Río Km 5, 5",
-   "categoria": "Exposiciones",
-   "etiquetas": [
-    "Gratis"
-   ],
-   "imagen": "cultura//aaiicc/agendaculturaldeandalucia/media/22547/edit",
-   "descripcion": "Programación de actividades en el CONJUNTO ARQUEOLÓGICO MADINAT AL-ZAHRA durante el mes de diciembre: Exposiciones temporales “La memoria revelada de Madinat al-Zahra (1911-1982)”Fecha y hora: Horario de apertura del Museo.Público: Público general",
-   "es_periodo": true,
-   "gratis": true,
-   "infantil": false,
-   "id": "94c16851311f"
-  },
-  {
-   "titulo": "Programación de actividades en el Museo Arqueológico y etnológico de Córdoba",
-   "inicio": "2026-12-01",
-   "entidad": "Museo Arqueológico y Etnológico de Córdoba",
-   "fuente": "junta",
-   "url": "https://www.juntadeandalucia.es/aaiicc/agendaculturaldeandalucia/evento/programacion-de-actividades-en-el-museo-arqueologico-y-etnologico-de-cordoba",
-   "fin": "2026-12-31",
-   "lugar": "Museo Arqueológico de Córdoba",
-   "direccion": "Plaza Jerónimo Páez, 7",
-   "categoria": "Exposiciones",
-   "etiquetas": [
-    "Gratis"
-   ],
-   "imagen": "cultura//aaiicc/agendaculturaldeandalucia/media/13902/edit",
-   "descripcion": "Programación de actividades en el MUSEO ARQUEOLÓGICO Y ETNOLÓGICO DE CÓRDOBA durante el mes de diciembre:",
-   "es_periodo": true,
-   "gratis": true,
-   "infantil": false,
-   "id": "73ea1c870965"
-  },
-  {
    "titulo": "Exposición PHOTO ART",
    "inicio": "2026-12-12",
    "entidad": "Ayuntamiento – Delegación de Cultura y Patrimonio Histórico",
@@ -205,7 +151,7 @@
   },
   {
    "titulo": "UCOCultura: Exposición de la colección de fotografías ganadoras del PBIFCPC",
-   "inicio": "2026-12-31",
+   "inicio": "2027-01-01",
    "entidad": "Universidad de Córdoba",
    "fuente": "uco_agenda",
    "url": "https://www.uco.es/servicios/actualidad/agenda/eventodetalle/19650/-",
@@ -215,7 +161,7 @@
    "categoria": "Exposiciones",
    "es_periodo": true,
    "infantil": false,
-   "id": "aa268403f405"
+   "id": "5bb5159ec5e8"
   },
   {
    "titulo": "Concierto de Año Nuevo",
@@ -571,6 +517,24 @@
    "id": "5adc389e1e08"
   },
   {
+   "titulo": "Divorciarse a los 40 con Diego Arjona",
+   "inicio": "2027-01-15T20:30",
+   "entidad": "Teatro Avanti",
+   "fuente": "avanti",
+   "url": "https://www.teatroavanti.com/en/events/view/1415657821/divorciarse-a-los-40-con-diego-arjona---viernes-15-enero--20-30-h--p%c3%bablico-adulto",
+   "lugar": "Teatro Avanti",
+   "direccion": "C/ María Auxiliadora, 17",
+   "categoria": "Teatro y danza",
+   "etiquetas": [
+    "Público adulto"
+   ],
+   "imagen": "https://www.teatroavanti.com/en/events/getsmallimage?id=1415657821&h=400&w=400",
+   "descripcion": "DIVORCIARSE A LOS 40 es una comedia teatral de Diego Arjona sobre el divorcio en la madurez. Mezcla monólogos, risas e improvisación, ideal tanto para divorciados como para parejas. Basada en hechos reales, garantiza diversión mientras reflexionas sobre el amor y las segundas…",
+   "es_periodo": false,
+   "infantil": false,
+   "id": "5f7de6224b4c"
+  },
+  {
    "titulo": "Kakeru",
    "inicio": "2027-01-15T20:30",
    "entidad": "Filmoteca de Andalucía (sede Córdoba)",
@@ -643,6 +607,24 @@
    "id": "460474d14a11"
   },
   {
+   "titulo": "Estamos cucú de la cabeza - Daniel Fez",
+   "inicio": "2027-01-16T20:30",
+   "entidad": "Teatro Avanti",
+   "fuente": "avanti",
+   "url": "https://www.teatroavanti.com/en/events/view/1415774676/estamos-cuc%c3%ba-de-la-cabeza---daniel-fez---s%c3%a1bado-16-enero--20-30-h--p%c3%bablico-adulto",
+   "lugar": "Teatro Avanti",
+   "direccion": "C/ María Auxiliadora, 17",
+   "categoria": "Teatro y danza",
+   "etiquetas": [
+    "Público adulto"
+   ],
+   "imagen": "https://www.teatroavanti.com/en/events/getsmallimage?id=1415774676&h=400&w=400",
+   "descripcion": "“Estamos cucú de la cabeza” es el nuevo show de humor de Daniel Fez, un monólogo ácido y actual sobre sobrevivir a una época llena de opiniones, debates absurdos, dramas digitales y memes. Con su ironía e interacción con el público, Daniel transforma el caos cotidiano y las…",
+   "es_periodo": false,
+   "infantil": false,
+   "id": "3ebe14dc2da7"
+  },
+  {
    "titulo": "Imaginando el Quijote",
    "inicio": "2027-01-17T12:00",
    "entidad": "Teatro Góngora (y Sala Polifemo)",
@@ -680,6 +662,24 @@
    "gratis": false,
    "infantil": false,
    "id": "98380a943f05"
+  },
+  {
+   "titulo": "ANIMAL DE COMPAÑÍA - Jorge Bolaños",
+   "inicio": "2027-01-17T18:00",
+   "entidad": "Teatro Avanti",
+   "fuente": "avanti",
+   "url": "https://www.teatroavanti.com/en/events/view/1415675266/animal-de-compa%c3%b1%c3%ada---jorge-bola%c3%b1os---domingo-17-enero--18-00-h--p%c3%bablico-adulto",
+   "lugar": "Teatro Avanti",
+   "direccion": "C/ María Auxiliadora, 17",
+   "categoria": "Teatro y danza",
+   "etiquetas": [
+    "Público adulto"
+   ],
+   "imagen": "https://www.teatroavanti.com/en/events/getsmallimage?id=1415675266&h=400&w=400",
+   "descripcion": "Jorge Bolaños llega a Córdoba para presentar su nuevo show, Animal de Compañía. Después visitar media España y países como Argentina, Uruguay, Costa Rica, México, Colombia y Chile, Jorge Bolaños presenta en su nuevo show su cara más polifacética, con imitaciones, improvisaciones…",
+   "es_periodo": false,
+   "infantil": false,
+   "id": "64ba6ad345c6"
   },
   {
    "titulo": "VI Premios Carmen. Cortometrajes nominados. Documentales y animación. 77 min.",
@@ -829,6 +829,24 @@
    "id": "ea9c38b9b12d"
   },
   {
+   "titulo": "COMEDY PADEL TOUR - Abraham Martín",
+   "inicio": "2027-01-22T20:30",
+   "entidad": "Teatro Avanti",
+   "fuente": "avanti",
+   "url": "https://www.teatroavanti.com/en/events/view/1415709128/comedy-padel-tour---abraham-mart%c3%adn---viernes-22-enero--20-30-h--p%c3%bablico-adulto",
+   "lugar": "Teatro Avanti",
+   "direccion": "C/ María Auxiliadora, 17",
+   "categoria": "Teatro y danza",
+   "etiquetas": [
+    "Público adulto"
+   ],
+   "imagen": "https://www.teatroavanti.com/en/events/getsmallimage?id=1415709128&h=400&w=400",
+   "descripcion": "Abraham Martín, como número uno en el World Comedy Tour, presenta Comedy Padel Tour: un espectáculo de comedia donde, a través del humor y sus peculiares “consejitos”, te enseña el camino para llegar a lo más alto y ser un “makina”. Consejos cargados de ironía para que te vaya…",
+   "es_periodo": false,
+   "infantil": false,
+   "id": "9a6da26a3e8e"
+  },
+  {
    "titulo": "Moscas",
    "inicio": "2027-01-22T20:30",
    "entidad": "Filmoteca de Andalucía (sede Córdoba)",
@@ -943,6 +961,24 @@
    "id": "3f931485177f"
   },
   {
+   "titulo": "Tributo a Pepe Céspedes y Paco Calavera",
+   "inicio": "2027-01-23T20:30",
+   "entidad": "Teatro Avanti",
+   "fuente": "avanti",
+   "url": "https://www.teatroavanti.com/en/events/view/1415697406/tributo-a-pepe-c%c3%a9spedes-y-paco-calavera---s%c3%a1bado-23-enero--20-30-h--p%c3%bablico-adulto",
+   "lugar": "Teatro Avanti",
+   "direccion": "C/ María Auxiliadora, 17",
+   "categoria": "Teatro y danza",
+   "etiquetas": [
+    "Público adulto"
+   ],
+   "imagen": "https://www.teatroavanti.com/en/events/getsmallimage?id=1415697406&h=400&w=400",
+   "descripcion": "Pepe Céspedes y Paco Calavera se unen para rendir tributo a los cómicos que más han influido en sus carreras: Paco Calavera y Pepe Céspedes. Presentan un show de 90 minutos en el que la carcajada está garantizada de mil maneras posibles, ya sea interpretando a personajes de…",
+   "es_periodo": false,
+   "infantil": false,
+   "id": "7fcea932d516"
+  },
+  {
    "titulo": "Los Zigarros",
    "inicio": "2027-01-23T22:30",
    "entidad": "Sala Impala (y Sala 2 Impala)",
@@ -960,6 +996,42 @@
    "gratis": false,
    "infantil": false,
    "id": "9bb1fbbf5105"
+  },
+  {
+   "titulo": "LOS TRES CERDITOS - Jabetín Teatro",
+   "inicio": "2027-01-24T12:00",
+   "entidad": "Teatro Avanti",
+   "fuente": "avanti",
+   "url": "https://www.teatroavanti.com/en/events/view/1415697314/los-tres-cerditos---jabet%c3%adn-teatro---domingo-24-enero--12-00-h--p%c3%bablico-familiar",
+   "lugar": "Teatro Avanti",
+   "direccion": "C/ María Auxiliadora, 17",
+   "categoria": "Teatro y danza",
+   "etiquetas": [
+    "Público familiar"
+   ],
+   "imagen": "https://www.teatroavanti.com/en/events/getsmallimage?id=1415697314&h=400&w=400",
+   "descripcion": "Adaptación del clásico “Los Tres Cerditos”, dentro de la serie “Los cuentos del Conejo Blanco” producidos por esta Compañía. Event link…",
+   "es_periodo": false,
+   "infantil": true,
+   "id": "51d2c3f52d94"
+  },
+  {
+   "titulo": "Diario de un crossfiestero - José Campoy",
+   "inicio": "2027-01-24T18:00",
+   "entidad": "Teatro Avanti",
+   "fuente": "avanti",
+   "url": "https://www.teatroavanti.com/en/events/view/1415697312/diario-de-un-crossfiestero---jos%c3%a9-campoy---domingo-24-enero--18-00-h--p%c3%bablico-adulto",
+   "lugar": "Teatro Avanti",
+   "direccion": "C/ María Auxiliadora, 17",
+   "categoria": "Teatro y danza",
+   "etiquetas": [
+    "Público adulto"
+   ],
+   "imagen": "https://www.teatroavanti.com/en/events/getsmallimage?id=1415697312&h=400&w=400",
+   "descripcion": "José Campoy busca el equilibrio entre su pasión por el deporte y su otra gran pasión: comer, beber y salir de fiesta. CrossFit, pesas, pádel y dietas se enfrentan a bares, cervezas y tapas en un show de monólogos, imitaciones, interacción con el público y chistes malos. Una…",
+   "es_periodo": false,
+   "infantil": false,
+   "id": "9e343c4c5c46"
   },
   {
    "titulo": "Sombras en el paraíso",
@@ -1123,6 +1195,24 @@
    "id": "af8afae6a1b5"
   },
   {
+   "titulo": "COMEDY POP - Chely Capitán",
+   "inicio": "2027-01-29T20:30",
+   "entidad": "Teatro Avanti",
+   "fuente": "avanti",
+   "url": "https://www.teatroavanti.com/en/events/view/1415697729/comedy-pop---chely-capit%c3%a1n---viernes-29-enero--20-30-h--p%c3%bablico-adulto",
+   "lugar": "Teatro Avanti",
+   "direccion": "C/ María Auxiliadora, 17",
+   "categoria": "Teatro y danza",
+   "etiquetas": [
+    "Público adulto"
+   ],
+   "imagen": "https://www.teatroavanti.com/en/events/getsmallimage?id=1415697729&h=400&w=400",
+   "descripcion": "Chely Capitán es una artista 360. Actriz, cantante y Cómica del Club de la Comedia en la actualidad en plena Gran Vía de Madrid. Su humor cotidiano y chispeante , lo alterna con las versiones de canciones mas top! que ella misma parodia. No canta bien, no baila bien, sus chistes…",
+   "es_periodo": false,
+   "infantil": false,
+   "id": "8d269a792490"
+  },
+  {
    "titulo": "Los rivales de amziah king",
    "inicio": "2027-01-29T20:30",
    "entidad": "Filmoteca de Andalucía (sede Córdoba)",
@@ -1213,6 +1303,24 @@
    "id": "ba99b79f4a0e"
   },
   {
+   "titulo": "Dos hombres solos sin punto com ni na - Teatro sí",
+   "inicio": "2027-01-30T20:30",
+   "entidad": "Teatro Avanti",
+   "fuente": "avanti",
+   "url": "https://www.teatroavanti.com/en/events/view/1415697828/dos-hombres-solos-sin-punto-com-ni-na---teatro-s%c3%ad---s%c3%a1bado-30-enero--20-30-h--p%c3%bablico-adulto",
+   "lugar": "Teatro Avanti",
+   "direccion": "C/ María Auxiliadora, 17",
+   "categoria": "Teatro y danza",
+   "etiquetas": [
+    "Público adulto"
+   ],
+   "imagen": "https://www.teatroavanti.com/en/events/getsmallimage?id=1415697828&h=400&w=400",
+   "descripcion": "Manolo y David son dos compañeros de pisos que no son homosexuales ninguno de los dos, pero tiene muy claro cuáles son sus roles dentro de su convivencia. David trae el dinero a casa y Manolo hace las funciones de ama de casa, pero Manolo sale a comprar con su delantal de…",
+   "es_periodo": false,
+   "infantil": false,
+   "id": "45160f98460e"
+  },
+  {
    "titulo": "Rose",
    "inicio": "2027-01-30T20:30",
    "entidad": "Filmoteca de Andalucía (sede Córdoba)",
@@ -1230,6 +1338,24 @@
    "gratis": false,
    "infantil": false,
    "id": "c484a76f735d"
+  },
+  {
+   "titulo": "Suerte de Manicomio - Guelmi",
+   "inicio": "2027-01-31T18:00",
+   "entidad": "Teatro Avanti",
+   "fuente": "avanti",
+   "url": "https://www.teatroavanti.com/en/events/view/1415722486/suerte-de-manicomio---guelmi---domingo-31-enero--18-00-h--p%c3%bablico-adulto",
+   "lugar": "Teatro Avanti",
+   "direccion": "C/ María Auxiliadora, 17",
+   "categoria": "Teatro y danza",
+   "etiquetas": [
+    "Público adulto"
+   ],
+   "imagen": "https://www.teatroavanti.com/en/events/getsmallimage?id=1415722486&h=400&w=400",
+   "descripcion": "Suerte de Manicomio es un monólogo salvaje, directo y sin medicación donde la locura cotidiana se convierte en comedia pura. Guelmi se abre en canal sobre el escenario para demostrar que, en realidad, nadie está del todo bien… algunos solo lo disimulan mejor. Con un humor ácido…",
+   "es_periodo": false,
+   "infantil": false,
+   "id": "a179bf44a4aa"
   },
   {
    "titulo": "Conferencia “Arqueología y divulgación: en busca de un imaginario común”",
@@ -1319,23 +1445,25 @@
    "id": "6441ecf1c7b7"
   },
   {
-   "titulo": "Grupo Piruleta",
+   "titulo": "CANTAJUEGOS BURBUJEANDO - Grupo Piruleta",
    "inicio": "2027-02-07T12:00",
    "entidad": "Teatro Avanti",
-   "fuente": "conciertos_club",
-   "url": "https://conciertos.club/cordoba/conciertos/131605-grupo-piruleta",
+   "fuente": "avanti",
+   "url": "https://www.teatroavanti.com/en/events/view/1415787804/cantajuegos-burbujeando---grupo-piruleta---domingo-7-febrero--12-00-h--publico-familiar",
    "lugar": "Teatro Avanti",
    "direccion": "C/ María Auxiliadora, 17",
    "categoria": "Teatro y danza",
    "etiquetas": [
+    "Público familiar",
     "Musicales/Teatro musical",
     "Desde 11€"
    ],
-   "imagen": "https://doc.conciertos.club/doc/c/2027/cantajuegosb_20270207.jpg",
+   "imagen": "https://www.teatroavanti.com/en/events/getsmallimage?id=1415787804&h=400&w=400",
+   "descripcion": "Espectáculo musical familiar de pura diversión y entretenimiento. Event link: https://teatroavanti.spaces.nexudus.com/en/events/view/1415787804/cantajuegos-burbujeando---grupo-piruleta---domingo-7-febrero--12-00-h--publico-familiar",
    "es_periodo": false,
    "gratis": false,
-   "infantil": false,
-   "id": "99015e7317ef"
+   "infantil": true,
+   "id": "20fa225d18d5"
   },
   {
    "titulo": "La orquesta escondida",
@@ -1801,23 +1929,25 @@
    "id": "19081cd0c0e7"
   },
   {
-   "titulo": "La Cenicienta. El Musical",
+   "titulo": "La Cenicienta el musical - La tomasa",
    "inicio": "2027-02-21T12:00",
    "entidad": "Teatro Avanti",
-   "fuente": "conciertos_club",
-   "url": "https://conciertos.club/cordoba/conciertos/131617-la-cenicienta-el-musical",
+   "fuente": "avanti",
+   "url": "https://www.teatroavanti.com/en/events/view/1415697831/la-cenicienta-el-musical---la-tomasa---domingo-21-febrero--12-00-h--todos-los-p%c3%bablico",
    "lugar": "Teatro Avanti",
    "direccion": "C/ María Auxiliadora, 17",
    "categoria": "Teatro y danza",
    "etiquetas": [
+    "Todos los públicos",
     "Musicales/Teatro musical",
     "Desde 15€"
    ],
-   "imagen": "https://doc.conciertos.club/doc/c/2027/lacenicienta_20270221.jpg",
+   "imagen": "https://www.teatroavanti.com/en/events/getsmallimage?id=1415697831&h=400&w=400",
+   "descripcion": "¡Prepárate para vivir el clásico cuento de La Cenicienta como nunca antes lo habías imaginado! LaTomasa Teatro presenta una versión llena de locura, diversión y mucha música para toda la familia. Event link…",
    "es_periodo": false,
    "gratis": false,
-   "infantil": false,
-   "id": "c08cbb36df8c"
+   "infantil": true,
+   "id": "dc387620f313"
   },
   {
    "titulo": "Encuentros Cienciaficcionados - Hacia las estrellas, de Mary Robinette Kowal",
@@ -2116,6 +2246,42 @@
    "id": "3553a5b7474c"
   },
   {
+   "titulo": "CANTAJUEGOS BURBUJEANDO - Grupo Piruleta",
+   "inicio": "2027-03-07T12:00",
+   "entidad": "Teatro Avanti",
+   "fuente": "avanti",
+   "url": "https://www.teatroavanti.com/en/events/view/1415787805/cantajuegos-burbujeando---grupo-piruleta---domingo-7-marzo--12-00-h--publico-familiar",
+   "lugar": "Teatro Avanti",
+   "direccion": "C/ María Auxiliadora, 17",
+   "categoria": "Teatro y danza",
+   "etiquetas": [
+    "Público familiar"
+   ],
+   "imagen": "https://www.teatroavanti.com/en/events/getsmallimage?id=1415787805&h=400&w=400",
+   "descripcion": "Espectáculo musical familiar de pura diversión y entretenimiento. Event link: https://teatroavanti.spaces.nexudus.com/en/events/view/1415787805/cantajuegos-burbujeando---grupo-piruleta---domingo-7-marzo--12-00-h--publico-familiar",
+   "es_periodo": false,
+   "infantil": true,
+   "id": "d4d669ec1aa4"
+  },
+  {
+   "titulo": "SHOW PATÉTICO - Abián Díaz",
+   "inicio": "2027-03-07T18:00",
+   "entidad": "Teatro Avanti",
+   "fuente": "avanti",
+   "url": "https://www.teatroavanti.com/en/events/view/1415657918/show-pat%c3%a9tico---abi%c3%a1n-d%c3%adaz---domingo-7-marzo--18-00-h--p%c3%bablico-adulto",
+   "lugar": "Teatro Avanti",
+   "direccion": "C/ María Auxiliadora, 17",
+   "categoria": "Teatro y danza",
+   "etiquetas": [
+    "Público adulto"
+   ],
+   "imagen": "https://www.teatroavanti.com/en/events/getsmallimage?id=1415657918&h=400&w=400",
+   "descripcion": "Hola, soy Abián Díaz y en en este show haré todo lo posible para que te rías de tal manera que tengas que verte con la necesidad de abandonar en mitad del espectáculo la función si no quieres desfallecer por la falta de aire. Y que quizás cuando estés ya fuera, tengas que pensar…",
+   "es_periodo": false,
+   "infantil": false,
+   "id": "0ad25c6a7df8"
+  },
+  {
    "titulo": "Mercedes Cañas",
    "inicio": "2027-03-11T20:45",
    "entidad": "Sala Impala (y Sala 2 Impala)",
@@ -2262,6 +2428,24 @@
    "id": "ff6a5992d023"
   },
   {
+   "titulo": "ALADDÍN: UN VIAJE MÁGICO - Compañía Amateur Danza Avanti",
+   "inicio": "2027-03-14T18:00",
+   "entidad": "Teatro Avanti",
+   "fuente": "avanti",
+   "url": "https://www.teatroavanti.com/en/events/view/1415787906/aladd%c3%adn--un-viaje-m%c3%a1gico---compa%c3%b1%c3%ada-amateur-danza-avanti---domingo-14-marzo--18-00-h--todos-los-p%c3%bablicos",
+   "lugar": "Teatro Avanti",
+   "direccion": "C/ María Auxiliadora, 17",
+   "categoria": "Teatro y danza",
+   "etiquetas": [
+    "Todos los públicos"
+   ],
+   "imagen": "https://www.teatroavanti.com/en/events/getsmallimage?id=1415787906&h=400&w=400",
+   "descripcion": "A través de la danza, revive la historia de Aladdín, un joven soñador que descubrirá el poder de creer en sí mismo, la fuerza del amor y el valor de perseguir sus sueños. Entre coreografías, escenarios coloridos y una lámpara encantada, el público viajará a un mundo donde todo…",
+   "es_periodo": false,
+   "infantil": true,
+   "id": "04573ab25d80"
+  },
+  {
    "titulo": "Aladdin. El musical",
    "inicio": "2027-03-14T18:00",
    "entidad": "Teatro Avanti",
@@ -2372,6 +2556,24 @@
    "id": "137b233d92b0"
   },
   {
+   "titulo": "PALABRAS MAYORES - Alex O, Dogherty",
+   "inicio": "2027-04-02T20:30",
+   "entidad": "Teatro Avanti",
+   "fuente": "avanti",
+   "url": "https://www.teatroavanti.com/en/events/view/1415667524/palabras-mayores---alex-o--dogherty---viernes-2-abril--20-30-h--p%c3%bablico-adulto",
+   "lugar": "Teatro Avanti",
+   "direccion": "C/ María Auxiliadora, 17",
+   "categoria": "Teatro y danza",
+   "etiquetas": [
+    "Público adulto"
+   ],
+   "imagen": "https://www.teatroavanti.com/en/events/getsmallimage?id=1415667524&h=400&w=400",
+   "descripcion": "Alex O’Dogherty ya no mide las palabras. Ya no tiene medida, y lo mismo te habla de farmacias, de su propio entierro o de chistes en momentos inapropiados. De chistes en momentos inapropiados, de lo rápido que vamos todos, de la inteligencia artificial y hasta de los…",
+   "es_periodo": false,
+   "infantil": false,
+   "id": "34f379dfddda"
+  },
+  {
    "titulo": "Chiquita Movida",
    "inicio": "2027-04-02T21:00",
    "entidad": "Sala Impala (y Sala 2 Impala)",
@@ -2389,6 +2591,24 @@
    "gratis": false,
    "infantil": false,
    "id": "243e7db8d640"
+  },
+  {
+   "titulo": "EL ENFERMO IMAGINARIO - Teatro Eärendil",
+   "inicio": "2027-04-03T20:30",
+   "entidad": "Teatro Avanti",
+   "fuente": "avanti",
+   "url": "https://www.teatroavanti.com/en/events/view/1415788618/el-enfermo-imaginario---teatro-e%c3%a4rendil---s%c3%a1bado-3-abril--20-30-h--p%c3%bablico-adulto",
+   "lugar": "Teatro Avanti",
+   "direccion": "C/ María Auxiliadora, 17",
+   "categoria": "Teatro y danza",
+   "etiquetas": [
+    "Público adulto"
+   ],
+   "imagen": "https://www.teatroavanti.com/en/events/getsmallimage?id=1415788618&h=400&w=400",
+   "descripcion": "En esta divertida adaptación moderna, un hombre obsesionado con las enfermedades vive rodeado de médicos oportunistas, tratamientos absurdos y aplicaciones de salud que aumentan su paranoia. Los enredos familiares convertirán su casa en un auténtico caos. Event link…",
+   "es_periodo": false,
+   "infantil": true,
+   "id": "13ec4c5373bd"
   },
   {
    "titulo": "Alejandro Astola",
@@ -2428,6 +2648,24 @@
    "id": "200c9a002334"
   },
   {
+   "titulo": "Piensa en Wilbur",
+   "inicio": "2027-04-04T18:00",
+   "entidad": "Teatro Avanti",
+   "fuente": "avanti",
+   "url": "https://www.teatroavanti.com/en/events/view/1415652462/piensa-en-wilbur---domingo-4-abril-de-2027--18-00-h--todos-los-p%c3%bablicos",
+   "lugar": "Teatro Avanti",
+   "direccion": "C/ María Auxiliadora, 17",
+   "categoria": "Teatro y danza",
+   "etiquetas": [
+    "Todos los públicos"
+   ],
+   "imagen": "https://www.teatroavanti.com/en/events/getsmallimage?id=1415652462&h=400&w=400",
+   "descripcion": "Piensa en Wilbur es un espectáculo plagado de acrobacias, humor y riesgo, mucho riesgo: la única manera en la que Wilbur sabe vivir. Con una técnica y un físico fuera de lo común, creará situaciones imposibles que dejarán al público anonadado. Acompañado de sus amigos…",
+   "es_periodo": false,
+   "infantil": true,
+   "id": "1343722b34e9"
+  },
+  {
    "titulo": "Santero y Los Muchachos",
    "inicio": "2027-04-09T19:30",
    "entidad": "Long Rock",
@@ -2445,6 +2683,24 @@
    "gratis": false,
    "infantil": false,
    "id": "6b4e54bd4c77"
+  },
+  {
+   "titulo": "LOS HIJOS ADOLESCENTES - Andrés Torres",
+   "inicio": "2027-04-09T20:30",
+   "entidad": "Teatro Avanti",
+   "fuente": "avanti",
+   "url": "https://www.teatroavanti.com/en/events/view/1415788622/los-hijos-adolescentes---andr%c3%a9s-torres---viernes-9-abril--20-30-h--p%c3%bablico-adulto",
+   "lugar": "Teatro Avanti",
+   "direccion": "C/ María Auxiliadora, 17",
+   "categoria": "Teatro y danza",
+   "etiquetas": [
+    "Público adulto"
+   ],
+   "imagen": "https://www.teatroavanti.com/en/events/getsmallimage?id=1415788622&h=400&w=400",
+   "descripcion": "Andrés, un padre con cuatro hijos que ha visto como nacen, crecen, se desarrollan y se encierran en su habitación en plan... ”no me rayes Bro” donde nada les “ Renta” todo les da “Cringe” y que dan lugar a las situaciones surrealistas... Si tienes hijos, éste es tu espetáculo; Y…",
+   "es_periodo": false,
+   "infantil": false,
+   "id": "4c6e3088d4b1"
   },
   {
    "titulo": "Embusteros",

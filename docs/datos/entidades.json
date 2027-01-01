@@ -252,13 +252,13 @@
    "nombre": "Teatro Avanti",
    "incorporada": true,
    "seccion": "Agenda de eventos",
-   "motivo": "Vía conciertos.club (solo sus conciertos; el teatro aficionado no se anuncia ahí).",
+   "motivo": "Toda su programación (comedia, teatro, música e infantil), leída de su web: el listado de eventos y el iCal de cada uno. Sus conciertos también llegan vía conciertos.club.",
    "categoria": "Teatro",
-   "web": "https://www.viralagenda.com/es/p/v-TeatroAvantiCordobaCalleMariaAuxiliadora",
+   "web": "https://www.teatroavanti.com/en/events/index",
    "titularidad": "Privada",
    "direccion": "C/ María Auxiliadora, 17",
-   "formato": "Solo vía terceros",
-   "lector": "conciertos_club"
+   "formato": "Datos estructurados (iCal)",
+   "lector": "avanti"
   },
   {
    "nombre": "Teatro El Brillante",
