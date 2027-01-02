@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-01T14:37",
+ "generado": "2027-01-02T13:09",
  "eventos": [
   {
    "titulo": "Manolete, su legado",
@@ -150,20 +150,6 @@
    "id": "dc1ef0811869"
   },
   {
-   "titulo": "UCOCultura: Exposición de la colección de fotografías ganadoras del PBIFCPC",
-   "inicio": "2027-01-01",
-   "entidad": "Universidad de Córdoba",
-   "fuente": "uco_agenda",
-   "url": "https://www.uco.es/servicios/actualidad/agenda/eventodetalle/19650/-",
-   "fin": "2027-01-03",
-   "lugar": "Centro UCOCultura",
-   "direccion": "Plaza de la Corredera, 40",
-   "categoria": "Exposiciones",
-   "es_periodo": true,
-   "infantil": false,
-   "id": "5bb5159ec5e8"
-  },
-  {
    "titulo": "Concierto de Año Nuevo",
    "inicio": "2027-01-01T20:00",
    "entidad": "Gran Teatro de Córdoba",
@@ -183,6 +169,20 @@
    "es_periodo": true,
    "infantil": false,
    "id": "439fd1ddd343"
+  },
+  {
+   "titulo": "UCOCultura: Exposición de la colección de fotografías ganadoras del PBIFCPC",
+   "inicio": "2027-01-02",
+   "entidad": "Universidad de Córdoba",
+   "fuente": "uco_agenda",
+   "url": "https://www.uco.es/servicios/actualidad/agenda/eventodetalle/19650/-",
+   "fin": "2027-01-03",
+   "lugar": "Centro UCOCultura",
+   "direccion": "Plaza de la Corredera, 40",
+   "categoria": "Exposiciones",
+   "es_periodo": true,
+   "infantil": false,
+   "id": "804a3ee8635a"
   },
   {
    "titulo": "¡Los Reyes Magos vuelven a Nuevo Poniente!",
